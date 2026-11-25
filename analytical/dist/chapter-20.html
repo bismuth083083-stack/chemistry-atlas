@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta name="description" content="分子发光光谱，课堂笔记与例题推导"><title>20 分子发光光谱 · 分析化学知识库</title><link href="style.css" rel="stylesheet"/><link href="content.css" rel="stylesheet"/><link href="lesson.css" rel="stylesheet"/><link href="course-extra.css" rel="stylesheet"/><link href="ppt-figures.css" rel="stylesheet"/><link href="fractions.css" rel="stylesheet"/><link href="import-lessons.css" rel="stylesheet"/><link href="electroanalysis.css" rel="stylesheet"/><link href="manifest.webmanifest" rel="manifest"/><link href="icon.svg" rel="icon" type="image/svg+xml"/><link rel="stylesheet" href="nov19-notes.css"><link rel="stylesheet" href="classroom-notes.css"></head><body><header class="topbar">
+<a class="brand" href="index.html">
+<span class="mark">分</span>
+<span>分析化学知识库</span>
+</a>
+<label class="search">
+<span>⌕</span>
+<input aria-label="搜索知识库" id="global-search" placeholder="搜索章节、概念或英文术语…"/>
+<kbd>⌘ K</kbd>
+</label>
+<button class="icon-button" id="theme" title="切换明暗主题">◐</button>
+</header><aside class="sidebar">
+<nav>
+<p class="nav-label">知识库</p>
+<a href="index.html">
+<span>◫</span>课程笔记</a>
+<a href="terms.html">
+<span>Aa</span>双语词条库</a>
+<p class="nav-label">分析化学 I</p>
+<a href="chapter-1.html">
+<span>01</span>绪论</a>
+<a href="chapter-2.html">
+<span>02</span>基本操作与样品制备</a>
+<a href="chapter-3.html">
+<span>03</span>酸碱平衡</a>
+<a href="chapter-4.html">
+<span>04</span>酸碱滴定</a>
+<a href="chapter-5.html">
+<span>05</span>络合滴定</a>
+<a href="chapter-6.html">
+<span>06</span>重量分析</a>
+<a href="chapter-7.html">
+<span>07</span>沉淀滴定</a>
+<a href="chapter-8.html"><span>08</span>氧化还原与电位滴定</a>
+<a href="chapter-9.html"><span>09</span>仪器分析基础与QCM</a>
+<a href="chapter-10.html"><span>10</span>电化学电池与电极电势</a><a href="chapter-11.html"><span>11</span>电位法与离子选择性电极</a><a href="chapter-12.html"><span>12</span>伏安法与电流分析</a><a href="chapter-13.html"><span>13</span>库仑法与控制电位电解</a><a href="chapter-14.html"><span>14</span>电化学传感器与微电极</a>
+<a href="chapter-15.html"><span>15</span>光谱分析Ⅰ：辐射、吸收与 Beer 定律</a><a href="chapter-16.html"><span>16</span>光谱分析Ⅱ：光源、选波长装置与检测器</a><a href="chapter-17.html"><span>17</span>紫外–可见分光光度法</a><a href="chapter-18.html"><span>18</span>红外吸收与近红外分析</a><a href="chapter-19.html"><span>19</span>拉曼光谱</a><a class="active" href="chapter-20.html"><span>20</span>分子发光光谱</a><div class="lesson-outline nov19-outline" aria-label="本课章节"><a href="#section-20-1"><span>20.1</span>吸收光以后，能量去了哪里？</a><a href="#section-20-2"><span>20.2</span>为什么只有一部分吸收事件产生荧光</a><a href="#section-20-3"><span>20.3</span>为什么浓度升高后荧光不再成比例</a><a href="#section-20-4"><span>20.4</span>利用寿命区分动态和静态猝灭</a><a href="#section-20-5"><span>20.5</span>激发谱、发射谱和仪器</a><a href="#section-20-6"><span>20.6</span>化学发光与电化学发光</a></div><a href="topic-formulas.html">
+<span>◆</span>平衡与滴定公式</a>
+</nav>
+<div class="privacy">
+<span>●</span>
+<div>
+<b>私人知识库</b>
+<small>仅所有者可访问</small>
+</div>
+</div>
+</aside><main class="workspace"><article class="article lesson import-lesson nov19 nov25"><a class="back" href="index.html">← 返回课程笔记</a><header class="article-head"><p class="eyebrow">LECTURE 20 · Molecular Luminescence</p><h1>分子发光光谱</h1></header><nav class="import-jump" aria-label="本课目录"><a href="#section-20-1">20.1 吸收光以后，能量去了哪里？</a><a href="#section-20-2">20.2 为什么只有一部分吸收事件产生荧光</a><a href="#section-20-3">20.3 为什么浓度升高后荧光不再成比例</a><a href="#section-20-4">20.4 利用寿命区分动态和静态猝灭</a><a href="#section-20-5">20.5 激发谱、发射谱和仪器</a><a href="#section-20-6">20.6 化学发光与电化学发光</a></nav><section id="section-20-1">
+<p class="section-kicker">20.1 · Electronic States and Relaxation</p><h2>吸收光以后，能量去了哪里？</h2><figure><img src="assets/classroom-notes/20-luminescence.svg" alt="分子发光的雅布隆斯基能级图" loading="lazy" decoding="async" width="660" height="310"><figcaption>能级间距为示意。荧光始于 S₁，磷光始于 T₁，虚线标出两条无辐射路径。<small>图源：根据 20_Molecular Luminescence Spectroscopy N1.pptx，第 7–19 张 重绘。</small></figcaption></figure><p>物质处于激发态时可以辐射出光子，这类发光（luminescence）来自激发态的去活化。按照能量来源可区分光致发光（photoluminescence）、化学发光（chemiluminescence）、电致发光（electroluminescence）、辐射致发光（radioluminescence），以及由压力、摩擦或受热释放先前储存能量引发的发光。吸收光谱记录从照明光束中消失多少光；光致发光则记录样品在吸收后新发出多少光。每吸收一个光子后，分子有多条降低能量的路径，分析信号取决于其中有多少最终释放为光子。</p>
+<p>雅布隆斯基图（Jablonski
+diagram）把电子态按能量排列，并在各态内部画出振动能级。轨道里的两个电子可耦合成总自旋
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo>=</mo><mn>0</mn></mrow></semantics></math>
+的单重态（singlet），或
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo>=</mo><mn>1</mn></mrow></semantics></math>
+的三重态（triplet），多重度为
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>S</mi><mo>+</mo><mn>1</mn></mrow></semantics></math>。常见闭壳层有机发光体的基态为
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mn>0</mn></msub></semantics></math>。吸收光子时，电子可在约
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>10</mn><mrow><mi>−</mi><mn>15</mn></mrow></msup><mspace width="0.222em"></mspace><mi mathvariant="normal">s</mi></mrow></semantics></math>
+内到达
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mn>1</mn></msub></semantics></math>
+或更高的单重态的振动能级。此后，振动弛豫（vibrational
+relaxation）使分子在同一电子态内降到较低的振动能级；内转换（internal
+conversion,
+IC）使其在相同多重度的电子态之间非辐射转移；系间窜越（intersystem
+crossing, ISC）则连接不同多重度的电子态，例如
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>1</mn></msub><mo>→</mo><msub><mi>T</mi><mn>1</mn></msub></mrow></semantics></math>。与溶剂或猝灭剂碰撞引发的去活化可归入外转换（external
+conversion）。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="吸收光以后，能量去了哪里？对照表"><table>
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>路径</th>
+<th>从哪里到哪里</th>
+<th>实验中会看到什么</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>吸收</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mn>0</mn></msub></semantics></math>
+到某一单重态的振动能级</td>
+<td>激发能量很快进入分子</td>
+</tr>
+<tr class="even">
+<td>振动弛豫、内转换</td>
+<td>同一电子态内或同多重度的电子态之间</td>
+<td>一部分能量分散到分子及其环境</td>
+</tr>
+<tr class="odd">
+<td>荧光（fluorescence）</td>
+<td>通常
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>1</mn></msub><mo>→</mo><msub><mi>S</mi><mn>0</mn></msub></mrow></semantics></math></td>
+<td>较快，常为纳秒量级</td>
+</tr>
+<tr class="even">
+<td>系间窜越</td>
+<td>例如
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>1</mn></msub><mo>→</mo><msub><mi>T</mi><mn>1</mn></msub></mrow></semantics></math></td>
+<td>提供三重态布居，与荧光竞争</td>
+</tr>
+<tr class="odd">
+<td>磷光（phosphorescence）</td>
+<td>通常
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>T</mi><mn>1</mn></msub><mo>→</mo><msub><mi>S</mi><mn>0</mn></msub></mrow></semantics></math></td>
+<td>自旋选择定则使其变慢，常可用延时门控观察</td>
+</tr>
+</tbody>
+</table>
+</div><p>荧光通常从最低激发单重态的低振动能级出发。只要激发的是同一物种，换激发波长常主要改变发光强度，发射峰位置变化较小。这是卡莎规则（Kasha’s
+rule）的常见表现。分子发射前已损失一部分能量，落回基态后还可能有振动弛豫，因此发射的光子能量常低于最强吸收对应的光子。发射峰相对吸收或激发峰的长波移动叫<strong>斯托克斯位移</strong>（Stokes
+shift）。用波数差表示能量间隔更直接；两峰的波长差也常用于描述滤光片需要分开的范围。</p>
+<p>三重态可以通过自旋–轨道耦合取得一定的辐射跃迁概率，因此磷光能被测到。它的长寿命也让分子有更多机会在发光前碰到溶剂、氧或其它猝灭剂，所以固态、刚性介质、低温或脱氧常有利于观察。双光子荧光则改变了激发方式。两个约
+700 nm 光子的总能量等于一个约 350 nm
+光子的能量。足够高的瞬时光子通量才使双光子吸收明显，常借助聚焦的脉冲激光，使信号主要来自焦点附近。发射仍由被布居的分子激发态决定。</p>
+</section><section id="section-20-2">
+<p class="section-kicker">20.2 · Quantum Yield</p><h2>为什么只有一部分吸收事件产生荧光</h2><p>荧光量子产率（fluorescence quantum
+yield）<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Φ</mi><mi>F</mi></msub></semantics></math>
+是发出荧光光子的数目与吸收光子数目的比。若同一个激发态有若干可用一阶速率描述的竞争路径，在简化模型中</p>
+<div class="equation" tabindex="0" aria-label="公式"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Φ</mi><mi>F</mi></msub><mo>=</mo><mfrac><msub><mi>k</mi><mi>F</mi></msub><mrow><msub><mi>k</mi><mi>F</mi></msub><mo>+</mo><msub><mi>k</mi><mrow><mi mathvariant="normal">I</mi><mi mathvariant="normal">C</mi></mrow></msub><mo>+</mo><msub><mi>k</mi><mrow><mi mathvariant="normal">I</mi><mi mathvariant="normal">S</mi><mi mathvariant="normal">C</mi></mrow></msub><mo>+</mo><msub><mi>k</mi><mrow><mi mathvariant="normal">e</mi><mi mathvariant="normal">x</mi><mi mathvariant="normal">t</mi></mrow></msub><mo>+</mo><msub><mi>k</mi><mrow><mi mathvariant="normal">d</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">s</mi><mi mathvariant="normal">s</mi></mrow></msub><mo>+</mo><mi>⋯</mi></mrow></mfrac><mo>,</mo><mspace width="2.0em"></mspace><mi>τ</mi><mo>=</mo><mfrac><mn>1</mn><mrow><msub><mi>k</mi><mi>F</mi></msub><mo>+</mo><msub><mi>k</mi><mrow><mi mathvariant="normal">I</mi><mi mathvariant="normal">C</mi></mrow></msub><mo>+</mo><msub><mi>k</mi><mrow><mi mathvariant="normal">I</mi><mi mathvariant="normal">S</mi><mi mathvariant="normal">C</mi></mrow></msub><mo>+</mo><msub><mi>k</mi><mrow><mi mathvariant="normal">e</mi><mi mathvariant="normal">x</mi><mi mathvariant="normal">t</mi></mrow></msub><mo>+</mo><msub><mi>k</mi><mrow><mi mathvariant="normal">d</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">s</mi><mi mathvariant="normal">s</mi></mrow></msub><mo>+</mo><mi>⋯</mi></mrow></mfrac><mi>.</mi></mrow></semantics></math></div>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>k</mi><mi>F</mi></msub></semantics></math>
+是荧光速率，其他速率分别代表内转换、系间窜越、外转换、解离等，单位是
+<span class="chemical">s<sup>−1</sup></span>。寿命
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>τ</mi></semantics></math>
+衡量激发态布居衰减的时间尺度。增加一条碰撞去活化路径时，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Φ</mi><mi>F</mi></msub></semantics></math>
+和
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>τ</mi></semantics></math>
+都可能下降；提高辐射速率则可以提高量子产率并缩短寿命。因而两个发光体即使量子产率相同，寿命也可以不同。</p>
+<p>刚性的芳香或稠环骨架常有利于 π→π*
+激发后的荧光，因为分子扭转等去活化路径受到限制。芴的桥连结构限制了联苯式骨架扭转，用来理解为什么两者量子产率可以相差很大。简单芳杂环中某些孤对参与的激发态容易发生系间窜越，与更稠合的芳杂环相比可能发光较弱；应结合具体电子态判断。维生素
+A、嘌呤、一些核苷和维生素 K
+相关体系在相应条件下可观察到发光。吸收能量很高时，解离会与发光竞争。发光也可以在另一种环境下增强：聚集诱导发光（aggregation-induced
+emission,
+AIE）分子在溶液中能自由转动或振动，聚集后这些分子内运动受限，非辐射损失随之减小。四苯乙烯的转动受限是一个典型图像。</p>
+<p>取代基可以改变电子跃迁、几何弛豫与系间窜越速率。羟基、氨基和甲氧基在许多芳香体系中促进发光，重卤素如
+Br、I
+能增强自旋–轨道耦合，硝基等也可能开通非辐射去活化。苯胺质子化后，氮孤对参与芳香共轭的方式改变，因而不同
+pH
+下的谱形或量子产率可不同。升温常增加去活化，大黏度环境常限制扩散或内转动，这些对寿命较长的发光尤其明显。实验做标准和未知的对比时应固定
+pH、温度与溶剂组成。</p>
+<p>蛋白质的内源荧光常由色氨酸（Trp）、酪氨酸（Tyr）和苯丙氨酸（Phe）贡献，其中色氨酸通常最显著。芳香残基从蛋白内部转移到水相附近，局部极性和可接触的猝灭剂浓度都会改变，峰位、强度和寿命可以作为构象变化的探针。绿色荧光蛋白（green
+fluorescent protein,
+GFP）是另一种机制：多肽链中的发色团前体在蛋白内部经环化、脱水和氧化成熟，以刚性的蛋白环境保护形成的发色团。改变附近残基能够调节发色团的质子化、能级和光谱。不同颜色的
+GFP 衍生物由此可作融合定位标记。</p>
+</section><section id="section-20-3">
+<p class="section-kicker">20.3 · Concentration and Inner-Filter Effects</p><h2>为什么浓度升高后荧光不再成比例</h2><p>令入射激发光子通量为
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>P</mi><mn>0</mn></msub></semantics></math>，用激发波长处的
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ε</mi><mrow><mi mathvariant="normal">e</mi><mi mathvariant="normal">x</mi></mrow></msub></semantics></math>
+表示吸光能力，入射光程为
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi></semantics></math>，浓度为
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi></semantics></math>。由
+Beer–Lambert 定律，样品吸收的光子比例为
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><msup><mn>10</mn><mrow><mi>−</mi><msub><mi>ε</mi><mrow><mi mathvariant="normal">e</mi><mi mathvariant="normal">x</mi></mrow></msub><mi>b</mi><mi>c</mi></mrow></msup></mrow></semantics></math>。乘以荧光量子产率和收集效率
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi></semantics></math>，得到理想化响应：</p>
+<div class="equation" tabindex="0" aria-label="公式"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mi>K</mi><msub><mi>Φ</mi><mi>F</mi></msub><msub><mi>P</mi><mn>0</mn></msub><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><msup><mn>10</mn><mrow><mi>−</mi><msub><mi>A</mi><mrow><mi mathvariant="normal">e</mi><mi mathvariant="normal">x</mi></mrow></msub></mrow></msup><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>A</mi><mrow><mi mathvariant="normal">e</mi><mi mathvariant="normal">x</mi></mrow></msub><mo>=</mo><msub><mi>ε</mi><mrow><mi mathvariant="normal">e</mi><mi mathvariant="normal">x</mi></mrow></msub><mi>b</mi><mi>c</mi><mi>.</mi></mrow></semantics></math></div>
+<p>当
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>A</mi><mrow><mi mathvariant="normal">e</mi><mi mathvariant="normal">x</mi></mrow></msub><mo>≪</mo><mn>1</mn></mrow></semantics></math>
+时，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><msup><mn>10</mn><mrow><mi>−</mi><msub><mi>A</mi><mrow><mi mathvariant="normal">e</mi><mi mathvariant="normal">x</mi></mrow></msub></mrow></msup><mo>≃</mo><mrow><mo stretchy="true" form="prefix">(</mo><mo>ln</mo><mn>10</mn><mo stretchy="true" form="postfix">)</mo></mrow><msub><mi>A</mi><mrow><mi mathvariant="normal">e</mi><mi mathvariant="normal">x</mi></mrow></msub></mrow></semantics></math>，所以
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>≃</mo><mn>2.303</mn><mi>K</mi><msub><mi>Φ</mi><mi>F</mi></msub><msub><mi>P</mi><mn>0</mn></msub><msub><mi>ε</mi><mrow><mi mathvariant="normal">e</mi><mi mathvariant="normal">x</mi></mrow></msub><mi>b</mi><mi>c</mi></mrow></semantics></math>。此时只要仪器和溶剂不变，荧光强度便与浓度成正比。理想整束收集模型在吸收比例接近
+1
+时趋向平台。真实仪器只看样品的一部分，高浓度时光在池入口附近就被吸收，发光还可能再次被分析物吸收。几种效应会同时压低测得信号，有时读数在高浓度区反而下降。</p>
+<p><strong>例题。</strong> 当
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>A</mi><mrow><mi mathvariant="normal">e</mi><mi mathvariant="normal">x</mi></mrow></msub><mo>=</mo><mn>0.010</mn></mrow></semantics></math>，精确吸收比例为
+0.02276，线性近似为 0.02303，相对差约 1.2%。若
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>A</mi><mrow><mi mathvariant="normal">e</mi><mi mathvariant="normal">x</mi></mrow></msub><mo>=</mo><mn>0.100</mn></mrow></semantics></math>，两数为
+0.2057 与 0.2303，相对差已约 12%。因此“几 ppm
+内线性”只能作为示意，实际要看
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ε</mi><mrow><mi mathvariant="normal">e</mi><mi mathvariant="normal">x</mi></mrow></msub></semantics></math>、光程和校准数据。样品带色时，还应检查基质是否同时吸收激发光或发射光，这种光路损失统称内滤效应（inner-filter
+effect）。例如某些条件下的重铬酸根吸收可与色氨酸的激发或发射区重叠。内滤会让出光减少，即使发光分子的内在寿命没有改变。</p>
+</section><section id="section-20-4">
+<p class="section-kicker">20.4 · Static and Dynamic Quenching</p><h2>利用寿命区分动态和静态猝灭</h2><p>动态猝灭（dynamic quenching）发生在分子已经激发后。它与猝灭剂
+<span class="chemical">Q</span>
+碰撞，新增的去活化速率为
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>k</mi><mi>q</mi></msub><mrow><mo stretchy="true" form="prefix">[</mo><mi mathvariant="normal">Q</mi><mo stretchy="true" form="postfix">]</mo></mrow></mrow></semantics></math>。在理想条件下，Stern–Volmer
+关系为</p>
+<div class="equation" tabindex="0" aria-label="公式"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><msub><mi>F</mi><mn>0</mn></msub><mi>F</mi></mfrac><mo>=</mo><mfrac><msub><mi>τ</mi><mn>0</mn></msub><mi>τ</mi></mfrac><mo>=</mo><mn>1</mn><mo>+</mo><msub><mi>K</mi><mrow><mi mathvariant="normal">S</mi><mi mathvariant="normal">V</mi></mrow></msub><mrow><mo stretchy="true" form="prefix">[</mo><mi mathvariant="normal">Q</mi><mo stretchy="true" form="postfix">]</mo></mrow><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>K</mi><mrow><mi mathvariant="normal">S</mi><mi mathvariant="normal">V</mi></mrow></msub><mo>=</mo><msub><mi>k</mi><mi>q</mi></msub><msub><mi>τ</mi><mn>0</mn></msub><mi>.</mi></mrow></semantics></math></div>
+<p>下标 0 表示无猝灭剂。静态猝灭（static
+quenching）的典型情形是在基态形成暗复合物，减少可被激发的自由分子数，剩余的自由发光体寿命近似不变。即时近邻导致猝灭的模型也可产生类似的静态特征。只测强度时，两种过程都可能看上去像一条直线；同时测寿命并检查基态吸收和内滤效应才能区分。若两者并存，强度比可能明显上弯。氧气传感器利用三重态氧与发光体的能量转移，校准后可用发光强度或寿命反推氧含量。寿命读数通常对光源漂移和染料加载量不那么敏感。高浓度发光体自身也可能发生碰撞猝灭或自吸收，应把这两种效应分开理解。</p>
+</section><section id="section-20-5">
+<p class="section-kicker">20.5 · Spectra and Instrumentation</p><h2>激发谱、发射谱和仪器</h2><p>光源、激发单色器、样品池、发射单色器和检测器依次决定读到什么。灯或激光提供激发光，高压氙弧灯覆盖较宽的紫外–可见范围，激光适合强激发和时间分辨。用激发单色器指定进光波长，再从常见的
+90°
+方向观测以减小透射光和散射；发射单色器把所需的发光波段送给光电倍增管等检测器。深紫外使用低发光石英池，可见区才按需要选择玻璃。流通式液芯波导（liquid
+core waveguide,
+LCW）把进入接受角的轴向发光引导到管端，配合横向照明提高信号收集。激发灯谱、探测器波长响应和狭缝宽度都可歪曲原始谱形，谱形比较时应明确是否做过波长响应校正。</p>
+<p>固定激发波长、扫描发射波长得到<strong>发射谱</strong>。固定发射波长、扫描激发波长得到<strong>激发谱</strong>。单一物种发光且量子产率近似恒定时，校正后的激发谱常与吸收谱形相近。吸收与发射若连接振动间隔相似的两个电子态，常在能量或波数尺度上呈近似镜像。菲的激发、荧光和磷光谱展示了不同发射态带来的谱形和发射区差别；延时检测可减少短寿命荧光的贡献。</p>
+<p>对于弱吸收，仪器需从很亮的透射背景中分辨小差值。荧光则可以在相对暗的检测通道计数光子，因而在合适的发光体系中能获得很低的检出限。激光诱导荧光（laser-induced
+fluorescence,
+LIF）还可测单分子。实际下限受散射、样品自发荧光、光漂白与光子散粒噪声影响。单分子发光也可报告界面过程，例如用荧光的空间与时间变化追踪难以由明场直接看见的纳米气泡成核与生长。</p>
+</section><section id="section-20-6">
+<p class="section-kicker">20.6 · Chemiluminescence and ECL</p><h2>化学发光与电化学发光</h2><p>化学发光（chemiluminescence,
+CL）由反应释放的能量形成激发产物。因为没有外部激发光，可直接用光电倍增管收集发光，是否加滤光片取决于背景和信号选择性。气相中
+<span class="chemical">NO+O<sub>3</sub>→NO<sub>2</sub><sup>*</sup>+O<sub>2</sub></span>，激发态二氧化氮衰变给出宽带发射，固定臭氧过量时可校准
+NO；另设把 NO₂ 转换成 NO 的通道，可由差值估计 NO₂。氢焰中的激发态
+<span class="chemical">S<sub>2</sub><sup>*</sup></span>
+和
+<span class="chemical">HPO<sup>*</sup></span>
+分别给出约 394 和 526 nm 发射，可供气相色谱火焰光度检测使用。</p>
+<p>碱性条件下，鲁米诺经氧化形成激发态氨基邻苯二甲酸根，回到基态时发出蓝光。过氧化氢可提供氧化当量，金属离子或过氧化物酶可催化。控制其它变量后，可以测鲁米诺、过氧化氢、产过氧化氢的反应，或以催化活性间接测某些物种。信号往往随时间快速变化，比较样品时要控制加样时序并规定取峰值还是时间积分。</p>
+<p>电化学发光（electrochemiluminescence,
+ECL）用电极生成反应中间体。典型的
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mrow><mo stretchy="true" form="prefix">[</mo><mrow><mi mathvariant="normal">R</mi><mi mathvariant="normal">u</mi><msub><mrow><mo stretchy="true" form="prefix" mathvariant="normal">(</mo><mi mathvariant="normal">b</mi><mi mathvariant="normal">p</mi><mi mathvariant="normal">y</mi><mo stretchy="true" form="postfix" mathvariant="normal">)</mo></mrow><mn mathvariant="normal">3</mn></msub></mrow><mo stretchy="true" form="postfix">]</mo></mrow><mrow><mn>2</mn><mo>+</mo></mrow></msup></semantics></math>
+与三丙胺（tripropylamine, TPrA）体系中，阳极氧化形成
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mrow><mo stretchy="true" form="prefix">[</mo><mrow><mi mathvariant="normal">R</mi><mi mathvariant="normal">u</mi><msub><mrow><mo stretchy="true" form="prefix" mathvariant="normal">(</mo><mi mathvariant="normal">b</mi><mi mathvariant="normal">p</mi><mi mathvariant="normal">y</mi><mo stretchy="true" form="postfix" mathvariant="normal">)</mo></mrow><mn mathvariant="normal">3</mn></msub></mrow><mo stretchy="true" form="postfix">]</mo></mrow><mrow><mn>3</mn><mo>+</mo></mrow></msup></semantics></math>
+和胺自由基阳离子。后者去质子化成为强还原性自由基，向 Ru(III)
+转移电子，生成激发态 Ru(II)。激发态发出约 620 nm
+光再生基态标记物。电极可以决定反应在何时、何处启动，因此除了定量，也可以做空间成像。</p>
+<p>夹心免疫分析中，捕获抗体和带钌标记的检测抗体同时结合目标抗原。生物素与链霉亲和素把复合物固定到顺磁微珠上，磁场把珠子富集到电极附近，洗脱游离标签后再触发发光。有效校准范围内，样品抗原越多，被保留的标记越多，信号越高。微珠常为微米级，稳定的聚合物表面提供配体结合，磁性材料分散及粒径一致性有利于结果重现。把
+ECL
+与可见光成像配准，还能将催化剂所在位置和发光反应的空间变化联系起来。课件给出钴物种和电催化析氧（oxygen
+evolution reaction, OER）在同一区域进行成像分析的例子。</p>
+<p class="source">来源：20_Molecular Luminescence Spectroscopy N1.pptx，幻灯片
+2–72。</p>
+</section><footer class="lesson-footer"><a href="chapter-19.html">← 前一讲</a><a href="index.html">课程目录 →</a></footer></article></main><script src="script.js"></script></body></html>

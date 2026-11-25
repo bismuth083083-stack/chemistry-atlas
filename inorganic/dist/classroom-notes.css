@@ -1,0 +1,10 @@
+/* Classroom-note typography. */
+.nov25 h2{line-height:1.35}
+.nov25 math{font-family:"STIX Two Math","Cambria Math","STIX Math",math,serif;font-size:1.04em;font-style:normal}
+.nov25 .equation{max-width:100%;overflow-x:auto;padding:3px 0 9px;margin-bottom:1em}
+.nov25 .equation math{display:block;width:max-content;min-width:100%}
+.nov25 .chemical{font:1.04em Georgia,"Times New Roman",serif;white-space:nowrap}
+.nov25 .chemical sub,.nov25 .chemical sup{line-height:0}
+.nov25 figure{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px}
+.nov25 figure img{max-width:700px;margin:auto;background:#f6fafb}
+.nov25 table{min-width:480px}

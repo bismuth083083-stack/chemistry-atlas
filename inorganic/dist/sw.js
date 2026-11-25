@@ -1,5 +1,5 @@
-const CACHE='inorganic-atlas-v24-notes-20261119';
-const SHELL=['nov19-notes.css','assets/nov19/frost-n.svg','lesson-08-1.html','lesson-08.html','assets/lecture-08/diborane-bridges-zh.webp','assets/lecture-08/hard-acid-binding-zh.webp','assets/lecture-07/close-packing-zh.svg','assets/lecture-07/cubic-cells-zh.svg','lesson-07.html','lesson-06.html','week-notes.css',
+const CACHE='inorganic-atlas-v25-notes-20261125';
+const SHELL=['classroom-notes.css','assets/classroom-notes/09-coordination.svg','lesson-09.html','nov19-notes.css','assets/nov19/frost-n.svg','lesson-08-1.html','lesson-08.html','assets/lecture-08/diborane-bridges-zh.webp','assets/lecture-08/hard-acid-binding-zh.webp','assets/lecture-07/close-packing-zh.svg','assets/lecture-07/cubic-cells-zh.svg','lesson-07.html','lesson-06.html','week-notes.css',
   './',
   'index.html',
   'lesson-01.html',
@@ -66,7 +66,6 @@ const SHELL=['nov19-notes.css','assets/nov19/frost-n.svg','lesson-08-1.html','le
   'assets/images/vib-ir-spectrum-vanillin.webp',
   'assets/images/vib-cis-trans-structures.webp',
   'assets/images/vib-cis-gamma-co.webp',
-  'lesson-04-matrices.html',
   'matrix.css',
   'assets/images/matrix-group-properties.webp',
   'assets/images/transformation-matrix-intro.webp',

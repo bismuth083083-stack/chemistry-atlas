@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta name="description" content="红外吸收与近红外分析，课堂笔记与例题推导"><title>18 红外吸收与近红外分析 · 分析化学知识库</title><link href="style.css" rel="stylesheet"/><link href="content.css" rel="stylesheet"/><link href="lesson.css" rel="stylesheet"/><link href="course-extra.css" rel="stylesheet"/><link href="ppt-figures.css" rel="stylesheet"/><link href="fractions.css" rel="stylesheet"/><link href="import-lessons.css" rel="stylesheet"/><link href="electroanalysis.css" rel="stylesheet"/><link href="manifest.webmanifest" rel="manifest"/><link href="icon.svg" rel="icon" type="image/svg+xml"/><link rel="stylesheet" href="nov19-notes.css"><link rel="stylesheet" href="classroom-notes.css"></head><body><header class="topbar">
+<a class="brand" href="index.html">
+<span class="mark">分</span>
+<span>分析化学知识库</span>
+</a>
+<label class="search">
+<span>⌕</span>
+<input aria-label="搜索知识库" id="global-search" placeholder="搜索章节、概念或英文术语…"/>
+<kbd>⌘ K</kbd>
+</label>
+<button class="icon-button" id="theme" title="切换明暗主题">◐</button>
+</header><aside class="sidebar">
+<nav>
+<p class="nav-label">知识库</p>
+<a href="index.html">
+<span>◫</span>课程笔记</a>
+<a href="terms.html">
+<span>Aa</span>双语词条库</a>
+<p class="nav-label">分析化学 I</p>
+<a href="chapter-1.html">
+<span>01</span>绪论</a>
+<a href="chapter-2.html">
+<span>02</span>基本操作与样品制备</a>
+<a href="chapter-3.html">
+<span>03</span>酸碱平衡</a>
+<a href="chapter-4.html">
+<span>04</span>酸碱滴定</a>
+<a href="chapter-5.html">
+<span>05</span>络合滴定</a>
+<a href="chapter-6.html">
+<span>06</span>重量分析</a>
+<a href="chapter-7.html">
+<span>07</span>沉淀滴定</a>
+<a href="chapter-8.html"><span>08</span>氧化还原与电位滴定</a>
+<a href="chapter-9.html"><span>09</span>仪器分析基础与QCM</a>
+<a href="chapter-10.html"><span>10</span>电化学电池与电极电势</a><a href="chapter-11.html"><span>11</span>电位法与离子选择性电极</a><a href="chapter-12.html"><span>12</span>伏安法与电流分析</a><a href="chapter-13.html"><span>13</span>库仑法与控制电位电解</a><a href="chapter-14.html"><span>14</span>电化学传感器与微电极</a>
+<a href="chapter-15.html"><span>15</span>光谱分析Ⅰ：辐射、吸收与 Beer 定律</a><a href="chapter-16.html"><span>16</span>光谱分析Ⅱ：光源、选波长装置与检测器</a><a href="chapter-17.html"><span>17</span>紫外–可见分光光度法</a><a class="active" href="chapter-18.html"><span>18</span>红外吸收与近红外分析</a><div class="lesson-outline nov19-outline" aria-label="本课章节"><a href="#section-18-1"><span>18.1</span>红外光激发的是哪种运动</a><a href="#section-18-2"><span>18.2</span>红外活性与振动模式</a><a href="#section-18-3"><span>18.3</span>从谱形到结构，再到浓度</a><a href="#section-18-4"><span>18.4</span>色散型和傅里叶变换型仪器</a><a href="#section-18-5"><span>18.5</span>样品为什么要换窗片或改用 ATR</a><a href="#section-18-6"><span>18.6</span>近红外为什么能做快速定量</a></div><a href="chapter-19.html"><span>19</span>拉曼光谱</a><a href="chapter-20.html"><span>20</span>分子发光光谱</a><a href="topic-formulas.html">
+<span>◆</span>平衡与滴定公式</a>
+</nav>
+<div class="privacy">
+<span>●</span>
+<div>
+<b>私人知识库</b>
+<small>仅所有者可访问</small>
+</div>
+</div>
+</aside><main class="workspace"><article class="article lesson import-lesson nov19 nov25"><a class="back" href="index.html">← 返回课程笔记</a><header class="article-head"><p class="eyebrow">LECTURE 18 · Infrared Spectroscopy</p><h1>红外吸收与近红外分析</h1></header><nav class="import-jump" aria-label="本课目录"><a href="#section-18-1">18.1 红外光激发的是哪种运动</a><a href="#section-18-2">18.2 红外活性与振动模式</a><a href="#section-18-3">18.3 从谱形到结构，再到浓度</a><a href="#section-18-4">18.4 色散型和傅里叶变换型仪器</a><a href="#section-18-5">18.5 样品为什么要换窗片或改用 ATR</a><a href="#section-18-6">18.6 近红外为什么能做快速定量</a></nav><section id="section-18-1">
+<p class="section-kicker">18.1 · Vibrational Energy</p><h2>红外光激发的是哪种运动</h2><p>红外线位于可见光长波一侧，常见热成像仪把人体发出的长波红外辐射映射成伪彩色。分析化学使用的是另一种观测方式：送一束红外光通过样品，测定各波数处有多少光被吸收。分子可以改变键长和键角，这些有规律的运动有量子化的能量。实验室常用中红外（mid-infrared,
+MIR）范围约
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>4000</mn></semantics></math>–<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>400</mn><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">c</mi><msup><mi mathvariant="normal">m</mi><mrow><mi mathvariant="normal">−</mi><mn mathvariant="normal">1</mn></mrow></msup></mrow></mrow></semantics></math>。课件强调的有机分析区
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>2.5</mn></semantics></math>–<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>16</mn><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">μ</mi><mi mathvariant="normal">m</mi></mrow></mrow></semantics></math>，约对应
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>4000</mn></semantics></math>–<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>625</mn><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">c</mi><msup><mi mathvariant="normal">m</mi><mrow><mi mathvariant="normal">−</mi><mn mathvariant="normal">1</mn></mrow></msup></mrow></mrow></semantics></math>
+和
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.2</mn><mo>×</mo><msup><mn>10</mn><mn>14</mn></msup></mrow></semantics></math>–<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.9</mn><mo>×</mo><msup><mn>10</mn><mn>13</mn></msup><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">H</mi><mi mathvariant="normal">z</mi></mrow></mrow></semantics></math>。气相中电子态内的振动带还可带有转动细结构。</p>
+<p>波数
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mover><mi>ν</mi><mo accent="true">̃</mo></mover></semantics></math>
+是单位长度内的周期数。若波长以微米计，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>ν</mi><mo accent="true">̃</mo></mover><mo>=</mo><mfrac><msup><mn>10</mn><mn>4</mn></msup><msub><mi>λ</mi><mrow><mi>μ</mi><mi mathvariant="normal">m</mi></mrow></msub></mfrac><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">c</mi><msup><mi mathvariant="normal">m</mi><mrow><mi mathvariant="normal">−</mi><mn mathvariant="normal">1</mn></mrow></msup></mrow></mrow></semantics></math>，与光子能量成正比。化学键可近似成弹簧，两原子近似成质量块。双原子分子振动的谐振波数为</p>
+<div class="equation" tabindex="0" aria-label="公式"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>ν</mi><mo accent="true">̃</mo></mover><mo>=</mo><mfrac><mn>1</mn><mrow><mn>2</mn><mi>π</mi><msub><mi>c</mi><mn>0</mn></msub></mrow></mfrac><msqrt><mfrac><mi>k</mi><mi>μ</mi></mfrac></msqrt><mo>,</mo><mspace width="2.0em"></mspace><mi>μ</mi><mo>=</mo><mfrac><mrow><msub><mi>m</mi><mn>1</mn></msub><msub><mi>m</mi><mn>2</mn></msub></mrow><mrow><msub><mi>m</mi><mn>1</mn></msub><mo>+</mo><msub><mi>m</mi><mn>2</mn></msub></mrow></mfrac><mi>.</mi></mrow></semantics></math></div>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi></semantics></math>
+是力常数，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi></semantics></math>
+是约化质量。更强的键通常具有更大的
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi></semantics></math>，同类键的三键伸缩常高于双键，再高于单键。氢的质量小，含氢键的伸缩波数往往很高。同位素置换提供了一个检验：把
+H 换成
+D，电子势能面和力常数相近，约化质量增大，伸缩峰向低波数移动。弯曲一般比同类键伸缩更容易，因此通常放在较低波数。多原子分子中的峰来自简正振动（normal
+mode），一个简正模常涉及多个原子同步运动。线形分子有
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mi>N</mi><mo>−</mo><mn>5</mn></mrow></semantics></math>
+个振动自由度，非线形分子有
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mi>N</mi><mo>−</mo><mn>6</mn></mrow></semantics></math>
+个，简并可能让多个模式出现在同一个波数。</p>
+</section><section id="section-18-2">
+<p class="section-kicker">18.2 · IR Selection Rules</p><h2>红外活性与振动模式</h2><p>红外光的电场要能推动某个振动，需要该振动沿简正坐标
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Q</mi></semantics></math>
+改变分子偶极矩
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>𝛍</mi></semantics></math>。光在合适频率下与变化的电偶极耦合，基频跃迁的判据是
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mrow><mi>∂</mi><mi>𝛍</mi></mrow><mrow><mi>∂</mi><mi>Q</mi></mrow></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mn>0</mn></msub><mo>≠</mo><mn>0</mn></mrow></semantics></math>。CO
+的键伸缩会改变正负电荷中心的分离，因此红外活性。N₂
+的同核对称性使伸缩过程中偶极仍为零。CO₂ 的两个 C=O
+键都有极性，平衡几何的两个键偶极抵消；对称伸缩时两边贡献始终抵消，反对称伸缩时两边一长一短，净偶极随之改变。CO₂
+的弯曲也破坏共线的抵消，气相空气谱因而能看到水和 CO₂
+的吸收，做背景采集和吹扫能减少这些外来峰。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="红外活性与振动模式对照表"><table>
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>模式</th>
+<th>原子如何运动</th>
+<th>看谱时的意义</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>对称、反对称伸缩</td>
+<td>相邻键同相或反相改变长度</td>
+<td>键长变化都可能出现，吸收取决于整体偶极变化</td>
+</tr>
+<tr class="even">
+<td>剪式（scissoring）、摇摆（rocking）</td>
+<td>原子在分子平面内靠近远离，或同向摇动</td>
+<td>经常在伸缩带下方</td>
+</tr>
+<tr class="odd">
+<td>摇动（wagging）、扭转（twisting）</td>
+<td>两端原子同相或反相离开原有平面</td>
+<td>常给出结构与取代方式的信息</td>
+</tr>
+</tbody>
+</table>
+</div><p>在谐振子和线性偶极近似下，吸收主要是
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mo>=</mo><mn>0</mn><mo>→</mo><mn>1</mn></mrow></semantics></math>
+的基频。真实分子的势能曲线非谐，偶极沿
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Q</mi></semantics></math>
+的依赖也有高阶项，所以倍频、组合频和一些频率混合可以出现，一般弱于基频。乙醛是把这些模式联起来的例子。约
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1730</mn><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">c</mi><msup><mi mathvariant="normal">m</mi><mrow><mi mathvariant="normal">−</mi><mn mathvariant="normal">1</mn></mrow></msup></mrow></mrow></semantics></math>
+的强峰可联系 C=O 伸缩，甲基 C–H 伸缩集中在约 3000 附近，醛基 C–H 常见约
+2820 和 2720
+的一对峰，与伸缩和弯曲倍频之间的费米共振有关。课件中的羰基峰、甲基变形和骨架振动说明，一条谱包含官能团和局部结构两类线索。</p>
+</section><section id="section-18-3">
+<p class="section-kicker">18.3 · Identification and Quantitation</p><h2>从谱形到结构，再到浓度</h2><p>横轴常按波数从高到低排列。若纵轴是透射百分数，吸收峰朝下；纵轴是吸光度时，峰朝上。读未知样先找较独立的官能团区。常见线索包括约
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3000</mn><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">c</mi><msup><mi mathvariant="normal">m</mi><mrow><mi mathvariant="normal">−</mi><mn mathvariant="normal">1</mn></mrow></msup></mrow></mrow></semantics></math>
+的 C–H，氢键化 O–H 常为约 3200–3600 的宽带，C≡N 常在约 2200–2260，C=O
+常在约
+1650–1800。峰位会受共轭、环张力、氢键及邻近取代的影响。较低波数的约
+1500–500 区域常称指纹区（fingerprint region），课件以 6–15 μm
+描述其中常用范围。这里的弯曲、骨架伸缩和耦合振动共同形成富有辨识度的图案。饱和直链烷烃谱中，约
+3000 一组 C–H 峰之外还有约 1460 的亚甲基剪式、约 1375 的甲基弯曲和约 720
+的长链亚甲基摇摆。通过基团峰先缩小候选，再用指纹区与同条件标准谱对照，比认一条峰更可靠。</p>
+<p>定量时可在适当波数使用
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mi>ε</mi><mi>b</mi><mi>c</mi></mrow></semantics></math>。对于混合物，在谱带互不改变且满足线性条件时，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>A</mi><mi>i</mi></msub><mo>=</mo><mi>b</mi><msub><mo>∑</mo><mi>j</mi></msub><msub><mi>ε</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><msub><mi>c</mi><mi>j</mi></msub></mrow></semantics></math>。一个通道只能给出一个方程，因此有两个重叠吸收成分时，需要另一个有不同响应比例的通道，或由更多波数拟合浓度。车尾气分析就分别关注
+CO、CO₂
+和烃类，不同滤光通道对各组分的响应不同。呼气酒精测定的教学例中，3.44 μm
+的通道对乙醇有响应，丙酮的 C–H 振动也可能贡献信号，借助 3.37 μm
+通道对丙酮的较强响应来校正。校准时若交叉响应都不可忽略，应给两个波长都分别建立乙醇和丙酮的响应系数。</p>
+<p><strong>例题｜峰底为什么要与局部基线相比？</strong>
+以峰两侧无明显该谱带吸收的点估计峰位处透射基线
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>0</mn></msub></semantics></math>，峰底读数为
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi></semantics></math>。若
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>T</mi><mn>0</mn></msub><mo>=</mo><mn>0.86</mn><mo>,</mo><mi>T</mi><mo>=</mo><mn>0.32</mn></mrow></semantics></math>，则</p>
+<div class="equation" tabindex="0" aria-label="公式"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><msub><mo>log</mo><mn>10</mn></msub><mfrac><msub><mi>T</mi><mn>0</mn></msub><mi>T</mi></mfrac><mo>=</mo><mn>0.429</mn><mi>.</mi></mrow></semantics></math></div>
+<p>课件第二谱带基线为 98%、峰底为 88%，得到
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mn>0.0467</mn></mrow></semantics></math>。基线低于
+100%
+可以由样品池、散射或相邻宽带贡献造成。若已知样品质量、配制体积和光程，可按
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mfrac><mi>A</mi><mrow><mi>b</mi><msub><mi>c</mi><mtext mathvariant="normal">mass</mtext></msub></mrow></mfrac></mrow></semantics></math>
+分别求两个波数处的质量吸光系数。课件的样品浓度为 21.85 g·L⁻¹，摩尔质量
+110 g·mol⁻¹，光程 0.010 cm。由两个未先行舍入的吸光度分别得到约 216 和
+23.5 L·mol⁻¹·cm⁻¹。采用课件中已舍入的对数值则约为 215 和
+23。基线倾斜时作峰两侧的局部插值，重叠严重时可以改用整段拟合。</p>
+</section><section id="section-18-4">
+<p class="section-kicker">18.4 · Dispersive and FT Instruments</p><h2>色散型和傅里叶变换型仪器</h2><figure><img src="assets/classroom-notes/18-ir.svg" alt="迈克耳孙干涉仪光路" loading="lazy" decoding="async" width="660" height="275"><figcaption>两臂往返后在分束器处重新合束。动镜移动 Δx，往返光程改变 2Δx。<small>图源：根据 18_IR.pptx，第 22–25 张 重绘。</small></figcaption></figure><p>色散型红外光谱仪用宽带光源和单色器逐段扫描，双光束设计交替把样品光与参比光送入检测器，用比值降低光源漂移和背景。它的光路像按顺序询问每个波数。傅里叶变换红外（Fourier-transform
+infrared,
+FT‑IR）则用迈克耳孙干涉仪把各波数同时编码成光程差的函数。分束器把光送往固定镜和动镜，反射回来后两束叠加。动镜位移
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><mi>x</mi></mrow></semantics></math>
+造成
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>δ</mi><mo>=</mo><mn>2</mn><mi>Δ</mi><mi>x</mi></mrow></semantics></math>
+的光程差；某个波数
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mover><mi>ν</mi><mo accent="true">̃</mo></mover></semantics></math>
+的相位差为
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>π</mi><mover><mi>ν</mi><mo accent="true">̃</mo></mover><mi>δ</mi></mrow></semantics></math>，相应探测信号的交变部分按余弦变化。</p>
+<div class="equation" tabindex="0" aria-label="公式"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>I</mi><mrow><mi mathvariant="normal">A</mi><mi mathvariant="normal">C</mi></mrow></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>δ</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>∝</mo><msubsup><mo>∫</mo><mn>0</mn><mi>∞</mi></msubsup><mi>B</mi><mrow><mo stretchy="true" form="prefix">(</mo><mover><mi>ν</mi><mo accent="true">̃</mo></mover><mo stretchy="true" form="postfix">)</mo></mrow><mo>cos</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mi>π</mi><mover><mi>ν</mi><mo accent="true">̃</mo></mover><mi>δ</mi><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><mi mathvariant="normal">d</mi><mover><mi>ν</mi><mo accent="true">̃</mo></mover><mi>.</mi></mrow></semantics></math></div>
+<p>积分表示所有波数组分的叠加，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mrow><mo stretchy="true" form="prefix">(</mo><mover><mi>ν</mi><mo accent="true">̃</mo></mover><mo stretchy="true" form="postfix">)</mo></mrow></mrow></semantics></math>
+包含光源、样品和系统的响应。零光程差（zero path difference,
+ZPD）时许多波数同时同相，干涉图出现中心突起。离开中心，各波数按不同周期改变相位，由傅里叶变换分辨回各个频率成分。实际先分别采样品和背景谱，再做比值及吸光度转换。激光参考精确标定动镜行程，最大光程差越大，一般可达到越细的波数分辨率。FT‑IR
+的高通光量、快速扫描和多次平均有利于常规定性和定量；具体灵敏度由光源、探测器、光学噪声和样品决定。</p>
+<p>中红外常用氘代三甘氨酸硫酸盐（deuterated triglycine sulfate,
+DTGS）或钽酸锂热释电检测器，吸光升温引起极化和电信号变化，可以常温运行。碲镉汞（mercury
+cadmium telluride,
+MCT）光电探测器可用于更快、更弱的信号，常用制冷控制噪声。远红外可使用低温硅或锗辐射热计。检测器、分束器和窗口材料一起决定仪器能收到哪些波数。</p>
+</section><section id="section-18-5">
+<p class="section-kicker">18.5 · Sampling and ATR</p><h2>样品为什么要换窗片或改用 ATR</h2><p>玻璃在中红外有明显的自身吸收。透射样品池应按目标波数选 NaCl、KBr 或
+CaF₂ 等材料，NaCl、KBr 尤其需要防潮；CaF₂
+的低波数透过范围与盐片不同。液体测量还得避开溶剂强带，太厚会使吸收饱和，太薄对低浓度样品不灵敏。固体
+KBr
+压片能获得透射谱，但粉末粒径、混匀和压片重复性会改变基线，吸潮会引入水峰。</p>
+<p>衰减全反射（attenuated total reflectance,
+ATR）提供了一条更直接的取样路径。红外光进入高折射率晶体，在晶体与样品界面全反射，表面附近仍存在随距离指数衰减的倏逝场。样品贴在该区域即可吸收部分红外光，使反射束在对应波数衰减。锗、硒化锌、金刚石是典型晶体。穿透深度随波长、入射角和折射率改变，长波通常探得更深。样品与晶体接触压力和表面粗糙度影响固体谱，ATR
+与透射参考比较时还需考虑相对峰强差异。矿物、薄膜和粉末用 ATR
+较方便，定量则应维持接触条件可重复。</p>
+</section><section id="section-18-6">
+<p class="section-kicker">18.6 · Near-Infrared Analysis</p><h2>近红外为什么能做快速定量</h2><p>近红外（near-infrared, NIR）约 750–2500 nm，主要读出 C–H、O–H、N–H
+基频的倍频与组合频。比如 O–H 基频在中红外，第一倍频常在约 1400–1500
+nm，水还可在约 1900–1950 nm
+给出明显的伸缩–弯曲组合吸收。不同官能团的弱带经常相互覆盖，近红外谱峰不如中红外容易单独归属，却适合用整段光谱预测含水量、蛋白或脂肪。</p>
+<p>短波近红外约 750–1100
+nm，吸收通常更弱，透射液体时可考虑厘米级光程；1100–2500 nm
+常选毫米至厘米量级，具体视水分和浓度。在课件比较的仪器中，NIR
+常用较高温度的宽带光源（约 2500–3000
+K）和铟镓砷（InGaAs）探测器。弱吸收意味着能测较厚或未稀释样品，高光通量和低探测噪声则有利于精确定量。对于粉末、浆料或粮食，一次测量看到较大的样本体积，采到的平均组成可以更有代表性。含水状态、粒径与散射仍可能主导谱差，因此要用覆盖这些变化的样本建模。粮食蛋白与脂肪可分别由凯氏定氮和索氏提取等参考法标定，然后用
+NIR 快速预测新的谷物样品。近红外二区（NIR‑II，约 1000–1700
+nm）的肿瘤或血管成像是另一条应用，常利用该波段的组织光传播特性和发光探针采集图像，和本节的近红外吸收定量测量的是不同信号。</p>
+<p class="source">来源：18_IR.pptx，幻灯片 2–36。</p>
+</section><footer class="lesson-footer"><a href="chapter-17.html">← 前一讲</a><a href="chapter-19.html">下一讲 →</a></footer></article></main><script src="script.js"></script></body></html>

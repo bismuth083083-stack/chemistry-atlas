@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta name="description" content="紫外–可见分光光度法，课堂笔记与例题推导"><title>17 紫外–可见分光光度法 · 分析化学知识库</title><link href="style.css" rel="stylesheet"/><link href="content.css" rel="stylesheet"/><link href="lesson.css" rel="stylesheet"/><link href="course-extra.css" rel="stylesheet"/><link href="ppt-figures.css" rel="stylesheet"/><link href="fractions.css" rel="stylesheet"/><link href="import-lessons.css" rel="stylesheet"/><link href="electroanalysis.css" rel="stylesheet"/><link href="manifest.webmanifest" rel="manifest"/><link href="icon.svg" rel="icon" type="image/svg+xml"/><link rel="stylesheet" href="nov19-notes.css"><link rel="stylesheet" href="classroom-notes.css"></head><body><header class="topbar">
+<a class="brand" href="index.html">
+<span class="mark">分</span>
+<span>分析化学知识库</span>
+</a>
+<label class="search">
+<span>⌕</span>
+<input aria-label="搜索知识库" id="global-search" placeholder="搜索章节、概念或英文术语…"/>
+<kbd>⌘ K</kbd>
+</label>
+<button class="icon-button" id="theme" title="切换明暗主题">◐</button>
+</header><aside class="sidebar">
+<nav>
+<p class="nav-label">知识库</p>
+<a href="index.html">
+<span>◫</span>课程笔记</a>
+<a href="terms.html">
+<span>Aa</span>双语词条库</a>
+<p class="nav-label">分析化学 I</p>
+<a href="chapter-1.html">
+<span>01</span>绪论</a>
+<a href="chapter-2.html">
+<span>02</span>基本操作与样品制备</a>
+<a href="chapter-3.html">
+<span>03</span>酸碱平衡</a>
+<a href="chapter-4.html">
+<span>04</span>酸碱滴定</a>
+<a href="chapter-5.html">
+<span>05</span>络合滴定</a>
+<a href="chapter-6.html">
+<span>06</span>重量分析</a>
+<a href="chapter-7.html">
+<span>07</span>沉淀滴定</a>
+<a href="chapter-8.html"><span>08</span>氧化还原与电位滴定</a>
+<a href="chapter-9.html"><span>09</span>仪器分析基础与QCM</a>
+<a href="chapter-10.html"><span>10</span>电化学电池与电极电势</a><a href="chapter-11.html"><span>11</span>电位法与离子选择性电极</a><a href="chapter-12.html"><span>12</span>伏安法与电流分析</a><a href="chapter-13.html"><span>13</span>库仑法与控制电位电解</a><a href="chapter-14.html"><span>14</span>电化学传感器与微电极</a>
+<a href="chapter-15.html"><span>15</span>光谱分析Ⅰ：辐射、吸收与 Beer 定律</a><a href="chapter-16.html"><span>16</span>光谱分析Ⅱ：光源、选波长装置与检测器</a><a class="active" href="chapter-17.html"><span>17</span>紫外–可见分光光度法</a><div class="lesson-outline nov19-outline" aria-label="本课章节"><a href="#section-17-1"><span>17.1</span>从光谱读出什么</a><a href="#section-17-2"><span>17.2</span>哪些电子能被激发</a><a href="#section-17-3"><span>17.3</span>发色团、助色团与溶剂</a><a href="#section-17-4"><span>17.4</span>共轭为什么常把吸收移入可见光区</a><a href="#section-17-5"><span>17.5</span>芳香谱带、取代和电荷转移</a><a href="#section-17-6"><span>17.6</span>显色、测量波长与计算</a></div><a href="chapter-18.html"><span>18</span>红外吸收与近红外分析</a><a href="chapter-19.html"><span>19</span>拉曼光谱</a><a href="chapter-20.html"><span>20</span>分子发光光谱</a><a href="topic-formulas.html">
+<span>◆</span>平衡与滴定公式</a>
+</nav>
+<div class="privacy">
+<span>●</span>
+<div>
+<b>私人知识库</b>
+<small>仅所有者可访问</small>
+</div>
+</div>
+</aside><main class="workspace"><article class="article lesson import-lesson nov19 nov25"><a class="back" href="index.html">← 返回课程笔记</a><header class="article-head"><p class="eyebrow">LECTURE 17 · UV–Visible Spectrophotometry</p><h1>紫外–可见分光光度法</h1></header><nav class="import-jump" aria-label="本课目录"><a href="#section-17-1">17.1 从光谱读出什么</a><a href="#section-17-2">17.2 哪些电子能被激发</a><a href="#section-17-3">17.3 发色团、助色团与溶剂</a><a href="#section-17-4">17.4 共轭为什么常把吸收移入可见光区</a><a href="#section-17-5">17.5 芳香谱带、取代和电荷转移</a><a href="#section-17-6">17.6 显色、测量波长与计算</a></nav><section id="section-17-1">
+<p class="section-kicker">17.1 · Reading an Absorption Spectrum</p><h2>从光谱读出什么</h2><p>把同一溶液放在不同波长的光下，会得到一张吸光度对波长的曲线。曲线提供两类相互独立的信息。<strong>吸收峰的位置</strong>反映跃迁需要多少能量，因为光子能量为
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><mi>E</mi><mo>=</mo><mfrac><mrow><mi>h</mi><msub><mi>c</mi><mn>0</mn></msub></mrow><mi>λ</mi></mfrac></mrow></semantics></math>，其中
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>h</mi></semantics></math>
+是普朗克常数、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>c</mi><mn>0</mn></msub></semantics></math>
+是真空光速、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi></semantics></math>
+是波长。<strong>吸收峰的强度</strong>反映每个吸光物种和光相互作用的能力。两个化合物可以在几乎一样的波长吸收，却有相差几十倍的摩尔吸光系数。读谱时应当分别问，哪些电子能够跃迁，以及这条跃迁有多大的概率。</p>
+<p>一个电子能级上还有许多振动能级，而溶液中的热运动、碰撞和不同的局部溶剂环境会让这些线相互重叠。因此紫外–可见（ultraviolet–visible,
+UV–Vis）光谱常看到连续的带而非孤立的细线。这里的电子能量尺度与第 18、19
+章不同。红外和拉曼通常读出同一电子态内的振动能级间隔，UV–Vis
+主要读出不同电子态之间的能量间隔。</p>
+</section><section id="section-17-2">
+<p class="section-kicker">17.2 · Electronic Transitions</p><h2>哪些电子能被激发</h2><p>内层闭壳层电子受原子核束缚很强，通常超出常规 UV–Vis
+范围。饱和烃的单键电子占据 σ 成键轨道，跃迁到 σ*
+所需的能量也较高。未参与成键的价层孤对电子记作
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi></semantics></math>，常见于
+O、N、S 和卤素。多重键的 π 电子则分布在成键原子连线两侧，π*
+是相应的低空轨道之一。用甲醛就可以把这些轨道放到一个模型中：C–H 与 C–O
+有 σ 骨架，C=O 还有一对侧向重叠的 π 轨道，氧原子上保留孤对电子，碳氧 π
+系统还具有空的 π* 轨道。</p>
+<p>在许多简单有机分子的教学模型中，可用
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>&lt;</mo><mi>π</mi><mo>&lt;</mo><mi>n</mi><mo>&lt;</mo><msup><mi>π</mi><mo>*</mo></msup><mo>&lt;</mo><msup><mi>σ</mi><mo>*</mo></msup></mrow></semantics></math>
+理解常见跃迁。电子可以从三个占据轨道类型向两个空轨道类型跃迁。σ→σ<em>、σ→π</em>
+和 π→σ*
+往往需要短波紫外，是否形成可辨的吸收带还取决于实际轨道和选律。常用区间内主要讨论
+π→π<em>、n→π</em> 和 n→σ<em>。孤对电子向 σ</em>
+的跃迁常接近短波紫外边界，溶剂和光学器件本身的截止波长在这时非常重要。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="哪些电子能被激发对照表"><table>
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>跃迁</th>
+<th>分子结构线索</th>
+<th>常见谱带特征</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>π→π*</td>
+<td>烯键、共轭多烯、芳环、羰基等 π 系统</td>
+<td>通常强，峰顶摩尔吸光系数约
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>10</mn><mn>3</mn></msup></semantics></math>–<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>10</mn><mn>5</mn></msup><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">L</mi><mspace width="0.167em"></mspace><mi mathvariant="normal">m</mi><mi mathvariant="normal">o</mi><msup><mi mathvariant="normal">l</mi><mrow><mi mathvariant="normal">−</mi><mn mathvariant="normal">1</mn></mrow></msup><mspace width="0.167em"></mspace><mi mathvariant="normal">c</mi><msup><mi mathvariant="normal">m</mi><mrow><mi mathvariant="normal">−</mi><mn mathvariant="normal">1</mn></mrow></msup></mrow></mrow></semantics></math></td>
+</tr>
+<tr class="even">
+<td>n→π*</td>
+<td>羰基等同时具有孤对和低能 π* 的结构</td>
+<td>通常较弱，典型峰顶值低于
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>10</mn><mn>3</mn></msup><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">L</mi><mspace width="0.167em"></mspace><mi mathvariant="normal">m</mi><mi mathvariant="normal">o</mi><msup><mi mathvariant="normal">l</mi><mrow><mi mathvariant="normal">−</mi><mn mathvariant="normal">1</mn></mrow></msup><mspace width="0.167em"></mspace><mi mathvariant="normal">c</mi><msup><mi mathvariant="normal">m</mi><mrow><mi mathvariant="normal">−</mi><mn mathvariant="normal">1</mn></mrow></msup></mrow></mrow></semantics></math></td>
+</tr>
+<tr class="odd">
+<td>n→σ*</td>
+<td>醇、胺、卤代物等</td>
+<td>常在远紫外或近仪器短波端，具体位置随元素及环境变化</td>
+</tr>
+<tr class="even">
+<td>σ→σ*</td>
+<td>饱和键，如烷烃的 C–C</td>
+<td>能量通常最高，常见分析仪器覆盖有限</td>
+</tr>
+</tbody>
+</table>
+</div><p>为什么羰基的长波吸收可以比短波吸收弱？能隙决定能否在某波长达到能量匹配，吸收概率还依赖<strong>跃迁偶极矩</strong>。分子与光的电场通过偶极耦合，初态和末态的波函数对称性与重叠决定这个耦合的大小。羰基的
+n→π* 虽然能隙较小，却经常弱于
+π→π*。振动可以提供额外的耦合，使按理想对称性预测很弱的跃迁在真实光谱中仍然可见。</p>
+</section><section id="section-17-3">
+<p class="section-kicker">17.3 · Chromophores and Solvent Effects</p><h2>发色团、助色团与溶剂</h2><p>发色团（chromophore）是承担某个吸收带的结构单元。含发色团的分子可称发色体（chromogen）。这里的“发色”包括紫外吸收，因此带有发色团的化合物可以肉眼无色。醇羟基、氨基、甲氧基或卤素接到发色团上时，其孤对电子可能和
+π 系统相互作用，改变峰位或强度，这种作用称为助色作用（auxochromic
+effect）。助色是针对与发色团组合后发生的变化而言，例如游离醇本身仍可在远紫外发生
+n→σ*。</p>
+<p>丙酮
+<span class="chemical">CH<sub>3</sub>COCH<sub>3</sub></span>
+和 2‑丁酮
+<span class="chemical">CH<sub>3</sub>COCH<sub>2</sub>CH<sub>3</sub></span>
+共享羰基发色团，碳链长度只差一个亚甲基，所以可预期谱带形状、强度和大致峰位相近。两个由饱和连接隔开的发色团近似独立时，可将同一波长处的吸收贡献相加。一旦两个官能团之间有有效轨道重叠，吸收属于耦合后的整体电子体系，峰位和强度都可能改变。</p>
+<p>水、甲醇、氯甲烷、碘甲烷、醚和胺即使没有碳碳双键，其杂原子上的孤对也会给出吸收。课件举例的
+n→σ* 峰位包括水 167 nm、甲醇 184 nm、氯甲烷 173 nm、碘甲烷 258 nm
+和三甲胺 227
+nm，数值用于比较量级。实际测量要记录气相或溶液等条件，尤其在短波端，溶剂吸收、空气和仪器部件的影响都需用适当空白控制。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="发色团、助色团与溶剂对照表"><table>
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>光谱变化</th>
+<th>观察量</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>红移（bathochromic shift）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>λ</mi><mo>max</mo></msub></semantics></math>
+增大</td>
+<td>跃迁能隙减小</td>
+</tr>
+<tr class="even">
+<td>蓝移（hypsochromic shift）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>λ</mi><mo>max</mo></msub></semantics></math>
+减小</td>
+<td>跃迁能隙增大</td>
+</tr>
+<tr class="odd">
+<td>增色（hyperchromic effect）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ε</mi></semantics></math>
+增大</td>
+<td>在指定波长或比较峰顶时，吸收能力增强</td>
+</tr>
+<tr class="even">
+<td>减色（hypochromic effect）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ε</mi></semantics></math>
+减小</td>
+<td>吸收能力减弱</td>
+</tr>
+</tbody>
+</table>
+</div><p>同一分子换溶剂后出现峰位或颜色变化，称为溶剂致变色（solvatochromism）。把溶剂作用理解成对跃迁前后两个电子态的<strong>差别稳定</strong>，就能判断该往哪边移。例如羰基在能与氧形成氢键的溶剂中，含孤对电子的基态可以得到较明显的稳定，使
+n→π* 的能隙增大，常表现为蓝移。某些 π→π*
+跃迁的激发态比基态更易被极性环境稳定，可以红移。温度、浓度、溶剂组成和仪器带宽都可能改变测得谱形，未知样品与标准宜在相同条件下测量。</p>
+</section><section id="section-17-4">
+<p class="section-kicker">17.4 · Conjugation</p><h2>共轭为什么常把吸收移入可见光区</h2><figure><img src="assets/classroom-notes/17-uv-vis.svg" alt="共轭延长时吸收带的示意" loading="lazy" decoding="async" width="660" height="276"><figcaption>示意曲线。共轭延长时，长波吸收可向右移动。峰高用于展示常见的增色趋势。<small>图源：根据 17_UV-Vis.pptx，第 14–17 张 重绘。</small></figcaption></figure><p>当相邻双键或三键由一个单键隔开而且相邻原子的 p
+轨道方向合适时，彼此可以发生连续重叠，形成共轭（conjugation）。例如乙烯的两个
+p 轨道形成成键、反键两个 π 轨道。丁二烯的四个 p 轨道则形成四个不同能量的
+π 轨道，其中两个被占据。体系延长时，前线 π
+轨道之间的能隙通常缩小，因而较长波长的光就能引发跃迁。乙烯约 170
+nm、丁二烯约 217 nm，延长到三烯后可进入约 260 nm
+区域。共轭双键和三键组合也遵循类似的轨道耦合逻辑。</p>
+<p>在课件展示的一组多烯谱中，新添一个共轭双键可使峰向长波移动约 30
+nm，摩尔吸光系数也大致增大。双键的构型、共轭骨架扭转、末端结构和溶剂都能改变这些增量。番茄红素有足够长的共轭链，强吸收进入蓝绿区，透射或反射光中的红色成分因而更突出。氧或氮的孤对和相邻
+π 系统重叠时，宜称 <strong>n–π
+共轭或给电子共振</strong>。有机化学中常见的“超共轭”通常指邻近 σ
+键参与离域。</p>
+</section><section id="section-17-5">
+<p class="section-kicker">17.5 · Aromatic and Charge-Transfer Bands</p><h2>芳香谱带、取代和电荷转移</h2><p>苯的强带在约 200 nm，峰顶摩尔吸光系数约
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6900</mn><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">L</mi><mspace width="0.167em"></mspace><mi mathvariant="normal">m</mi><mi mathvariant="normal">o</mi><msup><mi mathvariant="normal">l</mi><mrow><mi mathvariant="normal">−</mi><mn mathvariant="normal">1</mn></mrow></msup><mspace width="0.167em"></mspace><mi mathvariant="normal">c</mi><msup><mi mathvariant="normal">m</mi><mrow><mi mathvariant="normal">−</mi><mn mathvariant="normal">1</mn></mrow></msup></mrow></mrow></semantics></math>。230–270
+nm 有弱得多的带，峰顶约
+170。弱带中逐级出现的细结构来自多个振动终态参与同一次电子吸收。取代打破原来的对称性并改变能级，附加振动也可能让细结构变得难分辨。羟基、甲氧基和氨基可通过孤对电子给电子；硝基和醛基也能参与共轭，常体现受电子作用。苯环上供受电子组合的具体位置及构象会影响红移和强度变化，因此不能只凭“带有一个助色基”就给出固定的增色倍数。</p>
+<p>从苯到稠合的萘、并四苯和并五苯，π
+网络扩展，长波吸收逐渐进入可见区。课件以并四苯约 470 nm 和并五苯约 575
+nm
+作比较。多苯基串联时，对位连接提供较有效的共振传递路径，间位连接的光谱增量可能小得多；实际还受联芳基之间的扭转角影响。吡啶等芳杂环也具有紫外吸收，氮的孤对方向和芳香
+π 轨道不同，取代或质子化仍可能改变电子结构和谱形。</p>
+<p>金属配合物有三种常见的吸收来源。<strong>金属中心的 d–d
+跃迁</strong>改变 d
+电子占据，在许多配合物里受对称性或自旋限制，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ε</mi></semantics></math>
+常只有个位到约百的量级。<strong>配体内跃迁</strong>与普通有机发色团相近。<strong>电荷转移（charge
+transfer）</strong>让电子密度从配体主要占据的轨道转向金属，或由金属转向配体，可形成
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>10</mn><mn>4</mn></msup></semantics></math>–<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>10</mn><mn>5</mn></msup><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">L</mi><mspace width="0.167em"></mspace><mi mathvariant="normal">m</mi><mi mathvariant="normal">o</mi><msup><mi mathvariant="normal">l</mi><mrow><mi mathvariant="normal">−</mi><mn mathvariant="normal">1</mn></mrow></msup><mspace width="0.167em"></mspace><mi mathvariant="normal">c</mi><msup><mi mathvariant="normal">m</mi><mrow><mi mathvariant="normal">−</mi><mn mathvariant="normal">1</mn></mrow></msup></mrow></mrow></semantics></math>
+的强带。一种配合物可能同时有这些跃迁；视觉颜色通常由可见区最有影响的谱带确定。</p>
+</section><section id="section-17-6">
+<p class="section-kicker">17.6 · Colorimetry and Quantitation</p><h2>显色、测量波长与计算</h2><p>如果待测物自身在合适波段缺少强吸收，可以先生成易吸光的衍生物。二喹啉甲酸法（bicinchoninic
+acid assay, BCA）测蛋白就是间接测量。碱性条件下蛋白参与将 Cu(II) 还原成
+Cu(I)，后者与二喹啉甲酸形成紫色络合物，通常在 562 nm
+测量。仪器读到的是显色络合物，因此反应时间、温度、蛋白标准及样品中的还原剂、配位剂会影响结果。盐酸四环素则可利用自身的共轭吸收选定测量峰。实际选择波长还要顾及基质干扰、空白水平与仪器线性区。</p>
+<p>在均匀溶液中处理一层厚
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">d</mi><mi>x</mi></mrow></semantics></math>
+的样品，光强损失
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">d</mi><mi>I</mi><mo>=</mo><mi>−</mi><mi>k</mi><mi>c</mi><mi>I</mi><mspace width="0.167em"></mspace><mi mathvariant="normal">d</mi><mi>x</mi></mrow></semantics></math>。积分后获得
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi><mo>=</mo><msub><mi>I</mi><mn>0</mn></msub><mo>exp</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>−</mi><mi>k</mi><mi>c</mi><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></semantics></math>，其中
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi></semantics></math>
+是光程，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi></semantics></math>
+是浓度。每一薄层带走相同比例的光，取常用对数才使光程和浓度呈线性：</p>
+<div class="equation" tabindex="0" aria-label="公式"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><msub><mo>log</mo><mn>10</mn></msub><mfrac><msub><mi>I</mi><mn>0</mn></msub><mi>I</mi></mfrac><mo>=</mo><mi>ε</mi><mi>b</mi><mi>c</mi><mo>,</mo><mspace width="2.0em"></mspace><mi>ε</mi><mo>=</mo><mfrac><mi>k</mi><mrow><mo>ln</mo><mn>10</mn></mrow></mfrac><mi>.</mi></mrow></semantics></math></div>
+<p>若质量吸光系数采用
+<span class="chemical">L g<sup>−1</sup> cm<sup>−1</sup></span>，乘以摩尔质量
+<span class="chemical">g mol<sup>−1</sup></span>
+就得到摩尔吸光系数。不同分析物常用的浓度尺度可落在约
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>10</mn><mrow><mi>−</mi><mn>7</mn></mrow></msup></semantics></math>–<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>10</mn><mrow><mi>−</mi><mn>4</mn></mrow></msup><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">l</mi><mspace width="0.167em"></mspace><msup><mi mathvariant="normal">L</mi><mrow><mi mathvariant="normal">−</mi><mn mathvariant="normal">1</mn></mrow></msup></mrow></mrow></semantics></math>，实际范围由灵敏度、散射、杂散光、空白和物种组成决定。通常选孤立的峰顶，既提高斜率，也降低波长微小偏移造成的误差。峰重叠时，可以换到选择性更好的波长或建立多组分模型。</p>
+<p><strong>例题。</strong> 峰顶
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi><mo>=</mo><mn>1.50</mn><mo>×</mo><msup><mn>10</mn><mn>4</mn></msup><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">L</mi><mspace width="0.167em"></mspace><mi mathvariant="normal">m</mi><mi mathvariant="normal">o</mi><msup><mi mathvariant="normal">l</mi><mrow><mi mathvariant="normal">−</mi><mn mathvariant="normal">1</mn></mrow></msup><mspace width="0.167em"></mspace><mi mathvariant="normal">c</mi><msup><mi mathvariant="normal">m</mi><mrow><mi mathvariant="normal">−</mi><mn mathvariant="normal">1</mn></mrow></msup></mrow></mrow></semantics></math>，光程
+1.00 cm。样品稀释十倍后经空白校正测得
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mn>0.450</mn></mrow></semantics></math>。稀释液浓度为
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>0.450</mn><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>1.50</mn><mo>×</mo><msup><mn>10</mn><mn>4</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>1.00</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac><mo>=</mo><mn>3.00</mn><mo>×</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>5</mn></mrow></msup><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">l</mi><mspace width="0.167em"></mspace><msup><mi mathvariant="normal">L</mi><mrow><mi mathvariant="normal">−</mi><mn mathvariant="normal">1</mn></mrow></msup></mrow></mrow></semantics></math>，原样为
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3.00</mn><mo>×</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>4</mn></mrow></msup><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">l</mi><mspace width="0.167em"></mspace><msup><mi mathvariant="normal">L</mi><mrow><mi mathvariant="normal">−</mi><mn mathvariant="normal">1</mn></mrow></msup></mrow></mrow></semantics></math>。未经稀释时预计
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mn>4.50</mn></mrow></semantics></math>，透射光已很弱，杂散光容易让读数失真。稀释使读数回到校准的有效范围。</p>
+<p class="source">来源：17_UV-Vis.pptx，幻灯片 2–25。</p>
+</section><footer class="lesson-footer"><a href="chapter-16.html">← 前一讲</a><a href="chapter-18.html">下一讲 →</a></footer></article></main><script src="script.js"></script></body></html>

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta name="description" content="拉曼光谱，课堂笔记与例题推导"><title>19 拉曼光谱 · 分析化学知识库</title><link href="style.css" rel="stylesheet"/><link href="content.css" rel="stylesheet"/><link href="lesson.css" rel="stylesheet"/><link href="course-extra.css" rel="stylesheet"/><link href="ppt-figures.css" rel="stylesheet"/><link href="fractions.css" rel="stylesheet"/><link href="import-lessons.css" rel="stylesheet"/><link href="electroanalysis.css" rel="stylesheet"/><link href="manifest.webmanifest" rel="manifest"/><link href="icon.svg" rel="icon" type="image/svg+xml"/><link rel="stylesheet" href="nov19-notes.css"><link rel="stylesheet" href="classroom-notes.css"></head><body><header class="topbar">
+<a class="brand" href="index.html">
+<span class="mark">分</span>
+<span>分析化学知识库</span>
+</a>
+<label class="search">
+<span>⌕</span>
+<input aria-label="搜索知识库" id="global-search" placeholder="搜索章节、概念或英文术语…"/>
+<kbd>⌘ K</kbd>
+</label>
+<button class="icon-button" id="theme" title="切换明暗主题">◐</button>
+</header><aside class="sidebar">
+<nav>
+<p class="nav-label">知识库</p>
+<a href="index.html">
+<span>◫</span>课程笔记</a>
+<a href="terms.html">
+<span>Aa</span>双语词条库</a>
+<p class="nav-label">分析化学 I</p>
+<a href="chapter-1.html">
+<span>01</span>绪论</a>
+<a href="chapter-2.html">
+<span>02</span>基本操作与样品制备</a>
+<a href="chapter-3.html">
+<span>03</span>酸碱平衡</a>
+<a href="chapter-4.html">
+<span>04</span>酸碱滴定</a>
+<a href="chapter-5.html">
+<span>05</span>络合滴定</a>
+<a href="chapter-6.html">
+<span>06</span>重量分析</a>
+<a href="chapter-7.html">
+<span>07</span>沉淀滴定</a>
+<a href="chapter-8.html"><span>08</span>氧化还原与电位滴定</a>
+<a href="chapter-9.html"><span>09</span>仪器分析基础与QCM</a>
+<a href="chapter-10.html"><span>10</span>电化学电池与电极电势</a><a href="chapter-11.html"><span>11</span>电位法与离子选择性电极</a><a href="chapter-12.html"><span>12</span>伏安法与电流分析</a><a href="chapter-13.html"><span>13</span>库仑法与控制电位电解</a><a href="chapter-14.html"><span>14</span>电化学传感器与微电极</a>
+<a href="chapter-15.html"><span>15</span>光谱分析Ⅰ：辐射、吸收与 Beer 定律</a><a href="chapter-16.html"><span>16</span>光谱分析Ⅱ：光源、选波长装置与检测器</a><a href="chapter-17.html"><span>17</span>紫外–可见分光光度法</a><a href="chapter-18.html"><span>18</span>红外吸收与近红外分析</a><a class="active" href="chapter-19.html"><span>19</span>拉曼光谱</a><div class="lesson-outline nov19-outline" aria-label="本课章节"><a href="#section-19-1"><span>19.1</span>改变的是光的方向，还是能量？</a><a href="#section-19-2"><span>19.2</span>为什么极化率判据会产生两条位移线</a><a href="#section-19-3"><span>19.3</span>谱峰为什么能看出结构、应力和组成</a><a href="#section-19-4"><span>19.4</span>一台仪器如何把极弱的散射光找出来</a><a href="#section-19-5"><span>19.5</span>共振、表面、尖端和非线性增强</a></div><a href="chapter-20.html"><span>20</span>分子发光光谱</a><a href="topic-formulas.html">
+<span>◆</span>平衡与滴定公式</a>
+</nav>
+<div class="privacy">
+<span>●</span>
+<div>
+<b>私人知识库</b>
+<small>仅所有者可访问</small>
+</div>
+</div>
+</aside><main class="workspace"><article class="article lesson import-lesson nov19 nov25"><a class="back" href="index.html">← 返回课程笔记</a><header class="article-head"><p class="eyebrow">LECTURE 19 · Raman Spectroscopy</p><h1>拉曼光谱</h1></header><nav class="import-jump" aria-label="本课目录"><a href="#section-19-1">19.1 改变的是光的方向，还是能量？</a><a href="#section-19-2">19.2 为什么极化率判据会产生两条位移线</a><a href="#section-19-3">19.3 谱峰为什么能看出结构、应力和组成</a><a href="#section-19-4">19.4 一台仪器如何把极弱的散射光找出来</a><a href="#section-19-5">19.5 共振、表面、尖端和非线性增强</a></nav><section id="section-19-1">
+<p class="section-kicker">19.1 · Elastic and Inelastic Scattering</p><h2>改变的是光的方向，还是能量？</h2><figure><img src="assets/classroom-notes/19-raman.svg" alt="瑞利、斯托克斯与反斯托克斯散射能级图" loading="lazy" decoding="async" width="660" height="268"><figcaption>左箭头表示入射光，右箭头表示散射光。两箭头能量差对应分子的初态与终态之差。<small>图源：根据 19_Raman.pptx，第 7–11 张 重绘。</small></figcaption></figure><p>把一束单色激光照到透明样品上，一部分光沿原方向透过，另一部分离开原方向，被侧向或背向收集。如果散射后的光与原来同频，分子没有净得失这束光的能量，这一过程是<strong>瑞利散射</strong>（Rayleigh
+scattering）。很小的散射体在适当条件下产生的瑞利散射随波长缩短而迅速增强。实际光路中，颗粒、容器或界面的弹性散射也常形成强背景。散射光中只有很小一部分改变频率，拉曼光谱正是把这一小部分分离出来。1928
+年拉曼和克里希南报道了这种散射，激光、阵列探测器和高性能滤光片后来使它成为可常规开展的分析方法。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="改变的是光的方向，还是能量？对照表"><table>
+<thead>
+<tr class="header">
+<th>过程</th>
+<th>分子的终态相对初态</th>
+<th>散射光能量相对入射光</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>瑞利（Rayleigh）</td>
+<td>相同</td>
+<td>相同</td>
+</tr>
+<tr class="even">
+<td>斯托克斯（Stokes）</td>
+<td>更高，例如
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mo>=</mo><mn>0</mn><mo>→</mo><mn>1</mn></mrow></semantics></math></td>
+<td>更低，波长更长</td>
+</tr>
+<tr class="odd">
+<td>反斯托克斯（anti-Stokes）</td>
+<td>更低，例如
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mo>=</mo><mn>1</mn><mo>→</mo><mn>0</mn></mrow></semantics></math></td>
+<td>更高，波长更短</td>
+</tr>
+</tbody>
+</table>
+</div><p>用能级图描述时，入射场把体系耦合到一个虚态（virtual
+state），再回到某个真实的振动能级。虚态指散射过程中的中间响应，不是一个可让分子积累布居的电子能级。把激光波长换掉，虚态的位置也随之改变。分子初态和终态的差由自身振动能级决定，所以在相同物态和条件下，<strong>拉曼位移几乎不随激发波长改变</strong>，虽然散射光的实际波长会变。电子荧光则常从弛豫后的真实激发态发出，对同一发光组分，峰的绝对波长往往随激发波长变化较小。这一点有助于区分可疑的拉曼峰与荧光特征。</p>
+<div class="equation" tabindex="0" aria-label="公式"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><mover><mi>ν</mi><mo accent="true">̃</mo></mover><mo>=</mo><msub><mover><mi>ν</mi><mo accent="true">̃</mo></mover><mn>0</mn></msub><mo>−</mo><msub><mover><mi>ν</mi><mo accent="true">̃</mo></mover><mi>s</mi></msub><mo>=</mo><msup><mn>10</mn><mn>7</mn></msup><mspace width="-0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mn>1</mn><mrow><msub><mi>λ</mi><mn>0</mn></msub><mrow><mo stretchy="true" form="prefix">[</mo><mrow><mi mathvariant="normal">n</mi><mi mathvariant="normal">m</mi></mrow><mo stretchy="true" form="postfix">]</mo></mrow></mrow></mfrac><mo>−</mo><mfrac><mn>1</mn><mrow><msub><mi>λ</mi><mi>s</mi></msub><mrow><mo stretchy="true" form="prefix">[</mo><mrow><mi mathvariant="normal">n</mi><mi mathvariant="normal">m</mi></mrow><mo stretchy="true" form="postfix">]</mo></mrow></mrow></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mi mathvariant="normal">c</mi><msup><mi mathvariant="normal">m</mi><mrow><mi mathvariant="normal">−</mi><mn mathvariant="normal">1</mn></mrow></msup></mrow><mi>.</mi></mrow></semantics></math></div>
+<p>斯托克斯侧常记正位移，反斯托克斯侧记负位移。室温下高频振动多处于基态，能够先在激发振动态上等待反斯托克斯过程的分子很少。热平衡下，振动激发态与基态按玻尔兹曼因子分布。忽略不同通道的仪器响应，并取同一振动的入、出矩阵元相同，可用近似式</p>
+<div class="equation" tabindex="0" aria-label="公式"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><msub><mi>I</mi><mrow><mi mathvariant="normal">A</mi><mi mathvariant="normal">S</mi></mrow></msub><msub><mi>I</mi><mi mathvariant="normal">S</mi></msub></mfrac><mo>≈</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mrow><msub><mover><mi>ν</mi><mo accent="true">̃</mo></mover><mn>0</mn></msub><mo>+</mo><msub><mover><mi>ν</mi><mo accent="true">̃</mo></mover><mi>v</mi></msub></mrow><mrow><msub><mover><mi>ν</mi><mo accent="true">̃</mo></mover><mn>0</mn></msub><mo>−</mo><msub><mover><mi>ν</mi><mo accent="true">̃</mo></mover><mi>v</mi></msub></mrow></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mn>4</mn></msup><mo>exp</mo><mspace width="-0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mi>−</mi><mfrac><mrow><mi>h</mi><msub><mi>c</mi><mn>0</mn></msub><msub><mover><mi>ν</mi><mo accent="true">̃</mo></mover><mi>v</mi></msub></mrow><mrow><msub><mi>k</mi><mi mathvariant="normal">B</mi></msub><mi>T</mi></mrow></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow></semantics></math></div>
+<p>右侧的四次方来自偶极辐射对散射频率的依赖，指数来自初态布居。这给出了反斯托克斯与斯托克斯强度比测温的思路。以
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1000</mn><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">c</mi><msup><mi mathvariant="normal">m</mi><mrow><mi mathvariant="normal">−</mi><mn mathvariant="normal">1</mn></mrow></msup></mrow></mrow></semantics></math>、298
+K 为例，激发态的热布居约为基态的
+0.8%，所以常规结构鉴定多采集更强的斯托克斯谱。</p>
+<p><strong>例题。</strong> 对同一条
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1000</mn><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">c</mi><msup><mi mathvariant="normal">m</mi><mrow><mi mathvariant="normal">−</mi><mn mathvariant="normal">1</mn></mrow></msup></mrow></mrow></semantics></math>
+峰，532 nm 激发对应的斯托克斯波长约 562 nm，785 nm 激发则约 852
+nm。要比较两台仪器的谱峰，应先用各自的激光波数换算到位移轴。峰强还会受激光功率、探测器效率和收集光路影响。</p>
+</section><section id="section-19-2">
+<p class="section-kicker">19.2 · Polarizability and Selection Rules</p><h2>为什么极化率判据会产生两条位移线</h2><p>电场能够扭曲分子的电子云，产生诱导偶极
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>𝐩</mi><mo>=</mo><mi>𝛂</mi><mi>𝐄</mi></mrow></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>𝛂</mi></semantics></math>
+是极化率张量（polarizability
+tensor）。考虑固定入射偏振和检测偏振下的一个分量，取
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>=</mo><msub><mi>E</mi><mn>0</mn></msub><mo>cos</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mi>π</mi><msub><mi>ν</mi><mn>0</mn></msub><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></semantics></math>，振动坐标
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><mo>=</mo><msub><mi>Q</mi><mi>m</mi></msub><mo>cos</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mi>π</mi><msub><mi>ν</mi><mi>v</mi></msub><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></semantics></math>。小振幅下</p>
+<div class="equation" tabindex="0" aria-label="公式"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>Q</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>≃</mo><msub><mi>α</mi><mn>0</mn></msub><mo>+</mo><mi>α</mi><msub><mi>′</mi><mn>0</mn></msub><mi>Q</mi><mo>,</mo><mspace width="2.0em"></mspace><mi>α</mi><msub><mi>′</mi><mn>0</mn></msub><mo>=</mo><msub><mrow><mfrac><mrow><mi>∂</mi><mi>α</mi></mrow><mrow><mi>∂</mi><mi>Q</mi></mrow></mfrac><mo stretchy="true" form="postfix">|</mo></mrow><mn>0</mn></msub><mi>.</mi></mrow></semantics></math></div>
+<p>把两式代入
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mi>α</mi><mi>E</mi></mrow></semantics></math>。常量部分使偶极按入射频率振荡，给出瑞利线。振动调制部分含有两个余弦的乘积，展开后频率分别为
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ν</mi><mn>0</mn></msub><mo>−</mo><msub><mi>ν</mi><mi>v</mi></msub></mrow></semantics></math>
+和
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ν</mi><mn>0</mn></msub><mo>+</mo><msub><mi>ν</mi><mi>v</mi></msub></mrow></semantics></math>。因此某个振动是否能出现拉曼线，取决于它是否改变至少一个与测量几何相关的极化率分量。键长、键角改变时，电子云的可变形程度或形状可以改变。具有离域电子的多重键常给出明显谱带，晶体中的集体振动也可以产生拉曼响应。</p>
+<p>红外吸收耦合的是振动带来的<strong>瞬时偶极矩变化</strong>，拉曼散射耦合的是<strong>极化率变化</strong>。在有反演中心的分子中，偶极分量在反演下变号，极化率分量保持符号，对应的振动宇称不同，于是同一基频通常遵循互斥规则。CO₂
+的对称伸缩保持净偶极为零，却改变整体极化率，因而见于拉曼谱；反对称伸缩和弯曲能产生瞬时偶极，具有红外活性。N₂
+的伸缩也能改变极化率，所以可用拉曼观察。无反演中心时，某些模可同时红外和拉曼活跃，仍需逐个检查对称性；也有两个判据都不满足的静默模。对称伸缩和双原子分子各自能否出峰，应由实际的分子对称性决定。用
+1,3,5‑三甲基苯的两种谱对照，会同时见到对应峰与各自独有的峰。</p>
+</section><section id="section-19-3">
+<p class="section-kicker">19.3 · Interpreting Raman Bands</p><h2>谱峰为什么能看出结构、应力和组成</h2><p>峰位来自键合或晶格的振动能量，峰数和相对峰位组合可作为分子指纹。胆固醇谱中，环骨架及
+C–C、C=C、C–H
+的振动分布在不同区段。葡萄糖、乳酸和肌酐即使有一部分峰重叠，仍有不同的峰形组合。材料受拉伸或压缩时键长及有效力常数改变，可以通过相对于无应力参照的峰位差追踪应力。取向会改变所测的极化率张量分量，偏振拉曼因而能够约束晶体取向。缺陷、无序、温度和仪器分辨率都可能增大线宽。做定量时，在功率、照射体积和光路固定的条件下，峰强可随散射体数目变化，通常需要内标或校准来处理聚焦变化及颗粒取样误差。</p>
+<p>同一振动可以用不同激发光测量。短波激发一般提高散射强度，在非共振情况下常用约
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>λ</mi><mn>0</mn><mrow><mi>−</mi><mn>4</mn></mrow></msubsup></semantics></math>
+理解其趋势。紫外接近吸收带时可以出现共振增强，同时须考虑穿透、光损伤和背景。可见光配合高效率探测器常有较强信号，但样品荧光可能盖过拉曼线。785
+或 1064 nm
+近红外激发常降低荧光背景，代价是拉曼散射较弱并需要相应的探测器。液态水的拉曼背景可能比它在中红外中的强吸收好处理，因此水溶液、组织和含水样品经常适合拉曼。水、玻璃和其它装样材料本身仍有谱峰，应分别测空白。</p>
+</section><section id="section-19-4">
+<p class="section-kicker">19.4 · Raman Instrumentation</p><h2>一台仪器如何把极弱的散射光找出来</h2><p>普通拉曼散射截面很小，某些体系的量级低至
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>10</mn><mrow><mi>−</mi><mn>30</mn></mrow></msup><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">c</mi><msup><mi mathvariant="normal">m</mi><mn mathvariant="normal">2</mn></msup></mrow></mrow></semantics></math>
+每分子，约千万个入射光子中出现一个拉曼散射事件可用于建立直觉。仪器先稳定激光波长与功率，再通过聚焦透镜把光送到样品。收集光可走
+90° 侧向或 180°
+背散射，透明样品还可采用其它几何。浓溶液可装玻璃毛细管，许多固体可直接在台上测，必要时检查毛细管、载玻片、荧光杂质和激光加热产生的信号。</p>
+<p>收集回来的光里首先要挡住瑞利线，否则弹性散射会占据检测器的动态范围。长通滤光片便于观测斯托克斯侧；陷波片可在去除激光线的同时保留两侧位移，滤光片截止附近的低波数峰仍可能需要专用配置。剩余光用单、双或三光栅系统分开，再由电荷耦合器件（charge-coupled
+device, CCD）并行记录。早期常用氦氖 632.8 nm、氩离子 488 或 514.5
+nm、氪离子等激光，也可用二极管或固体激光。傅里叶变换拉曼（FT‑Raman）常用
+1064 nm
+钕掺杂钇铝石榴石（Nd:YAG）激光，散射光经干涉仪编码，使用近红外锗或
+InGaAs 探测器。波长选择、瑞利抑制和信号平均一起影响背景与检测限。</p>
+<p>共焦显微拉曼通过显微物镜聚焦、共焦孔限制离焦光，可以逐点扫描化学图像。石墨烯的
+2D
+带形状及强度可辅助识别层数；把其强度或拟合参数绘成空间图，就能看出材料在何处变化。光纤探头和便携仪器把同一逻辑带到现场，例如比较赭石、方解石、炭黑和石青颜料的特征峰。其它配置包括脉冲时间分辨拉曼、高波数拉曼与流动过程监测。</p>
+</section><section id="section-19-5">
+<p class="section-kicker">19.5 · Enhanced Raman Methods</p><h2>共振、表面、尖端和非线性增强</h2><p><strong>共振拉曼</strong>把激发频率放在电子吸收带附近。参与该电子跃迁的结构部分响应最大，因而只增强与之耦合较强的某些振动，适合在复杂体系中给发色团的振动赋权。能测到的浓度同时依赖分子的吸收、量子过程及背景，课件的
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>10</mn><mrow><mi>−</mi><mn>3</mn></mrow></msup></semantics></math>–<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>10</mn><mrow><mi>−</mi><mn>7</mn></mrow></msup><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">l</mi><mspace width="0.167em"></mspace><msup><mi mathvariant="normal">L</mi><mrow><mi mathvariant="normal">−</mi><mn mathvariant="normal">1</mn></mrow></msup></mrow></mrow></semantics></math>
+是应用量级示意。</p>
+<p><strong>表面增强拉曼散射</strong>（surface-enhanced Raman scattering,
+SERS）起源于粗糙银电极上吸附吡啶的实验。银、金或铜的适当纳米结构可以激发局域表面等离激元共振（localized
+surface plasmon resonance,
+LSPR）。自由电子集体振荡，使尖端、颗粒间隙等位置的局域场远强于入射场。分子先受增强的激发场驱动，散射辐射再受周围金属结构耦合。若入射与散射波长相近，两次场增强的乘积常近似为
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mrow><mo stretchy="true" form="prefix">|</mo><mfrac><msub><mi>E</mi><mrow><mi mathvariant="normal">l</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">c</mi></mrow></msub><msub><mi>E</mi><mn>0</mn></msub></mfrac><mo stretchy="true" form="postfix">|</mo></mrow><mn>4</mn></msup></semantics></math>。此外，吸附键和金属–分子电荷转移可改变分子的极化率，构成化学增强。颗粒大小、形貌、材质、银金合金比例、介质和吸附位置都会左右增强幅度。课件用罗丹明
+6G
+的常规谱与增强谱说明，比较增强因子须按实际参与散射的分子数归一化。选择性来自增强只在近表面迅速起作用，因此适于看吸附取向、界面反应和痕量组分，做绝对定量时则应控制批间基底一致性。</p>
+<p><strong>尖端增强拉曼散射</strong>（tip-enhanced Raman scattering,
+TERS）用金属尖端在指定位置形成热点，配合原子力显微镜（atomic force
+microscopy, AFM）把形貌和化学信号相关联。单壁碳纳米管的 G 带图可以与 AFM
+高度图比较。尖端形状、纳米间隙和光轴对准决定重现性。<strong>受激拉曼散射</strong>（stimulated
+Raman scattering,
+SRS）在两束光频差匹配分子振动时读泵浦损失或斯托克斯增益；<strong>相干反斯托克斯拉曼散射</strong>（coherent
+anti-Stokes Raman scattering,
+CARS）通过非线性混频在反斯托克斯侧获得相干光，需考虑非共振背景。两者都可用于快速化学成像，但与普通自发拉曼的强度机制不同。</p>
+<p class="source">来源：19_Raman.pptx，幻灯片 2–54。</p>
+</section><footer class="lesson-footer"><a href="chapter-18.html">← 前一讲</a><a href="chapter-20.html">下一讲 →</a></footer></article></main><script src="script.js"></script></body></html>

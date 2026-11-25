@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta name="description" content="电化学（二） · 从电动势到热力学，课堂笔记与例题推导"><title>21 电化学（二） · 从电动势到热力学 · 物理化学知识库</title><link href="style.css" rel="stylesheet"/><link href="content.css" rel="stylesheet"/><link href="pchem.css" rel="stylesheet"/><link href="math.css" rel="stylesheet"/><link href="mixtures.css" rel="stylesheet"/><link href="import-lessons.css" rel="stylesheet"/><link href="expanded-notes.css" rel="stylesheet"/><link href="manifest.webmanifest" rel="manifest"/><link href="phase-diagrams.css" rel="stylesheet"/><link href="week-notes.css" rel="stylesheet"/><link href="equilibrium-17.css" rel="stylesheet"/><link rel="stylesheet" href="nov19-notes.css"><link rel="stylesheet" href="classroom-notes.css"></head><body>
+<header class="topbar">
+<a class="brand" href="index.html"><span class="mark">物</span><span>物理化学知识库</span></a>
+<label class="search"><span>⌕</span><input aria-label="搜索知识库" id="global-search" placeholder="搜索知识库…"/><kbd>⌘ K</kbd></label>
+<button class="icon-button" id="theme">◐</button>
+</header>
+<aside class="sidebar">
+<nav>
+<p class="nav-label">知识库</p>
+<a href="index.html"><span>◫</span>课程笔记</a>
+<a href="terms.html"><span>Aa</span>双语词条库</a>
+<p class="nav-label">物理化学 I</p>
+<a href="lesson-01.html"><span>01</span>绪论、数学基础与理想气体</a>
+<a href="lesson-02.html"><span>02</span>真实气体与状态方程</a>
+<a href="lesson-03.html"><span>03</span>气体动理论与分子速率</a>
+<a href="lesson-04.html"><span>04</span>热力学第一定律</a>
+<a href="lesson-05.html"><span>05</span>第一定律的机械</a>
+<a href="lesson-06.html"><span>06</span>热化学</a>
+<a href="lesson-07.html"><span>07</span>热力学第二定律</a>
+<a href="lesson-08.html"><span>08</span>第二定律的机械</a>
+<a href="lesson-09.html"><span>09</span>相图与相的稳定性</a><a href="lesson-10.html"><span>10</span>相界线与相变类型</a><a href="lesson-11.html"><span>11</span>混合物、偏摩尔量与化学势</a><a href="lesson-12.html"><span>12</span>混合热力学与真实溶液</a><a href="lesson-13.html"><span>13</span>依数性与活度</a><a href="lesson-14.html"><span>14</span>相律、二元气液相图与分馏</a><a href="lesson-15.html"><span>15</span>真实溶液、共沸与液液相图</a><a href="lesson-16.html"><span>16</span>液固相图：共晶、包晶、固溶体与三元组成</a><a href="lesson-17.html"><span>17</span>化学平衡Ⅰ：Gibbs 能、反应商与平衡常数</a><a href="lesson-18.html"><span>18</span>化学平衡Ⅱ：压力、温度与惰性气体</a><a href="lesson-19.html"><span>19</span>电解质溶液：电导、离子迁移率与迁移数</a><a href="lesson-20.html"><span>20</span>电化学Ⅰ：离子活度、半反应与电池</a><a class="active" href="lesson-21.html"><span>21</span>电化学（二） · 从电动势到热力学</a><div class="lesson-outline nov19-outline" aria-label="本课章节"><a href="#section-21-1"><span>21.1</span>电池写法标明了哪些界面</a><a href="#section-21-2"><span>21.2</span>从最大电功得到
+ΔrG=−nFE</a><a href="#section-21-3"><span>21.3</span>Nernst 方程为什么描述的是组成效应</a><a href="#section-21-4"><span>21.4</span>单个电极的电势如何确定</a><a href="#section-21-5"><span>21.5</span>无液接界的 Harned 电池</a><a href="#section-21-6"><span>21.6</span>用电势求平衡常数、溶度积和 pH</a><a href="#section-21-7"><span>21.7</span>为什么用
+E(T)
+可以测反应焓</a></div></nav>
+<div class="privacy"><span>●</span><div><b>私人知识库</b><small>仅所有者可访问</small></div></div>
+</aside>
+<main class="workspace"><article class="article lesson import-lesson nov19 nov25"><a class="back" href="index.html">← 返回课程笔记</a><header class="article-head"><p class="eyebrow">LECTURE 21 · Electrochemistry II</p><h1>电化学（二） · 从电动势到热力学</h1></header><nav class="import-jump" aria-label="本课目录"><a href="#section-21-1">21.1 电池写法标明了哪些界面</a><a href="#section-21-2">21.2 从最大电功得到
+ΔrG=−nFE</a><a href="#section-21-3">21.3 Nernst 方程为什么描述的是组成效应</a><a href="#section-21-4">21.4 单个电极的电势如何确定</a><a href="#section-21-5">21.5 无液接界的 Harned 电池</a><a href="#section-21-6">21.6 用电势求平衡常数、溶度积和 pH</a><a href="#section-21-7">21.7 为什么用
+E(T)
+可以测反应焓</a></nav><section id="section-21-1">
+<p class="section-kicker">21.1 · Cell Notation and Junction Potentials</p><h2>电池写法标明了哪些界面</h2><figure><img src="assets/classroom-notes/21-electrochemistry.svg" alt="锌铜原电池及电子流向" loading="lazy" decoding="async" width="660" height="286"><figcaption>放电时电子沿外电路从 Zn 流向 Cu。盐桥经离子迁移闭合内电路。<small>图源：根据 PChem1_lec21 Electrochemistry2 20261124.pdf，第 2–6 页 重绘。</small></figcaption></figure><p>原电池把一个自发氧化还原反应拆到两个位置。阳极（anode）发生氧化，电子经外电路到阴极（cathode）参与还原；内部的离子迁移维持电中性。按常用电池书写约定，左边按氧化、右边按还原相加。例如
+<span class="chemical">Zn(s)|ZnSO<sub>4</sub>(aq)‖CuSO<sub>4</sub>(aq)|Cu(s)</span>
+表示左边锌溶解，右边铜离子沉积，净反应为
+<span class="chemical">Zn(s)+Cu<sup>2+</sup>(aq)→Zn<sup>2+</sup>(aq)+Cu(s)</span>。在自发放电的原电池中阳极是负极、阴极是正极；阳极和阴极的定义始终由反应类型决定。</p>
+<p>单竖线代表相界面。同一相中的不同物种用逗号分开；两溶液直接接触的液接界，有些写法用点线或冒号表示。双竖线表示通过盐桥等连接、在计算中把液接电势近似忽略的界面。气体或两种溶解态离子需要电子导体时，可用
+Pt 作为惰性电极，例如
+<span class="chemical">Pt|H<sub>2</sub>|HCl(aq)|AgCl(s)|Ag(s)</span>。同一溶液可以同时接触两个电极，实现无液接界的电池。</p>
+<section id="液接电势怎样形成" class="level3">
+<h3>液接电势怎样形成</h3>
+<p>设浓盐酸与稀盐酸接触。两边的 H⁺、Cl⁻ 都沿浓度梯度扩散，但初期 H⁺ 胜过
+Cl⁻，使稀侧邻近界面带少量正电、浓侧带少量负电。形成的电场反过来阻碍
+H⁺、促进
+Cl⁻，最终在无外加电流时维持一个扩散电势，带电粒子的净电荷通量相抵。不同溶质的两种溶液相接也可出现此现象。盐桥常用高浓度
+KCl，因为 K⁺ 和 Cl⁻ 的迁移数都接近
+0.5，且高浓度桥盐承担较多界面传输。对会与 Cl⁻
+形成沉淀或配合物的体系，应选相容的桥盐或双液接结构。实测的电压若含有残余液接电势，应在热力学解释中考虑这个贡献。</p>
+</section>
+</section><section id="section-21-2">
+<p class="section-kicker">21.2 · Electrical Work and Gibbs Energy</p><h2>从最大电功得到
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Δ</mi><mi mathvariant="normal">r</mi></msub><mi>G</mi><mo>=</mo><mi>−</mi><mi>n</mi><mi>F</mi><mi>E</mi></mrow></semantics></math></h2>
+<p>等温等压时，体系可逆地进行反应，体系对外提供的最大非体积功是
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mi mathvariant="normal">d</mi><mi>G</mi></mrow></semantics></math>。在电池中，反应进度增加
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">d</mi><mi>ξ</mi></mrow></semantics></math>
+时，外电路传递
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mspace width="0.167em"></mspace><mi mathvariant="normal">d</mi><mi>ξ</mi></mrow></semantics></math>
+摩尔电子。这里
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi></semantics></math>
+是按当前净反应方程式计算的电子计量数，法拉第常数
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>≃</mo><mn>96485</mn><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">C</mi><mspace width="0.167em"></mspace><mi mathvariant="normal">m</mi><mi mathvariant="normal">o</mi><msup><mi mathvariant="normal">l</mi><mrow><mi mathvariant="normal">−</mi><mn mathvariant="normal">1</mn></mrow></msup></mrow></mrow></semantics></math>
+把摩尔电子数换成电荷。每库仑电荷经过电势差
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>E</mi></semantics></math>
+可向外提供
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>E</mi></semantics></math>
+焦耳，因此</p>
+<div class="equation" tabindex="0" aria-label="公式"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">d</mi><mi>G</mi><mo>=</mo><mi>−</mi><mi>n</mi><mi>F</mi><mi>E</mi><mspace width="0.167em"></mspace><mi mathvariant="normal">d</mi><mi>ξ</mi><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>Δ</mi><mi mathvariant="normal">r</mi></msub><mi>G</mi><mo>=</mo><msub><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mrow><mi>∂</mi><mi>G</mi></mrow><mrow><mi>∂</mi><mi>ξ</mi></mrow></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mi>T</mi><mo>,</mo><mi>p</mi></mrow></msub><mo>=</mo><mi>−</mi><mi>n</mi><mi>F</mi><mi>E</mi><mi>.</mi></mrow></semantics></math></div>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Δ</mi><mi mathvariant="normal">r</mi></msub><mi>G</mi></mrow></semantics></math>
+是固定组成处对反应进度的导数。化学反应发生一段距离后，浓度和
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>E</mi></semantics></math>
+一般随之变化。若把反应方程式倍乘，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Δ</mi><mi mathvariant="normal">r</mi></msub><mi>G</mi></mrow></semantics></math>
+和
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi></semantics></math>
+同比例变化，因此电动势不变；逆写同一电池反应则会改变电动势符号。放电时的端电压受欧姆压降与极化影响。热力学式中的
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>E</mi></semantics></math>
+是在固定组成附近、趋近零电流的可逆电动势（electromotive force,
+EMF）。</p>
+<p>传统补偿法用一个可调的反向电压抵住待测电池，调到检流计为零。在同一供电与均匀电阻尺度上，电压与补偿长度成正比，所以
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>E</mi><mi>x</mi></msub><mo>=</mo><msub><mi>E</mi><mi>s</mi></msub><mfrac><msub><mo>ℓ</mo><mi>x</mi></msub><msub><mo>ℓ</mo><mi>s</mi></msub></mfrac></mrow></semantics></math>。标准电池如
+Weston 电池可提供已知的
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>E</mi><mi>s</mi></msub></semantics></math>：镉汞齐一端氧化，另一端固体硫酸亚汞还原，饱和硫酸镉体系帮助稳定组成，25
+°C 时课件给出约 1.01822
+V。标准电池的电动势随温度变化，测量中应记录温度。现代可用足够高输入阻抗的仪表近似测开路电压，仍要注意电极是否对应同一可逆半反应。</p>
+</section><section id="section-21-3">
+<p class="section-kicker">21.3 · The Nernst Equation</p><h2>Nernst 方程为什么描述的是组成效应</h2><p>对按
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ν</mi><mi>i</mi></msub></semantics></math>
+配平的反应，以产物
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ν</mi><mi>i</mi></msub><mo>&gt;</mo><mn>0</mn></mrow></semantics></math>、反应物
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ν</mi><mi>i</mi></msub><mo>&lt;</mo><mn>0</mn></mrow></semantics></math>
+定义</p>
+<div class="equation" tabindex="0" aria-label="公式"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><mo>=</mo><munder><mo>∏</mo><mi>i</mi></munder><msubsup><mi>a</mi><mi>i</mi><msub><mi>ν</mi><mi>i</mi></msub></msubsup><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>Δ</mi><mi mathvariant="normal">r</mi></msub><mi>G</mi><mo>=</mo><msub><mi>Δ</mi><mi mathvariant="normal">r</mi></msub><msup><mi>G</mi><mo>∘</mo></msup><mo>+</mo><mi>R</mi><mi>T</mi><mo>ln</mo><mi>Q</mi><mi>.</mi></mrow></semantics></math></div>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>a</mi><mi>i</mi></msub></semantics></math>
+是无量纲活度，气体用逸度相对标准压力，溶质可用
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>a</mi><mi>i</mi></msub><mo>=</mo><msub><mi>γ</mi><mi>i</mi></msub><mfrac><msub><mi>b</mi><mi>i</mi></msub><msup><mi>b</mi><mo>∘</mo></msup></mfrac></mrow></semantics></math>，纯固体和作为标准态的纯液体取
+1。代入电功关系便得到 Nernst 方程：</p>
+<div class="equation" tabindex="0" aria-label="公式"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>=</mo><msup><mi>E</mi><mo>∘</mo></msup><mo>−</mo><mfrac><mrow><mi>R</mi><mi>T</mi></mrow><mrow><mi>n</mi><mi>F</mi></mrow></mfrac><mo>ln</mo><mi>Q</mi><mi>.</mi></mrow></semantics></math></div>
+<p>298.15 K 时
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi>R</mi><mi>T</mi></mrow><mi>F</mi></mfrac><mo>=</mo><mn>25.69</mn><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">V</mi></mrow></mrow></semantics></math>，换常用对数时系数为
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>2.303</mn><mi>R</mi><mi>T</mi></mrow><mi>F</mi></mfrac><mo>=</mo><mn>59.16</mn><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">V</mi></mrow></mrow></semantics></math>。按净反应方向积累产物会提高
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Q</mi></semantics></math>、压低
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>E</mi></semantics></math>。当净反应达到化学平衡时，反应商达到
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Δ</mi><mi mathvariant="normal">r</mi></msub><mi>G</mi><mo>=</mo><mn>0</mn></mrow></semantics></math>，因此</p>
+<div class="equation" tabindex="0" aria-label="公式"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>ln</mo><mi>K</mi><mo>=</mo><mfrac><mrow><mi>n</mi><mi>F</mi><msup><mi>E</mi><mo>∘</mo></msup></mrow><mrow><mi>R</mi><mi>T</mi></mrow></mfrac><mi>.</mi></mrow></semantics></math></div>
+<p>开路时外电路电流接近零是测量条件，化学平衡时可逆电动势为零是体系状态。断开外电路的未放电电池可以仍有非零电动势，它的总体反应尚有降低
+Gibbs 自由能的驱动力。</p>
+<p><strong>例题｜同样的电极也能组成电池。</strong> 左右都是 Ag 丝与 Ag⁺
+的平衡电极，右侧活度为左侧 100 倍。净反应相当于把 Ag⁺
+从右边转到左边，右侧还原消耗 Ag⁺，左侧氧化补充
+Ag⁺。因两边同属一个电极对，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>E</mi><mo>∘</mo></msup><mo>=</mo><mn>0</mn></mrow></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>1</mn></mrow></semantics></math>：</p>
+<div class="equation" tabindex="0" aria-label="公式"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>=</mo><mfrac><mrow><mi>R</mi><mi>T</mi></mrow><mi>F</mi></mfrac><mo>ln</mo><mfrac><msub><mi>a</mi><mi mathvariant="normal">R</mi></msub><msub><mi>a</mi><mi mathvariant="normal">L</mi></msub></mfrac><mo>=</mo><mn>0.1183</mn><mspace width="0.222em"></mspace><mi mathvariant="normal">V</mi><mi>.</mi></mrow></semantics></math></div>
+<p>活度逐渐相等时，电动势趋近零。固定离子活度与浓度近似相等要有稀溶液条件。一个相关的图像是生物膜选择性通透
+Na⁺ 时，扩散趋势与电场可以达到平衡，得到单离子的 Nernst
+平衡电势。真实膜若同时通多种离子，膜电位还依赖各离子通透性。</p>
+</section><section id="section-21-4">
+<p class="section-kicker">21.4 · Reference and Standard Potentials</p><h2>单个电极的电势如何确定</h2><p>金属接触电解液时，界面上的电子与离子分布会重排，形成电双层（electric
+double
+layer）。电荷分离和界面溶剂排列导致电势变化，双方电化学势平衡时仍可有界面电势差。外部电压表读到的是由一对电极和相关界面构成的完整电池电压，因此给一个可重现的参比约定。标准氢电极（standard
+hydrogen electrode, SHE）使用铂、逸度为标准压力的氢气和
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>a</mi><msup><mi mathvariant="normal">H</mi><mo mathvariant="normal">+</mo></msup></msub><mo>=</mo><mn>1</mn></mrow></semantics></math>
+的溶液，其标准还原电势取零。把待测半电池放到右侧，则</p>
+<div class="equation" tabindex="0" aria-label="公式"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>E</mi><mrow><mi mathvariant="normal">c</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">l</mi><mi mathvariant="normal">l</mi></mrow><mo>∘</mo></msubsup><mo>=</mo><msubsup><mi>E</mi><mrow><mi mathvariant="normal">r</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">g</mi><mi mathvariant="normal">h</mi><mi mathvariant="normal">t</mi><mo mathvariant="normal">,</mo><mi mathvariant="normal">r</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">d</mi></mrow><mo>∘</mo></msubsup><mo>−</mo><msubsup><mi>E</mi><mrow><mi mathvariant="normal">l</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">f</mi><mi mathvariant="normal">t</mi><mo mathvariant="normal">,</mo><mi mathvariant="normal">r</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">d</mi></mrow><mo>∘</mo></msubsup><mi>.</mi></mrow></semantics></math></div>
+<p>实际也用甘汞电极作参比。<span class="chemical">Hg<sub>2</sub>Cl<sub>2</sub>(s)+2e<sup>−</sup>⇌2Hg(l)+2Cl<sup>−</sup></span>
+给出
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>=</mo><msup><mi>E</mi><mo>∘</mo></msup><mo>−</mo><mfrac><mrow><mi>R</mi><mi>T</mi></mrow><mi>F</mi></mfrac><mo>ln</mo><msub><mi>a</mi><mrow><mi mathvariant="normal">C</mi><msup><mi mathvariant="normal">l</mi><mo mathvariant="normal">−</mo></msup></mrow></msub></mrow></semantics></math>，所以内部
+KCl 浓度需固定，饱和甘汞电极靠饱和溶液建立相应条件。AgCl/Ag 电极对
+<span class="chemical">AgCl(s)+e<sup>−</sup>→Ag(s)+Cl<sup>−</sup></span>
+的标准还原电势约 +0.22 V，与
+<span class="chemical">Ag<sup>+</sup>+e<sup>−</sup>→Ag(s)</span>
+的 +0.80 V 不同，因为前者涉及 AgCl
+固相与氯离子。把电势配到正确的半反应，比仅按金属名称查表更重要。</p>
+<p>还原电势越正，给定标准状态下相应氧化态接受电子的倾向越大。用标准电势计算电池时先配平、让电子数相消，再用右边的还原电势减左边的还原电势。倍率只用来配平半反应与计算
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi></semantics></math>，不乘到电势上。例如
+Al³⁺/Al 约 −1.66 至 −1.69 V，Sc³⁺/Sc 约 −2.09 V，按左 Sc、右 Al
+的顺序得到约 +0.40 至 +0.43 V。课件该示例的 Al
+电势漏写负号。铁在酸性有氧环境中，左侧
+<span class="chemical">Fe<sup>2+</sup>+2e<sup>−</sup>→Fe</span>
+约 −0.44 V，右侧
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn mathvariant="normal">2</mn><msup><mi mathvariant="normal">H</mi><mo mathvariant="normal">+</mo></msup><mo mathvariant="normal">+</mo><mfrac><mn mathvariant="normal">1</mn><mn mathvariant="normal">2</mn></mfrac><msub><mi mathvariant="normal">O</mi><mn mathvariant="normal">2</mn></msub><mo mathvariant="normal">+</mo><mn mathvariant="normal">2</mn><msup><mi mathvariant="normal">e</mi><mo mathvariant="normal">−</mo></msup><mo mathvariant="normal">→</mo><msub><mi mathvariant="normal">H</mi><mn mathvariant="normal">2</mn></msub><mi mathvariant="normal">O</mi></mrow></semantics></math>
+约 +1.23 V，故净腐蚀反应
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>E</mi><mo>∘</mo></msup><mo>=</mo><mi>+</mi><mn>1.67</mn><mspace width="0.222em"></mspace><mi mathvariant="normal">V</mi></mrow></semantics></math>。实际腐蚀还受
+pH、供氧、保护膜和动力学控制。</p>
+</section><section id="section-21-5">
+<p class="section-kicker">21.5 · The Harned Cell</p><h2>无液接界的 Harned 电池</h2><p>若两个电极浸在同一 HCl 溶液，构成
+<span class="chemical">Pt|H<sub>2</sub>|HCl(aq)|AgCl(s)|Ag</span>，就不需要在不同溶液之间引入一处额外的液接界。按一个电子写，左侧生成
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi mathvariant="normal">H</mi><mo>+</mo></msup></semantics></math>，右侧生成
+<span class="chemical">Cl<sup>−</sup></span>，故两者的活度都出现在
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Q</mi></semantics></math>
+中。标准氢气逸度下</p>
+<div class="equation" tabindex="0" aria-label="公式"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>=</mo><msup><mi>E</mi><mo>∘</mo></msup><mo>−</mo><mfrac><mrow><mi>R</mi><mi>T</mi></mrow><mi>F</mi></mfrac><mo>ln</mo><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>a</mi><msup><mi mathvariant="normal">H</mi><mo mathvariant="normal">+</mo></msup></msub><msub><mi>a</mi><mrow><mi mathvariant="normal">C</mi><msup><mi mathvariant="normal">l</mi><mo mathvariant="normal">−</mo></msup></mrow></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msup><mi>E</mi><mo>∘</mo></msup><mo>−</mo><mfrac><mrow><mn>2</mn><mi>R</mi><mi>T</mi></mrow><mi>F</mi></mfrac><mo>ln</mo><mspace width="-0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>γ</mi><mo>±</mo></msub><mfrac><mi>b</mi><msup><mi>b</mi><mo>∘</mo></msup></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow></semantics></math></div>
+<p>这里
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi></semantics></math>
+是盐酸的质量摩尔浓度，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>γ</mi><mo>±</mo></msub></semantics></math>
+是平均离子活度系数。两种离子的乘积来自中性的整体反应，可以由电池测量。重排式子可得</p>
+<div class="equation" tabindex="0" aria-label="公式"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>+</mo><mfrac><mrow><mn>2</mn><mi>R</mi><mi>T</mi></mrow><mi>F</mi></mfrac><mo>ln</mo><mfrac><mi>b</mi><msup><mi>b</mi><mo>∘</mo></msup></mfrac><mo>=</mo><msup><mi>E</mi><mo>∘</mo></msup><mo>−</mo><mfrac><mrow><mn>2</mn><mi>R</mi><mi>T</mi></mrow><mi>F</mi></mfrac><mo>ln</mo><msub><mi>γ</mi><mo>±</mo></msub><mi>.</mi></mrow></semantics></math></div>
+<p>极稀的 1:1 电解质中，Debye–Hückel 极限定律给出
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mo>log</mo><mn>10</mn></msub><msub><mi>γ</mi><mo>±</mo></msub><mo>≃</mo><mi>−</mi><mi>A</mi><msqrt><mfrac><mi>b</mi><msup><mi>b</mi><mo>∘</mo></msup></mfrac></msqrt></mrow></semantics></math>，所以把左侧量对
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mfrac><mi>b</mi><msup><mi>b</mi><mo>∘</mo></msup></mfrac></msqrt></semantics></math>
+作图并外推到零，其截距是
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>E</mi><mo>∘</mo></msup></semantics></math>。若
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>E</mi><mo>∘</mo></msup></semantics></math>
+已知，反过来可以用同一关系求给定浓度的
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>γ</mi><mo>±</mo></msub></semantics></math>。外推测的是标准电势，电池中无需实际实现所有离子单位活度。它还接上前一讲的平均离子活度，说明为什么实验得到的是离子组合量。</p>
+<p><strong>例题。</strong> HCl 为
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.0100</mn><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">l</mi><mspace width="0.167em"></mspace><mi mathvariant="normal">k</mi><msup><mi mathvariant="normal">g</mi><mrow><mi mathvariant="normal">−</mi><mn mathvariant="normal">1</mn></mrow></msup></mrow></mrow></semantics></math>，298
+K，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>=</mo><mn>0.4658</mn><mspace width="0.222em"></mspace><mi mathvariant="normal">V</mi></mrow></semantics></math>。若反应写成
+<span class="chemical">H<sub>2</sub>+2AgCl→2Ag+2H<sup>+</sup>+2Cl<sup>−</sup></span>，则
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>2</mn></mrow></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Δ</mi><mi mathvariant="normal">r</mi></msub><mi>G</mi><mo>=</mo><mi>−</mi><mn>2</mn><mi>F</mi><mi>E</mi><mo>=</mo><mi>−</mi><mn>89.9</mn><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">k</mi><mi mathvariant="normal">J</mi><mspace width="0.167em"></mspace><mi mathvariant="normal">m</mi><mi mathvariant="normal">o</mi><msup><mi mathvariant="normal">l</mi><mrow><mi mathvariant="normal">−</mi><mn mathvariant="normal">1</mn></mrow></msup></mrow></mrow></semantics></math>。以
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mn>0.5092</mn></mrow></semantics></math>
+估算
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mo>log</mo><mn>10</mn></msub><msub><mi>γ</mi><mo>±</mo></msub><mo>=</mo><mi>−</mi><mn>0.05092</mn></mrow></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>γ</mi><mo>±</mo></msub><mo>≃</mo><mn>0.889</mn></mrow></semantics></math>。按上式反解得到
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>E</mi><mo>∘</mo></msup><mo>=</mo><mn>0.4658</mn><mo>+</mo><mn>2</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>0.02569</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>ln</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>0.00889</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>≃</mo><mn>0.223</mn><mspace width="0.222em"></mspace><mi mathvariant="normal">V</mi></mrow></semantics></math>。电子数若减半，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Q</mi></semantics></math>
+中的指数也减半，最后的
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>E</mi><mo>∘</mo></msup></semantics></math>
+相同。课件例题最后一步的代入行将 0.4658 误排为
+0.4685，计算应使用题设读数。</p>
+</section><section id="section-21-6">
+<p class="section-kicker">21.6 · Measuring Chemical Equilibria</p><h2>用电势求平衡常数、溶度积和 pH</h2><p>反应
+<span class="chemical">2Cu<sup>+</sup>⇌Cu(s)+Cu<sup>2+</sup></span>
+有一个 Cu⁺ 被氧化成 Cu²⁺，另一个 Cu⁺
+被还原成单质铜。标准还原电势分别约为 +0.16 V（Cu²⁺/Cu⁺）和 +0.52
+V（Cu⁺/Cu），故
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>E</mi><mo>∘</mo></msup><mo>=</mo><mn>0.36</mn><mspace width="0.222em"></mspace><mi mathvariant="normal">V</mi></mrow></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>1</mn></mrow></semantics></math>。298.15
+K 时
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>ln</mo><mi>K</mi><mo>≃</mo><mn>14.0</mn></mrow></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>≃</mo><mn>1.2</mn><mo>×</mo><msup><mn>10</mn><mn>6</mn></msup></mrow></semantics></math>。这个结果说明简单水溶液的标准态下歧化有较强驱动力，实际配体对某一价态的稳定作用能改变平衡。</p>
+<p>要测 AgCl 的溶度积，可令左边以
+<span class="chemical">Ag(s)→Ag<sup>+</sup>+e<sup>−</sup></span>
+溶出银离子，右边以
+<span class="chemical">AgCl(s)+e<sup>−</sup>→Ag(s)+Cl<sup>−</sup></span>
+释放氯离子。消去 Ag 和电子后恰好是 AgCl 的溶解。两标准电势之差约 −0.58
+V，因此</p>
+<div class="equation" tabindex="0" aria-label="公式"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>ln</mo><msub><mi>K</mi><mrow><mi mathvariant="normal">s</mi><mi mathvariant="normal">p</mi></mrow></msub><mo>=</mo><mfrac><mrow><mi>F</mi><mrow><mo stretchy="true" form="prefix">(</mo><msubsup><mi>E</mi><mrow><mi mathvariant="normal">A</mi><mi mathvariant="normal">g</mi><mi mathvariant="normal">C</mi><mi mathvariant="normal">l</mi><mo mathvariant="normal">,</mo><mi mathvariant="normal">r</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">d</mi></mrow><mo>∘</mo></msubsup><mo>−</mo><msubsup><mi>E</mi><mrow><mi mathvariant="normal">A</mi><msup><mi mathvariant="normal">g</mi><mo mathvariant="normal">+</mo></msup><mo mathvariant="normal">,</mo><mi mathvariant="normal">r</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">d</mi></mrow><mo>∘</mo></msubsup><mo stretchy="true" form="postfix">)</mo></mrow></mrow><mrow><mi>R</mi><mi>T</mi></mrow></mfrac><mo>,</mo></mrow></semantics></math></div>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mrow><mi mathvariant="normal">s</mi><mi mathvariant="normal">p</mi></mrow></msub></semantics></math>
+约
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>10</mn><mrow><mi>−</mi><mn>10</mn></mrow></msup></semantics></math>。其精确值受电势有效数字和温度影响。比较不同化学计量盐的溶解度时，还要把
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mrow><mi mathvariant="normal">s</mi><mi mathvariant="normal">p</mi></mrow></msub></semantics></math>
+按溶解方程转换为摩尔溶解度。</p>
+<p>有些净反应本身没有出现电子，也能由两个半电池相加来实现。例如用同压力的两只氢电极，碱侧
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn mathvariant="normal">1</mn><mn mathvariant="normal">2</mn></mfrac><msub><mi mathvariant="normal">H</mi><mn mathvariant="normal">2</mn></msub><mo mathvariant="normal">+</mo><mi mathvariant="normal">O</mi><msup><mi mathvariant="normal">H</mi><mo mathvariant="normal">−</mo></msup><mo mathvariant="normal">→</mo><msub><mi mathvariant="normal">H</mi><mn mathvariant="normal">2</mn></msub><mi mathvariant="normal">O</mi><mo mathvariant="normal">+</mo><msup><mi mathvariant="normal">e</mi><mo mathvariant="normal">−</mo></msup></mrow></semantics></math>，酸侧
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi mathvariant="normal">H</mi><mo mathvariant="normal">+</mo></msup><mo mathvariant="normal">+</mo><msup><mi mathvariant="normal">e</mi><mo mathvariant="normal">−</mo></msup><mo mathvariant="normal">→</mo><mfrac><mn mathvariant="normal">1</mn><mn mathvariant="normal">2</mn></mfrac><msub><mi mathvariant="normal">H</mi><mn mathvariant="normal">2</mn></msub></mrow></semantics></math>，相加正是酸碱中和。用两只相同压力的氧电极也可构造相同净反应。不同组合若电子数相同并且净反应及状态相同，热力学给出的电动势相同。</p>
+<p>在固定氢气标准逸度下，氢电极的还原电势是
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi>R</mi><mi>T</mi></mrow><mi>F</mi></mfrac><mo>ln</mo><msub><mi>a</mi><msup><mi mathvariant="normal">H</mi><mo>+</mo></msup></msub></mrow></semantics></math>，所以在
+25 °C 有
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>E</mi><mi mathvariant="normal">H</mi></msub><mo>=</mo><mi>−</mi><mn>0.05916</mn><mspace width="0.167em"></mspace><mrow><mi mathvariant="normal">p</mi><mi mathvariant="normal">H</mi></mrow><mspace width="0.222em"></mspace><mi mathvariant="normal">V</mi></mrow></semantics></math>。与参比电极比较可用电压反推
+pH。日常多用玻璃电极，其水合膜在两侧不同氢离子活度下形成膜电势，仪器用标准缓冲液标定斜率和截距。理想对称点附近的读数与内部溶液和参比配置有关。缓冲液中
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">p</mi><mi mathvariant="normal">H</mi></mrow><mo>=</mo><mi mathvariant="normal">p</mi><msub><mi>K</mi><mi>a</mi></msub><mo>+</mo><msub><mo>log</mo><mn>10</mn></msub><mfrac><msub><mi>a</mi><mrow><mi mathvariant="normal">b</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">s</mi><mi mathvariant="normal">e</mi></mrow></msub><msub><mi>a</mi><mrow><mi mathvariant="normal">a</mi><mi mathvariant="normal">c</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">d</mi></mrow></msub></mfrac></mrow></semantics></math>，所以共轭酸碱的活度相等时可由
+pH 得到
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">p</mi><msub><mi>K</mi><mi>a</mi></msub></mrow></semantics></math>。用浓度相等替代活度相等要考虑离子强度。其它离子选择电极用类似的选择性膜电位报告不同离子活度。</p>
+</section><section id="section-21-7">
+<p class="section-kicker">21.7 · Temperature Dependence of Cell Potential</p><h2>为什么用
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>T</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></semantics></math>
+可以测反应焓</h2>
+<p>恒压、固定规定组成时，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mrow><mi>∂</mi><msub><mi>Δ</mi><mi mathvariant="normal">r</mi></msub><mi>G</mi></mrow><mrow><mi>∂</mi><mi>T</mi></mrow></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mi>p</mi></msub><mo>=</mo><mi>−</mi><msub><mi>Δ</mi><mi mathvariant="normal">r</mi></msub><mi>S</mi></mrow></semantics></math>。同一电池以相同计量方式书写，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mi>F</mi></mrow></semantics></math>
+不随温度变化，对
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mi>n</mi><mi>F</mi><mi>E</mi></mrow></semantics></math>
+求导得到：</p>
+<div class="equation" tabindex="0" aria-label="公式"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Δ</mi><mi mathvariant="normal">r</mi></msub><mi>S</mi><mo>=</mo><mi>n</mi><mi>F</mi><msub><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mrow><mi>∂</mi><mi>E</mi></mrow><mrow><mi>∂</mi><mi>T</mi></mrow></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mi>p</mi><mo>,</mo><mrow><mi mathvariant="normal">c</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">m</mi><mi mathvariant="normal">p</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">s</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">t</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">n</mi></mrow></mrow></msub><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>Δ</mi><mi mathvariant="normal">r</mi></msub><mi>H</mi><mo>=</mo><mi>−</mi><mi>n</mi><mi>F</mi><mi>E</mi><mo>+</mo><mi>T</mi><msub><mi>Δ</mi><mi mathvariant="normal">r</mi></msub><mi>S</mi><mi>.</mi></mrow></semantics></math></div>
+<p>在标准状态用
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>E</mi><mo>∘</mo></msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>T</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></semantics></math>
+就得到标准反应熵、焓。可逆电池单位反应进度从环境吸收的热为
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>q</mi><mrow><mi mathvariant="normal">r</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">v</mi></mrow></msub><mo>=</mo><mi>T</mi><msub><mi>Δ</mi><mi mathvariant="normal">r</mi></msub><mi>S</mi></mrow></semantics></math>。温度系数为正则可逆电池吸热，为负则放热。一个能自发放电的电池可以吸热，因为能量账目还包括输出的电功。只有仅作体积功的恒压过程满足
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>q</mi><mi>p</mi></msub><mo>=</mo><mi>Δ</mi><mi>H</mi></mrow></semantics></math>。比较电化学测量与热量计结果时，应先区分两条过程的功和热。</p>
+<p><strong>例题。</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">A</mi><mi mathvariant="normal">g</mi><mi mathvariant="normal">B</mi><mi mathvariant="normal">r</mi><mrow><mo stretchy="true" form="prefix" mathvariant="normal">(</mo><mi mathvariant="normal">s</mi><mo stretchy="true" form="postfix" mathvariant="normal">)</mo></mrow><mo mathvariant="normal">+</mo><mfrac><mn mathvariant="normal">1</mn><mn mathvariant="normal">2</mn></mfrac><msub><mi mathvariant="normal">H</mi><mn mathvariant="normal">2</mn></msub><mrow><mo stretchy="true" form="prefix" mathvariant="normal">(</mo><mi mathvariant="normal">g</mi><mo stretchy="true" form="postfix" mathvariant="normal">)</mo></mrow><mo mathvariant="normal">→</mo><mi mathvariant="normal">A</mi><mi mathvariant="normal">g</mi><mrow><mo stretchy="true" form="prefix" mathvariant="normal">(</mo><mi mathvariant="normal">s</mi><mo stretchy="true" form="postfix" mathvariant="normal">)</mo></mrow><mo mathvariant="normal">+</mo><msup><mi mathvariant="normal">H</mi><mo mathvariant="normal">+</mo></msup><mrow><mo stretchy="true" form="prefix" mathvariant="normal">(</mo><mi mathvariant="normal">a</mi><mi mathvariant="normal">q</mi><mo stretchy="true" form="postfix" mathvariant="normal">)</mo></mrow><mo mathvariant="normal">+</mo><mi mathvariant="normal">B</mi><msup><mi mathvariant="normal">r</mi><mo mathvariant="normal">−</mo></msup><mrow><mo stretchy="true" form="prefix" mathvariant="normal">(</mo><mi mathvariant="normal">a</mi><mi mathvariant="normal">q</mi><mo stretchy="true" form="postfix" mathvariant="normal">)</mo></mrow></mrow></semantics></math>
+的标准电势拟合式，以
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>T</mi><mo>−</mo><mn>298</mn><mspace width="0.222em"></mspace><mi mathvariant="normal">K</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></semantics></math>
+计，为
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>E</mi><mo>∘</mo></msup><mo>=</mo><mn>0.07131</mn><mo>−</mo><mn>4.99</mn><mo>×</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>4</mn></mrow></msup><mi>x</mi><mo>−</mo><mn>3.45</mn><mo>×</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>6</mn></mrow></msup><msup><mi>x</mi><mn>2</mn></msup></mrow></semantics></math>，各项用伏表示，线性和二次系数分别用
+<span class="chemical">V K<sup>−1</sup></span>、<span class="chemical">V K<sup>−2</sup></span>。298
+K 时
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>1</mn></mrow></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>E</mi><mo>∘</mo></msup><mo>=</mo><mn>0.07131</mn><mspace width="0.222em"></mspace><mi mathvariant="normal">V</mi></mrow></semantics></math>，给出
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Δ</mi><mi mathvariant="normal">r</mi></msub><msup><mi>G</mi><mo>∘</mo></msup><mo>=</mo><mi>−</mi><mn>6.88</mn><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">k</mi><mi mathvariant="normal">J</mi><mspace width="0.167em"></mspace><mi mathvariant="normal">m</mi><mi mathvariant="normal">o</mi><msup><mi mathvariant="normal">l</mi><mrow><mi mathvariant="normal">−</mi><mn mathvariant="normal">1</mn></mrow></msup></mrow></mrow></semantics></math>。斜率为
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>4.99</mn><mo>×</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>4</mn></mrow></msup><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">V</mi><mspace width="0.167em"></mspace><msup><mi mathvariant="normal">K</mi><mrow><mi mathvariant="normal">−</mi><mn mathvariant="normal">1</mn></mrow></msup></mrow></mrow></semantics></math>，于是
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Δ</mi><mi mathvariant="normal">r</mi></msub><msup><mi>S</mi><mo>∘</mo></msup><mo>=</mo><mi>−</mi><mn>48.1</mn><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">J</mi><mspace width="0.167em"></mspace><msup><mi mathvariant="normal">K</mi><mrow><mi mathvariant="normal">−</mi><mn mathvariant="normal">1</mn></mrow></msup><mspace width="0.167em"></mspace><mi mathvariant="normal">m</mi><mi mathvariant="normal">o</mi><msup><mi mathvariant="normal">l</mi><mrow><mi mathvariant="normal">−</mi><mn mathvariant="normal">1</mn></mrow></msup></mrow></mrow></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Δ</mi><mi mathvariant="normal">r</mi></msub><msup><mi>H</mi><mo>∘</mo></msup><mo>=</mo><mi>−</mi><mn>21.2</mn><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">k</mi><mi mathvariant="normal">J</mi><mspace width="0.167em"></mspace><mi mathvariant="normal">m</mi><mi mathvariant="normal">o</mi><msup><mi mathvariant="normal">l</mi><mrow><mi mathvariant="normal">−</mi><mn mathvariant="normal">1</mn></mrow></msup></mrow></mrow></semantics></math>。这条办法把标准态热力学量从电压与温度的关系求出，在溶液离子体系中可与量热结果互补。</p>
+<p class="source">来源：PChem1_lec21 Electrochemistry2 20261124.pdf，第 1–38 页。</p>
+</section><footer class="lesson-footer"><a href="lesson-20.html">← 前一讲</a><a href="index.html">课程目录 →</a></footer></article></main><script src="script.js"></script></body></html>

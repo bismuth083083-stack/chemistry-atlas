@@ -5,7 +5,39 @@ if(saved==='light')root.classList.add('light');
 theme?.addEventListener('click',()=>{root.classList.toggle('light');localStorage.setItem('ochem-theme',root.classList.contains('light')?'light':'dark')});
 const globalSearch=document.querySelector('#global-search');
 document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();globalSearch?.focus()}});
-globalSearch?.addEventListener('keydown',e=>{if(e.key==='Enter'&&globalSearch.value.trim())location.href='terms.html?q='+encodeURIComponent(globalSearch.value.trim())});
+const lesson21Name='电化学（二） · 从电动势到热力学';
+const lesson21Link='lesson-21.html';
+const lesson21Sidebar=document.querySelector('.sidebar nav');
+if(lesson21Sidebar&&!lesson21Sidebar.querySelector('a[href="'+lesson21Link+'"]')){
+  const link=document.createElement('a');
+  const number=document.createElement('span');
+  number.textContent='21';
+  link.href=lesson21Link;
+  link.append(number,lesson21Name);
+  lesson21Sidebar.append(link);
+}
+globalSearch?.addEventListener('keydown',async e=>{
+  const query=globalSearch.value.trim();
+  if(e.key!=='Enter'||!query)return;
+  e.preventDefault();
+  const normalized=query.toLowerCase();
+  if(['21','电化学（二）','电化学 ii','电化学ⅱ','electrochemistry ii',lesson21Name.toLowerCase()].includes(normalized)){
+    location.href=lesson21Link;
+    return;
+  }
+  try{
+    const response=await fetch('data/lesson-21-notes.json');
+    if(response.ok){
+      const notes=await response.json();
+      const section=notes.find(note=>note.title.toLowerCase().includes(normalized)&&normalized.length>=3);
+      if(section){
+        location.href=section.href;
+        return;
+      }
+    }
+  }catch{}
+  location.href='terms.html?q='+encodeURIComponent(query);
+});
 const termSearch=document.querySelector('#term-search');
 const query=new URLSearchParams(location.search).get('q');
 if(termSearch&&query)termSearch.value=query;

@@ -3512,89 +3512,378 @@
     "slug": "alkyne",
     "zh": "炔烃",
     "en": "Alkyne",
-    "aliases": [],
-    "category": "有机结构与反应",
-    "definition": "含碳碳三键的烃。",
-    "expanded": "炔碳近似采用 sp 杂化，三键包含一个 σ 键和两套 π 键。端炔的一端直接连氢，内炔的两端直接连碳。",
+    "aliases": [
+      "碳碳三键烃"
+    ],
+    "category": "炔烃与不饱和体系",
+    "definition": "分子中含有碳碳三键（C≡C）的不饱和烃类，无环单炔通式为 CₙH₂ₙ₋₂。",
+    "expanded": "三键碳原子采用 sp 杂化，键角接近 180° 呈线性几何构型；三键由一根头碰头重叠的 σ 键和两套相互垂直侧向重叠的 π 键组成。三键位于链端的称为端炔（RC≡CH，pKₐ ≈ 25），位于链内的称为内炔（RC≡CR′）。",
     "properties": [
-      "含碳碳三键的烃。"
+      "每个碳碳三键贡献 2 个不饱和度，线性结构无顺反（E/Z）异构",
+      "端炔因 sp 碳具有 50% s 轨道成分，其 C–H 键可被氨基钠（NaNH₂）等强碱定量去质子化"
     ],
-    "confusions": "炔碳近似采用 sp 杂化，三键包含一个 σ 键和两套 π 键。端炔的一端直接连氢，内炔的两端直接连碳。",
+    "confusions": "氢氧根（OH⁻）或醇钠（RO⁻）碱性不足以将端炔定量去质子化（水与醇 pKₐ ≈ 16–18 < 端炔 25），必须使用 NaNH₂、RLi 或 RMgX。",
     "related": [
-      "alkene"
+      "acetylide-ion",
+      "alkene",
+      "hybrid-orbital"
     ],
-    "source": "Org. Chem. Lect. 20 (chapter 9-1).ppt",
-    "updated": "2026-11-17"
+    "source": "第 20 课 · 炔烃Ⅰ：结构、酸性与制备",
+    "updated": "2026-11-28"
   },
   {
     "slug": "acetylide-ion",
     "zh": "炔基负离子",
     "en": "Acetylide ion",
-    "aliases": [],
-    "category": "有机结构与反应",
-    "definition": "端炔去质子化后，在三键末端带负电的物种。",
-    "expanded": "可作为碳亲核试剂进攻醛、酮或适合 SN2 的卤代烷，分别形成炔醇或延长碳链。",
-    "properties": [
-      "端炔去质子化后，在三键末端带负电的物种。"
+    "aliases": [
+      "炔化物负离子"
     ],
-    "confusions": "可作为碳亲核试剂进攻醛、酮或适合 SN2 的卤代烷，分别形成炔醇或延长碳链。",
+    "category": "炔烃与不饱和体系",
+    "definition": "端炔（RC≡CH）脱去末端质子后形成的在 sp 杂化碳原子上携带孤对电子与负电荷的碳负离子（RC≡C:⁻）。",
+    "expanded": "由于孤对电子处于高 s 成分（50%）的 sp 杂化轨道中，比烯基和烷基负离子稳定得多，兼具强亲核性与强碱性。既可对甲基或无位阻伯卤代烷（及伯对甲苯磺酸酯）发生 SN2 烷基化延长碳链，也可亲核进攻醛、酮羰基碳合成炔丙醇衍生物。",
+    "properties": [
+      "对甲基与无位阻伯卤代烷（或伯 ROTs）高收率发生 SN2 构筑 C(sp)–C(sp³) 键",
+      "对甲醛、醛、酮发生亲核加成，经酸性水解分别给出伯、仲、叔炔醇"
+    ],
+    "confusions": "遇到仲卤代烷或叔卤代烷时，炔基负离子的强碱性主导 E2 脱卤化氢消除生成烯烃而非 SN2 接链；同时严禁在质子溶剂（水、醇）中使用。",
     "related": [
       "alkyne",
-      "nucleophile"
+      "sn2",
+      "grignard-reagent"
     ],
-    "source": "Org. Chem. Lect. 20 (chapter 9-1).ppt",
-    "updated": "2026-11-17"
+    "source": "第 20 课、第 23–24 课",
+    "updated": "2026-11-28"
   },
   {
     "slug": "alcohol",
     "zh": "醇",
     "en": "Alcohol",
-    "aliases": [],
-    "category": "有机结构与反应",
-    "definition": "羟基直接连在饱和碳上的化合物。",
-    "expanded": "羟基碳所连碳的数目用于判定伯、仲、叔醇。可通过羰基还原、烯烃水合或有机金属加成制备。",
-    "properties": [
-      "羟基直接连在饱和碳上的化合物。"
+    "aliases": [
+      "脂肪醇",
+      "羟基化合物"
     ],
-    "confusions": "羟基碳所连碳的数目用于判定伯、仲、叔醇。可通过羰基还原、烯烃水合或有机金属加成制备。",
-    "related": [],
-    "source": "Org. Chem. Lect. 22 (Chapter 10-1).pptx",
-    "updated": "2026-11-17"
+    "category": "醇、酚与硫醇",
+    "definition": "羟基（–OH）直接连接在饱和 sp³ 杂化碳原子（醇羟基碳）上的有机化合物，通式 R–OH。",
+    "expanded": "氧原子采取近似 sp³ 杂化（甲醇 C–O–H 键角 108.9°），兼具氢键供体与氢键受体双重身份，使醇沸点显著高于同分子量醚与烷烃。按醇羟基碳直接相连的碳原子数目分为伯醇（1°）、仲醇（2°）与叔醇（3°），是衔接烯烃、卤代烃、醚、醛、酮、羧酸与酯的合成核心枢纽。",
+    "properties": [
+      "水相 pKₐ 约 15.5–18.0，受溶剂化效应主导呈甲醇 > 伯醇 > 仲醇 > 叔醇",
+      "同碳数异构体中支链化降低沸点，但因减小疏水表面积反而提高水溶性"
+    ],
+    "confusions": "苯甲醇（PhCH₂OH）和烯丙醇（CH₂=CHCH₂OH）的羟基连在 sp³ 碳上，仍属伯醇；羟基直接连芳环 sp² 碳的属于酚（ArOH），直接连双键 sp² 碳的属于烯醇。",
+    "related": [
+      "alkoxide-ion",
+      "phenoxide-ion",
+      "hydrogen-bond",
+      "tosylate"
+    ],
+    "source": "第 22–24 课 · 醇Ⅰ–Ⅲ",
+    "updated": "2026-11-28"
   },
   {
     "slug": "phenoxide-ion",
     "zh": "苯氧负离子",
     "en": "Phenoxide ion",
-    "aliases": [],
-    "category": "有机结构与反应",
-    "definition": "苯酚失去羟基质子后的共轭碱。",
-    "expanded": "负电荷可由氧和芳环的共轭体系分散。苯酚在稀碱水中转化为苯氧盐，酸化后恢复苯酚。",
+    "aliases": [
+      "酚盐负离子",
+      "Phenolate ion"
+    ],
+    "category": "醇、酚与硫醇",
+    "definition": "苯酚（C₆H₅OH）脱去羟基质子后形成的共振稳定化共轭碱阴离子（C₆H₅O⁻）。",
+    "expanded": "氧原子的 p 孤对电子与苯环 π 体系直接共轭，可将负电荷分散至氧原子以及芳环的两个邻位（ortho）和一个对位（para）碳原子上（共四个主要共振贡献式），外加 sp² 芳碳的吸电子诱导效应，使苯酚（pKₐ = 10.0）比环己醇（pKₐ = 18.0）酸性强约 10⁸ 倍。",
     "properties": [
-      "苯酚失去羟基质子后的共轭碱。"
+      "在稀氢氧化钠（NaOH）水溶液中即可定量生成水溶性苯酚钠盐，通酸后重新析出中性酚",
+      "芳环邻、对位引入硝基等吸电子基团进一步显著降低 pKₐ、减弱苯氧负离子碱性"
     ],
-    "confusions": "负电荷可由氧和芳环的共轭体系分散。苯酚在稀碱水中转化为苯氧盐，酸化后恢复苯酚。",
+    "confusions": "苄醇去质子化生成的苄氧基负离子（PhCH₂O⁻）中，sp³ 亚甲基隔断了氧与苯环的 π 共轭，不能发生类似苯氧负离子的共振离域，因而不溶于稀 NaOH。",
     "related": [
-      "alcohol"
+      "alcohol",
+      "alkoxide-ion",
+      "resonance-contributor"
     ],
-    "source": "Org. Chem. Lect. 22 (Chapter 10-1).pptx",
-    "updated": "2026-11-17"
+    "source": "第 22 课 · 醇Ⅰ：命名、结构与酸性",
+    "updated": "2026-11-28"
   },
   {
     "slug": "hydride-reduction",
     "zh": "氢化物还原",
     "en": "Hydride reduction",
-    "aliases": [],
-    "category": "有机结构与反应",
-    "definition": "由供氢键向电正性中心转移氢化物的还原反应。",
-    "expanded": "NaBH<sub>4</sub> 常用于醛和酮，LiAlH<sub>4</sub> 也可还原许多酯和羧酸。后处理把还原所得的烷氧基转化为醇。",
-    "properties": [
-      "由供氢键向电正性中心转移氢化物的还原反应。"
+    "aliases": [
+      "金属氢化物还原",
+      "硼氢化钠与氢化铝锂还原"
     ],
-    "confusions": "NaBH<sub>4</sub> 常用于醛和酮，LiAlH<sub>4</sub> 也可还原许多酯和羧酸。后处理把还原所得的烷氧基转化为醇。",
+    "category": "还原反应与选择性",
+    "definition": "利用复合金属氢化物（NaBH₄ 或 LiAlH₄）中的极性 B–H 或 Al–H 键向亲电中心转移氢负离子（H:⁻）的还原反应。",
+    "expanded": "铝电负性（1.61）低于硼（2.04），故 LiAlH₄ 氢负离子活性远高于 NaBH₄。NaBH₄ 可在醇或碱性水中温和还原醛和酮为伯醇和仲醇，保留酯、羧酸与孤立双键；LiAlH₄ 必须在无水醚中分步操作，除还原醛酮外，还可将羧酸、酯彻底还原为伯醇，也能对伯/仲对甲苯磺酸酯发生 SN2 脱氧还原成烷烃。",
+    "properties": [
+      "机理箭头由 B–H 或 Al–H 成键电子对指向羰基碳，羟基上的氢则来自溶剂或后处理质子源",
+      "孤立碳碳双键（C=C）对 NaBH₄ 与 LiAlH₄ 均保持惰性，体现优异化学选择性"
+    ],
+    "confusions": "严禁将 LiAlH₄ 与水或醇同时混合（会发生剧烈放氢爆炸起火），且不存在能跳过高活性醛酮而单独还原未保护酯的简单氢化物试剂。",
     "related": [
+      "alcohol",
+      "tosylate"
+    ],
+    "source": "第 23–24 课 · 醇Ⅱ–Ⅲ",
+    "updated": "2026-11-28"
+  },
+  {
+    "slug": "alkoxide-ion",
+    "zh": "烷氧基负离子",
+    "en": "Alkoxide ion",
+    "aliases": [
+      "醇盐负离子",
+      "烷氧负离子"
+    ],
+    "category": "醇、酚与硫醇",
+    "definition": "醇（R–OH）失去羟基质子后生成的共轭碱阴离子（R–O⁻），兼具强碱性与强亲核性。",
+    "expanded": "由于普通醇酸性（pKₐ 15.5–18）弱于或接近水（15.7），氢氧化钠水溶液无法将醇定量转化为烷氧基盐；实验室通过醇与活泼碱金属（Na、K）发生氧化还原放氢，或在无水 THF 中用氢化钠（NaH）不可逆去质子化来制备。",
+    "properties": [
+      "小位阻烷氧基（如 MeO⁻、EtO⁻）是优良的 SN2 亲核体（Williamson 醚合成）及常规 E2 强碱",
+      "大位阻叔丁氧基（t-BuO⁻）亲核性受阻，专用于诱导霍夫曼取向的 E2 消除"
+    ],
+    "confusions": "水溶液中大体积烷基阻碍水分子对负电氧的氢键包覆（溶剂化立体抑制），故水相碱性 t-BuO⁻ > i-PrO⁻ > EtO⁻ > MeO⁻。",
+    "related": [
+      "alcohol",
+      "phenoxide-ion",
+      "steric-hindrance"
+    ],
+    "source": "第 22 课 · 醇Ⅰ：命名、结构与酸性",
+    "updated": "2026-11-28"
+  },
+  {
+    "slug": "minimum-boiling-azeotrope",
+    "zh": "最低恒沸物",
+    "en": "Minimum-boiling azeotrope",
+    "aliases": [
+      "最低共沸物",
+      "共沸混合物"
+    ],
+    "category": "物理性质与分离",
+    "definition": "沸点低于任一纯组分沸点、且沸腾时气相组成与液相组成完全相同的定组成液体混合物。",
+    "expanded": "常压（1 atm）下，95% 乙醇与 5% 水组成的混合物在 78.15 °C 恒温沸腾，低于纯乙醇（78.3 °C）和纯水（100.0 °C）。由于气液两相组成相等，普通精馏最多只能把发酵乙醇浓缩至 95%；制备 100% 绝对乙醇需借助无水氧化钙（CaO）化学除水或分子筛干燥。",
+    "properties": [
+      "对拉乌尔定律呈显著正偏差，具有恒定沸点与恒定气液组成",
+      "改变外压或引入第三组分（共沸剂）或化学干燥剂可打破恒沸限制"
+    ],
+    "confusions": "恒沸物是受热力学相平衡约束的混合物而非纯净化合物，其组成会随外压改变而移动。",
+    "related": [
+      "alcohol",
+      "hydrogen-bond"
+    ],
+    "source": "第 23 课 · 醇Ⅱ：合成、羰基还原与硫醇",
+    "updated": "2026-11-28"
+  },
+  {
+    "slug": "grignard-reagent",
+    "zh": "格氏试剂",
+    "en": "Grignard reagent",
+    "aliases": [
+      "有机镁卤化物",
+      "RMgX"
+    ],
+    "category": "有机金属与碳骨架构建",
+    "definition": "由卤代烃（RX）与金属镁在无水醚类溶剂（乙醚或 THF）中反应生成的有机镁卤化物（R–Mg–X）。",
+    "expanded": "由于镁电负性（1.31）远低于碳（2.55），C–Mg 键极化为 C^δ−–Mg^δ+，实现了碳原子的极性反转（umpolung），兼具强碳亲核性与强碱性。可与甲醛、醛、酮、酰氯/酯（2 当量）及环氧乙烷加成，经第二步稀酸水解构建伯、仲、叔醇。",
+    "properties": [
+      "卤代烃成格氏活性顺序：R–I > R–Br > R–Cl >> R–F；涵盖伯仲叔烷基、烯丙基、乙烯基与芳基",
+      "醚氧孤对电子通过路易斯酸碱配位稳定缺电子镁中心，是制备与稳定格氏试剂的关键介质"
+    ],
+    "confusions": "遇水、醇、胺、硫醇、羧酸或端炔等活泼氢化合物会立即不可逆质子解生成烷烃 RH，因此亲核加成与 H₃O⁺ 水解必须严格分两步进行。",
+    "related": [
+      "organolithium-reagent",
+      "carbanion",
       "alcohol"
     ],
-    "source": "Org. Chem. Lect. 23 (chapter 10-2).ppt",
-    "updated": "2026-11-17"
+    "source": "第 23 课 · 醇Ⅱ：合成、羰基还原与硫醇",
+    "updated": "2026-11-28"
+  },
+  {
+    "slug": "organolithium-reagent",
+    "zh": "有机锂试剂",
+    "en": "Organolithium reagent",
+    "aliases": [
+      "烷基锂",
+      "RLi"
+    ],
+    "category": "有机金属与碳骨架构建",
+    "definition": "由有机卤化物与两当量金属锂直接反应制备的含 C–Li 键强亲核、强碱性有机金属试剂（R–Li）。",
+    "expanded": "锂的电负性（0.98）比镁更低，C–Li 键碳端负电荷密度更高，对空间受阻羰基化合物的亲核加成活性常优于格氏试剂。不同于必须依赖醚配位的格氏试剂，有机锂可在正己烷、戊烷等非极性烷烃以及醚类等多种无水非质子溶剂中制备与使用。",
+    "properties": [
+      "与醛、酮、羧酸衍生物及环氧乙烷的成醇规律与格氏试剂一致",
+      "极强碱性（共轭酸 pKₐ ~ 50），亦常用于端炔、胺等的定量去质子化"
+    ],
+    "confusions": "与格氏试剂相同，严禁接触任何含 O–H、N–H、S–H、C≡C–H 酸性质子的基团或空气湿气。",
+    "related": [
+      "grignard-reagent",
+      "carbanion"
+    ],
+    "source": "第 23 课 · 醇Ⅱ：合成、羰基还原与硫醇",
+    "updated": "2026-11-28"
+  },
+  {
+    "slug": "thiol",
+    "zh": "硫醇",
+    "en": "Thiol",
+    "aliases": [
+      "巯基化合物",
+      "Mercaptan"
+    ],
+    "category": "醇、酚与硫醇",
+    "definition": "含有巯基（–SH）的醇类含硫同族类似物，通式 R–SH。",
+    "expanded": "IUPAC 命名在烃名后加后缀 -thiol；若羟基共存则醇优先，–SH 作前缀 mercapto-（巯基）。因 S–H 键较弱且硫原子半径大、极化率高，硫醇水相酸性（pKₐ ≈ 10–11）比醇强约 10⁵ 倍。通常由无位阻卤代烷与大过量 NaSH 经 SN2 取代制备。",
+    "properties": [
+      "低分子量硫醇具强烈特征恶臭，与 Hg²⁺、As³⁺ 等重金属强力螯合（如解毒剂二巯基丙醇 BAL）",
+      "温和氧化偶联为二硫化物（R–S–S–R，可逆还原），HNO₃ 或 KMnO₄ 剧烈氧化生成磺酸（RSO₃H）"
+    ],
+    "confusions": "制备硫醇时若不用过量 NaSH，生成的硫醇易去质子化为强亲核体 RS⁻ 并与剩余卤代烷发生二次 SN2 生成硫醚（RSR）副产物。",
+    "related": [
+      "alcohol",
+      "sn2",
+      "polarizability"
+    ],
+    "source": "第 22–23 课 · 醇Ⅰ–Ⅱ",
+    "updated": "2026-11-28"
+  },
+  {
+    "slug": "chromic-acid-oxidation",
+    "zh": "铬酸氧化",
+    "en": "Chromic acid oxidation",
+    "aliases": [
+      "琼斯氧化",
+      "H2CrO4 氧化"
+    ],
+    "category": "氧化反应与机理",
+    "definition": "由重铬酸钠（Na₂Cr₂O₇）或三氧化铬（CrO₃）在稀硫酸水溶液中形成六价铬酸（H₂CrO₄），经铬酸酯中间体消除将醇氧化的经典反应。",
+    "expanded": "分两步进行：（1）醇与 H₂CrO₄ 缩合形成烷基铬酸酯；（2）水分子作为碱夺取 α-C–H 质子发生类 E2 决速步消除，生成 C=O 双键并将橘红色 Cr(VI) 还原为 Cr(IV)，最终转化为蓝绿色 Cr³⁺。仲醇高收率氧化为酮；伯醇在水相中经醛水合物（偕二醇）继续氧化至羧酸；无 α-H 的叔醇不反应。",
+    "properties": [
+      "伴随橘红色 Cr(VI) 向蓝绿色 Cr(III) 的快速变色，可用作区分 1°/2° 醇与 3° 醇的定性检验",
+      "在丙酮中配制的稀铬酸溶液称为琼斯试剂（Jones reagent），反应迅速温和"
+    ],
+    "confusions": "水相铬酸不能用于由伯醇制备醛（醛遇水生成偕二醇后会被迅速继续氧化为羧酸），制醛需改用无水 PCC 或斯文氧化；铬废液具高毒性须专门回收。",
+    "related": [
+      "pyridinium-chlorochromate",
+      "swern-oxidation",
+      "alcohol"
+    ],
+    "source": "第 24 课 · 醇Ⅲ：氧化、磺酸酯与卤代转化",
+    "updated": "2026-11-28"
+  },
+  {
+    "slug": "pyridinium-chlorochromate",
+    "zh": "氯铬酸吡啶鎓",
+    "en": "Pyridinium chlorochromate (PCC)",
+    "aliases": [
+      "PCC 试剂"
+    ],
+    "category": "氧化反应与机理",
+    "definition": "由 CrO₃、吡啶与 HCl 组成的橙黄色结晶络合盐（C₅H₅NH⁺ CrO₃Cl⁻），溶于无水二氯甲烷中用于醇的温和受控氧化。",
+    "expanded": "在严格无水的二氯甲烷（CH₂Cl₂）介质中，PCC 将伯醇氧化生成醛后，由于缺乏水分子使醛转化为偕二醇水合物，氧化反应精准停留在醛阶段而不继续生成羧酸；同时也能将仲醇高收率氧化为酮，叔醇则保持惰性。",
+    "properties": [
+      "无水有机相均相反应，是将伯醇高选择性氧化为醛的经典实验室试剂",
+      "比早期易吸潮自燃的柯林斯试剂（CrO₃·2py）更稳定易用"
+    ],
+    "confusions": "若溶剂混入大量水分，醛仍可部分水合导致羧酸副产物；且 PCC 仍属六价铬有毒试剂，绿色合成中常以斯文氧化或 DMP 替代。",
+    "related": [
+      "chromic-acid-oxidation",
+      "swern-oxidation"
+    ],
+    "source": "第 24 课 · 醇Ⅲ：氧化、磺酸酯与卤代转化",
+    "updated": "2026-11-28"
+  },
+  {
+    "slug": "swern-oxidation",
+    "zh": "斯文氧化",
+    "en": "Swern oxidation",
+    "aliases": [
+      "DMSO-草酰氯氧化"
+    ],
+    "category": "氧化反应与机理",
+    "definition": "在低温（−60 °C）下以二甲基亚砜（DMSO）和草酰氯（(COCl)₂）活化醇羟基，再经三乙胺（Et₃N）处理将伯醇氧化为醛、仲醇氧化为酮的无铬温和氧化法。",
+    "expanded": "DMSO 与草酰氯在低温下反应释放 CO↑ 与 CO₂↑ 生成氯二甲基锍离子，醇进攻硫中心生成烷氧基锍离子，随后三乙胺脱质子形成硫叶立德并经分子内五元环过渡态消除 α-H，生成醛或酮并释放低沸点二甲基硫醚（Me₂S↑）。",
+    "properties": [
+      "完全不含重金属铬，条件温和，伯醇严格停留在醛阶段而不过度氧化",
+      "副产物 Me₂S、CO、CO₂ 均为挥发性物质，后处理纯化极为简便"
+    ],
+    "confusions": "必须在低温（约 −60 至 −78 °C）下混合 DMSO 与草酰氯，室温直接混合会发生剧烈放热分解。",
+    "related": [
+      "pyridinium-chlorochromate",
+      "chromic-acid-oxidation"
+    ],
+    "source": "第 24 课 · 醇Ⅲ：氧化、磺酸酯与卤代转化",
+    "updated": "2026-11-28"
+  },
+  {
+    "slug": "tosylate",
+    "zh": "对甲苯磺酸酯",
+    "en": "Tosylate ester",
+    "aliases": [
+      "甲苯磺酸酯",
+      "ROTs"
+    ],
+    "category": "离去基团与亲核取代",
+    "definition": "醇（R–OH）与对甲苯磺酰氯（TsCl）在吡啶中反应生成的磺酸酯衍生物（R–OTs），将羟基转化为极佳离去基团。",
+    "expanded": "对甲苯磺酸根负离子（TsO⁻）的负电荷等性离域在三个磺酰氧原子上（共轭酸 TsOH 的 pKₐ ≈ −2.8），离去能力媲美碘离子。制备 ROTs 时醇的 C–O 键完全不断裂，手性碳立体构型 100% 保持；随后与碱性/非碱性亲核试剂（CN⁻、X⁻、RO⁻、RC≡C⁻、NH₃、LiAlH₄）发生 SN2 取代时发生 100% 瓦尔登构型翻转。",
+    "properties": [
+      "在非酸性条件下活化醇羟基，完美兼容在强酸中会失活的各类强碱性亲核试剂",
+      "磺酰化（构型保持）+ SN2 取代（构型翻转）两步实现由手性醇到取代产物的净构型翻转"
+    ],
+    "confusions": "切勿把形成 ROTs 的第一步误判为构型翻转——第一步是氧原子进攻硫中心，手性碳没有参与断键或成键，翻转只发生在第二步碳中心的 SN2 进攻。",
+    "related": [
+      "leaving-group",
+      "sn2",
+      "walden-inversion",
+      "alcohol"
+    ],
+    "source": "第 24 课 · 醇Ⅲ：氧化、磺酸酯与卤代转化",
+    "updated": "2026-11-28"
+  },
+  {
+    "slug": "lucas-reagent",
+    "zh": "卢卡斯试剂",
+    "en": "Lucas reagent",
+    "aliases": [
+      "卢卡斯试验",
+      "HCl/ZnCl2"
+    ],
+    "category": "醇的卤代与定性鉴别",
+    "definition": "由无水氯化锌（ZnCl₂）溶解在浓盐酸（HCl）中配制而成的强路易斯酸—质子酸复合试剂，用于促进醇转化为氯代烷并鉴别低分子量伯、仲、叔醇。",
+    "expanded": "ZnCl₂ 与醇羟基氧配位形成 [R–O(H)–ZnCl₂]，显著增强离去能力。低碳数（≤ 6 C）醇最初溶于强极性试剂呈均相透明溶液，生成的非极性氯代烷 R–Cl 不溶而析出浑浊第二相：室温下叔醇（SN1）< 1 分钟瞬间分层，仲醇（SN1）1–5 分钟浑浊分层，伯醇（SN2 极慢）> 6 分钟仍不分层。",
+    "properties": [
+      "依靠均相溶液析出不溶性氯代烷油滴的相分离时间定性区分 1°、2°、3° 醇",
+      "仲醇与叔醇经碳正离子（SN1）路径反应，可能伴随碳正离子重排"
+    ],
+    "confusions": "卢卡斯试验仅适用于本身能溶于浓盐酸试剂的低分子量醇（一般 ≤ 6 C）；且烯丙醇与苄醇虽为伯醇，因碳正离子受共振稳定也会瞬间浑浊。",
+    "related": [
+      "alcohol",
+      "sn1",
+      "carbocation-rearrangement"
+    ],
+    "source": "第 24 课 · 醇Ⅲ：氧化、磺酸酯与卤代转化",
+    "updated": "2026-11-28"
+  },
+  {
+    "slug": "sni-mechanism",
+    "zh": "分子内亲核取代机理",
+    "en": "Internal nucleophilic substitution (SNi)",
+    "aliases": [
+      "SNi 机理",
+      "紧密离子对正面回扣"
+    ],
+    "category": "亲核取代与立体化学",
+    "definition": "手性醇与亚硫酰氯（SOCl₂）在无碱性胺（或二氧六环）条件下经氯代亚硫酸酯中间体紧密离子对分解、实现立体构型保持的取代机理。",
+    "expanded": "醇先进攻 SOCl₂ 形成构型保持的氯代亚硫酸酯 R–O–S(=O)–Cl；随后 C–O 键异裂形成溶剂笼内的紧密离子对 [R⁺ ⁻O–S(=O)–Cl]，离去基在原羟基同一侧（正面）迅速将氯离子递送给碳中心并逸出 SO₂↑ 气体，从而得到构型保持的氯代烷（如 (R)-辛-2-醇 → (R)-2-氯辛烷）。",
+    "properties": [
+      "副产物 SO₂↑ 与 HCl↑ 全为气体逸出，熵增驱动平衡不可逆向右进行",
+      "若改加吡啶或叔胺中和产生游离 Cl⁻，机理切换为背面进攻 SN2，立体结果反转为构型翻转"
+    ],
+    "confusions": "SOCl₂ 并非在任何条件下都给构型保持：无胺或二氧六环溶剂中走 SNi（或溶剂参与双翻转）得构型保持，而加入吡啶（Darzens 条件）时走 SN2 得构型翻转。",
+    "related": [
+      "alcohol",
+      "ion-pair",
+      "sn2",
+      "walden-inversion"
+    ],
+    "source": "第 24 课 · 醇Ⅲ：氧化、磺酸酯与卤代转化",
+    "updated": "2026-11-28"
   }
 ]

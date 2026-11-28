@@ -1,0 +1,471 @@
+{
+  "id": "ORG-L22",
+  "title": "醇Ⅰ：命名、结构与酸性",
+  "description": "围绕醇、酚、硫醇的键角几何、IUPAC系统命名、氢键与水溶性规律、pKa溶剂化与诱导效应及苯氧负离子共振的15题进阶练习。",
+  "subject": "organic-chemistry",
+  "chapter": "Website Lesson 22 · Chapter 10-1",
+  "version": "1.0.0",
+  "totalPoints": 15,
+  "selection": {
+    "mode": "fixed"
+  },
+  "sources": [
+    {
+      "title": "22 醇Ⅰ：命名、结构与酸性",
+      "url": "https://organic.chemistryatlas.xyz/lesson-22.html",
+      "role": "依据第22课完整讲义编题"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "type": "single-choice",
+      "question": "与水分子的 H–O–H 键角（104.5°）相比，甲醇分子中的 C–O–H 键角约为 108.9°。导致这一键角增大的主要原因是：",
+      "points": 1,
+      "explanation": "水与甲醇中的氧均为近似 sp³ 杂化；甲醇中体积较大的甲基（–CH₃）替代了一个氢原子，其空间排斥使键角张开至接近正四面体角 109.5°。",
+      "difficulty": "easy",
+      "tags": [
+        "ORG-L22"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "甲基与氢原子之间的空间排斥抵消了部分氧孤对电子的挤压"
+        },
+        {
+          "id": "B",
+          "text": "甲醇中的氧原子改用了 sp² 杂化轨道"
+        },
+        {
+          "id": "C",
+          "text": "C–O 键具有显著的碳氧双键特征"
+        },
+        {
+          "id": "D",
+          "text": "甲醇分子内部形成了分子内氢键"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "q002",
+      "type": "single-choice",
+      "question": "下列关于苯甲醇（PhCH₂OH）、烯丙醇（CH₂=CHCH₂OH）与苯酚（PhOH）分类的判断，正确的是：",
+      "points": 1,
+      "explanation": "分类取决于直接连接 –OH 的那个碳原子的杂化态与所连碳数：苯甲醇与烯丙醇中 –OH 均连在仅连有1个碳的 sp³ 亚甲基上，故均为伯醇；苯酚中 –OH 直接连芳环 sp² 碳，属于酚。",
+      "difficulty": "easy",
+      "tags": [
+        "ORG-L22"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "三者均属于芳香酚类"
+        },
+        {
+          "id": "B",
+          "text": "苯甲醇和烯丙醇均为伯醇，苯酚属于酚类"
+        },
+        {
+          "id": "C",
+          "text": "苯甲醇是仲醇，烯丙醇是烯醇"
+        },
+        {
+          "id": "D",
+          "text": "只有烯丙醇属于醇类，苯甲醇属于酚类"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q003",
+      "type": "single-choice",
+      "question": "化合物 HOCH₂–CH(CH(CH₃)₂)–CH(CH₂I)–CH₂CH₃ 的正确 IUPAC 英文名称为：",
+      "points": 1,
+      "explanation": "主链必须包含连有主官能团 –OH 的碳原子且尽可能长（五碳戊-1-醇），从羟基端编为 C1，C2 为异丙基，C3 为碘甲基，按英文字母 io 先于 is 排为 3-(iodomethyl)-2-isopropylpentan-1-ol。",
+      "difficulty": "medium",
+      "tags": [
+        "ORG-L22"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "3-ethyl-4-(iodomethyl)-2-methylhexan-5-ol"
+        },
+        {
+          "id": "B",
+          "text": "3-(iodomethyl)-2-isopropylpentan-1-ol"
+        },
+        {
+          "id": "C",
+          "text": "2-isopropyl-3-(iodomethyl)pentan-5-ol"
+        },
+        {
+          "id": "D",
+          "text": "4-(hydroxymethyl)-3-(iodomethyl)-5-methylhexane"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q004",
+      "type": "single-choice",
+      "question": "在多官能团分子 HSCH₂CH₂OH 与 CH₃CH(OH)CH₂COOH 的系统命名中，羟基分别扮演什么角色？",
+      "points": 1,
+      "explanation": "官能团优先序为：羧酸 > 醛/酮 > 醇 > 硫醇 > 胺。因此在 HSCH₂CH₂OH 中醇优先于硫醇，命名为 2-巯基乙醇；在 3-羟基丁酸中羧酸优先于醇，羟基作前缀。",
+      "difficulty": "easy",
+      "tags": [
+        "ORG-L22"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "两者中羟基均作为主官能团后缀 -ol"
+        },
+        {
+          "id": "B",
+          "text": "前者中羟基作后缀 -ol（2-巯基乙醇），后者中羧酸优先、羟基作前缀 hydroxy-（3-羟基丁酸）"
+        },
+        {
+          "id": "C",
+          "text": "前者中巯基优先作后缀 -thiol，后者中羟基作后缀 -ol"
+        },
+        {
+          "id": "D",
+          "text": "两者中羟基均作为前缀 hydroxy-"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q005",
+      "type": "single-choice",
+      "question": "确定手性烯炔叔醇 (S)-3-乙基戊-1-烯-4-炔-3-醇 中手性碳 C3 上四个基团的 CIP 优先顺序（由高到低）：",
+      "points": 1,
+      "explanation": "氧原子序数（8）最高排第一；三个碳基团中，炔碳（–C≡CH）按复制原子规则等效连有三个碳 (C,C,C)，烯碳（–CH=CH₂）等效连有两个碳一个氢 (C,C,H)，乙基碳连有一个碳两个氢 (C,H,H)，故 –OH > –C≡CH > –CH=CH₂ > –CH₂CH₃。",
+      "difficulty": "medium",
+      "tags": [
+        "ORG-L22"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "–OH > –CH=CH₂ > –C≡CH > –CH₂CH₃"
+        },
+        {
+          "id": "B",
+          "text": "–OH > –C≡CH > –CH=CH₂ > –CH₂CH₃"
+        },
+        {
+          "id": "C",
+          "text": "–OH > –CH₂CH₃ > –CH=CH₂ > –C≡CH"
+        },
+        {
+          "id": "D",
+          "text": "–C≡CH > –OH > –CH=CH₂ > –CH₂CH₃"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q006",
+      "type": "single-choice",
+      "question": "乙醇（MW 46，沸点 78 °C）与同分异构体二甲醚（MW 46，沸点 −25 °C）沸点相差逾 100 °C 的根本原因是：",
+      "points": 1,
+      "explanation": "二甲醚虽有偶极矩（1.30 D），但氧原子两侧均为甲基，没有极化的 O–H 键作氢键供体，纯液态分子间无氢键；乙醇则可互供互受形成密集氢键网络。",
+      "difficulty": "easy",
+      "tags": [
+        "ORG-L22"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "乙醇的分子量显著大于二甲醚"
+        },
+        {
+          "id": "B",
+          "text": "二甲醚是完全非极性分子（偶极矩为零）"
+        },
+        {
+          "id": "C",
+          "text": "乙醇分子间能形成约 21 kJ·mol⁻¹ 的 O–H···O 氢键网络，而纯二甲醚缺少羟基氢供体无法自缔合"
+        },
+        {
+          "id": "D",
+          "text": "乙醇在液相中全部解离为乙氧基离子与氢离子"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "q007",
+      "type": "single-choice",
+      "question": "比较同为四碳醇的正丁醇（butan-1-ol）与叔丁醇（2-methylpropan-2-ol）的物理性质，下列叙述完全正确的是：",
+      "points": 1,
+      "explanation": "直链正丁醇范德华接触面积大、氢键少受阻，故沸点高于叔丁醇；但叔丁基折叠成球形，在水相中造成的疏水空腔表面积最小，与水完全混溶（正丁醇仅 9.1%），且高对称球形易晶格堆积使熔点达 +25 °C。",
+      "difficulty": "medium",
+      "tags": [
+        "ORG-L22"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "正丁醇沸点更高，且正丁醇在 25 °C 水中的溶解度也更高"
+        },
+        {
+          "id": "B",
+          "text": "叔丁醇沸点更高，但正丁醇熔点更高"
+        },
+        {
+          "id": "C",
+          "text": "正丁醇沸点更高（118 °C vs 83 °C），但叔丁醇因准球形结构减小疏水表面积而与水任意比例混溶且熔点更高（+25 °C）"
+        },
+        {
+          "id": "D",
+          "text": "两者同分异构，沸点与水溶性均完全相同"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "q008",
+      "type": "single-choice",
+      "question": "在 25 °C 水溶液中，甲醇、乙醇、异丙醇、叔丁醇的酸性强弱顺序（pKa 由小到大）为：",
+      "points": 1,
+      "explanation": "水相中醇解离生成的烷氧基负离子需依靠水分子氢键包覆溶剂化来稳定；大体积烷基产生显著的溶剂化立体阻碍（steric inhibition of solvation），使叔丁氧基最不稳定，故叔丁醇水相酸性最弱。",
+      "difficulty": "easy",
+      "tags": [
+        "ORG-L22"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "叔丁醇 > 异丙醇 > 乙醇 > 甲醇"
+        },
+        {
+          "id": "B",
+          "text": "甲醇（15.5）> 乙醇（15.9）> 异丙醇（16.5）> 叔丁醇（18.0）"
+        },
+        {
+          "id": "C",
+          "text": "乙醇 > 甲醇 > 叔丁醇 > 异丙醇"
+        },
+        {
+          "id": "D",
+          "text": "四者均为脂肪醇，水相 pKa 完全相等"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q009",
+      "type": "single-choice",
+      "question": "下列四个卤代丙醇中，水相酸性最强（pKa 最小）的是：",
+      "points": 1,
+      "explanation": "卤素的吸电子诱导效应（−I）服从“距离越近越强、数目越多越强、电负性越大越强”。C2 位双取代且氟电负性（3.98）大于氯（3.16），故 2,2-二氟丙-1-醇对共轭碱负电荷的诱导稳定化最强。",
+      "difficulty": "medium",
+      "tags": [
+        "ORG-L22"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "3-氯丙-1-醇"
+        },
+        {
+          "id": "B",
+          "text": "2-氯丙-1-醇"
+        },
+        {
+          "id": "C",
+          "text": "2,2-二氯丙-1-醇"
+        },
+        {
+          "id": "D",
+          "text": "2,2-二氟丙-1-醇"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "q010",
+      "type": "single-choice",
+      "question": "按水相酸性由强到弱排列：① 乙酸、② 苯酚、③ 2-氯乙醇、④ 水、⑤ 乙醇、⑥ 1-己炔，正确顺序是：",
+      "points": 1,
+      "explanation": "对应 pKa 依次为：乙酸（4.8）< 苯酚（10.0）< 2-氯乙醇（14.3，β-Cl 吸电子增强）< 水（15.7）< 乙醇（15.9）< 1-己炔（~25），pKa 越小酸性越强。",
+      "difficulty": "medium",
+      "tags": [
+        "ORG-L22"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "① > ② > ③ > ④ > ⑤ > ⑥"
+        },
+        {
+          "id": "B",
+          "text": "① > ③ > ② > ⑤ > ④ > ⑥"
+        },
+        {
+          "id": "C",
+          "text": "② > ① > ③ > ④ > ⑥ > ⑤"
+        },
+        {
+          "id": "D",
+          "text": "① > ② > ④ > ③ > ⑤ > ⑥"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "q011",
+      "type": "single-choice",
+      "question": "实验室欲将空间位阻较大的仲醇或叔丁醇迅速、定量且不可逆地转化为无水烷氧基金属盐，最理想的试剂条件是：",
+      "points": 1,
+      "explanation": "NaOH 水溶液无法将 pKa 16.5–18 的醇定量去质子化且引入水；金属钠与叔丁醇反应极慢；金属钾或 THF 中的氢化钠（NaH，放 H₂↑ 不可逆逸出）可迅速定量给出纯净烷氧基盐。",
+      "difficulty": "easy",
+      "tags": [
+        "ORG-L22"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "稀氢氧化钠（NaOH）水溶液"
+        },
+        {
+          "id": "B",
+          "text": "碳酸氢钠（NaHCO₃）水溶液"
+        },
+        {
+          "id": "C",
+          "text": "氢化钠（NaH）在无水四氢呋喃（THF）溶液中（或与活泼金属钾反应）"
+        },
+        {
+          "id": "D",
+          "text": "氯化钠（NaCl）乙醇溶液"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "q012",
+      "type": "single-choice",
+      "question": "苯酚（pKa = 10.0）的酸性比环己醇（pKa = 18.0）强约一亿倍（10⁸ 倍），最主要的结构原因是：",
+      "points": 1,
+      "explanation": "苯氧负离子拥有四个主要共振贡献式，将负电荷有效分散到氧及邻、对位碳（不到达间位），大幅降低了共轭碱自由能。",
+      "difficulty": "easy",
+      "tags": [
+        "ORG-L22"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "苯酚分子量小于环己醇，在水中完全电离"
+        },
+        {
+          "id": "B",
+          "text": "苯氧负离子的负电荷可通过 π 共轭离域分散到氧原子以及苯环的两个邻位和一个对位碳上，且 sp² 芳碳具吸电子诱导作用"
+        },
+        {
+          "id": "C",
+          "text": "苯氧负离子的负电荷平均分散在苯环的间位碳原子上"
+        },
+        {
+          "id": "D",
+          "text": "环己醇分子内部存在强烈氢键锁死质子"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q013",
+      "type": "single-choice",
+      "question": "下列阴离子在相同溶剂条件下碱性最强的是：",
+      "points": 1,
+      "explanation": "共轭酸越弱，其共轭碱越强。四种共轭酸水相 pKa 分别为：对硝基苯酚（~7.15）< 苯酚（10.0）< 乙醇（15.9）< 叔丁醇（18.0），故叔丁氧基负离子碱性最强。",
+      "difficulty": "medium",
+      "tags": [
+        "ORG-L22"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "对硝基苯氧负离子（p-O₂NC₆H₄O⁻）"
+        },
+        {
+          "id": "B",
+          "text": "苯氧负离子（C₆H₅O⁻）"
+        },
+        {
+          "id": "C",
+          "text": "乙氧基负离子（CH₃CH₂O⁻）"
+        },
+        {
+          "id": "D",
+          "text": "叔丁氧基负离子（(CH₃)₃CO⁻）"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "q014",
+      "type": "single-choice",
+      "question": "将同分异构体 5,6,7,8-四氢萘-1-醇（甲，OH 连苯环）与 1,2,3,4-四氢萘-1-醇（乙，OH 连脂环）分别与稀 NaOH 水溶液振摇，观察到的现象是：",
+      "points": 1,
+      "explanation": "甲中 –OH 连芳环 sp² 碳，属取代苯酚（pKa ≈ 10 < 15.7），被稀 NaOH 定量去质子化为水溶性离子盐；乙中 –OH 连饱和 sp³ 碳，属苄型仲醇（pKa ≈ 16–17），负电荷被 sp³ 碳隔断无法向苯环共振离域，故不溶于稀碱水。",
+      "difficulty": "hard",
+      "tags": [
+        "ORG-L22"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "甲迅速转化为酚钠盐溶于碱水，乙保持电中性仍仅微溶"
+        },
+        {
+          "id": "B",
+          "text": "乙迅速溶于碱水，甲不溶"
+        },
+        {
+          "id": "C",
+          "text": "甲与乙均定量溶于稀 NaOH 水溶液"
+        },
+        {
+          "id": "D",
+          "text": "甲与乙均完全不与 NaOH 反应"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "q015",
+      "type": "single-choice",
+      "question": "关于多取代苯酚 3-isopropyl-5-methyl-2-vinylphenol 的编号与中英文命名规则，下列说法正确的是：",
+      "points": 1,
+      "explanation": "酚羟基优先级高于碳碳双键与烷基，故以苯酚为母体且羟基碳为 C1；顺着 C2-乙烯基、C3-异丙基、C5-甲基给最小位次 (2,3,5)；英文按 i-m-v 字母序，中文按次序规则“小前优后”（甲基 < 异丙基 < 乙烯基）。",
+      "difficulty": "hard",
+      "tags": [
+        "ORG-L22"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "编号时应使甲基获得 1 号位"
+        },
+        {
+          "id": "B",
+          "text": "酚羟基碳固定为 C1，绕环使取代基获最小位次集合 (2,3,5)；英文按字母排取代基，中文按 CIP 较优基团在后写作 5-甲基-3-异丙基-2-乙烯基苯酚"
+        },
+        {
+          "id": "C",
+          "text": "乙烯基优先级高于酚羟基，应以苯乙烯为母体命名"
+        },
+        {
+          "id": "D",
+          "text": "中英文均必须将甲基写在最后"
+        }
+      ],
+      "answer": "B"
+    }
+  ]
+}

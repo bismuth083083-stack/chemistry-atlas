@@ -22,3 +22,5 @@
   display: block;
   color: var(--muted);
 }
+
+.week-notes .rxn-arrow{font-style:normal;padding:0 .18em}

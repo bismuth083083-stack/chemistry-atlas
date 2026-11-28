@@ -1,0 +1,471 @@
+{
+  "id": "ORG-L24",
+  "title": "醇Ⅲ：氧化、磺酸酯与卤代转化",
+  "description": "围绕有机氧化态核算、铬酸/PCC/NaOCl/Swern氧化机理与选择性、对甲苯磺酸酯（ROTs）构型保持与SN2翻转、卢卡斯试验、HBr重排、PBr3与SOCl2（SNi）立体控制的15题进阶练习。",
+  "subject": "organic-chemistry",
+  "chapter": "Website Lesson 24 · Chapter 11-1",
+  "version": "1.0.0",
+  "totalPoints": 15,
+  "selection": {
+    "mode": "fixed"
+  },
+  "sources": [
+    {
+      "title": "24 醇Ⅲ：氧化、磺酸酯与卤代转化",
+      "url": "https://organic.chemistryatlas.xyz/lesson-24.html",
+      "role": "依据第24课完整讲义编题"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "type": "single-choice",
+      "question": "按照有机化学中反应碳原子的键合统计判据，下列哪一步转化既不属于氧化反应，也不属于还原反应？",
+      "points": 1,
+      "explanation": "醇与 HX 反应生成卤代烷（及醇脱水成烯烃、烯烃水合成醇）中，反应碳的 1 根 C–O 键替换为 1 根 C–Cl 键，高电负性杂原子键总数未变，既非氧化也非还原。",
+      "difficulty": "easy",
+      "tags": [
+        "ORG-L24"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "庚-1-醇经 PCC 处理转化为庚醛"
+        },
+        {
+          "id": "B",
+          "text": "环己酮经 NaBH₄ 处理转化为环己醇"
+        },
+        {
+          "id": "C",
+          "text": "叔丁醇与浓盐酸反应转化为叔丁基氯与水"
+        },
+        {
+          "id": "D",
+          "text": "环己醇经 TsCl/吡啶及 LiAlH₄ 处理转化为环己烷"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "q002",
+      "type": "single-choice",
+      "question": "在铬酸（H₂CrO₄）氧化仲醇生成酮的机理中，决定反应速率且解释“叔醇耐氧化”的关键步骤是：",
+      "points": 1,
+      "explanation": "铬酸氧化先可逆生成铬酸酯，随后经类 E2 决速步消除 α-H 同时还原铬中心；叔醇因醇羟基碳上没有 α-H，无法发生该消除步骤。",
+      "difficulty": "medium",
+      "tags": [
+        "ORG-L24"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "自由基均裂打断醇的 O–H 键"
+        },
+        {
+          "id": "B",
+          "text": "水分子作为弱碱夺取烷基铬酸酯中间体的 α-C–H 质子，协同消除形成 C=O 双键并将 Cr(VI) 还原为 Cr(IV)"
+        },
+        {
+          "id": "C",
+          "text": "仲碳正离子脱去氢负离子"
+        },
+        {
+          "id": "D",
+          "text": "三价铬离子进攻羰基氧"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q003",
+      "type": "single-choice",
+      "question": "向未知无色液体中滴加橘红色铬酸试剂（Na₂Cr₂O₇ / H₂SO₄ / H₂O），若溶液在数秒内变为蓝绿色，该未知物不可能是：",
+      "points": 1,
+      "explanation": "1° 醇、2° 醇与水合后的醛均可迅速将橘红色 Cr(VI) 还原为蓝绿色 Cr(III)；1-甲基环己-1-醇为叔醇，无 α-H，常温下不使铬酸变色。",
+      "difficulty": "easy",
+      "tags": [
+        "ORG-L24"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "环己醇"
+        },
+        {
+          "id": "B",
+          "text": "庚-1-醇"
+        },
+        {
+          "id": "C",
+          "text": "1-甲基环己-1-醇"
+        },
+        {
+          "id": "D",
+          "text": "乙醛"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "q004",
+      "type": "single-choice",
+      "question": "为什么伯醇在水溶液铬酸中被直接氧化为羧酸，而在无水二氯甲烷中用氯铬酸吡啶鎓（PCC）就能精准停留在醛阶段？",
+      "points": 1,
+      "explanation": "醛氧化为羧酸的前提是先与水加成形成带 –OH 和 α-H 的偕二醇（醛水合物）；无水体系切断了水合物通道，故 PCC、Swern 与 DMP 均停在醛。",
+      "difficulty": "medium",
+      "tags": [
+        "ORG-L24"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "PCC 的铬处于 +3 价，氧化能力不足"
+        },
+        {
+          "id": "B",
+          "text": "水相中生成的醛会迅速水合为偕二醇 RCH(OH)₂ 并再次形成铬酸酯继续消除 α-H；无水 CH₂Cl₂ 中醛无法形成偕二醇，反应自然终止于醛"
+        },
+        {
+          "id": "C",
+          "text": "水相中羧酸会沉淀析出拉动平衡"
+        },
+        {
+          "id": "D",
+          "text": "二氯甲烷将生成的羧酸重新还原回了醛"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q005",
+      "type": "single-choice",
+      "question": "关于斯文氧化（Swern oxidation：DMSO + (COCl)₂ 低温活化，随后加入 Et₃N），下列叙述正确的是：",
+      "points": 1,
+      "explanation": "斯文氧化是实验室最经典的无铬温和氧化体系，伯醇严格停在醛，且挥发性副产物极大简化了后处理。",
+      "difficulty": "easy",
+      "tags": [
+        "ORG-L24"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "含有高毒性六价铬盐，将伯醇直接氧化为羧酸"
+        },
+        {
+          "id": "B",
+          "text": "完全不含重金属铬，在低温温和条件下将伯醇氧化为醛、仲醇氧化为酮，且副产物 Me₂S、CO、CO₂ 全具挥发性易于纯化"
+        },
+        {
+          "id": "C",
+          "text": "专门用于将叔醇氧化断裂为酮"
+        },
+        {
+          "id": "D",
+          "text": "必须在强酸性沸腾水溶液中回流进行"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q006",
+      "type": "single-choice",
+      "question": "某环戊烷三醇同时含有一个环上仲羟基、一个环上甲基同碳叔羟基和一个侧链末端伯羟基（–CH₂OH）。用过量无水 PCC（或 Swern 试剂）处理后，三个官能团分别变为：",
+      "points": 1,
+      "explanation": "无水 PCC 与 Swern 氧化均将仲醇氧化为酮、伯醇控阶氧化为醛，而无 α-H 的叔醇完好保留（对应习题 11-5）。",
+      "difficulty": "medium",
+      "tags": [
+        "ORG-L24"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "酮羰基、保持叔羟基不变、羧基（–COOH）"
+        },
+        {
+          "id": "B",
+          "text": "酮羰基、保持叔羟基不变、醛基（–CHO）"
+        },
+        {
+          "id": "C",
+          "text": "保持仲羟基不变、酮羰基、醛基"
+        },
+        {
+          "id": "D",
+          "text": "三处羟基全部变为羰基"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q007",
+      "type": "single-choice",
+      "question": "将纯对映体 (S)-丁-2-醇 依次经 (1) TsCl, 吡啶 和 (2) NaI, 丙酮 两步反应转化为 2-碘丁烷。两步反应在手性碳上的立体化学结果依次为：",
+      "points": 1,
+      "explanation": "磺酰化时醇氧进攻硫中心，手性碳的 C–O 键丝毫未断，构型 100% 保持为 (S)-2-丁基对甲苯磺酸酯；随后 I⁻ 背面 SN2 顶走极佳离去基 TsO⁻，发生瓦尔登翻转得 (R)-2-碘丁烷。",
+      "difficulty": "medium",
+      "tags": [
+        "ORG-L24"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "第一步构型翻转得 (R)-ROTs，第二步构型保持得 (R)-2-碘丁烷"
+        },
+        {
+          "id": "B",
+          "text": "第一步构型保持得 (S)-ROTs（C–O 键未断），第二步背面 SN2 进攻构型翻转得 (R)-2-碘丁烷"
+        },
+        {
+          "id": "C",
+          "text": "两步均发生构型翻转，最终净保持得 (S)-2-碘丁烷"
+        },
+        {
+          "id": "D",
+          "text": "第一步经碳正离子外消旋化"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q008",
+      "type": "single-choice",
+      "question": "欲在不发生碳正离子重排且不触碰分子内其他孤立双键的前提下，将仲醇脱氧还原为对应烷烃（R₂CHOH → R₂CH₂），最佳两步路线是：",
+      "points": 1,
+      "explanation": "脱水+氢化会同时饱和分子内需要保留的双键且可能重排；将伯/仲醇先制成对甲苯磺酸酯 ROTs，再用 LiAlH₄ 发生背面 SN2 氢负离子取代，可温和无重排地直接脱氧还原为烷烃。",
+      "difficulty": "medium",
+      "tags": [
+        "ORG-L24"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "(1) 浓 H₂SO₄ 加热脱水；(2) H₂ / Pt 催化氢化"
+        },
+        {
+          "id": "B",
+          "text": "(1) TsCl, 吡啶 制成 ROTs；(2) LiAlH₄, 无水乙醚（SN2 氢负离子取代）"
+        },
+        {
+          "id": "C",
+          "text": "(1) PCC 氧化；(2) NaOH 水解"
+        },
+        {
+          "id": "D",
+          "text": "直接向醇中加入 NaBH₄ / 甲醇"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q009",
+      "type": "single-choice",
+      "question": "室温下向三种低分子量未知醇中分别加入卢卡斯试剂（浓 HCl / ZnCl₂）：甲瞬间浑浊分层（< 1 min），乙约 3 分钟出现浑浊，丙放置 15 分钟仍澄清透明。甲、乙、丙依次最可能是：",
+      "points": 1,
+      "explanation": "卢卡斯试验中 ZnCl₂ 配位活化羟基，叔醇按 SN1 瞬间电离生成不溶性 R–Cl 油滴分层（<1 min），仲醇 1–5 min 分层，伯醇因无法电离只能走极慢的 SN2，室温长时保持均相透明。",
+      "difficulty": "easy",
+      "tags": [
+        "ORG-L24"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "正丁醇、仲丁醇、叔丁醇"
+        },
+        {
+          "id": "B",
+          "text": "叔丁醇、仲丁醇、正丁醇"
+        },
+        {
+          "id": "C",
+          "text": "仲丁醇、正丁醇、叔丁醇"
+        },
+        {
+          "id": "D",
+          "text": "正丁醇、叔丁醇、仲丁醇"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q010",
+      "type": "single-choice",
+      "question": "仲醇 3-甲基丁-2-醇 与浓氢溴酸（HBr）加热反应时，所得主要有机产物及其形成原因是：",
+      "points": 1,
+      "explanation": "强酸 HX 处理支链仲醇时经碳正离子中间体，邻位叔碳上的氢带电子对发生极快的 1,2-氢迁移生成更稳定的叔碳正离子，主产物为重排溴代物 2-溴-2-甲基丁烷。",
+      "difficulty": "medium",
+      "tags": [
+        "ORG-L24"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "2-溴-3-甲基丁烷；纯粹按背面 SN2 机理进行"
+        },
+        {
+          "id": "B",
+          "text": "2-溴-2-甲基丁烷；质子化失水生成的仲碳正离子迅速发生 1,2-氢负离子迁移重排为更稳定的叔碳正离子后再捕获 Br⁻"
+        },
+        {
+          "id": "C",
+          "text": "1-溴-3-甲基丁烷；发生自由基反马氏取代"
+        },
+        {
+          "id": "D",
+          "text": "2,2-二甲基丙烷；发生还原脱氧"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q011",
+      "type": "single-choice",
+      "question": "欲将极易在酸中重排的新戊醇（(CH₃)₃CCH₂OH）或手性仲醇 (R)-戊-2-醇 在完全不重排的条件下转化为对应溴代烷，最佳试剂及对 (R)-戊-2-醇 的立体结果是：",
+      "points": 1,
+      "explanation": "PBr₃ 将 –OH 原位转化为极佳离去基 –O⁺(H)PBr₂，随即由 Br⁻ 背面协同 SN2 进攻脱去 HOPBr₂，全程无碳正离子、零重排且手性中心 100% 构型翻转（注意叔醇因背面位阻不适用 PBr₃）。",
+      "difficulty": "medium",
+      "tags": [
+        "ORG-L24"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "浓 HBr 回流；外消旋化"
+        },
+        {
+          "id": "B",
+          "text": "三溴化磷（PBr₃）；经背面 SN2 置换给出构型翻转的 (S)-2-溴戊烷"
+        },
+        {
+          "id": "C",
+          "text": "Br₂ / CCl₄；构型保持得 (R)-2-溴戊烷"
+        },
+        {
+          "id": "D",
+          "text": "NaBr 水溶液；构型翻转"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q012",
+      "type": "single-choice",
+      "question": "手性仲醇 (R)-辛-2-醇 与亚硫酰氯（SOCl₂）在二氧六环（无碱性胺）中加热反应，以 84% 收率生成 (R)-2-氯辛烷。这一构型保持结果的机理归属为：",
+      "points": 1,
+      "explanation": "无吡啶/叔胺存在时，氯代亚硫酸酯 R–O–S(=O)Cl 异裂形成紧密离子对，离去基在同一侧将氯回扣给碳中心并释放 SO₂↑ 气体（SNi），给出构型保持产物；若加入吡啶则会切换为 SN2 构型翻转。",
+      "difficulty": "hard",
+      "tags": [
+        "ORG-L24"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "标准背面进攻 SN2 机理"
+        },
+        {
+          "id": "B",
+          "text": "自由基链式氯化机理"
+        },
+        {
+          "id": "C",
+          "text": "经氯代亚硫酸酯中间体紧密离子对正面递送氯离子的分子内亲核取代机理（SNi，或二氧六环参与的双重翻转）"
+        },
+        {
+          "id": "D",
+          "text": "先消除为辛烯再亲电加成 HCl"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "q013",
+      "type": "single-choice",
+      "question": "(R)-对甲苯磺酸己-2-酯（(R)-2-hexyl tosylate）与氰化钠（NaCN）在极性非质子溶剂中发生亲核取代，主要产物的结构与绝对构型为：",
+      "points": 1,
+      "explanation": "CN⁻ 背面 SN2 进攻 C2 顶走 TsO⁻，几何构型翻转；命名时将氰基碳纳入主链成为 C1，原 C2 甲基变为 2-甲基取代基，CIP 优先序 –CN > –C₄H₉ > –CH₃ > –H 与原 –OTs 顺序一致，故构型由 R 翻转为 (S)-2-甲基己腈。",
+      "difficulty": "hard",
+      "tags": [
+        "ORG-L24"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "(R)-己-2-腈"
+        },
+        {
+          "id": "B",
+          "text": "(S)-2-甲基己腈（(S)-2-methylhexanenitrile）"
+        },
+        {
+          "id": "C",
+          "text": "庚腈（heptanenitrile）"
+        },
+        {
+          "id": "D",
+          "text": "(R)-2-甲基己腈"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q014",
+      "type": "single-choice",
+      "question": "由 1-甲基环己-1-醇 多步合成 2-甲基环己酮，最合理的高选择性三步合成路线是：",
+      "points": 1,
+      "explanation": "先扎伊采夫脱水形成 1-甲基环己烯，必须用反马氏硼氢化—氧化才能把羟基精准安装到 C2 位（C 项酸水合会按马氏规则回到 C1 叔醇！），最后将仲醇氧化即得 2-甲基环己酮。",
+      "difficulty": "hard",
+      "tags": [
+        "ORG-L24"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "(1) PCC 氧化；(2) CH₃MgBr；(3) H₃O⁺"
+        },
+        {
+          "id": "B",
+          "text": "(1) 浓 H₂SO₄ 加热脱水得 1-甲基环己烯；(2) BH₃·THF 随后 H₂O₂/NaOH 硼氢化—氧化得 2-甲基环己醇；(3) NaOCl/H₂O（或 PCC、Swern）氧化为酮"
+        },
+        {
+          "id": "C",
+          "text": "(1) 浓 H₂SO₄ 加热脱水；(2) H₃O⁺ 酸催化水合；(3) H₂CrO₄ 氧化"
+        },
+        {
+          "id": "D",
+          "text": "(1) PBr₃；(2) NaOH；(3) KMnO₄"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q015",
+      "type": "single-choice",
+      "question": "综合比较伯、仲、叔醇转化为氯代烷、溴代烷与碘代烷的最佳试剂组合，下列配对存在明显错误的是：",
+      "points": 1,
+      "explanation": "PBr₃ 与 P/I₂ 的成键步依赖卤离子背面 SN2 进攻，叔醇空间位阻过大无法反应；叔醇制溴代烷应直接使用室温浓 HBr（快速 SN1）。",
+      "difficulty": "easy",
+      "tags": [
+        "ORG-L24"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "仲醇制碘代烷：红磷 + 碘（P / I₂ 原位生成 PI₃）"
+        },
+        {
+          "id": "B",
+          "text": "叔醇制氯代烷：室温浓盐酸（HCl）"
+        },
+        {
+          "id": "C",
+          "text": "叔醇制溴代烷：三溴化磷（PBr₃）"
+        },
+        {
+          "id": "D",
+          "text": "伯醇制氯代烷：亚硫酰氯（SOCl₂）"
+        }
+      ],
+      "answer": "C"
+    }
+  ]
+}

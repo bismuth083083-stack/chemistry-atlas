@@ -2135,6 +2135,113 @@
       ],
       "path": "inorg-l08.json",
       "mode": "fixed"
+    },
+    {
+      "id": "ORG-L22",
+      "title": "醇Ⅰ：命名、结构与酸性",
+      "description": "围绕醇、酚、硫醇的键角几何、IUPAC系统命名、氢键与水溶性规律、pKa溶剂化与诱导效应及苯氧负离子共振的15题进阶练习。",
+      "subject": "organic-chemistry",
+      "type": "lesson",
+      "lessonNumber": 22,
+      "topicNumber": null,
+      "examNumber": null,
+      "chapter": "Website Lesson 22 · Chapter 10-1",
+      "lesson": "醇Ⅰ：命名、结构与酸性",
+      "questionCount": 15,
+      "difficulty": "intermediate",
+      "tags": [
+        "ORG-L22",
+        "alcohols",
+        "nomenclature",
+        "acidity",
+        "phenols"
+      ],
+      "knowledgePoints": [
+        "水与甲醇的键角几何与伯仲叔醇分类",
+        "醇、二醇、硫醇与取代酚的 IUPAC 系统命名",
+        "分子间氢键、沸点与水溶性支链效应",
+        "醇水相 pKa 的溶剂化与吸电子诱导规律",
+        "烷氧基盐制备与苯氧负离子共振离域"
+      ],
+      "createdAt": "2026-11-28",
+      "updatedAt": "2026-11-28",
+      "relatedNotes": [
+        "/organic/dist/lesson-22.html"
+      ],
+      "path": "org-l22.json",
+      "mode": "fixed"
+    },
+    {
+      "id": "ORG-L23",
+      "title": "醇Ⅱ：合成、羰基还原与硫醇",
+      "description": "围绕工业醇制备与恒沸精馏、格氏试剂与有机锂极性反转及兼容性、醛酮酰氯酯与环氧乙烷加成、NaBH4/LiAlH4/Raney Ni 选择性还原及硫醇化学的15题进阶练习。",
+      "subject": "organic-chemistry",
+      "type": "lesson",
+      "lessonNumber": 23,
+      "topicNumber": null,
+      "examNumber": null,
+      "chapter": "Website Lesson 23 · Chapter 10-2",
+      "lesson": "醇Ⅱ：合成、羰基还原与硫醇",
+      "questionCount": 15,
+      "difficulty": "intermediate",
+      "tags": [
+        "ORG-L23",
+        "Grignard",
+        "organolithium",
+        "hydride reduction",
+        "thiols"
+      ],
+      "knowledgePoints": [
+        "甲醇、乙醇、异丙醇工业来源与最低恒沸物",
+        "格氏试剂与有机锂的极性反转及活泼氢禁忌",
+        "甲醛、醛、酮、酰氯/酯与环氧乙烷亲核加成",
+        "NaBH4、LiAlH4 与 Raney Ni 的化学选择性还原",
+        "硫醇酸性、过量 NaSH 制备与分级氧化"
+      ],
+      "createdAt": "2026-11-28",
+      "updatedAt": "2026-11-28",
+      "relatedNotes": [
+        "/organic/dist/lesson-23.html"
+      ],
+      "path": "org-l23.json",
+      "mode": "fixed"
+    },
+    {
+      "id": "ORG-L24",
+      "title": "醇Ⅲ：氧化、磺酸酯与卤代转化",
+      "description": "围绕有机氧化态核算、铬酸/PCC/NaOCl/Swern氧化机理与选择性、对甲苯磺酸酯（ROTs）构型保持与SN2翻转、卢卡斯试验、HBr重排、PBr3与SOCl2（SNi）立体控制的15题进阶练习。",
+      "subject": "organic-chemistry",
+      "type": "lesson",
+      "lessonNumber": 24,
+      "topicNumber": null,
+      "examNumber": null,
+      "chapter": "Website Lesson 24 · Chapter 11-1",
+      "lesson": "醇Ⅲ：氧化、磺酸酯与卤代转化",
+      "questionCount": 15,
+      "difficulty": "intermediate",
+      "tags": [
+        "ORG-L24",
+        "oxidation",
+        "PCC",
+        "Swern",
+        "tosylate",
+        "PBr3",
+        "SOCl2"
+      ],
+      "knowledgePoints": [
+        "有机氧化态键数判据与伯仲叔醇氧化阶梯",
+        "铬酸消除机理与 PCC / Swern / NaOCl 控阶氧化",
+        "对甲苯磺酸酯（ROTs）构型保持活化与 SN2 翻转",
+        "卢卡斯试剂相分离鉴别与氢卤酸重排局限",
+        "PBr3、P/I2 无重排翻转与 SOCl2（SNi）构型保持"
+      ],
+      "createdAt": "2026-11-28",
+      "updatedAt": "2026-11-28",
+      "relatedNotes": [
+        "/organic/dist/lesson-24.html"
+      ],
+      "path": "org-l24.json",
+      "mode": "fixed"
     }
   ]
 }

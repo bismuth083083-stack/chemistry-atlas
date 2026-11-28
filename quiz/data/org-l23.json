@@ -1,0 +1,471 @@
+{
+  "id": "ORG-L23",
+  "title": "醇Ⅱ：合成、羰基还原与硫醇",
+  "description": "围绕工业醇制备与恒沸精馏、格氏试剂与有机锂极性反转及兼容性、醛酮酰氯酯与环氧乙烷加成、NaBH4/LiAlH4/Raney Ni 选择性还原及硫醇化学的15题进阶练习。",
+  "subject": "organic-chemistry",
+  "chapter": "Website Lesson 23 · Chapter 10-2",
+  "version": "1.0.0",
+  "totalPoints": 15,
+  "selection": {
+    "mode": "fixed"
+  },
+  "sources": [
+    {
+      "title": "23 醇Ⅱ：合成、羰基还原与硫醇",
+      "url": "https://organic.chemistryatlas.xyz/lesson-23.html",
+      "role": "依据第23课完整讲义编题"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "type": "single-choice",
+      "question": "常压分馏发酵乙醇水溶液时，馏出液乙醇浓度最高只能达到约 95% 而无法直接获得 100% 无水乙醇，原因是：",
+      "points": 1,
+      "explanation": "95% 乙醇—5% 水构成常压最低恒沸物（78.15 °C），沸腾时蒸汽组成与液相完全一致；制备绝对乙醇需用无水 CaO 化学除水或分子筛干燥。",
+      "difficulty": "easy",
+      "tags": [
+        "ORG-L23"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "乙醇在 78 °C 以上会发生热分解生成乙烯"
+        },
+        {
+          "id": "B",
+          "text": "95% 乙醇与 5% 水形成沸点为 78.15 °C 的最低恒沸物，低于纯乙醇（78.3 °C）和纯水（100 °C），气液组成相等"
+        },
+        {
+          "id": "C",
+          "text": "水与乙醇发生了不可逆的共价脱水缩合"
+        },
+        {
+          "id": "D",
+          "text": "纯乙醇的沸点高于纯水"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q002",
+      "type": "single-choice",
+      "question": "卤代烷与金属镁在无水乙醚中制备格氏试剂（RMgX）时，不同卤素底物的反应活性由高到低顺序为：",
+      "points": 1,
+      "explanation": "C–X 键越弱越容易与镁发生氧化插入成键：碘代烷最快、溴代烷次之、氯代烷较慢，而 C–F 键极强，普通氟代烷通常不反应。",
+      "difficulty": "easy",
+      "tags": [
+        "ORG-L23"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "R–F > R–Cl > R–Br > R–I"
+        },
+        {
+          "id": "B",
+          "text": "R–I > R–Br > R–Cl >> R–F"
+        },
+        {
+          "id": "C",
+          "text": "R–Cl > R–Br > R–I >> R–F"
+        },
+        {
+          "id": "D",
+          "text": "四种卤代烷活性完全相同"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q003",
+      "type": "single-choice",
+      "question": "下列哪一个溴代化合物可以在不加保护基的条件下，直接与金属镁在无水 THF 中顺利制成稳定的格氏试剂？",
+      "points": 1,
+      "explanation": "–OH、–NH₂ 与端炔 –C≡C–H 均含有足够酸性的质子，一旦一端形成格氏试剂就会立即发生分子内/分子间质子解自毁；唯独孤立碳碳双键与格氏试剂完全兼容。",
+      "difficulty": "medium",
+      "tags": [
+        "ORG-L23"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "4-溴丁-1-醇（HOCH₂CH₂CH₂CH₂Br）"
+        },
+        {
+          "id": "B",
+          "text": "4-溴丁-1-胺（H₂NCH₂CH₂CH₂CH₂Br）"
+        },
+        {
+          "id": "C",
+          "text": "4-溴丁-1-烯（H₂C=CHCH₂CH₂Br）"
+        },
+        {
+          "id": "D",
+          "text": "4-溴丁-1-炔（HC≡CCH₂CH₂Br）"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "q004",
+      "type": "single-choice",
+      "question": "将 2-溴丁烷先与 Mg / 无水乙醚反应制成格氏试剂，随后滴加重水（D₂O），得到的有机主产物是：",
+      "points": 1,
+      "explanation": "格氏试剂具有极强碱性，遇 D₂O 立即发生不可逆氘解，用 D 原子原位替换原来的 Br 原子，是卤代烷还原脱卤及定点同位素标记的经典方法。",
+      "difficulty": "easy",
+      "tags": [
+        "ORG-L23"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "丁-2-醇"
+        },
+        {
+          "id": "B",
+          "text": "2-氘代丁烷（CH₃CHDCH₂CH₃）"
+        },
+        {
+          "id": "C",
+          "text": "丁-2-酮"
+        },
+        {
+          "id": "D",
+          "text": "3,4-二甲基己烷"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q005",
+      "type": "single-choice",
+      "question": "若规定所有起始有机原料每分子均不超过 5 个碳原子（≤ 5 C），一步法合成叔醇 2-环戊基丁-2-醇 的最佳前体组合是：",
+      "points": 1,
+      "explanation": "断开环戊基与叔醇中心碳的键，得到 5 碳的环戊基溴化镁与 4 碳的丁-2-酮，两者均满足 ≤ 5 C 约束；D 项与乙酸乙酯双加成会得到 1,1-二环戊基乙醇而非目标产物。",
+      "difficulty": "medium",
+      "tags": [
+        "ORG-L23"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "甲基溴化镁（1 C）＋ 1-环戊基丙-1-酮（8 C）"
+        },
+        {
+          "id": "B",
+          "text": "乙基溴化镁（2 C）＋ 1-环戊基乙-1-酮（7 C）"
+        },
+        {
+          "id": "C",
+          "text": "环戊基溴化镁（5 C）＋ 丁-2-酮（4 C），随后稀酸水解"
+        },
+        {
+          "id": "D",
+          "text": "环戊基溴化镁（5 C）＋ 乙酸乙酯（4 C），随后稀酸水解"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "q006",
+      "type": "single-choice",
+      "question": "苯甲酸甲酯（PhCOOCH₃）与足量（≥ 2 当量）乙基溴化镁在无水乙醚中反应，随后经 H₃O⁺ 水解，主要有机产物是：",
+      "points": 1,
+      "explanation": "第一当量 EtMgBr 进攻酯生成四面体中间体并消除甲氧基负离子得到苯丙酮；因酮比酯更活泼，苯丙酮立即捕获第二当量 EtMgBr，酸化后得到带两个乙基的叔醇 3-苯基戊-3-醇。",
+      "difficulty": "medium",
+      "tags": [
+        "ORG-L23"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "苯丙酮（PhCOCH₂CH₃）"
+        },
+        {
+          "id": "B",
+          "text": "1-苯基丙-1-醇"
+        },
+        {
+          "id": "C",
+          "text": "3-苯基戊-3-醇（PhC(OH)(CH₂CH₃)₂）与甲醇"
+        },
+        {
+          "id": "D",
+          "text": "苯甲酸与乙醇"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "q007",
+      "type": "single-choice",
+      "question": "欲利用两当量烯丙基溴化镁（H₂C=CHCH₂MgBr）一步构建对称仲醇 庚-1,6-二烯-4-醇，应选用的羰基反应物是：",
+      "points": 1,
+      "explanation": "甲酸乙酯原酰基碳上连有 1 个氢原子（H–CO–OEt）：第一当量 RMgX 加成消除 EtO⁻ 生成醛 RCHO，第二当量 RMgX 继续加成生成对称仲醇 R₂CHOH。",
+      "difficulty": "medium",
+      "tags": [
+        "ORG-L23"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "甲醛（H₂C=O）"
+        },
+        {
+          "id": "B",
+          "text": "乙酸乙酯（CH₃COOCH₂CH₃）"
+        },
+        {
+          "id": "C",
+          "text": "甲酸乙酯（HCOOCH₂CH₃）"
+        },
+        {
+          "id": "D",
+          "text": "环氧乙烷"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "q008",
+      "type": "single-choice",
+      "question": "环己基溴化镁与环氧乙烷在无水醚中反应，随后经稀酸（H₃O⁺）后处理，所得产物为：",
+      "points": 1,
+      "explanation": "格氏试剂按 SN2 方式进攻高环张力的环氧乙烷开环，在原亲核碳基础上精确延长两个亚甲基碳（–CH₂CH₂OH），得到伯醇 2-环己基乙-1-醇。",
+      "difficulty": "easy",
+      "tags": [
+        "ORG-L23"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "环己基甲醇"
+        },
+        {
+          "id": "B",
+          "text": "2-环己基乙-1-醇"
+        },
+        {
+          "id": "C",
+          "text": "1-乙基环己-1-醇"
+        },
+        {
+          "id": "D",
+          "text": "2-甲基环己-1-醇"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q009",
+      "type": "single-choice",
+      "question": "为什么氢化铝锂（LiAlH₄）的还原活性远强于硼氢化钠（NaBH₄），且严禁在质子溶剂中使用？",
+      "points": 1,
+      "explanation": "Al–H 键极性远强于共价性较强的 B–H 键，使 AlH₄⁻ 成为极强的氢负离子源与强碱，遇水或醇剧烈放热释出 H₂ 易起火，必须在无水醚中分步操作。",
+      "difficulty": "easy",
+      "tags": [
+        "ORG-L23"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "锂原子半径比钠大，更容易溶解"
+        },
+        {
+          "id": "B",
+          "text": "铝的电负性（1.61）明显低于硼（2.04），AlH₄⁻ 中氢原子带有更高负电荷密度且 Li⁺ 强力路易斯酸配位活化羰基；遇水或醇会发生爆炸性放氢反应"
+        },
+        {
+          "id": "C",
+          "text": "NaBH₄ 分子中不含氢负离子"
+        },
+        {
+          "id": "D",
+          "text": "LiAlH₄ 通过自由基链式机理还原羰基"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q010",
+      "type": "single-choice",
+      "question": "对三官能团底物 3-甲酰基-5-氧代环己烷-1-甲酸甲酯 分别用足量 NaBH₄/MeOH 与 (1) LiAlH₄, Et₂O; (2) H₂O 处理，所得主产物的本质区别是：",
+      "points": 1,
+      "explanation": "温和的 NaBH₄ 高选择性还原醛和酮，对酯惰性；强还原剂 LiAlH₄ 同时将醛、酮和酯全部还原至醇氧化态。",
+      "difficulty": "medium",
+      "tags": [
+        "ORG-L23"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "NaBH₄ 只还原醛基而保留环酮和甲酯；LiAlH₄ 只还原甲酯"
+        },
+        {
+          "id": "B",
+          "text": "NaBH₄ 将醛基和环酮还原为醇但完好保留甲酯基；LiAlH₄ 将醛基、环酮和甲酯基全部还原，给出三醇 5-(羟甲基)环己烷-1,3-二醇"
+        },
+        {
+          "id": "C",
+          "text": "两种试剂给出完全相同的三醇产物"
+        },
+        {
+          "id": "D",
+          "text": "NaBH₄ 将甲酯还原为醛，LiAlH₄ 将环酮还原为烷烃"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q011",
+      "type": "single-choice",
+      "question": "欲将不饱和醛 2,2-二甲基戊-4-烯醛（H₂C=CHCH₂C(CH₃)₂CHO）转化为保留双键的不饱和伯醇 2,2-二甲基戊-4-烯-1-醇，应选用：",
+      "points": 1,
+      "explanation": "H₂ / Raney Ni 会把碳碳双键和醛基一并氢化饱和为 2,2-二甲基戊-1-醇；NaBH₄ 专一还原醛羰基而不触碰孤立 C=C 双键。",
+      "difficulty": "easy",
+      "tags": [
+        "ORG-L23"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "H₂（过量），Raney Ni 催化氢化"
+        },
+        {
+          "id": "B",
+          "text": "NaBH₄，CH₃OH"
+        },
+        {
+          "id": "C",
+          "text": "CH₃MgBr，无水乙醚，随后 H₃O⁺"
+        },
+        {
+          "id": "D",
+          "text": "浓 H₂SO₄ 加热"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q012",
+      "type": "single-choice",
+      "question": "欲将双环酮—内酯（六元碳环上含酮羰基，并稠合一个六元环酯 δ-内酯）还原为保留内酯环完整的双环羟基内酯，最佳试剂为：",
+      "points": 1,
+      "explanation": "内酯本质是环状酯，若用 LiAlH₄ 会将内酯环一并还原开环为二醇；选用 NaBH₄ 可化学选择性地仅将环酮还原为仲醇而保留内酯环完整。",
+      "difficulty": "medium",
+      "tags": [
+        "ORG-L23"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "(1) LiAlH₄, THF; (2) H₃O⁺"
+        },
+        {
+          "id": "B",
+          "text": "NaBH₄, EtOH"
+        },
+        {
+          "id": "C",
+          "text": "CH₃Li, Et₂O"
+        },
+        {
+          "id": "D",
+          "text": "KMnO₄, H₂O"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q013",
+      "type": "single-choice",
+      "question": "尽管氧电负性大于硫，乙硫醇（pKa ≈ 10.5）却比乙醇（pKa = 15.9）酸性强逾十万倍，且制备硫醇需用卤代烷与大过量 NaSH 反应。下列解释错误的是：",
+      "points": 1,
+      "explanation": "饱和烷基碳无 π 轨道无法发生共振；硫醇强酸性源于 S–H 键弱与大半径 3p 硫原子低电荷密度、高极化率稳定化 RS⁻。",
+      "difficulty": "medium",
+      "tags": [
+        "ORG-L23"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "S–H 键能显著弱于 O–H 键，且第三周期硫原子半径大，RS⁻ 负电荷分散在更大体积上而稳定"
+        },
+        {
+          "id": "B",
+          "text": "硫醇可被稀 NaOH 水溶液定量去质子化生成强亲核性的硫醇钠"
+        },
+        {
+          "id": "C",
+          "text": "若不使用过量 NaSH，新生成的硫醇去质子化产生的 RS⁻ 会继续进攻未反应的卤代烷生成硫醚（RSR）副产物"
+        },
+        {
+          "id": "D",
+          "text": "硫醇酸性更强是因为硫原子通过共振将负电荷转移到了烷基碳上"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "q014",
+      "type": "single-choice",
+      "question": "苯硫酚（C₆H₅SH）分别在温和氧化（如 I₂ 或空气）与剧烈氧化（沸腾浓 HNO₃ 或 KMnO₄）条件下反应，主要产物依次为：",
+      "points": 1,
+      "explanation": "硫醇的氧化发生在硫原子上：温和氧化偶联生成二硫化物（R–S–S–R），剧烈氧化则将硫深度氧化至最高价生成磺酸（RSO₃H）。",
+      "difficulty": "easy",
+      "tags": [
+        "ORG-L23"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "苯酚 与 苯甲酸"
+        },
+        {
+          "id": "B",
+          "text": "二苯二硫醚（Ph–S–S–Ph）与 苯磺酸（PhSO₃H）"
+        },
+        {
+          "id": "C",
+          "text": "苯磺酸 与 二苯硫醚"
+        },
+        {
+          "id": "D",
+          "text": "硫酸 与 苯"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q015",
+      "type": "single-choice",
+      "question": "在环戊烯依次经 (1) PhCO₃H 环氧化得 C，(2) CH₃MgI / Et₂O 后 H₃O⁺ 水解得 D 的两步转化中，产物 D 的正确立体结构是：",
+      "points": 1,
+      "explanation": "环戊烯环氧化生成内消旋环氧环戊烷；甲基格氏试剂从三元环氧环背面发起立体专一性 SN2 反式开环，甲基与羟基必处异侧，且进攻两个对映异位碳概率相等，得到外消旋反-2-甲基环戊-1-醇。",
+      "difficulty": "hard",
+      "tags": [
+        "ORG-L23"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "1-甲基环戊-1-醇"
+        },
+        {
+          "id": "B",
+          "text": "顺-2-甲基环戊-1-醇（单一内消旋体）"
+        },
+        {
+          "id": "C",
+          "text": "外消旋的反-2-甲基环戊-1-醇（(1R,2R) 与 (1S,2S) 等量混合物）"
+        },
+        {
+          "id": "D",
+          "text": "环戊基甲醇"
+        }
+      ],
+      "answer": "C"
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>23 表面化学（一）：表面功、表面张力与弯曲液面 · 物理化学知识库</title>
+<meta name="description" content="界面化学与胶体化学导论：表面功、比表面能、表面张力及其温压效应、Young–Laplace附加压力方程、Kelvin蒸气压方程、毛细现象、Ostwald–Freundlich溶解度方程、Gibbs–Thomson熔点方程与亚稳相平衡。">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="content.css">
+<link rel="stylesheet" href="pchem.css">
+<link rel="stylesheet" href="math.css">
+<link rel="stylesheet" href="import-lessons.css">
+<link rel="stylesheet" href="pchem23.css">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#171b1d">
+</head>
+<body>
+<header class="topbar">
+<a class="brand" href="index.html"><span class="mark">物</span><span>物理化学知识库</span></a>
+<label class="search"><span>⌕</span><input id="global-search" placeholder="搜索知识库…" aria-label="搜索知识库"><kbd>⌘ K</kbd></label>
+<button id="theme" class="icon-button" title="切换明暗主题">◐</button>
+</header>
+<aside class="sidebar">
+<nav>
+<p class="nav-label">知识库</p>
+<a href="index.html"><span>◫</span>课程笔记</a>
+<a href="terms.html"><span>Aa</span>双语词条库</a>
+<p class="nav-label">物理化学 I</p>
+<a href="lesson-01.html"><span>01</span>绪论、数学基础与理想气体</a>
+<a href="lesson-02.html"><span>02</span>真实气体与状态方程</a>
+<a href="lesson-03.html"><span>03</span>气体动理论与分子速率</a>
+<a href="lesson-04.html"><span>04</span>热力学第一定律</a>
+<a href="lesson-05.html"><span>05</span>第一定律的机械</a>
+<a href="lesson-06.html"><span>06</span>热化学</a>
+<a href="lesson-07.html"><span>07</span>热力学第二定律</a>
+<a href="lesson-08.html"><span>08</span>第二定律的机械</a>
+<a href="lesson-09.html"><span>09</span>相图与相的稳定性</a>
+<a href="lesson-10.html"><span>10</span>相界线与相变类型</a>
+<a href="lesson-11.html"><span>11</span>混合物、偏摩尔量与化学势</a>
+<a href="lesson-12.html"><span>12</span>混合热力学与真实溶液</a>
+<a href="lesson-13.html"><span>13</span>依数性与活度</a>
+<a href="lesson-14.html"><span>14</span>相律、二元气液相图与分馏</a>
+<a href="lesson-15.html"><span>15</span>真实溶液、共沸与液液相图</a>
+<a href="lesson-16.html"><span>16</span>液固相图：共晶、包晶与三元组成</a>
+<a href="lesson-17.html"><span>17</span>化学平衡 I：Gibbs 能、反应商与平衡常数</a>
+<a href="lesson-18.html"><span>18</span>化学平衡 II：压力、温度与惰性气体</a>
+<a href="lesson-19.html"><span>19</span>电解质溶液：电导、迁移率与迁移数</a>
+<a href="lesson-20.html"><span>20</span>电化学 I：离子活度、半反应与电池</a>
+<a href="lesson-21.html"><span>21</span>电化学（二） · 从电动势到热力学</a>
+<a class="active" href="lesson-23.html"><span>23</span>表面化学（一）：表面张力与弯曲液面</a>
+<div class="pchem23-outline" aria-label="第23课章节">
+<a href="#interface-work"><span>23.1</span>表面分子与表面功</a>
+<a href="#surface-energy"><span>23.2</span>比表面能与基本方程</a>
+<a href="#surface-tension"><span>23.3</span>表面张力与温压效应</a>
+<a href="#dispersion-instability"><span>23.4</span>高分散体系不稳定性</a>
+<a href="#young-laplace"><span>23.5</span>弯曲液面与 Y–L 方程</a>
+<a href="#kelvin-capillary"><span>23.6</span>Kelvin 方程与毛细现象</a>
+<a href="#ostwald-freundlich"><span>23.7</span>颗粒尺寸与溶解度</a>
+<a href="#gibbs-thomson"><span>23.8</span>颗粒尺寸与熔点</a>
+<a href="#metastable-summary"><span>23.9</span>亚稳相平衡与公式总览</a>
+</div>
+</nav>
+<div class="privacy"><span>●</span><div><b>私人知识库</b><small>仅所有者可访问</small></div></div>
+</aside>
+
+<main class="workspace">
+<article class="article lesson import-lesson pchem23">
+<a class="back" href="index.html">← 返回课程笔记</a>
+<header class="article-head">
+<p class="eyebrow">LECTURE 23 · INTERFACE CHEMISTRY &amp; COLLOID CHEMISTRY I · 2026/12/01</p>
+<h1>表面化学（一）：表面功、表面张力与弯曲液面</h1>
+<p>从表面分子的不对称受力出发，建立界面热力学基本方程，由 Young–Laplace 方程贯通 Kelvin 蒸气压、毛细现象、纳米颗粒溶解度/熔点与亚稳相平衡。</p>
+<div><span>界面热力学</span><span>Young–Laplace</span><span>Kelvin 方程</span><span>纳米效应</span><span>亚稳相平衡</span></div>
+</header>
+
+<nav class="pchem23-jump" aria-label="本课目录">
+<a href="#interface-work">23.1 表面分子与表面功</a>
+<a href="#surface-energy">23.2 比表面能与热力学基本方程</a>
+<a href="#surface-tension">23.3 表面张力与温压影响</a>
+<a href="#dispersion-instability">23.4 高分散体系的热力学不稳定性</a>
+<a href="#young-laplace">23.5 附加压力与 Young–Laplace 方程</a>
+<a href="#kelvin-capillary">23.6 Kelvin 方程与毛细现象</a>
+<a href="#ostwald-freundlich">23.7 颗粒尺寸与溶解度</a>
+<a href="#gibbs-thomson">23.8 颗粒尺寸与熔点</a>
+<a href="#metastable-summary">23.9 亚稳相平衡与公式总览</a>
+</nav>
+
+<section id="interface-work">
+<p class="section-kicker">23.1 · SURFACE MOLECULES &amp; SURFACE WORK</p>
+<h2>23.1 界面化学导论、表面分子的不对称受力与表面功</h2>
+<p>在之前的热力学章节中，我们默认体系的界面面积极小，界面分子占总分子数的比例可以忽略不计。然而当物质被高度分散——例如纳米颗粒、多孔催化剂、气溶胶、乳液以及<b>胶体体系（colloid system）</b>——比表面积急剧增大，界面效应（interface effect）会彻底改变体系的宏观物理化学性质。<b>表面化学（surface chemistry / interface chemistry）</b>正是研究这类具有巨大界面面积体系独特热力学与动力学行为的学科。诺贝尔物理学奖得主 Herbert Kroemer 曾提出著名论断 “The interface is the device”，在现代氧化物电子器件、电池、燃料电池与催化领域，界面本身往往决定器件的核心功能。</p>
+<p>界面为何如此特殊？从微观受力与能量两个层面对比液体内部的<b>体相分子（internal/bulk molecule）</b>与气–液界面的<b>表面分子（surface molecule）</b>即可看清本质：</p>
+<ul>
+<li><b>受力不对称（asymmetric force）</b>：体相分子四周被同类液体分子均匀包围，统计平均合力为零，热运动不需要克服净拉力；而表面分子上方为稀疏气相、下方为致密液相，分子间引力不能抵消，受到指向液体内部的净拉力，因此表面分子总有向体相“收缩潜入”的趋势。</li>
+<li><b>能量更高</b>：要把一个体相分子移动到表面，环境必须克服指向内部的净引力对其做功，因此表面分子的平均势能高于体相分子：<i>ε</i>（表面分子）&gt; <i>ε</i>（体相分子）。</li>
+</ul>
+<p>将体相分子移至表面不仅提高分子能量，也同步增大了体系的表面积 <i>A</i>。因此定义<b>表面功（surface work, <i>w</i>′）</b>为：在恒温（<i>T</i>）、恒压（<i>p</i>）下可逆地增加体系表面积时，环境对体系所做的非体积功。当表面积可逆增加 d<i>A</i> 时，表面功与 d<i>A</i> 成正比，比例系数记为 <i>γ</i>：</p>
+<div class="equation">d<i>w</i>′ = <i>γ</i> d<i>A</i></div>
+<figure class="ppt-figure ppt-figure-light">
+<img src="assets/lecture-23/surface-molecule-force.webp" alt="体相分子受力对称与表面分子受指向内部不对称合力的示意图" loading="lazy" decoding="async">
+<figcaption>气–液界面处的微观受力对比：体相分子受力平衡，表面分子受指向体相的净引力，能量高于体相分子。<small>图源：PChem1_lec23 Surface Chemistry1 20261201.pdf，PDF 第 2 页上半页, slide 3</small></figcaption>
+</figure>
+<p class="source">来源：PChem1_lec23 Surface Chemistry1 20261201.pdf，第 1–2 页。</p>
+</section>
+
+<section id="surface-energy">
+<p class="section-kicker">23.2 · SPECIFIC SURFACE ENERGY &amp; FUNDAMENTAL EQUATIONS</p>
+<h2>23.2 比表面能与含界面项的热力学基本方程</h2>
+<p>由 d<i>w</i>′ = <i>γ</i> d<i>A</i> 可知，<i>γ</i> 称为<b>比表面能（specific surface energy）</b>，单位为 <b>J·m<sup>−2</sup></b>，其物理意义是：恒温恒压下体系每可逆增加 1 m<sup>2</sup> 表面积时环境对体系做的表面功，即 1 m<sup>2</sup> 表面上的分子比等量体相分子多出的那部分能量。体系的总<b>表面能（surface energy）</b>为 <i>γA</i>。</p>
+<p>对于任何存在非体积功 d<i>w</i>′ 的封闭体系，四个热力学基本方程均需加上 d<i>w</i>′ 项；当界面面积 <i>A</i> 不可忽略且表面功是唯一的非体积功（d<i>w</i>′ = <i>γ</i> d<i>A</i>）时，基本方程写为：</p>
+<div class="equation">
+d<i>U</i> = <i>T</i> d<i>S</i> − <i>p</i> d<i>V</i> + ∑<i>μ</i><sub>B</sub> d<i>n</i><sub>B</sub> + <i>γ</i> d<i>A</i><br>
+d<i>H</i> = <i>T</i> d<i>S</i> + <i>V</i> d<i>p</i> + ∑<i>μ</i><sub>B</sub> d<i>n</i><sub>B</sub> + <i>γ</i> d<i>A</i><br>
+d<i>F</i> = −<i>S</i> d<i>T</i> − <i>p</i> d<i>V</i> + ∑<i>μ</i><sub>B</sub> d<i>n</i><sub>B</sub> + <i>γ</i> d<i>A</i><br>
+d<i>G</i> = −<i>S</i> d<i>T</i> + <i>V</i> d<i>p</i> + ∑<i>μ</i><sub>B</sub> d<i>n</i><sub>B</sub> + <i>γ</i> d<i>A</i>
+</div>
+<p>由此立即可得 <i>γ</i> 的四种等价偏微分定义（注意每式对应的固定变量下标必须严格匹配各自的特征变量）：</p>
+<div class="equation">
+<i>γ</i> = <span class="math-frac"><span>∂<i>U</i></span><span>∂<i>A</i></span></span><sub><i>S</i>,<i>V</i>,<i>n</i><sub>B</sub></sub> = <span class="math-frac"><span>∂<i>H</i></span><span>∂<i>A</i></span></span><sub><i>S</i>,<i>p</i>,<i>n</i><sub>B</sub></sub> = <span class="math-frac"><span>∂<i>F</i></span><span>∂<i>A</i></span></span><sub><i>T</i>,<i>V</i>,<i>n</i><sub>B</sub></sub> = <span class="math-frac"><span>∂<i>G</i></span><span>∂<i>A</i></span></span><sub><i>T</i>,<i>p</i>,<i>n</i><sub>B</sub></sub>
+</div>
+<div class="note"><b>符号说明与常用定义</b><p>讲义第 3–4 页同时用 <i>A</i> 表示 Helmholtz 自由能（写为 d(<i>A</i>)）与表面积 <i>A</i>，为避免混淆，此处用 <i>F</i> 记 Helmholtz 自由能。实验条件最常保持 <i>T</i>、<i>p</i> 与组成 <i>n</i><sub>B</sub> 恒定，因此最常用的定义是最后一式——<b>比表面 Gibbs 函数（specific surface Gibbs function）</b>，<i>γ</i> = (∂<i>G</i>/∂<i>A</i>)<sub><i>T</i>,<i>p</i>,<i>n</i><sub>B</sub></sub>。</p></div>
+<p class="source">来源：PChem1_lec23 Surface Chemistry1 20261201.pdf，第 3–4 页。</p>
+</section>
+
+<section id="surface-tension">
+<p class="section-kicker">23.3 · SURFACE TENSION, TEMPERATURE &amp; PRESSURE EFFECTS</p>
+<h2>23.3 表面张力的力学定义、等价证明及温压影响规律</h2>
+<p>由于表面分子受指向内部的净拉力并竭力缩小表面积（<i>A</i>↓），宏观上在液体表面切向存在一种促使表面收缩的力。定义<b>表面张力（surface tension, <i>γ</i>′）</b>为作用于表面单位长度边界上、垂直于边界线且沿表面切向试图收缩表面的力，单位为 <b>N·m<sup>−1</sup></b>，它是表面不对称力场的力学量度。</p>
+<p><b><i>γ</i>′ 与 <i>γ</i> 的数值等价证明</b>：如图所示，在宽度为 <i>l</i> 的金属线框上形成一层肥皂液膜，用外力 <i>F</i> 可逆地将可动横杆向下拉动微小距离 d<i>x</i>。由于液膜有<b>前后两个表面（double-sided）</b>，表面积增量为 d<i>A</i> = 2<i>l</i> d<i>x</i>，而维持可逆平衡所需拉力 <i>F</i> = <i>F</i><sub>up</sub> = <i>γ</i>′(2<i>l</i>)，因此环境所做表面功：</p>
+<div class="equation">d<i>w</i>′ = <i>F</i> d<i>x</i> = <i>γ</i>′(2<i>l</i>) d<i>x</i> = <i>γ</i>′ d<i>A</i> = <i>γ</i> d<i>A</i> &nbsp;&nbsp;⇒&nbsp;&nbsp; <i>γ</i>′ = <i>γ</i> ，&nbsp;&nbsp; J·m<sup>−2</sup> ≡ N·m<sup>−1</sup></div>
+<p>结论：比表面能 <i>γ</i>（能量视角，J·m<sup>−2</sup>）与表面张力 <i>γ</i>′（力学视角，N·m<sup>−1</sup>）虽然物理含义与单位写法不同，但<b>量纲完全相同、数值严格相等</b>，通常统称为表面张力 <i>γ</i>。对于不同类型的两相界面，记为 <i>γ</i><sub>s-g</sub>、<i>γ</i><sub>l-l</sub>、<i>γ</i><sub>s-l</sub>、<i>γ</i><sub>s-s</sub>。</p>
+<figure class="ppt-figure ppt-figure-light">
+<img src="assets/lecture-23/surface-tension-film.webp" alt="双面液膜可动横杆拉动推导表面张力与比表面能等价关系示意图" loading="lazy" decoding="async">
+<figcaption>双面液膜（double-sided）模型：横杆移动 d<i>x</i> 产生 2<i>l</i> d<i>x</i> 的新表面积，直接导出 <i>γ</i>′ = <i>γ</i>。<small>图源：PChem1_lec23 Surface Chemistry1 20261201.pdf，PDF 第 5 页下半页, slide 10</small></figcaption>
+</figure>
+<p><b>温度与压力对纯液体表面张力的影响</b>：由基本方程 d<i>G</i> = −<i>S</i> d<i>T</i> + <i>V</i> d<i>p</i> + ∑<i>μ</i><sub>B</sub> d<i>n</i><sub>B</sub> + <i>γ</i> d<i>A</i> 利用全微分二阶混合偏导相等（Maxwell 关系）：</p>
+<div class="equation">
+<span class="math-frac"><span>∂<i>γ</i></span><span>∂<i>T</i></span></span><sub><i>p</i>,<i>A</i>,<i>n</i><sub>B</sub></sub> = −<span class="math-frac"><span>∂<i>S</i></span><span>∂<i>A</i></span></span><sub><i>T</i>,<i>p</i>,<i>n</i><sub>B</sub></sub> &lt; 0 ，&nbsp;&nbsp;&nbsp;&nbsp;
+<span class="math-frac"><span>∂<i>γ</i></span><span>∂<i>p</i></span></span><sub><i>T</i>,<i>A</i>,<i>n</i><sub>B</sub></sub> = <span class="math-frac"><span>∂<i>V</i></span><span>∂<i>A</i></span></span><sub><i>T</i>,<i>p</i>,<i>n</i><sub>B</sub></sub> ≈ 0
+</div>
+<ul>
+<li><b>温度效应（<i>T</i>↑ ⇒ <i>γ</i>↓）</b>：升温使液体分子热运动加剧，气–液两相密度与性质差异缩小，界面不对称性减弱（且分子由体相移至表面排列更松散、熵增 (∂<i>S</i>/∂<i>A</i>) &gt; 0），因此 <i>γ</i> 随温度升高单调下降，至临界温度 <i>T</i><sub>c</sub> 时气液界面消失，<i>γ</i> → 0。</li>
+<li><b>压力效应（影响极小）</b>：分子由体相移至表面引起的体积变化 (∂<i>V</i>/∂<i>A</i>) 极小，因此普通压力范围内压力对纯液体表面张力几乎无影响（除非高压下气相溶解改变界面组成）。</li>
+</ul>
+<p class="source">来源：PChem1_lec23 Surface Chemistry1 20261201.pdf，第 5–7 页。</p>
+</section>
+
+<section id="dispersion-instability">
+<p class="section-kicker">23.4 · HUGE INTERFACES &amp; THERMODYNAMIC INSTABILITY</p>
+<h2>23.4 高分散体系的热力学不稳定性（1 g 水纳米化定量估算）</h2>
+<p>表面能 <i>γA</i> 正比于界面面积 <i>A</i>。当一定质量的物质被不断粉碎为极小颗粒时，比表面积与颗粒半径成反比（<i>A</i> ∝ 1/<i>r</i>），表面自由能随之暴涨。以 25 °C 下 <b>1 g 纯水</b>（<i>γ</i> ≈ 0.072 J·m<sup>−2</sup>，体积 <i>V</i> ≈ 10<sup>−6</sup> m<sup>3</sup>）为例对比两种分散状态：</p>
+<div class="pchem23-table">
+<table>
+<colgroup><col style="width:24%"><col style="width:22%"><col style="width:22%"><col style="width:32%"></colgroup>
+<thead><tr><th>分散状态（1 g H<sub>2</sub>O, 25 °C）</th><th>总表面积 <i>A</i></th><th>总表面能 <i>γA</i></th><th>热力学意义</th></tr></thead>
+<tbody>
+<tr><td>合并为单个大水滴</td><td>4.85 × 10<sup>−4</sup> m<sup>2</sup></td><td>3.5 × 10<sup>−5</sup> J</td><td>相对体相能量可完全忽略</td></tr>
+<tr><td>分散为大量 <i>r</i> = 10<sup>−9</sup> m（1 nm）小液滴</td><td><b>3000 m<sup>2</sup></b></td><td><b>220 J</b></td><td>足以将这 1 g 水自身升温约 <b>50 K</b>！</td></tr>
+</tbody>
+</table>
+</div>
+<p>因为恒温恒压下自发过程朝总 Gibbs 自由能降低方向进行（Δ<i>G</i> &lt; 0），任何具有巨大界面面积的高分散体系（如纳米颗粒、胶体、雾滴、乳液）在热力学上都是<b>不稳定体系（thermodynamically unstable system）</b>——它们天然具有自发聚并、长大以减小表面积 <i>A</i> 的趋势。</p>
+<p class="source">来源：PChem1_lec23 Surface Chemistry1 20261201.pdf，第 7 页下半页。</p>
+</section>
+
+<section id="young-laplace">
+<p class="section-kicker">23.5 · ADDITIONAL PRESSURE &amp; THE YOUNG–LAPLACE EQUATION</p>
+<h2>23.5 弯曲液面的附加压力与 Young–Laplace 方程</h2>
+<p>对于水平液面，两侧切向表面张力大小相等、方向相反，合力为零，因此液相内部压力等于外压（<i>p</i> = <i>p</i><sub>ex</sub>）。但在<b>弯曲界面（curved interface）</b>上，两侧表面张力不再共线，不能完全抵消，从而产生一个指向<b>曲率中心（center of curvature）</b>的净合力，造成界面两侧的压力差，称为<b>附加压力（additional pressure, Δ<i>p</i>）</b>：</p>
+<ul>
+<li><b>凸液面（convex surface，如小液滴）</b>：合力指向液体内部，故液内压力高于外压（<i>p</i> &gt; <i>p</i><sub>ex</sub>）。</li>
+<li><b>凹液面（concave surface，如润湿毛细管液面）</b>：合力指向液体外部（气相侧），故液内压力低于外压（<i>p</i> &lt; <i>p</i><sub>ex</sub>）。</li>
+</ul>
+<figure class="ppt-figure ppt-figure-light">
+<img src="assets/lecture-23/curved-surface-pressure.webp" alt="凸液面和凹液面表面张力合力方向及附加压力示意图" loading="lazy" decoding="async">
+<figcaption>凸液面附加压力指向液内（<i>p</i> &gt; <i>p</i><sub>ex</sub>），凹液面附加压力指向液外（<i>p</i> &lt; <i>p</i><sub>ex</sub>）；Δ<i>p</i> 始终指向曲率中心。<small>图源：PChem1_lec23 Surface Chemistry1 20261201.pdf，PDF 第 8 页下半页, slide 16</small></figcaption>
+</figure>
+<p><b>Young–Laplace 方程推导</b>：将半径为 <i>r</i> 的球形小液滴沿赤道截面切开，作用于周长 2π<i>r</i> 上的表面张力总和 2π<i>rγ</i> 必须由截面积 π<i>r</i><sup>2</sup> 上的附加压力 Δ<i>p</i> 平衡：</p>
+<div class="equation">Δ<i>p</i> = <span class="math-frac"><span>2π<i>r</i> · <i>γ</i></span><span>π<i>r</i><sup>2</sup></span></span> = <span class="math-frac"><span>2<i>γ</i></span><span><i>r</i></span></span> &nbsp;&nbsp;（单面球形液滴） ，&nbsp;&nbsp;&nbsp;&nbsp; Δ<i>p</i> = <span class="math-frac"><span>4<i>γ</i></span><span><i>r</i></span></span> &nbsp;&nbsp;（双面液膜肥皂泡）</div>
+<p>关键推论：① Δ<i>p</i> ∝ <span class="math-frac"><span>1</span><span><i>r</i></span></span>，<b>曲率半径越小，附加压力越大</b>。若用带阀门的导管连通一大一小两个肥皂泡，打开阀门后气体将从附加压力更大的<b>小泡流向大泡</b>，导致小泡变小、大泡更大。② 该式同样适用于 s-g、s-l、l-l、s-s 等各类弯曲界面。③ 尺度效应：室温下水滴 <i>r</i> = 1 mm 时 Δ<i>p</i> ≈ 200 Pa（1.5 mmHg），可忽略；但当 <i>r</i> = 10<sup>−5</sup> mm（10 nm）时，<b>Δ<i>p</i> ≈ 145 <i>p</i><sup>θ</sup></b>，巨大的内部附加压力会显著改变超细粉体与纳米材料的热力学性质。</p>
+<figure class="ppt-figure ppt-figure-light">
+<img src="assets/lecture-23/young-laplace-droplet.webp" alt="球形液滴赤道截面力学平衡推导Young-Laplace方程及大小气泡连通方向" loading="lazy" decoding="async">
+<figcaption>液滴赤道截面受力平衡导出 Δ<i>p</i> = 2<i>γ</i>/<i>r</i>；小气泡内压高于大气泡，连通时气体由小泡流向大泡。<small>图源：PChem1_lec23 Surface Chemistry1 20261201.pdf，PDF 第 9 页上半页, slide 17</small></figcaption>
+</figure>
+<div class="note"><b>例题精讲：空气中双面液膜气泡内外压差计算（PDF 第 10 页）</b><p>求空气中半径 <i>r</i> = 1 cm = 1 × 10<sup>−2</sup> m、表面张力 <i>γ</i> = 0.040 N·m<sup>−1</sup> 的液膜气泡内外压差 Δ<i>p</i> = <i>p</i><sub>2</sub> − <i>p</i><sub>1</sub>。<br><b>解</b>：气泡液膜存在外表面（半径 <i>r</i><sub>1</sub>）和内表面（半径 <i>r</i><sub>2</sub>），分别应用 Young–Laplace 方程：外侧 <i>p</i>(l) = <i>p</i><sub>1</sub> + <span class="math-frac"><span>2<i>γ</i></span><span><i>r</i><sub>1</sub></span></span>，内侧 <i>p</i>(l) = <i>p</i><sub>2</sub> − <span class="math-frac"><span>2<i>γ</i></span><span><i>r</i><sub>2</sub></span></span>。因液膜极薄 <i>r</i><sub>1</sub> ≈ <i>r</i><sub>2</sub> ≈ <i>r</i>，故 Δ<i>p</i> = <i>p</i><sub>2</sub> − <i>p</i><sub>1</sub> = <span class="math-frac"><span>4<i>γ</i></span><span><i>r</i></span></span> = <span class="math-frac"><span>4 × 0.0400 N·m<sup>−1</sup></span><span>1 × 10<sup>−2</sup> m</span></span> = <b>16.0 Pa</b>。</p></div>
+<figure class="ppt-figure ppt-figure-light">
+<img src="assets/lecture-23/bubble-pressure-example.webp" alt="空气中双面液膜气泡内外表面附加压力叠加例题" loading="lazy" decoding="async">
+<figcaption>气泡双层界面的两次压降叠加：从外气相到液膜内压升 2<i>γ</i>/<i>r</i><sub>1</sub>，再进入气泡内腔再升 2<i>γ</i>/<i>r</i><sub>2</sub>，总压差 4<i>γ</i>/<i>r</i>。<small>图源：PChem1_lec23 Surface Chemistry1 20261201.pdf，PDF 第 10 页上半页, slide 19</small></figcaption>
+</figure>
+<p class="source">来源：PChem1_lec23 Surface Chemistry1 20261201.pdf，第 8–10 页。</p>
+</section>
+
+<section id="kelvin-capillary">
+<p class="section-kicker">23.6 · KELVIN EQUATION &amp; CAPILLARY RISE</p>
+<h2>23.6 弯曲液面的饱和蒸气压（Kelvin 方程）与毛细管液面高度</h2>
+<p>Young–Laplace 方程最经典的推论之一是曲率对平衡蒸气压的影响。在恒定温度 <i>T</i> 与外压下，液滴半径 <i>r</i> 越小，液相内部附加压力 Δ<i>p</i> 越大，由 d<i>μ</i> = <i>V</i><sub>m</sub> d<i>p</i> 可知液相化学势 <i>μ</i>(l) 越高，气–液相平衡 <i>μ</i>(g) = <i>μ</i>(l) 要求气相蒸气压 <i>p</i><sub>v</sub> 也随之升高。</p>
+<p><b>定量推导（Kelvin 方程）</b>：气液平衡满足 d<i>μ</i>(g) = d<i>μ</i>(l)，即 <i>V</i><sub>m</sub><sup>g</sup> d<i>p</i><sub>v</sub> = <i>V</i><sub>m</sub><sup>l</sup> d<i>p</i>。将蒸气视为理想气体（<i>V</i><sub>m</sub><sup>g</sup> = <span class="math-frac"><span><i>RT</i></span><span><i>p</i><sub>v</sub></span></span>）并代入 <i>p</i> = <i>p</i><sub>ex</sub> + Δ<i>p</i> = <i>p</i><sub>ex</sub> + <span class="math-frac"><span>2<i>γ</i></span><span><i>r</i></span></span>，从平面液面（<i>r</i> → ∞，<i>p</i><sub>v</sub> = <i>p</i><sub>v</sub>°）积分到半径 <i>r</i> 的液滴，结合 <i>V</i><sub>m</sub><sup>l</sup> = <span class="math-frac"><span><i>M</i></span><span><i>ρ</i></span></span>：</p>
+<div class="equation">ln <span class="math-frac"><span><i>p</i><sub>v</sub></span><span><i>p</i><sub>v</sub>°</span></span> = <span class="math-frac"><span>2<i>γV</i><sub>m</sub><sup>l</sup></span><span><i>RTr</i></span></span> = <span class="math-frac"><span>2<i>γM</i></span><span><i>RTρr</i></span></span> &nbsp;&nbsp;（<b>Kelvin 方程</b>）</div>
+<p>其中 <i>p</i><sub>v</sub> 为半径 <i>r</i> 小液滴的饱和蒸气压，<i>p</i><sub>v</sub>° 为同温下平面液面的正常饱和蒸气压，<i>M</i> 与 <i>ρ</i> 分别为液体的摩尔质量与密度。该式同样适用于固体小颗粒（将 <i>γ</i> 换为 <i>γ</i><sub>s-g</sub>）。</p>
+<ul>
+<li><b>凸液面（小液滴，<i>r</i> &gt; 0）</b>：<i>p</i><sub>v</sub> &gt; <i>p</i><sub>v</sub>°，液滴越小饱和蒸气压越高。密闭容器内大、小液滴共存时，蒸气会自发从<b>小液滴蒸发并凝结到大液滴上</b>（Ostwald 熟化）。</li>
+<li><b>凹液面（润湿毛细管，<i>r</i> &lt; 0）</b>：<i>p</i><sub>v</sub> &lt; <i>p</i><sub>v</sub>°，毛细管越细，平衡饱和蒸气压越低，因此蒸气在低于正常饱和蒸气压 <i>p</i><sub>v</sub>° 时即可在多孔材料细孔中提前凝结（<b>毛细凝聚，capillary condensation</b>）。</li>
+</ul>
+<figure class="ppt-figure ppt-figure-light">
+<img src="assets/lecture-23/kelvin-vapor-pressure.webp" alt="Kelvin方程及凸液滴蒸气压升高与毛细管凹液面蒸气压降低对比" loading="lazy" decoding="async">
+<figcaption>曲率决定饱和蒸气压方向：小凸液滴 <i>p</i><sub>v</sub> &gt; <i>p</i><sub>v</sub>°；毛细管凹液面 <i>p</i><sub>r</sub> &lt; <i>p</i><sub>0</sub>，更易发生凝结。<small>图源：PChem1_lec23 Surface Chemistry1 20261201.pdf，PDF 第 12 页上半页, slide 23</small></figcaption>
+</figure>
+<p><b>毛细管液面上升高度</b>：半径为 <i>R</i> 的毛细管中，若液体与管壁接触角为 <i>θ</i>，凹液面曲率半径为 <i>R</i>′ = <span class="math-frac"><span><i>R</i></span><span>cos <i>θ</i></span></span>（完全润湿 <i>θ</i> = 0° 时为半球面 <i>R</i>′ = <i>R</i>）。凹液面向上的附加压力 <i>p</i><sub>s</sub> = <span class="math-frac"><span>2<i>γ</i></span><span><i>R</i>′</span></span> 与液柱静水压差 (<i>ρ</i><sub>l</sub> − <i>ρ</i><sub>g</sub>)<i>gh</i> 平衡（通常 <i>ρ</i><sub>l</sub> ≫ <i>ρ</i><sub>g</sub>）：</p>
+<div class="equation"><span class="math-frac"><span>2<i>γ</i> cos <i>θ</i></span><span><i>R</i></span></span> = Δ<i>ρgh</i> ≈ <i>ρ</i><sub>l</sub><i>gh</i> &nbsp;&nbsp;⇒&nbsp;&nbsp; <i>h</i> = <span class="math-frac"><span>2<i>γ</i> cos <i>θ</i></span><span><i>ρ</i><sub>l</sub><i>gR</i></span></span></div>
+<figure class="ppt-figure ppt-figure-light">
+<img src="assets/lecture-23/capillary-rise.webp" alt="毛细管曲率半径与接触角几何关系及液面上升高度公式" loading="lazy" decoding="async">
+<figcaption>毛细上升力学平衡：接触角 <i>θ</i> &lt; 90°（润湿）时液面上升，<i>θ</i> &gt; 90°（不润湿，如水银在玻璃管中）时液面下降。<small>图源：PChem1_lec23 Surface Chemistry1 20261201.pdf，PDF 第 12 页下半页, slide 24</small></figcaption>
+</figure>
+<p class="source">来源：PChem1_lec23 Surface Chemistry1 20261201.pdf，第 10–12 页。</p>
+</section>
+
+<section id="ostwald-freundlich">
+<p class="section-kicker">23.7 · PARTICLE SIZE EFFECT ON SOLUBILITY</p>
+<h2>23.7 固体颗粒尺寸对溶解度的影响（Ostwald–Freundlich 方程）</h2>
+<p>完全相同的化学势推理可以无缝推广到固–液溶解平衡。在给定 <i>T</i>、<i>p</i><sub>ex</sub> 下，大块固体 B(s)（附加压力可忽略）与其饱和溶液（正常溶解度 <i>x</i><sub>B</sub>°）处于平衡：<i>μ</i><sub>B</sub>(s) = <i>μ</i><sub>B</sub>(sln)。若将固体粉碎为纳米颗粒（环境对其做表面功），半径 <i>r</i> 减小导致固体内部附加压力增大、化学势升高：<i>μ</i><sub>B</sub>(s, <i>r</i>) &gt; <i>μ</i><sub>B</sub>(sln)。于是原本对大晶体而言已饱和的溶液（<i>x</i><sub>B</sub>°）对纳米颗粒变成<b>不饱和溶液</b>，小颗粒继续溶解，直至平衡溶解度升至 <i>x</i><sub>B</sub> &gt; <i>x</i><sub>B</sub>°。</p>
+<div class="equation">ln <span class="math-frac"><span><i>x</i><sub>B</sub></span><span><i>x</i><sub>B</sub>°</span></span> = <span class="math-frac"><span>2<i>γ</i><sub>s-l</sub><i>M</i><sub>B</sub></span><span><i>RTρ</i><sub>B</sub><i>r</i></span></span> &nbsp;&nbsp;（<b>Ostwald–Freundlich 方程</b>）</div>
+<p>其中 <i>x</i><sub>B</sub> 为半径 <i>r</i> 小颗粒的溶解度，<i>x</i><sub>B</sub>° 为大块固体的正常溶解度，<i>γ</i><sub>s-l</sub> 为固–液界面张力，<i>M</i><sub>B</sub>、<i>ρ</i><sub>B</sub> 分别为溶质的摩尔质量与固体密度。结论：<b>固体颗粒越小，溶解度越大</b>。在化学沉淀实验（如重量分析的晶形沉淀“陈化”过程）中，细小微晶不断溶解而大晶体不断长大，正是利用这一原理得到颗粒粗大、易过滤且纯度更高的沉淀。</p>
+<figure class="ppt-figure ppt-figure-light">
+<img src="assets/lecture-23/ostwald-freundlich.webp" alt="固体纳米颗粒化学势升高导致溶解度大于正常溶解度的定性机制" loading="lazy" decoding="async">
+<figcaption>纳米化使固相化学势 <i>μ</i><sub>B</sub>(s, <i>r</i>) 高于大块晶体饱和溶液的化学势，驱动小颗粒进一步溶解（<i>x</i><sub>B</sub> &gt; <i>x</i><sub>B</sub>°）。<small>图源：PChem1_lec23 Surface Chemistry1 20261201.pdf，PDF 第 13 页上半页, slide 25</small></figcaption>
+</figure>
+<p class="source">来源：PChem1_lec23 Surface Chemistry1 20261201.pdf，第 13 页。</p>
+</section>
+
+<section id="gibbs-thomson">
+<p class="section-kicker">23.8 · PARTICLE SIZE EFFECT ON MELTING POINT</p>
+<h2>23.8 固体颗粒尺寸对熔点的影响（Gibbs–Thomson 方程）</h2>
+<p>在 1 atm 的正常熔点 <i>T</i><sub>m</sub>° 处，大块固体与液相处于平衡：<i>μ</i>(s) = <i>μ</i>(l)。若将固体转化为半径极小的纳米颗粒，由于界面附加压力使其固相化学势升高，在 <i>T</i><sub>m</sub>° 时便出现 <i>μ</i>(s, <i>r</i>) &gt; <i>μ</i>(l)——固体会自发熔化。要重新恢复固–液两相平衡，必须降低温度以压低固相相对于液相的化学势，因此纳米颗粒的实际熔点低于正常熔点（<b><i>T</i><sub>m</sub> &lt; <i>T</i><sub>m</sub>°</b>，颗粒越小越容易熔化）。</p>
+<div class="equation">ln <span class="math-frac"><span><i>T</i><sub>m</sub></span><span><i>T</i><sub>m</sub>°</span></span> = −<span class="math-frac"><span>2<i>γ</i><sub>s-l</sub><i>M</i></span><span>Δ<sub>s</sub><sup>l</sup><i>H</i><sub>m</sub> · <i>ρr</i></span></span> &nbsp;&nbsp;（<b>Gibbs–Thomson 方程</b>）</div>
+<p>其中 Δ<sub>s</sub><sup>l</sup><i>H</i><sub>m</sub> &gt; 0 为物质的摩尔熔化焓，等号右侧的负号直接给出 <i>T</i><sub>m</sub> &lt; <i>T</i><sub>m</sub>°。例如金（Au）的块体熔点高达 1064 °C，但粒径降至 2–3 nm 时熔点可骤降数百摄氏度。（注：讲义第 14、17 页拼作 “Gibbs-Thompson eq.”，标准人名拼写为 <b>Gibbs–Thomson</b>，以纪念 William Thomson / Lord Kelvin。）</p>
+<figure class="ppt-figure ppt-figure-light">
+<img src="assets/lecture-23/gibbs-thomson-melting.webp" alt="纳米固体颗粒化学势高于液相导致熔点降低的定性机制" loading="lazy" decoding="async">
+<figcaption>在正常熔点 <i>T</i><sub>m</sub>° 处纳米颗粒 <i>μ</i>(s, <i>r</i>) &gt; <i>μ</i>(l)，故熔点下降（<i>T</i><sub>m</sub> &lt; <i>T</i><sub>m</sub>°）。<small>图源：PChem1_lec23 Surface Chemistry1 20261201.pdf，PDF 第 14 页上半页, slide 27</small></figcaption>
+</figure>
+<p class="source">来源：PChem1_lec23 Surface Chemistry1 20261201.pdf，第 14 页。</p>
+</section>
+
+<section id="metastable-summary">
+<p class="section-kicker">23.9 · METASTABLE PHASE EQUILIBRIUM &amp; EQUATION MAP</p>
+<h2>23.9 亚稳相平衡与全讲公式总览</h2>
+<p>相变并非一跨越平衡相界线就会瞬间发生，而是常常出现滞后现象——称为<b>相变惯性（phase transition inertia）</b>。根本原因在于：<b>新相晶核/液滴/气泡的生成必然伴随新相界面的产生，需要付出额外的界面能代价 <i>γA</i></b>。在相图上越过相界线却尚未发生相变的体系，处于<b>亚稳相（metastable phase）</b>，本讲重点讨论三类典型亚稳态：</p>
+<div class="pchem23-table">
+<table>
+<colgroup><col style="width:18%"><col style="width:20%"><col style="width:32%"><col style="width:30%"></colgroup>
+<thead><tr><th>亚稳相类型</th><th>所处相图区域</th><th>微观阻碍机制（曲率效应）</th><th>定量条件与实验对策</th></tr></thead>
+<tbody>
+<tr><td><b>过饱和蒸气</b><br>(Supersaturated vapor)</td><td>液相区（A）</td><td>最初凝结的微液滴半径极小，其平衡蒸气压 <i>p</i><sub>v</sub> 远高于平面 <i>p</i><sub>v</sub>°</td><td><i>p</i><sub>v</sub> &gt; <i>p</i> &gt; <i>p</i><sub>v</sub>°；引入凝结核（如人工降雨碘化银）打破亚稳态</td></tr>
+<tr><td><b>过热液体</b><br>(Superheated liquid)</td><td>气相区（B）</td><td>初生微小气泡承受极大附加压力 Δ<i>p</i>，泡内需达 <i>p</i><sup>θ</sup> + Δ<i>p</i> 才能长出</td><td><i>T</i><sub>b</sub> &gt; <i>T</i><sub>b</sub>°；加入沸石/毛细管提供气化中心防止暴沸</td></tr>
+<tr><td><b>过冷液体</b><br>(Supercooled liquid)</td><td>固相区（C）</td><td>初生微小晶核熔点 <i>T</i><sub>m</sub> 低于正常熔点 <i>T</i><sub>m</sub>°</td><td><i>T</i><sub>m</sub> &lt; <i>T</i> &lt; <i>T</i><sub>m</sub>°；投入晶种或搅拌促发结晶</td></tr>
+</tbody>
+</table>
+</div>
+<p>对于<b>过热液体</b>，设外压为标准大气压 <i>p</i><sup>θ</sup>，微气泡能够长大沸腾的临界蒸气压为 <i>p</i><sub>v</sub> = <i>p</i><sup>θ</sup> + Δ<i>p</i>。将其与正常沸点 <i>T</i><sub>b</sub>°（<i>p</i><sub>v</sub> = <i>p</i><sup>θ</sup>）联立代入 Clausius–Clapeyron 方程，即可定量计算实际过热沸点 <i>T</i><sub>b</sub>：</p>
+<div class="equation">ln <span class="math-frac"><span><i>p</i><sup>θ</sup> + Δ<i>p</i></span><span><i>p</i><sup>θ</sup></span></span> = <span class="math-frac"><span>Δ<sub>l</sub><sup>g</sup><i>H</i><sub>m</sub></span><span><i>R</i></span></span> <span style="font-size:1.25em">(</span><span class="math-frac"><span>1</span><span><i>T</i><sub>b</sub>°</span></span> − <span class="math-frac"><span>1</span><span><i>T</i><sub>b</sub></span></span><span style="font-size:1.25em">)</span></div>
+<figure class="ppt-figure ppt-figure-light">
+<img src="assets/lecture-23/metastable-phase-diagram.webp" alt="水相图中过饱和蒸气、过热液体、过冷液体三个亚稳态位置" loading="lazy" decoding="async">
+<figcaption>水的相图与三种亚稳相（A 过饱和蒸气、B 过热液体、C 过冷液体）的跨越方向。<small>图源：PChem1_lec23 Surface Chemistry1 20261201.pdf，PDF 第 15 页上半页, slide 29</small></figcaption>
+</figure>
+<figure class="ppt-figure ppt-figure-light">
+<img src="assets/lecture-23/superheated-liquid.webp" alt="大气泡与小气泡压力对比及过热液体沸点Clausius-Clapeyron方程" loading="lazy" decoding="async">
+<figcaption>大汽泡 Δ<i>p</i> 可忽略，在 <i>T</i><sub>b</sub>° 沸腾；初生小气泡需克服 <i>p</i><sup>θ</sup> + Δ<i>p</i>，导致沸点升至 <i>T</i><sub>b</sub> &gt; <i>T</i><sub>b</sub>°。<small>图源：PChem1_lec23 Surface Chemistry1 20261201.pdf，PDF 第 15 页下半页, slide 30</small></figcaption>
+</figure>
+
+<h3>全讲核心方程总览</h3>
+<p>上述所有现象——从气泡压差、毛细上升、纳米高溶解度/低熔点到过冷/过热/过饱和——本质上都是<b>由表面张力 <i>γ</i> 引起的弯曲界面现象</b>。复习时按“基本方程 → Young–Laplace → 四大应用方程”一条主线串联即可：</p>
+<figure class="ppt-figure ppt-figure-light">
+<img src="assets/lecture-23/surface-summary.webp" alt="表面化学第一讲核心公式总览卡片" loading="lazy" decoding="async">
+<figcaption>本讲核心公式汇总：含界面项的 d<i>G</i>、Young–Laplace、Kelvin、Ostwald–Freundlich、Gibbs–Thomson 与过热沸点方程。<small>图源：PChem1_lec23 Surface Chemistry1 20261201.pdf，PDF 第 17 页, slide 33</small></figcaption>
+</figure>
+
+<details><summary>考前自查四问（点击展开）</summary>
+<ul>
+<li><b>为什么肥皂泡用 4<i>γ</i>/<i>r</i> 而液滴用 2<i>γ</i>/<i>r</i>？</b> 空气中的肥皂泡有内外两个气–液界面（双面液膜），附加压力叠加两次；液体中的单个气泡或空气中的液滴只有一个界面，故用 2<i>γ</i>/<i>r</i>。</li>
+<li><b>Kelvin 方程中凸液面与凹液面怎么区分正负号？</b> 凸液面（液滴）取 <i>r</i> &gt; 0，<i>p</i><sub>v</sub> &gt; <i>p</i><sub>v</sub>°；凹液面（润湿毛细管）曲率中心在气相侧，取 <i>r</i> &lt; 0，<i>p</i><sub>v</sub> &lt; <i>p</i><sub>v</sub>°。</li>
+<li><b>为什么纳米颗粒同时具有“更高溶解度”和“更低熔点”？</b> 两者根源完全相同：极小曲率半径带来巨大内部附加压力，使固相化学势 <i>μ</i>(s, <i>r</i>) 显著高于块体固相，从而更容易转入液相（溶解或熔化）。</li>
+<li><b>实验室蒸馏为什么要在液体沸腾前加入沸石？</b> 沸石多孔结构中吸附的微小空气泡可作为现成的气化核，避免从零生成极小曲率半径气泡时遭遇巨大 Δ<i>p</i>，从而消除过热暴沸风险。</li>
+</ul>
+</details>
+
+<div class="pchem23-nav-bar">
+<a href="lesson-21.html">← 前一讲：电化学（二） · 从电动势到热力学</a>
+<a href="index.html">课程目录 →</a>
+</div>
+
+<p class="source">来源：PChem1_lec23 Surface Chemistry1 20261201.pdf（共 17 页，33 张幻灯片）。</p>
+</section>
+</article>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

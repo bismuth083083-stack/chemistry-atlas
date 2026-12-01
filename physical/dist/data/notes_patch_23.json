@@ -1,0 +1,47 @@
+[
+  {
+    "title": "第23课：23.1 界面化学导论、表面分子的不对称受力与表面功",
+    "href": "lesson-23.html#interface-work",
+    "keywords": "表面化学 界面化学 胶体 表面分子 不对称受力 表面功 dw'=γdA"
+  },
+  {
+    "title": "第23课：23.2 比表面能与含界面项的热力学基本方程",
+    "href": "lesson-23.html#surface-energy",
+    "keywords": "比表面能 γA 热力学基本方程 比表面Gibbs函数 (∂G/∂A)"
+  },
+  {
+    "title": "第23课：23.3 表面张力的力学定义、等价证明及温压影响规律",
+    "href": "lesson-23.html#surface-tension",
+    "keywords": "表面张力 双面液膜 γ'=γ 温度对表面张力的影响 Maxwell关系 压力效应"
+  },
+  {
+    "title": "第23课：23.4 高分散体系的热力学不稳定性（1 g 水纳米化定量估算）",
+    "href": "lesson-23.html#dispersion-instability",
+    "keywords": "高分散体系 纳米水滴 3000 m2 220 J 热力学不稳定 自发聚并"
+  },
+  {
+    "title": "第23课：23.5 弯曲液面的附加压力与 Young–Laplace 方程",
+    "href": "lesson-23.html#young-laplace",
+    "keywords": "附加压力 Δp 凸液面 凹液面 Young-Laplace 2γ/r 4γ/r 双面气泡 例题"
+  },
+  {
+    "title": "第23课：23.6 弯曲液面的饱和蒸气压（Kelvin 方程）与毛细管液面高度",
+    "href": "lesson-23.html#kelvin-capillary",
+    "keywords": "Kelvin方程 饱和蒸气压 毛细凝聚 毛细上升 接触角 2γcosθ/R=Δρgh"
+  },
+  {
+    "title": "第23课：23.7 固体颗粒尺寸对溶解度的影响（Ostwald–Freundlich 方程）",
+    "href": "lesson-23.html#ostwald-freundlich",
+    "keywords": "Ostwald-Freundlich方程 纳米颗粒溶解度 陈化 固液界面张力"
+  },
+  {
+    "title": "第23课：23.8 固体颗粒尺寸对熔点的影响（Gibbs–Thomson 方程）",
+    "href": "lesson-23.html#gibbs-thomson",
+    "keywords": "Gibbs-Thomson方程 纳米颗粒熔点降低 摩尔熔化焓"
+  },
+  {
+    "title": "第23课：23.9 亚稳相平衡与全讲公式总览",
+    "href": "lesson-23.html#metastable-summary",
+    "keywords": "亚稳相平衡 过饱和蒸气 过热液体 过冷液体 Clausius-Clapeyron 暴沸 沸石 公式汇总"
+  }
+]

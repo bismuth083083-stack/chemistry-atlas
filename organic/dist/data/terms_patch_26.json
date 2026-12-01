@@ -1,0 +1,125 @@
+[
+  {
+    "slug": "infrared-spectroscopy",
+    "zh": "红外光谱",
+    "en": "Infrared spectroscopy (IR)",
+    "category": "波谱解析",
+    "definition": "利用分子吸收中红外辐射（4000–400 cm⁻¹）激发化学键振动，从而鉴别官能团的吸收光谱技术。",
+    "expanded": "吸收位置由化学键力常数与成键原子折合质量共同决定；只有振动时引起偶极矩变化的模式才具有红外活性。",
+    "properties": [
+      "非破坏性分析",
+      "横坐标为波数 cm⁻¹，纵坐标为透光率 %T"
+    ],
+    "confusions": "红外光谱主要确定官能团，难以单独确定完整碳骨架连接方式。",
+    "related": [
+      "wavenumber",
+      "fingerprint-region"
+    ],
+    "source": "第26课"
+  },
+  {
+    "slug": "wavenumber",
+    "zh": "波数",
+    "en": "Wavenumber",
+    "category": "波谱解析",
+    "definition": "波长的倒数（ν̃ = 1/λ），单位通常为 cm⁻¹，与频率和光子能量成正比。",
+    "expanded": "中红外区 2.5–25 μm 对应 4000–400 cm⁻¹。波数越高代表振动频率与对应光子能量越高。",
+    "properties": [
+      "与能量成正比",
+      "有机红外谱图自左向右递减"
+    ],
+    "confusions": "波数不是频率本身，两者相差光速因子 c。",
+    "related": [
+      "infrared-spectroscopy"
+    ],
+    "source": "第26课"
+  },
+  {
+    "slug": "fingerprint-region",
+    "zh": "指纹区",
+    "en": "Fingerprint region",
+    "category": "波谱解析",
+    "definition": "红外光谱低波数区（约 1500–500 cm⁻¹），富含单键伸缩与弯曲耦合吸收，具有高度分子专一性。",
+    "expanded": "不同化合物即使官能团相同，指纹区吸收图样也几乎完全不同，可用于与标准谱图逐峰比对确证。",
+    "properties": [
+      "峰形密集复杂",
+      "用于确证化合物身份"
+    ],
+    "confusions": "通常不优先在指纹区逐个指认孤立官能团，应先看 4000–1500 cm⁻¹ 官能团区。",
+    "related": [
+      "infrared-spectroscopy"
+    ],
+    "source": "第26课"
+  },
+  {
+    "slug": "mass-spectrometry",
+    "zh": "质谱",
+    "en": "Mass spectrometry (MS)",
+    "category": "波谱解析",
+    "definition": "将样品离子化后按质荷比（m/z）分离检测的分析方法，用于测定分子量、分子式及碎片结构。",
+    "expanded": "质谱不涉及电磁辐射的吸收或发射。高分辨质谱（HRMS）可凭精确质量直接确定分子式，结合 M+1/M+2 同位素峰可识别 Cl、Br、S 等元素。",
+    "properties": [
+      "仅检测带电离子",
+      "样品用量极微但具有破坏性"
+    ],
+    "confusions": "基峰是相对丰度 100% 的最强峰，不一定是分子离子峰 M⁺。",
+    "related": [
+      "molecular-ion",
+      "base-peak",
+      "nitrogen-rule"
+    ],
+    "source": "第26课"
+  },
+  {
+    "slug": "molecular-ion",
+    "zh": "分子离子",
+    "en": "Molecular ion ([M]+•)",
+    "category": "波谱解析",
+    "definition": "中性分子在电子轰击下失去一个电子后形成的自由基阳离子，其 m/z 对应化合物的分子量。",
+    "expanded": "分子离子可进一步裂解为阳离子碎片与中性自由基；对于支链烷烃或醇，分子离子峰往往很弱甚至消失。",
+    "properties": [
+      "同时带正电荷与未成对电子",
+      "位于完整谱图高 m/z 端（不含同位素峰）"
+    ],
+    "confusions": "醇类质谱中最高质量峰常是 M−18 脱水峰，而非真正的 M⁺。",
+    "related": [
+      "mass-spectrometry",
+      "base-peak"
+    ],
+    "source": "第26课"
+  },
+  {
+    "slug": "base-peak",
+    "zh": "基峰",
+    "en": "Base peak",
+    "category": "波谱解析",
+    "definition": "质谱图中强度最高、相对丰度人为定为 100% 的离子峰。",
+    "expanded": "基峰通常对应最稳定或生成路径最优势的碎片离子，其余各峰均以基峰的百分比表示。",
+    "properties": [
+      "相对丰度恒为 100%"
+    ],
+    "confusions": "基峰与分子离子峰是两个独立概念，二者不必重合。",
+    "related": [
+      "molecular-ion",
+      "mass-spectrometry"
+    ],
+    "source": "第26课"
+  },
+  {
+    "slug": "nitrogen-rule",
+    "zh": "氮规则",
+    "en": "Nitrogen rule",
+    "category": "波谱解析",
+    "definition": "含奇数个氮原子的有机中性分子具有奇数名义分子量，含零个或偶数个氮原子则具有偶数名义分子量。",
+    "expanded": "该规则源于氮原子原子量（14，偶数）与化合价（3，奇数）的奇偶不匹配。单键裂解含氮分子离子常产生偶数 m/z 的重要碎片。",
+    "properties": [
+      "适用于含 C、H、O、N、S、卤素的常见有机分子"
+    ],
+    "confusions": "仅针对中性分子的分子离子（奇电子离子），偶电子碎片离子的奇偶性正好相反。",
+    "related": [
+      "mass-spectrometry",
+      "molecular-ion"
+    ],
+    "source": "第26课"
+  }
+]

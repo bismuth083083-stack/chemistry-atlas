@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>26 红外光谱与质谱 · 有机化学知识库</title>
+<meta name="description" content="红外光谱（IR）物理基础、振动模式、官能团特征峰与共轭效应，以及质谱（MS）电子轰击离子化、HRMS、同位素峰、氮规则与各类裂解规律，含课件原图、课后题精讲与15题测验。">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="content.css">
+<link rel="stylesheet" href="org26.css">
+<link rel="stylesheet" href="ppt-figures.css">
+<link rel="stylesheet" href="lecture-02.css">
+<link rel="stylesheet" href="custom.css">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#07111f">
+</head>
+<body>
+<header class="topbar">
+<a class="brand" href="index.html"><span class="mark">C</span><span>有机化学知识库</span></a>
+<label class="search"><span>⌕</span><input id="global-search" placeholder="搜索笔记、中文名或英文名…" aria-label="搜索知识库"><kbd>⌘ K</kbd></label>
+<button id="theme" class="icon-button" title="切换明暗主题">◐</button>
+</header>
+<aside class="sidebar">
+<nav>
+<p class="nav-label">知识库</p>
+<a href="index.html"><span>◫</span>课程笔记</a>
+<a href="terms.html"><span>Aa</span>双语词条库</a>
+<p class="nav-label">有机化学 I</p>
+<a href="lesson-01.html"><span>01</span>介绍与回顾</a>
+<a href="lesson-02.html"><span>02</span>酸碱与分子轨道</a>
+<a href="lesson-03.html"><span>03</span>酸碱理论</a>
+<a href="lesson-04.html"><span>04</span>烷烃与系统命名</a>
+<a href="lesson-05.html"><span>05</span>异构、构象与反应</a>
+<a href="lesson-06.html"><span>06</span>自由基、热力学与动力学</a>
+<a href="lesson-07.html"><span>07</span>反应选择性与活性中间体</a>
+<a href="lesson-08.html"><span>08</span>手性、对映体与 R/S 构型</a>
+<a href="lesson-09.html"><span>09</span>Fischer 投影式与光学活性</a>
+<a href="lesson-10.html"><span>10</span>卤代烷与 SN2 亲核取代</a>
+<a href="lesson-11.html"><span>11</span>SN2底物效应、SN1与重排</a>
+<a href="lesson-12.html"><span>12</span>E1/E2消除与取代竞争</a>
+<a href="lesson-13.html"><span>13</span>卤代烷反应、有机金属与烯丙位溴化</a>
+<a href="lesson-14.html"><span>14</span>烯烃的结构与性质</a>
+<a href="lesson-15.html"><span>15</span>烯烃的稳定性与制备</a>
+<a href="lesson-16.html"><span>16</span>烯烃加成Ⅰ：HX 加成与水合</a>
+<a href="lesson-17.html"><span>17</span>烯烃加成Ⅱ：硼氢化、卤化与卤代醇</a>
+<a href="lesson-18.html"><span>18</span>烯烃反应Ⅲ：催化加氢、卡宾与氧化加成</a>
+<a href="lesson-19.html"><span>19</span>烯烃反应Ⅳ：氧化断裂、聚合与复分解</a>
+<a href="lesson-20.html"><span>20</span>炔烃Ⅰ：结构、酸性与制备</a>
+<a href="lesson-22.html"><span>22</span>醇Ⅰ：命名、结构与酸性</a>
+<a href="lesson-23.html"><span>23</span>醇Ⅱ：合成、羰基还原与硫醇</a>
+<a href="lesson-24.html"><span>24</span>醇Ⅲ：氧化、磺酸酯与卤代转化</a>
+<a class="active" href="lesson-26.html"><span>26</span>红外光谱与质谱</a>
+<div class="org26-outline" aria-label="第26课章节">
+<a href="#ir-intro"><span>26.1</span>吸收光谱与波数</a>
+<a href="#ir-vibrations"><span>26.2</span>分子振动与红外活性</a>
+<a href="#ir-instrument"><span>26.3</span>红外光谱仪原理</a>
+<a href="#ir-hydrocarbons"><span>26.4</span>官能团区与烃类特征峰</a>
+<a href="#ir-heteroatoms"><span>26.5</span>O–H、N–H 与羰基吸收</a>
+<a href="#ms-basics"><span>26.6</span>质谱与电子轰击离子化</a>
+<a href="#ms-formula"><span>26.7</span>HRMS、同位素峰与氮规则</a>
+<a href="#ms-alkanes"><span>26.8</span>烷烃裂解规律</a>
+<a href="#ms-functional"><span>26.9</span>共振碎片与醇类裂解</a>
+<a href="#homework-review"><span>26.10</span>课后习题与测验</a>
+</div>
+<a href="sn-e-summary.html"><span>◆</span>SN1/SN2/E1/E2 总结</a>
+<a href="resonance.html"><span>↔</span>共振专题</a>
+</nav>
+<div class="privacy"><span>●</span><div><b>私人知识库</b><small>仅所有者可访问</small></div></div>
+</aside>
+
+<main class="workspace article org26">
+<a class="back" href="index.html">← 返回课程笔记</a>
+<header class="article-head">
+<p class="eyebrow">LECTURE 26 · CHAPTER 12-1-2 · INFRARED SPECTROSCOPY &amp; MASS SPECTROMETRY</p>
+<h1>红外光谱与质谱</h1>
+<p>用分子振动指纹锁定官能团，用精确质量、同位素峰与碎片裂解反推碳骨架与分子式。</p>
+<div><span>结构解析</span><span>红外特征峰</span><span>同位素与氮规则</span><span>裂解机理</span><span>21幅课件原图</span></div>
+</header>
+
+<nav class="org26-jump" aria-label="本课目录">
+<a href="#ir-intro">26.1 吸收光谱与波数</a>
+<a href="#ir-vibrations">26.2 分子振动与红外活性</a>
+<a href="#ir-instrument">26.3 红外光谱仪原理</a>
+<a href="#ir-hydrocarbons">26.4 官能团区与烃类吸收</a>
+<a href="#ir-heteroatoms">26.5 O–H、N–H 与羰基吸收</a>
+<a href="#ms-basics">26.6 质谱与电子轰击离子化</a>
+<a href="#ms-formula">26.7 HRMS、同位素峰与氮规则</a>
+<a href="#ms-alkanes">26.8 烷烃裂解规律</a>
+<a href="#ms-functional">26.9 共振碎片与醇类裂解</a>
+<a href="#homework-review">26.10 课后习题、勘误与测验</a>
+</nav>
+
+<section id="ir-intro">
+<p class="section-kicker">26.1 · ELECTROMAGNETIC RADIATION &amp; IR PRINCIPLES</p>
+<h2>26.1 吸收光谱、波数与红外光谱物理基础</h2>
+<p>鉴定未知有机化合物的结构是有机化学最核心的任务之一。经典的化学鉴别法与元素分析对于从未合成过的复杂分子往往力不从心，且会消耗样品；现代有机结构解析主要依赖<b>光谱技术（spectroscopic techniques）</b>与<b>质谱（mass spectrometry, MS）</b>。大多数吸收光谱具有<b>非破坏性（nondestructive）</b>、样品用量极少的优势，能够直接给出分子内化学键与电子环境的信息。</p>
+<p><b>吸收光谱（absorption spectroscopy）</b>测量样品在不同波长（或频率）光照下的吸光或透光程度。可见光、紫外光、红外光、微波和无线电波均属于<b>电磁辐射（electromagnetic radiation）</b>，在真空中均以光速 <i>c</i> ≈ 3.0 × 10<sup>10</sup> cm·s<sup>−1</sup> 传播，区别仅在于<b>频率（frequency, <i>ν</i>）</b>与<b>波长（wavelength, <i>λ</i>）</b>。电磁波的能量以无质量的<b>光子（photon）</b>形式量子化传递，红外光谱习惯使用<b>波数（wavenumber, <i>ν̃</i>）</b>表示，它与频率和光子能量成正比，单位为 cm<sup>−1</sup>：</p>
+<div class="formula"><i>νλ</i> = <i>c</i> &nbsp;&nbsp;⇒&nbsp;&nbsp; <i>λ</i> = <span class="math-frac"><span><i>c</i></span><span><i>ν</i></span></span> ，&nbsp;&nbsp; <i>ν̃</i> (cm<sup>−1</sup>) = <span class="math-frac"><span>1</span><span><i>λ</i> (cm)</span></span> ，&nbsp;&nbsp; <i>E</i> = <i>hν</i> = <span class="math-frac"><span><i>hc</i></span><span><i>λ</i></span></span> = <i>hcν̃</i></div>
+<p>其中 <i>h</i> = 6.626 × 10<sup>−34</sup> J·s = 6.626 × 10<sup>−37</sup> kJ·s 为普朗克常数。不同波段的电磁波激发不同层级的分子跃迁：X 射线和远紫外导致电离，近紫外和可见光激发电子跃迁，<b>红外光（IR）激发分子振动（molecular vibrations）</b>，微波激发转动，射频激发核自旋跃迁（NMR）。</p>
+<div class="org26-table">
+<table>
+<colgroup><col style="width:18%"><col style="width:24%"><col style="width:24%"><col style="width:34%"></colgroup>
+<thead><tr><th>红外分区</th><th>波长范围（μm）</th><th>对应波数（cm<sup>−1</sup>）</th><th>有机结构解析用途</th></tr></thead>
+<tbody>
+<tr><td><b>近红外区</b></td><td>0.8–2.5 μm</td><td>12500–4000 cm<sup>−1</sup></td><td>倍频与合频吸收，常用于无损定量分析</td></tr>
+<tr><td><b>中红外区</b></td><td><b>2.5–25 μm</b></td><td><b>4000–400 cm<sup>−1</sup></b></td><td><b>有机红外光谱核心区</b>：官能团区与指纹区均在此范围内</td></tr>
+<tr><td><b>远红外区</b></td><td>25–500 μm</td><td>400–20 cm<sup>−1</sup></td><td>重原子骨架振动与晶格振动</td></tr>
+</tbody>
+</table>
+</div>
+<figure class="ppt-figure ppt-figure-light">
+<img src="assets/lecture-26/em-spectrum.webp" alt="电磁波谱的能量、波长分布及对应的分子跃迁类型" loading="lazy" decoding="async">
+<figcaption>电磁波谱各波段对应的波长、能量与分子效应：红外光能量处于 1–40 kJ·mol<sup>−1</sup> 量级，恰好匹配共价键振动能级差。<small>图源：Org. Chem. Lect. 26 (Chapter 12-1-2), slide 5</small></figcaption>
+</figure>
+<p class="source">来源：Org. Chem. Lect. 26 (Chapter 12-1-2)，slides 3–5；换算关系 1 μm = 10<sup>−4</sup> cm。</p>
+</section>
+
+<section id="ir-vibrations">
+<p class="section-kicker">26.2 · MOLECULAR VIBRATIONS &amp; IR SELECTION RULE</p>
+<h2>26.2 分子振动模式、键强/质量规律与红外活性判据</h2>
+<p>共价键并非刚性细棍，而是不断振动的弹性弹簧。分子振动主要分为改变键长的<b>伸缩振动（stretching vibrations）</b>——包括<b>对称伸缩（symmetric）</b>与<b>反对称伸缩（antisymmetric）</b>，以及改变键角的<b>弯曲振动（bending vibrations）</b>——包括<b>剪式（scissoring）</b>、<b>面内摇摆（rocking）</b>、<b>面外摇摆（wagging）</b>和<b>扭曲（twisting）</b>。通常伸缩振动所需能量高于弯曲振动，因此在谱图中出现在更高波数一侧。</p>
+<p>用简谐振子模型（Hooke 定律）可以直观把握伸缩波数的两个核心规律：<b>键越强（力常数 <i>k</i> 越大），振动波数越高；成键原子折合质量 <i>μ</i> 越大，振动波数越低</b>。</p>
+<div class="formula"><i>ν̃</i> = <span class="math-frac"><span>1</span><span>2π<i>c</i></span></span> √<span class="math-frac"><span><i>k</i></span><span><i>μ</i></span></span> ，&nbsp;&nbsp; <i>μ</i> = <span class="math-frac"><span><i>m</i><sub>1</sub><i>m</i><sub>2</sub></span><span><i>m</i><sub>1</sub> + <i>m</i><sub>2</sub></span></span></div>
+<div class="org26-table">
+<table>
+<colgroup><col style="width:24%"><col style="width:36%"><col style="width:40%"></colgroup>
+<thead><tr><th>控制规律</th><th>典型化学键对照</th><th>伸缩波数变化趋势</th></tr></thead>
+<tbody>
+<tr><td><b>键能相近，原子质量增大 → 波数降低</b></td><td>C–H（420 kJ·mol<sup>−1</sup>）→ C–D（420 kJ·mol<sup>−1</sup>）→ C–C（350 kJ·mol<sup>−1</sup>）</td><td>3000 cm<sup>−1</sup> → 2100 cm<sup>−1</sup> → 1200 cm<sup>−1</sup>（氘代同位素效应使 C–D 明显红移）</td></tr>
+<tr><td><b>原子质量相近，键级/键能增大 → 波数升高</b></td><td>C–C → C=C → C≡C；C–N → C=N → C≡N；C–O → C=O</td><td>1200 → 1660 → 2200 cm<sup>−1</sup>；1200 → 1650 → 2200 cm<sup>−1</sup>；1100 → 1700 cm<sup>−1</sup></td></tr>
+</tbody>
+</table>
+</div>
+<figure class="ppt-figure ppt-figure-light">
+<img src="assets/lecture-26/molecular-vibrations.webp" alt="分子伸缩振动、弯曲振动示意图以及键能与原子质量对伸缩频率的影响表" loading="lazy" decoding="async">
+<figcaption>对称/反对称伸缩与四种弯曲振动模式，以及键能和原子质量对典型共价键伸缩波数的定量影响。<small>图源：Org. Chem. Lect. 26 (Chapter 12-1-2), slide 6</small></figcaption>
+</figure>
+<p>并非所有分子振动都能吸收红外光。极性键可看作由弹簧连接的正负电荷中心：当电磁波的<b>交变电场（electric field）</b>与分子偶极矩方向一致时，键被压缩、偶极矩减小；电场反向时，键被拉伸、偶极矩增大。如果交变电场的频率恰好等于该键的固有振动频率，能量就会被吸收。</p>
+<div class="note"><b>红外活性（IR-active）的核心选律</b><p>只有<b>在振动过程中引起分子偶极矩变化（Δ<i>μ</i> ≠ 0）</b>的振动模式才是红外活性的。完全对称、偶极矩在伸缩过程中始终为零的键（例如乙炔 H–C≡C–H 或对称内炔 R–C≡C–R 的 C≡C 伸缩）属于<b>红外非活性（IR-inactive）</b>，在红外光谱中不产生吸收峰或峰极弱。</p></div>
+<figure class="ppt-figure ppt-figure-light">
+<img src="assets/lecture-26/dipole-spring.webp" alt="氟化氢分子偶极在交变电场中被压缩和拉伸的弹簧模型" loading="lazy" decoding="async">
+<figcaption>偶极弹簧模型：外加电场与偶极同向时键压缩、偶极矩减小；反向时键拉伸、偶极矩增大，从而与红外辐射耦合。<small>图源：Org. Chem. Lect. 26 (Chapter 12-1-2), slide 7</small></figcaption>
+</figure>
+<p class="source">来源：Org. Chem. Lect. 26 (Chapter 12-1-2)，slides 6–8。</p>
+</section>
+
+<section id="ir-instrument">
+<p class="section-kicker">26.3 · DISPERSIVE VS. FT-IR SPECTROMETERS</p>
+<h2>26.3 红外光谱仪原理：色散型与傅里叶变换（FT-IR）</h2>
+<p>标准红外谱图以<b>波数（cm<sup>−1</sup>）</b>为横坐标（从左至右由高波数 4000 cm<sup>−1</sup> 递减至低波数 400 或 600 cm<sup>−1</sup>），以<b>透光率（% transmittance）</b>为纵坐标：顶部 100% 表示完全透光（无吸收），向下凹陷的吸收峰越深表示该波数处吸光越强。</p>
+<ul>
+<li><b>色散型红外光谱仪（dispersive IR spectrometer）</b>：将红外光源分为样品束和参比束，参比束用于扣除空气（CO<sub>2</sub>、H<sub>2</sub>O）和溶剂的背景吸收；经旋转扇形镜交替送入棱镜或衍射光栅单色器，逐个波数顺序扫描记录。扫描速度较慢。</li>
+<li><b>傅里叶变换红外光谱仪（FT-IR）</b>：采用 Michelson <b>干涉仪（interferometer）</b>（含分束器、定镜、动镜与 He–Ne 校准激光），一次性同时采集全波段干涉图，再经计算机傅里叶变换还原为透光率–波数谱图。FT-IR 具有扫描极快、信噪比高、波数精度高的压倒性优势，已成为现代实验室标配。</li>
+</ul>
+<figure class="ppt-figure ppt-figure-light">
+<img src="assets/lecture-26/ir-spectrometer.webp" alt="色散型双光束红外光谱仪与傅里叶变换红外光谱仪干涉仪光路对比" loading="lazy" decoding="async">
+<figcaption>左上为色散型双光束红外光路，右下为基于 Michelson 干涉仪的 FT-IR 光路结构。<small>图源：Org. Chem. Lect. 26 (Chapter 12-1-2), slide 10</small></figcaption>
+</figure>
+<p class="source">来源：Org. Chem. Lect. 26 (Chapter 12-1-2)，slides 9–10。</p>
+</section>
+
+<section id="ir-hydrocarbons">
+<p class="section-kicker">26.4 · FUNCTIONAL GROUP REGION, FINGERPRINT &amp; HYDROCARBONS</p>
+<h2>26.4 官能团区、指纹区与烃类（C–H / C–C）特征吸收</h2>
+<p>解读红外光谱的第一步是区分两个区域：高波数侧（约 <b>4000–1500 cm<sup>−1</sup></b>，课件标注核心段 3500–1600 cm<sup>−1</sup>）称为<b>官能团区（functional group region）</b>，吸收峰相对稀疏且位置高度特征，是识别 O–H、N–H、C–H、三键、羰基与双键的主战场；低波数侧（约 <b>1500–500 cm<sup>−1</sup></b>，课件标注 1400–600 cm<sup>−1</sup>）称为<b>指纹区（fingerprint region）</b>，由大量单键伸缩与复杂弯曲振动耦合而成，不同化合物的指纹区几乎独一无二，适合与标准谱图逐峰比对确证身份。</p>
+<figure class="ppt-figure ppt-figure-light">
+<img src="assets/lecture-26/ir-regions.webp" alt="红外光谱官能团区与指纹区划分示意图" loading="lazy" decoding="async">
+<figcaption>红外光谱四大波段总览：3600–2850（单键 X–H）、2300–2100（三键）、1850–1620（双键）以及 1500–500 cm<sup>−1</sup> 指纹区。<small>图源：Org. Chem. Lect. 26 (Chapter 12-1-2), slide 11</small></figcaption>
+</figure>
+<p>对于烃类化合物，最重要的诊断抓手是 <b>3000 cm<sup>−1</sup> 分界线</b>。随着碳杂化轨道中 <i>s</i> 轨道成分升高（<i>sp</i> 50% &gt; <i>sp</i><sup>2</sup> 33% &gt; <i>sp</i><sup>3</sup> 25%），C–H 键更短、键能更大，伸缩波数依次递增：</p>
+<div class="org26-table">
+<table>
+<colgroup><col style="width:22%"><col style="width:20%"><col style="width:24%"><col style="width:34%"></colgroup>
+<thead><tr><th>键型与杂化</th><th><i>s</i> 轨道成分</th><th>伸缩波数（cm<sup>−1</sup>）</th><th>谱图判读要点</th></tr></thead>
+<tbody>
+<tr><td>烷烃 <i>sp</i><sup>3</sup> C–H</td><td>25%</td><td><b>2800–3000</b></td><td>紧贴 3000 cm<sup>−1</sup> 右侧（低于 3000），几乎所有有机物均存在</td></tr>
+<tr><td>烯烃 / 芳环 <i>sp</i><sup>2</sup> =C–H</td><td>33%</td><td><b>3000–3100</b></td><td>紧贴 3000 cm<sup>−1</sup> 左侧（高于 3000），判断是否含不饱和 C–H 的关键</td></tr>
+<tr><td>端炔 <i>sp</i> ≡C–H</td><td>50%</td><td><b>~3300（尖锐强峰）</b></td><td>与宽峰 O–H 同处 3300 cm<sup>−1</sup>，但端炔 ≡C–H <b>极尖锐</b></td></tr>
+<tr><td>孤立 C=C / 共轭 C=C / 芳环 C=C</td><td>—</td><td>1640–1680 / 1620–1640 / ~1600</td><td>共轭使双键具有部分单键性质，波数红移；对称四取代烯烃 C=C 可能极弱</td></tr>
+<tr><td>端炔 C≡C / 内炔 C≡C</td><td>—</td><td>2100–2200 / 极弱或缺失</td><td>对称内炔偶极矩变化趋近于零，2200 cm<sup>−1</sup> 处常完全看不见峰</td></tr>
+</tbody>
+</table>
+</div>
+<figure class="ppt-figure ppt-figure-light">
+<img src="assets/lecture-26/hydrocarbon-ch-cc.webp" alt="碳碳单双三键与sp、sp2、sp3碳氢键伸缩振动频率对照" loading="lazy" decoding="async">
+<figcaption>碳碳键与碳氢键伸缩频率汇总：杂化 <i>s</i> 成分与共轭程度直接决定吸收位置，对称性决定端炔与内炔的吸收强度。<small>图源：Org. Chem. Lect. 26 (Chapter 12-1-2), slide 12</small></figcaption>
+</figure>
+<figure class="ppt-figure ppt-figure-light">
+<img src="assets/lecture-26/alkene-ir-spectra.webp" alt="1-己烯与顺-2-辛烯红外光谱图对比" loading="lazy" decoding="async">
+<figcaption>1-己烯（=C–H 3080 cm<sup>−1</sup>，C=C 1642 cm<sup>−1</sup>）与顺-2-辛烯（=C–H 3023 cm<sup>−1</sup>，C=C 1660 cm<sup>−1</sup>）的实测谱图对照。<small>图源：Org. Chem. Lect. 26 (Chapter 12-1-2), slide 13</small></figcaption>
+</figure>
+<figure class="ppt-figure ppt-figure-light">
+<img src="assets/lecture-26/alkyne-ir-spectra.webp" alt="1-辛炔与4-辛炔红外光谱图对比" loading="lazy" decoding="async">
+<figcaption>端炔 1-辛炔同时呈现 3313 cm<sup>−1</sup> 尖锐 ≡C–H 峰与 2119 cm<sup>−1</sup> C≡C 峰；对称内炔 4-辛炔两处特征峰均消失，谱图极像普通烷烃。<small>图源：Org. Chem. Lect. 26 (Chapter 12-1-2), slide 14</small></figcaption>
+</figure>
+<p class="source">来源：Org. Chem. Lect. 26 (Chapter 12-1-2)，slides 11–14。</p>
+</section>
+
+<section id="ir-heteroatoms">
+<p class="section-kicker">26.5 · O–H, N–H, CARBONYL &amp; C–N CHARACTERISTIC BANDS</p>
+<h2>26.5 含氧与含氮官能团：O–H、N–H、羰基共轭效应与 C–N 伸缩</h2>
+<p><b>O–H 与 N–H 伸缩（3600–2500 cm<sup>−1</sup>）</b>：由于分子间<b>氢键（hydrogen bonding）</b>使 O–H 键强在一定范围内连续分布，醇与酚的 O–H 在 <b>~3300 cm<sup>−1</sup></b> 表现为圆滑宽阔的强吸收峰；<b>羧酸 O–H</b> 因形成极强二聚体氢键，峰形极其宽阔并横跨 <b>2500–3500 cm<sup>−1</sup></b>，常把 3000 cm<sup>−1</sup> 附近的 C–H 峰一并吞没。胺与酰胺的 N–H 虽也在 ~3300 cm<sup>−1</sup>，但氢键弱于醇，峰形较浅且常带<b>尖刺（spikes）</b>：伯胺（R–NH<sub>2</sub>）因对称/反对称伸缩常现双尖峰，仲胺（R<sub>2</sub>NH）仅单峰，叔胺（R<sub>3</sub>N）无 N–H 吸收。</p>
+<figure class="ppt-figure ppt-figure-light">
+<img src="assets/lecture-26/oh-nh-ir-spectra.webp" alt="醇和胺的O-H、N-H伸缩频率比较及1-丁醇红外光谱" loading="lazy" decoding="async">
+<figcaption>醇、羧酸与胺的 X–H 伸缩对比，以及 1-丁醇中典型的 3300 cm<sup>−1</sup> 宽圆 O–H 峰（C–O 位于指纹区，单靠 C–O 难以独立定性）。<small>图源：Org. Chem. Lect. 26 (Chapter 12-1-2), slide 15</small></figcaption>
+</figure>
+<p><b>羰基 C=O 伸缩（1850–1630 cm<sup>−1</sup>）</b>是红外光谱中最强、最醒目的标志峰。记住基准值 <b>1710 cm<sup>−1</sup>（饱和酮 / 羧酸）</b>，再按电子效应与环张力上下微调即可快速区分全部羰基衍生物：</p>
+<ul>
+<li><b>醛（aldehyde）</b>：C=O 约 <b>1725 cm<sup>−1</sup></b>，且具有独一无二的醛基 C–H <b>双峰（2700 与 2800 cm<sup>−1</sup>，Fermi 共振）</b>，是区分醛与酮的金标准。</li>
+<li><b>酯（ester）与小环张力</b>：氧原子的诱导吸电子效应占优，酯的 C=O 升至 <b>~1735 cm<sup>−1</sup></b>；四元环环丁酮（cyclobutanone）因环张力增大环外 C=O 键的 <i>s</i> 成分，波数飙升至 <b>1785 cm<sup>−1</sup></b>。</li>
+<li><b>共轭效应与酰胺（resonance lowers frequency）</b>：α,β-不饱和羰基或芳香羰基（如环己-2-烯酮 1685 cm<sup>−1</sup>、苯甲酸 1687 cm<sup>−1</sup>）因 π 电子共轭使 C=O 带有部分单键成分，波数降低约 <b>20–30 cm<sup>−1</sup></b>；<b>酰胺（amide）</b>中氮孤对电子强给电子共振，使 C=O 降至 <b>1640–1680 cm<sup>−1</sup></b>（如丁酰胺 ~1640 cm<sup>−1</sup>），但强度远大于同区域的烯烃 C=C。</li>
+<li><b>C–N 键对比</b>：C–N（~1200 cm<sup>−1</sup>）、C=N（~1660 cm<sup>−1</sup>）、<b>腈 C≡N（&gt;2200 cm<sup>−1</sup>，如丁腈 2249 cm<sup>−1</sup>）</b>因极性大而吸收较强，可据此与 &lt;2200 cm<sup>−1</sup> 且较弱的炔烃 C≡C 区分。</li>
+</ul>
+<figure class="ppt-figure ppt-figure-light">
+<img src="assets/lecture-26/carbonyl-ir-spectra.webp" alt="酮、醛、羧酸的羰基频率及2-庚酮与丁醛的红外光谱对照" loading="lazy" decoding="async">
+<figcaption>2-庚酮（C=O 1718 cm<sup>−1</sup>）与丁醛（C=O 1724 cm<sup>−1</sup>，并伴随 2720/2820 cm<sup>−1</sup> 醛基 C–H 双峰）对比。<small>图源：Org. Chem. Lect. 26 (Chapter 12-1-2), slide 17</small></figcaption>
+</figure>
+<figure class="ppt-figure ppt-figure-light">
+<img src="assets/lecture-26/conjugation-amide-ir.webp" alt="共轭羰基和酰胺共振导致C=O伸缩波数下降的机理与实例" loading="lazy" decoding="async">
+<figcaption>共轭与氮孤对共振增加 C–O 单键权重，使 α,β-不饱和羰基降至 ~1685 cm<sup>−1</sup>，酰胺降至 1640–1680 cm<sup>−1</sup>。<small>图源：Org. Chem. Lect. 26 (Chapter 12-1-2), slide 18</small></figcaption>
+</figure>
+<figure class="ppt-figure ppt-figure-light">
+<img src="assets/lecture-26/ir-summary-table.webp" alt="Table 12-2 常见官能团红外伸缩频率总表" loading="lazy" decoding="async">
+<figcaption>Table 12-2 常见官能团红外伸缩频率速查总表（按 3300、3000、2200、1710、1660 cm<sup>−1</sup> 五大锚点记忆）。<small>图源：Org. Chem. Lect. 26 (Chapter 12-1-2), slide 21</small></figcaption>
+</figure>
+<p class="source">来源：Org. Chem. Lect. 26 (Chapter 12-1-2)，slides 15–21。</p>
+</section>
+
+<section id="ms-basics">
+<p class="section-kicker">26.6 · MASS SPECTROMETRY, EI IONIZATION &amp; MAGNETIC SECTOR</p>
+<h2>26.6 质谱原理：电子轰击离子化、分子离子与基峰</h2>
+<p><b>质谱（mass spectrometry, MS）</b>与红外、核磁等光谱技术有本质区别：<b>质谱完全不涉及光的吸收或发射</b>，而是将微量样品气化后在高真空中离子化，按离子的<b>质荷比（mass-to-charge ratio, <i>m</i>/<i>z</i>）</b>分离并统计相对丰度，直接给出分子量、精确分子式以及碳骨架碎片信息（属于破坏性分析，但用量极微）。</p>
+<p>在最经典的<b>电子轰击离子化（electron impact ionization, EI）</b>源中，高能电子束轰击中性分子 M，撞出一个电子生成带一个正电荷和一个未成对电子的<b>自由基阳离子（radical cation）</b>，称为<b>分子离子（molecular ion, [M]<sup>+•</sup>）</b>：</p>
+<div class="formula">e<sup>−</sup> + M &nbsp;⟶&nbsp; [M]<sup>+•</sup> + 2 e<sup>−</sup></div>
+<p>高能分子离子极不稳定，往往进一步断键发生<b>裂解（fragmentation）</b>，生成一个正离子碎片与一个中性自由基（或中性小分子）。<b>质谱仪只能检测带正电荷的离子</b>，中性自由基与中性分子会被真空泵抽走，不产生信号，但它们的质量可以从两个峰的 <i>m</i>/<i>z</i> 差值反推出来。</p>
+<p>在磁扇形质量分析器中，带电离子经加速板加速后进入磁场，在洛伦兹力作用下偏转：<b>质量越轻（<i>m</i>/<i>z</i> 越小）偏转越大，质量越重偏转越小</b>；连续扫描磁场强度，即可使不同 <i>m</i>/<i>z</i> 的离子依次穿过检测器狭缝。谱图中<b>丰度最高的峰定义为基峰（base peak，相对强度定为 100%）</b>，其余峰按其百分比表示。务必牢记：<b>基峰不一定是分子离子峰</b>（例如 2,4-二甲基戊烷的分子离子峰 M<sup>+</sup> 在 <i>m</i>/<i>z</i> 100，相对丰度仅 10%，而基峰在 <i>m</i>/<i>z</i> 41）。</p>
+<figure class="ppt-figure ppt-figure-light">
+<img src="assets/lecture-26/ms-sector-analyzer.webp" alt="磁扇形质谱仪结构与不同质荷比离子的偏转分离示意图" loading="lazy" decoding="async">
+<figcaption>磁扇形质谱仪工作流程：样品气化 → 电子束离子化 → 加速板 → 磁场按质荷比偏转分离 → 检测器记录。<small>图源：Org. Chem. Lect. 26 (Chapter 12-1-2), slide 25</small></figcaption>
+</figure>
+<figure class="ppt-figure ppt-figure-light">
+<img src="assets/lecture-26/ms-base-peak.webp" alt="2,4-二甲基戊烷质谱图与基峰、分子离子峰标注" loading="lazy" decoding="async">
+<figcaption>2,4-二甲基戊烷的质谱：基峰（<i>m</i>/<i>z</i> 41，100%）对应最丰富碎片离子，而非分子离子峰 M<sup>+</sup>（<i>m</i>/<i>z</i> 100，10%）。<small>图源：Org. Chem. Lect. 26 (Chapter 12-1-2), slide 26</small></figcaption>
+</figure>
+<p class="source">来源：Org. Chem. Lect. 26 (Chapter 12-1-2)，slides 22–26。</p>
+</section>
+
+<section id="ms-formula">
+<p class="section-kicker">26.7 · HRMS, ISOTOPE PEAKS &amp; THE NITROGEN RULE</p>
+<h2>26.7 分子式测定：高分辨质谱（HRMS）、重同位素峰与氮规则</h2>
+<p>低分辨质谱将质量取整到最近整数，无法区分名义分子量同为 44 的 C<sub>3</sub>H<sub>8</sub>、C<sub>2</sub>H<sub>4</sub>O、CO<sub>2</sub> 和 CN<sub>2</sub>H<sub>4</sub>。<b>高分辨质谱（HRMS）</b>借助精密静电/磁场聚焦，可将质量精度提高到 1/20000 甚至更高；由于不同核素存在微小的质量亏损（例如 <sup>1</sup>H = 1.00783、<sup>12</sup>C = 12.00000、<sup>14</sup>N = 14.00307、<sup>16</sup>O = 15.99491），上述四个分子的精确质量分别为 44.06260、44.02621、43.98983 和 44.03740——若实测值为 44.029，即可唯一锁定 C<sub>2</sub>H<sub>4</sub>O。</p>
+<p>即使只有常规低分辨质谱，观察分子离子峰右侧的<b>重同位素峰（M+1、M+2 峰）</b>与奇偶性，也能迅速识别 S、Cl、Br、I 和 N 等关键杂原子：</p>
+<div class="org26-table">
+<table>
+<colgroup><col style="width:16%"><col style="width:26%"><col style="width:30%"><col style="width:28%"></colgroup>
+<thead><tr><th>特征元素</th><th>主要天然同位素丰度</th><th>质谱诊断标志</th><th>判读提示</th></tr></thead>
+<tbody>
+<tr><td><b>碳（C）</b></td><td><sup>12</sup>C 98.9%，<sup>13</sup>C 1.1%</td><td>M+1 丰度 ≈ 1.1% × <i>n</i><sub>C</sub></td><td>可用 M+1/M<sup>+</sup> 粗估分子中碳原子数</td></tr>
+<tr><td><b>硫（S）</b></td><td><sup>32</sup>S 95.0%，<sup>34</sup>S 4.2%</td><td><b>M+2 约为 M<sup>+</sup> 的 4%</b></td><td>无 Cl/Br 时若 M+2 明显偏大（~4%），提示含硫</td></tr>
+<tr><td><b>氯（Cl）</b></td><td><sup>35</sup>Cl 75.5%，<sup>37</sup>Cl 24.5%</td><td><b>M<sup>+</sup> : (M+2) ≈ 3 : 1</b></td><td>特征 3:1 双峰，间隔 2 个质量单位</td></tr>
+<tr><td><b>溴（Br）</b></td><td><sup>79</sup>Br 50.5%，<sup>81</sup>Br 49.5%</td><td><b>M<sup>+</sup> : (M+2) ≈ 1 : 1</b></td><td>特征等高双峰，间隔 2 个质量单位，极易辨认</td></tr>
+<tr><td><b>碘（I）</b></td><td><sup>127</sup>I 100.0%（单同位素）</td><td><b><i>m</i>/<i>z</i> 127（I<sup>+</sup>）+ M−127 大空白</b></td><td>失去中性碘自由基 I·（127）形成特征大跨度断层</td></tr>
+<tr><td><b>氮（N）</b></td><td><sup>14</sup>N 99.6%，<sup>15</sup>N 0.4%</td><td><b>氮规则：奇数个 N → 奇数 M<sup>+</sup></b></td><td>且单键裂解常生成偶数质量的含氮碎片离子</td></tr>
+</tbody>
+</table>
+</div>
+<figure class="ppt-figure ppt-figure-light">
+<img src="assets/lecture-26/ms-isotope-s-cl.webp" alt="乙基甲基硫醚含硫M+2峰与2-氯丙烷含氯3比1双峰质谱" loading="lazy" decoding="async">
+<figcaption>上：CH<sub>3</sub>CH<sub>2</sub>SCH<sub>3</sub> 的 M+2 约占 M<sup>+</sup> 的 4%，提示含硫；下：2-氯丙烷的 M<sup>+</sup>（78）与 M+2（80）呈 3:1 特征比例。<small>图源：Org. Chem. Lect. 26 (Chapter 12-1-2), slide 31</small></figcaption>
+</figure>
+<figure class="ppt-figure ppt-figure-light">
+<img src="assets/lecture-26/ms-isotope-br.webp" alt="1-溴丙烷含溴1比1特征双峰质谱" loading="lazy" decoding="async">
+<figcaption>1-溴丙烷在 <i>m</i>/<i>z</i> 122（<sup>79</sup>Br）与 124（<sup>81</sup>Br）出现近乎 1:1 等高的双峰，是含单个溴原子的铁证。<small>图源：Org. Chem. Lect. 26 (Chapter 12-1-2), slide 32</small></figcaption>
+</figure>
+<p class="source">来源：Org. Chem. Lect. 26 (Chapter 12-1-2)，slides 27–32。</p>
+</section>
+
+<section id="ms-alkanes">
+<p class="section-kicker">26.8 · ALKANE FRAGMENTATION &amp; CARBOCATION STABILITY</p>
+<h2>26.8 烷烃裂解规律：直链与支链的碎片稳定性竞争</h2>
+<p>分子离子的断键绝非随机发生，而是优先沿<b>生成最稳定正离子（兼顾较稳定中性自由基）</b>的路径裂解。对于自由基阳离子 [R–R′]<sup>+•</sup>，碳碳 σ 键断裂后生成碳正离子 R<sup>+</sup>（被检测）和自由基 ·R′（不检测）：</p>
+<div class="formula">[R–R′]<sup>+•</sup> &nbsp;⟶&nbsp; R<sup>+</sup>（检测） + ·R′（不检测）</div>
+<ul>
+<li><b>直链烷烃（如正己烷，M<sup>+</sup> = 86）</b>：沿碳链各 C–C 键均可断裂，产生间隔 14（–CH<sub>2</sub>–）的峰簇：<i>m</i>/<i>z</i> 71（M−15，戊基正离子，弱）、<b>57（M−29，丁基正离子，基峰）</b>、43（M−43，丙基正离子，强）、29（M−57，乙基正离子）。注意 <i>m</i>/<i>z</i> 15（CH<sub>3</sub><sup>+</sup>）几乎不出现，因为甲基正离子太不稳定；C1–C2 断键时正电荷留在戊基上、甲基作为中性自由基离去，但甲基自由基稳定性也差，因此 M−15 峰很弱。</li>
+<li><b>支链烷烃（如 2-甲基戊烷，M<sup>+</sup> = 86）</b>：优先在<b>支链碳处断裂</b>以生成更稳定的仲碳或叔碳正离子。在 C2–C3 断键生成仲异丙基正离子（<i>m</i>/<i>z</i> 43，基峰）+ 正丙基自由基；在 C1–C2 断键生成仲 2-戊基正离子（<i>m</i>/<i>z</i> 71，M−15），因此支链烷烃的 M−15 峰显著强于同分异构的直链烷烃，而 M<sup>+</sup> 峰反而更弱。</li>
+</ul>
+<figure class="ppt-figure ppt-figure-light">
+<img src="assets/lecture-26/ms-alkane-fragmentation.webp" alt="正己烷质谱及各碳碳键断裂生成碎片离子的路径" loading="lazy" decoding="async">
+<figcaption>正己烷（M<sup>+</sup> = 86）各位置裂解路径：57（M−29）与 43（M−43）最显著，甲基正离子（<i>m</i>/<i>z</i> 15）因过不稳定而几乎不生成。<small>图源：Org. Chem. Lect. 26 (Chapter 12-1-2), slide 33</small></figcaption>
+</figure>
+<p class="source">来源：Org. Chem. Lect. 26 (Chapter 12-1-2)，slides 32–34。</p>
+</section>
+
+<section id="ms-functional">
+<p class="section-kicker">26.9 · RESONANCE-STABILIZED CATIONS, α-CLEAVAGE &amp; ALCOHOLS</p>
+<h2>26.9 共振稳定碎片、α-裂解与醇的脱水裂解</h2>
+<p>当分子中含有 π 键或带孤对电子的杂原子（O、N）时，裂解高度集中于能够产生<b>共振稳定阳离子</b>的位置，形成极具诊断价值的强峰：</p>
+<div class="org26-table">
+<table>
+<colgroup><col style="width:18%"><col style="width:26%"><col style="width:30%"><col style="width:26%"></colgroup>
+<thead><tr><th>化合物类型</th><th>优势裂解模式</th><th>生成的稳定阳离子</th><th>典型特征峰</th></tr></thead>
+<tbody>
+<tr><td><b>烯烃</b></td><td>烯丙位 C–C 断裂</td><td>烯丙基阳离子（allylic cation）</td><td>如反-2-己烯（M<sup>+</sup> 84）失 ·C<sub>2</sub>H<sub>5</sub> 得 <i>m</i>/<i>z</i> 55 基峰</td></tr>
+<tr><td><b>烷基苯</b></td><td>苄位 C–C 断裂</td><td>苄基阳离子（benzylic cation，可扩环为䓬阳离子）</td><td><i>m</i>/<i>z</i> 91（C<sub>7</sub>H<sub>7</sub><sup>+</sup>）极强特征峰</td></tr>
+<tr><td><b>酮 / 醛</b></td><td>羰基 α-裂解（失烷基自由基）</td><td>酰基阳离子（acylium ion，R–C≡O<sup>+</sup>）</td><td>奇数 <i>m</i>/<i>z</i> 强峰（如乙酰基 <i>m</i>/<i>z</i> 43）</td></tr>
+<tr><td><b>醚 / 胺</b></td><td>杂原子邻位 α-裂解</td><td>氧鎓离子（R<sub>2</sub>C=O<sup>+</sup>R′）或亚胺离子（R<sub>2</sub>N<sup>+</sup>=CH<sub>2</sub>）</td><td>醚给奇数 <i>m</i>/<i>z</i> 碎片；含单个 N 的胺给偶数 <i>m</i>/<i>z</i> 碎片</td></tr>
+<tr><td><b>醇</b></td><td>① α-裂解；② 脱去中性小分子 H<sub>2</sub>O</td><td>① 氧鎓离子；② 烯烃自由基阳离子（可继发烯丙位裂解）</td><td><b>M<sup>+</sup> 常极弱或消失</b>；出现显著 <b>M−18（失 H<sub>2</sub>O）</b> 峰</td></tr>
+</tbody>
+</table>
+</div>
+<figure class="ppt-figure ppt-figure-light">
+<img src="assets/lecture-26/ms-resonance-cleavage.webp" alt="苄基阳离子、酰基阳离子、醚和胺的α-裂解共振稳定碎片汇总" loading="lazy" decoding="async">
+<figcaption>杂原子孤对电子与芳环共轭主导的裂解：苄基裂解、酰基阳离子形成以及醚与胺的 α-裂解。<small>图源：Org. Chem. Lect. 26 (Chapter 12-1-2), slide 36</small></figcaption>
+</figure>
+<figure class="ppt-figure ppt-figure-light">
+<img src="assets/lecture-26/ms-alcohol-fragmentation.webp" alt="3-甲基-1-丁醇质谱中M-18脱水峰与进一步失甲基得m/z 55烯丙基阳离子" loading="lazy" decoding="async">
+<figcaption>3-甲基-1-丁醇（MW = 88）：分子离子峰几乎不可见，先脱去 H<sub>2</sub>O 得 <i>m</i>/<i>z</i> 70（M−18），再失 ·CH<sub>3</sub> 形成 <i>m</i>/<i>z</i> 55 烯丙基阳离子基峰。<small>图源：Org. Chem. Lect. 26 (Chapter 12-1-2), slide 37</small></figcaption>
+</figure>
+<div class="note"><b>综合例题精讲：2,6-二甲基-4-庚醇（C<sub>9</sub>H<sub>20</sub>O，MW = 144）的三大特征峰</b><p>谱图中最高质量峰是 <i>m</i>/<i>z</i> 126，它<b>不是</b>分子离子峰，而是 M<sup>+</sup>（144）脱去 H<sub>2</sub>O（18）形成的烯烃自由基阳离子（M−18）。随后：① <i>m</i>/<i>z</i> 126 发生烯丙位裂解失去 ·CH<sub>3</sub>（15），给出共振稳定的仲烯丙基阳离子 <b><i>m</i>/<i>z</i> 111</b>；② 分子离子 144 直接在羟基 α 位断键失去异丁基自由基（质量 57），生成共振稳定的氧鎓离子 <b><i>m</i>/<i>z</i> 87</b>（144 − 57 = 87）。</p></div>
+<p class="source">来源：Org. Chem. Lect. 26 (Chapter 12-1-2)，slides 35–39。</p>
+</section>
+
+<section id="homework-review">
+<p class="section-kicker">26.10 · WORKED HOMEWORK, CORRECTIONS &amp; CHAPTER QUIZ</p>
+<h2>26.10 课后习题精讲（12-16、12-24）、课件勘误与章节测验</h2>
+
+<h3>课后题 12-16（Wade p.557）：四张红外谱图与五个候选分子的匹配</h3>
+<figure class="ppt-figure ppt-figure-light">
+<img src="assets/lecture-26/homework-12-16.webp" alt="课后题12-16：五个候选化合物与四张红外光谱图" loading="lazy" decoding="async">
+<figcaption>课后题 12-16：五选四匹配。解题按“先查 O–H / C=O / C≡N，再查 3000 cm<sup>−1</sup> 两侧 C–H 与 1600 cm<sup>−1</sup> 芳环峰”顺序逐一锁定。<small>图源：Org. Chem. Lect. 26 (Chapter 12-1-2), slide 40</small></figcaption>
+</figure>
+<ul>
+<li><b>图 (a) → (<i>E</i>)-2-丁烯酸（巴豆酸，CH<sub>3</sub>CH=CHCOOH）</b>：2500–3500 cm<sup>−1</sup> 出现极宽且向下延伸的典型羧酸 O–H 峰，约 1690 cm<sup>−1</sup> 处为共轭羧酸 C=O 强峰，~1650 cm<sup>−1</sup> 处可见共轭 C=C 峰。</li>
+<li><b>图 (b) → 3-甲基-2-丁酮（(CH<sub>3</sub>)<sub>2</sub>CHCOCH<sub>3</sub>）</b>：3300 cm<sup>−1</sup> 无 O–H 峰，C–H 全部位于 3000 cm<sup>−1</sup> 以下（纯饱和 <i>sp</i><sup>3</sup> C–H），约 1715 cm<sup>−1</sup> 处为极强的饱和酮 C=O 伸缩峰。</li>
+<li><b>图 (c) → 苯乙腈（Ph–CH<sub>2</sub>–C≡N）</b>：2250 cm<sup>−1</sup> 处出现尖锐的腈基 C≡N 伸缩峰（&gt;2200 cm<sup>−1</sup>），3000 cm<sup>−1</sup> 以上有芳环 =C–H 伸缩，1600/1500 cm<sup>−1</sup> 附近有芳环骨架峰。</li>
+<li><b>图 (d) → 2-苯乙醇（Ph–CH<sub>2</sub>CH<sub>2</sub>OH）</b>：~3350 cm<sup>−1</sup> 处有宽圆醇羟基 O–H 峰，同时 3000 cm<sup>−1</sup> 左侧有芳环 =C–H 峰且 1604 cm<sup>−1</sup> 标注了芳环 C=C 峰，由此排除仅含饱和 C–H 的环己醇。</li>
+</ul>
+
+<h3>课后题 12-24（Wade p.559）：红外与质谱联用检验消除产物</h3>
+<figure class="ppt-figure ppt-figure-light">
+<img src="assets/lecture-26/homework-12-24.webp" alt="课后题12-24：二溴代物消除产物的质谱与红外谱图" loading="lazy" decoding="async">
+<figcaption>课后题 12-24：由反-2,5-二甲基-3-己烯经溴加成再 KOH 加热双消除所得产物的 MS 与 IR 谱图。<small>图源：Org. Chem. Lect. 26 (Chapter 12-1-2), slide 41</small></figcaption>
+</figure>
+<ul>
+<li><b>(a) 产物是否为预期的 2,5-二甲基-3-己炔？</b> <b>不是。</b>质谱给出 M<sup>+</sup> = 110（分子式 C<sub>8</sub>H<sub>14</sub>，不饱和度 = 2），但红外谱图在 <b>3000 cm<sup>−1</sup> 略上方</b>清晰出现烯烃 =C–H 伸缩峰，且在 ~1650 cm<sup>−1</sup> 有 C=C 吸收、~970 cm<sup>−1</sup> 有强烯烃面外弯曲峰；而目标对称内炔 2,5-二甲基-3-己炔分子中不含任何 =C–H 键或 C=C 双键。实际主产物是更稳定、优先向叔 β-H 消除形成的<b>共轭二烯：2,5-二甲基-2,4-己二烯（(CH<sub>3</sub>)<sub>2</sub>C=CH–CH=C(CH<sub>3</sub>)<sub>2</sub>）</b>，质谱中极强的 <i>m</i>/<i>z</i> 95（M−15）正是其失甲基后形成的共轭烯丙基型阳离子。</li>
+<li><b>(b) 红外关键峰归属</b>：&gt;3000 cm<sup>−1</sup> 为烯烃 <i>sp</i><sup>2</sup> =C–H 伸缩；2850–2980 cm<sup>−1</sup> 为甲基 <i>sp</i><sup>3</sup> C–H 伸缩；~1650 cm<sup>−1</sup> 为共轭 C=C 伸缩；~1450/1380 cm<sup>−1</sup> 为甲基弯曲振动。</li>
+</ul>
+
+<h3>本讲课件文字勘误</h3>
+<details><summary>课件中 4 处翻译或排版细节校订（点击展开）</summary>
+<ul>
+<li><b>Slide 3</b>：英文标题误拼为 “Introduciton”（应为 Introduction）；中文将 “as a function of wavelength” 译为“以光的波函数”，实际应为“作为波长的函数（随波长变化）”。</li>
+<li><b>Slide 7 &amp; 8</b>：英文正文为 “electric field”（外加电场），中文误译为“外加磁场”。红外吸收源于电磁波的交变<b>电场</b>与分子偶极矩耦合。</li>
+<li><b>Slide 30</b>：中文写“容易失去碘离子”，严格机理是分子离子 [R–I]<sup>+•</sup> 断键失去电中性的<b>碘自由基（I·，质量 127）</b>留下 R<sup>+</sup>（形成 M−127 峰），或电荷留在碘上形成 <i>m</i>/<i>z</i> 127 的 I<sup>+</sup> 峰。</li>
+<li><b>Slide 5</b>：普朗克常数写为 6.62 × 10<sup>−37</sup> kJ·s，与常见 6.626 × 10<sup>−34</sup> J·s 一致（1 kJ = 10<sup>3</sup> J），代入计算时注意能量单位匹配。</li>
+</ul>
+</details>
+
+<div class="org26-nav-bar">
+<a href="lesson-24.html">← 上一课：醇Ⅲ：氧化、磺酸酯与卤代转化</a>
+<a href="index.html">课程目录 →</a>
+</div>
+
+<div class="org26-quiz-box">
+<h3>章节测验</h3>
+<p>覆盖本讲红外波数规律、选律、官能团与共轭效应、HRMS、同位素峰比例、氮规则及各类质谱裂解机理。</p>
+<a class="org26-quiz" href="https://quiz.chemistryatlas.xyz/index.html?quiz=ORG-L26">进入本课测验：15 题，附逐题解析 →</a>
+</div>
+
+<p class="source">来源：Org. Chem. Lect. 26 (Chapter 12-1-2)(1).ppt（共 41 页），对应 Wade《Organic Chemistry》第 12 章。</p>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

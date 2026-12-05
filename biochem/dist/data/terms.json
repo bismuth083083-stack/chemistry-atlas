@@ -3133,5 +3133,440 @@
    "gpcr-g-protein-cycle"
   ],
   "source": "第18章 · 激素与信号转导"
+ },
+ {
+  "slug": "amphibolic-pathway",
+  "zh": "两用代谢途径",
+  "en": "Amphibolic pathway",
+  "category": "代谢总论",
+  "definition": "在细胞内同时兼具分解供能和向合成代谢提供前体碳骨架双重角色的中心代谢干道，柠檬酸循环为最典型代表。",
+  "expanded": "TCA 既氧化焚毁乙酰 CoA 放能产 NADH/FADH₂，又不断向糖异生、脂肪酸、氨基酸与血红素途径输出 OAA、柠檬酸、α-KG 及琥珀酰 CoA。",
+  "properties": [
+   "兼负分解与合成前体分发",
+   "须配合回补反应保持库容恒定"
+  ],
+  "confusions": "不要误解为同一条催化途径沿完全相同的酶简单可逆倒流。",
+  "related": [
+   "metabolon",
+   "anaplerotic-reactions"
+  ],
+  "source": "第19章 · 代谢总论"
+ },
+ {
+  "slug": "metabolon",
+  "zh": "代谢体 / 多酶超级复合体",
+  "en": "Metabolon",
+  "category": "代谢总论",
+  "definition": "连续催化某代谢通路多个相邻步骤的酶蛋白瞬间自组装成紧密复合体，建立起防中间体扩散流失的底物通道（Substrate channeling）。",
+  "expanded": "呼吸链复合体 I/III₂/IV 组装成呼吸体（Respirasome）即膜结合型代谢体的高阶典范。",
+  "properties": [
+   "保护不稳定高活性中间体",
+   "成倍提高局部有效底物浓度"
+  ],
+  "confusions": "非永久共价相连的多功能单链酶（如脂肪酸合酶），而靠动态非共价装配。",
+  "related": [
+   "amphibolic-pathway",
+   "respirasome"
+  ],
+  "source": "第19章 · 代谢总论"
+ },
+ {
+  "slug": "biochemical-standard-free-energy",
+  "zh": "生物化学标准自由能变 ΔG°′",
+  "en": "Biochemical standard free energy change",
+  "category": "生物能学",
+  "definition": "定于 298 K、101 kPa、其它溶质 1 M 且特意固定生理中性 pH = 7.0 条件下测得的吉布斯自由能变化基准，直接对应平衡常数 ΔG°′ = −RT ln K′eq。",
+  "expanded": "判断活细胞内实际是否自发流动不可死盯 ΔG°′ 正负，而必须算入浓度比 Q 的实时自由能 ΔG = ΔG°′ + RT ln Q。",
+  "properties": [
+   "固定 pH = 7.0（非化学标准态 pH = 0）",
+   "ΔG < 0 方决定细胞实时流向"
+  ],
+  "confusions": "即使 ΔG°′ 高度正值（+30 kJ/mol），只要下游立刻拉空产物即可驱动反应顺畅向前。",
+  "related": [
+   "coupled-reaction"
+  ],
+  "source": "第20章 · 生物能学"
+ },
+ {
+  "slug": "coupled-reaction",
+  "zh": "偶联反应（能量耦合）",
+  "en": "Coupled reaction",
+  "category": "生物能学",
+  "definition": "在酶活性中心内通过共享高能磷酰化或酰基化中间体，把强放能反应（如 ATP 水解）与原本吸能的合成步骤合并，借状态函数自由能可加性推动净 ΔG < 0。",
+  "expanded": "ATP 居于磷酰转移势天梯正中位置（−30.5 kJ/mol），使其上能收受 PEP/1,3-BPG 充电、下能磷酸化驱动生物合成。",
+  "properties": [
+   "非靠热量隔空传递，而是共价共享中间体",
+   "切裂成 AMP+PPi 配合焦磷酸酶获双倍推动"
+  ],
+  "confusions": "热量在恒温活细胞无法用来推翻热力学壁垒。",
+  "related": [
+   "biochemical-standard-free-energy"
+  ],
+  "source": "第20章 · 生物能学"
+ },
+ {
+  "slug": "chemiosmotic-hypothesis",
+  "zh": "化学渗透假说",
+  "en": "Chemiosmotic hypothesis",
+  "category": "生物氧化",
+  "definition": "Peter Mitchell 提出的核心生物能转换原理：呼吸链或光合电子链将质子跨紧闭膜泵出蓄积成质子动力势（pmf = ΔpH + Δψ），随后顺梯回流驱动 ATP 合酶。",
+  "expanded": "Racker 利用纯化光驱质子泵视紫红质加纯线粒体 ATP 合酶共嵌人工脂质体照光产 ATP 彻底实证此理论。",
+  "properties": [
+   "无共价高能蛋白中间体 X~P",
+   "pmf 兼含化学浓度差与跨膜电势差"
+  ],
+  "confusions": "必须依赖完整不透质子的脂双层囊膜（如 DNP 与 UCP1 穿孔即摧毁耦合）。",
+  "related": [
+   "q-cycle",
+   "binding-change-mechanism",
+   "ucp1-thermogenin"
+  ],
+  "source": "第21章 · 生物氧化与氧化磷酸化"
+ },
+ {
+  "slug": "q-cycle",
+  "zh": "Q 循环",
+  "en": "Q cycle",
+  "category": "生物氧化",
+  "definition": "发生在呼吸链复合物 III（Cyt bc₁）及叶绿体 Cyt b₆f 中的精妙电子分流环：把 1 对来自 QH₂ 的 2 个电子拆成高、低两条电位通道以双倍泵送质子。",
+  "expanded": "两轮周转净消耗 1 分子 QH₂ 向 2 分子 Cyt c 递交 2e⁻，并从基质吸 2 H⁺ 净向膜间隙吐出 4 H⁺。",
+  "properties": [
+   "实现 2e⁻ 泛醌向 1e⁻ 细胞色素 c 平滑过渡",
+   "使质子泵出效率翻倍"
+  ],
+  "confusions": "受抗霉素 A 精准阻断基质侧 Qᵢ 回收位点而彻底瘫痪。",
+  "related": [
+   "chemiosmotic-hypothesis",
+   "respirasome"
+  ],
+  "source": "第21章 · 生物氧化与氧化磷酸化"
+ },
+ {
+  "slug": "binding-change-mechanism",
+  "zh": "结合变构旋转催化机制",
+  "en": "Binding change & rotational catalysis",
+  "category": "生物氧化",
+  "definition": "Paul Boyer 阐明的 F₁F₀-ATP 合酶运转原理：质子回流推动 F₀ c-环兼中央弯曲 γ 轴每步旋转 120°，强制 α₃β₃ 的三个催化 β 亚基在 O（开放释 ATP）、L（松散抓料）、T（紧密合成）三态间循环。",
+  "expanded": "催化位点表面 ADP + Pᵢ → ATP 本身平衡常数接近 1，真正消耗质子梯度能量的是撬开高亲和力口袋把成品 ATP 暴力掰出来释放！",
+  "properties": [
+   "360° 整圈释放 3 分子 ATP",
+   "含转运酶成本总计约 4 H⁺/胞质 ATP"
+  ],
+  "confusions": "ATP 合酶并非靠机械力强行克服磷酰键本身合成阻力，主要是强力构象释放产物。",
+  "related": [
+   "chemiosmotic-hypothesis"
+  ],
+  "source": "第21章 · 生物氧化与氧化磷酸化"
+ },
+ {
+  "slug": "respirasome",
+  "zh": "呼吸体（超复合体）",
+  "en": "Respirasome",
+  "category": "生物氧化",
+  "definition": "线粒体内膜上复合体 I、III₂ 和 IV 通过特异性界面抱团装配的高阶有氧呼吸功能超分子实体。",
+  "expanded": "大幅缩减 CoQ 与 Cyt c 扩散行程、保护脆弱结合中心，并压制单电子泄露给氧产生活性氧（ROS）。",
+  "properties": [
+   "含 I + III₂ + IV 固定化学计量",
+   "维持线粒体嵴折叠力学形态"
+  ],
+  "confusions": "并不包含复合物 II 或 ATP 合酶主环在同一紧密体内部。",
+  "related": [
+   "metabolon",
+   "q-cycle"
+  ],
+  "source": "第21章 · 生物氧化与氧化磷酸化"
+ },
+ {
+  "slug": "ucp1-thermogenin",
+  "zh": "解偶联蛋白 1（UCP1 / 产热素）",
+  "en": "Uncoupling protein 1 (Thermogenin)",
+  "category": "生物氧化",
+  "definition": "驻留在冬眠动物与人类新生儿棕色脂肪组织（BAT）线粒体内膜上的受游离脂肪酸激活的质子通道，制造可控质子漏泄将 pmf 全部转为非战栗体热。",
+  "expanded": "不同于剧毒化合药 DNP 无控放空导致全身高热枯竭，UCP1 严密归口去甲肾上腺素交感神经与寒冷指令精准调度。",
+  "properties": [
+   "不产生 ATP 而专门爆产救命体热",
+   "电子传递链脱去背压耗氧速率飙升"
+  ],
+  "confusions": "化学解偶联剂（DNP）彻底熄火 ATP 合成且耗氧增加；寡霉素阻塞 ATP 通道却会让耗氧也同时憋死下降。",
+  "related": [
+   "chemiosmotic-hypothesis"
+  ],
+  "source": "第21章 · 生物氧化与氧化磷酸化"
+ },
+ {
+  "slug": "chylomicron",
+  "zh": "乳糜微粒",
+  "en": "Chylomicron",
+  "category": "消化吸收",
+  "definition": "小肠吸收细胞将食糜吸收来的长链脂肪酸、2-单酰甘油及胆固醇在内质网重酯化成三酰甘油后，外覆磷脂与 ApoB-48 组装而成的巨型脂蛋白运输颗粒。",
+  "expanded": "由于体型过于庞大难以钻进毛细血管孔隙，只能胞吐进入淋巴管并经胸导管汇入体静脉血液循环，免受肝脏首次单程掠夺。",
+  "properties": [
+   "密度最小、体积最大的血浆脂蛋白",
+   "绕过门静脉直接入淋巴循流"
+  ],
+  "confusions": "中短链脂肪酸水溶性相对好，根本不走乳糜微粒而直接透入毛细血管走门静脉去肝脏。",
+  "related": [
+   "glycolysis-shuttles"
+  ],
+  "source": "第22章 · 消化与吸收"
+ },
+ {
+  "slug": "warburg-effect",
+  "zh": "有氧糖酵解（Warburg 效应）",
+  "en": "Warburg effect (Aerobic glycolysis)",
+  "category": "糖代谢",
+  "definition": "大量实体肿瘤哪怕置身氧气极为充裕的环境依然疯狂摄取葡萄糖运行高通量糖酵解并大肆向外泵吐乳酸的标志性代谢重编程特征。",
+  "expanded": "虽牺牲了单分子糖产能效率，却源源不断高速产下磷酸核糖、丝氨酸及 NADPH 砖块供肿瘤极速增殖分裂（兼伴随产物乳酸驱动组蛋白乳酸化表观修饰）。",
+  "properties": [
+   "由 HIF-1α 及癌基因重编程驱动",
+   "临床 PET-CT 借 ¹⁸F-FDG 示踪肿瘤原理依据"
+  ],
+  "confusions": "绝不是因为肿瘤彻底失去了线粒体或无法进行 TCA——现代研究显示许多肿瘤 TCA 同样非常活跃提供前体！",
+  "related": [
+   "glycolysis-shuttles",
+   "idh-oncometabolite"
+  ],
+  "source": "第23章 · 糖酵解"
+ },
+ {
+  "slug": "glycolysis-shuttles",
+  "zh": "胞质 NADH 穿梭系统",
+  "en": "Cytosolic NADH shuttles",
+  "category": "糖代谢",
+  "definition": "把糖酵解第 6 步产生的不能跨越线粒体内膜的胞质 NADH 电子递送入呼吸链的两种转移桥：磷酸甘油穿梭（肌肉/脑，1.5 ATP）与苹果酸–天冬氨酸穿梭（肝/心/肾，2.5 ATP）。",
+  "expanded": "磷酸甘油穿梭直接把电子交给镶在内膜的 FAD/CoQ 绕开复合物 I（少 4 H⁺ 但单向拉动迅猛）；苹果酸–天冬氨酸可逆穿梭无损保留全部还原势。",
+  "properties": [
+   "仅传递电子等价物而非 NADH 本尊穿膜",
+   "决定有氧葡萄糖总产 30 还是 32 ATP"
+  ],
+  "confusions": "若体内剧烈无氧，两条穿梭桥全堵，唯依赖胞质 LDH 原地吃掉 NADH 生成乳酸回收 NAD⁺。",
+  "related": [
+   "warburg-effect"
+  ],
+  "source": "第23章 · 糖酵解"
+ },
+ {
+  "slug": "pdh-complex",
+  "zh": "丙酮酸脱氢酶复合体（PDH）",
+  "en": "Pyruvate dehydrogenase complex",
+  "category": "糖与能量代谢",
+  "definition": "连接胞质糖酵解与线粒体 TCA 循环的不可逆门户多酶复合体，含 E₁/E₂/E₃ 三大亚基与 TPP、硫辛酰胺、FAD、CoA、NAD⁺ 五种辅酶。",
+  "expanded": "动物体缺乏绕过该步逆行之旁路，直接奠定了偶数碳脂肪酸和乙酰 CoA 绝不能净合成新葡萄糖的生死铁律；E₂ 还原硫辛酰胺的双巯基极惧亚砷酸盐剧毒螯合。",
+  "properties": [
+   "产物乙酰 CoA/NADH 强烈负反馈抑制",
+   "受 PDH 激酶磷酸化关闭及 Ca²⁺/磷酸酶激活"
+  ],
+  "confusions": "PDH 活性是区分“烧糖”还是“烧脂肪”切换碳燃料的核心枢纽开关。",
+  "related": [
+   "anaplerotic-reactions"
+  ],
+  "source": "第24章 · 柠檬酸循环"
+ },
+ {
+  "slug": "anaplerotic-reactions",
+  "zh": "回补反应",
+  "en": "Anaplerotic reactions",
+  "category": "糖与能量代谢",
+  "definition": "专职往被生物合成抽干碳骨架的柠檬酸循环即时补充草酰乙酸等中间体库容的催化途径，最主要是肝肾线粒体内的丙酮酸羧化酶。",
+  "expanded": "一旦脂肪酸大规模氧化爆产乙酰 CoA 而 OAA 不足时，海量乙酰 CoA 直接别构激活丙酮酸羧化酶制造新 OAA 兼助糖异生。",
+  "properties": [
+   "防止两用代谢抽空 TCA 导致整环瘫痪",
+   "依赖生物素与 ATP 将 Pyr 羧化为 OAA"
+  ],
+  "confusions": "回补并不代表把乙酰 CoA 直接变成 OAA——乙酰 CoA 仅做别构激活剂，碳骨架全部来自丙酮酸与碳酸氢根！",
+  "related": [
+   "pdh-complex",
+   "amphibolic-pathway"
+  ],
+  "source": "第24章 · 柠檬酸循环"
+ },
+ {
+  "slug": "idh-oncometabolite",
+  "zh": "致癌突变 IDH 与癌代谢物 2-HG",
+  "en": "Mutant IDH & oncometabolite D-2-HG",
+  "category": "前沿代谢",
+  "definition": "脑胶质瘤及白血病常见的 IDH1/IDH2 活性中心定点突变获得异常新功能：狂耗 NADPH 把 α-酮戊二酸错误还原为 D-2-羟戊二酸（D-2-HG）。",
+  "expanded": "D-2-HG 在结构上酷似 α-KG，竞争性毒死核内所有依赖 α-KG 的 DNA 与组蛋白去甲基化酶引发全基因组表观锁死恶变。",
+  "properties": [
+   "典型获得功能（Gain-of-function）致癌代谢重编程",
+   "靶向突变型 IDH 抑制剂（如艾伏尼布）已临床获批"
+  ],
+  "confusions": "并非简单因为酶失去活性少产了一点 NADH，而是实打实毒造出了异常表观干扰分子。",
+  "related": [
+   "warburg-effect"
+  ],
+  "source": "第24章 · 柠檬酸循环"
+ },
+ {
+  "slug": "g6pd-favism",
+  "zh": "G6PD 与蚕豆病",
+  "en": "G6PD & Favism",
+  "category": "糖代谢",
+  "definition": "磷酸戊糖途径氧化阶段限速入口酶（6-磷酸葡萄糖脱氢酶，G6PD）发生 X 连锁遗传缺陷；成熟红细胞因缺线粒体全靠其供给 NADPH 维持还原型谷胱甘肽护膜。",
+  "expanded": "食用含强氧化性糖苷的鲜蚕豆或伯氨喹等抗疟药物后诱发暴发性溶血性贫血；轻度缺陷基因携带者在非洲地中海区兼具抗疟原虫自然选择优势。",
+  "properties": [
+   "对 NADP⁺ 亲和力比对 NAD⁺ 高千倍",
+   "受终产物 NADPH 及抑癌蛋白 p53 严密抑制"
+  ],
+  "confusions": "千万分清 G6PD 是产胞质 NADPH，而非呼吸链供能的 NADH。",
+  "related": [
+   "pentose-phosphate-nonox"
+  ],
+  "source": "第25章 · 磷酸戊糖途径"
+ },
+ {
+  "slug": "pentose-phosphate-nonox",
+  "zh": "PPP 非氧化碳重排",
+  "en": "Non-oxidative PPP interconversion",
+  "category": "糖代谢",
+  "definition": "借助高度可逆的 TPP 依赖性转酮酶（移 2C）与赖氨酸席夫碱转醛酶（移 3C）灵活互转 3 C₅ ⇌ 2 F6P + GAP，随细胞急需自由切换 NADPH 与 R-5-P 供给。",
+  "expanded": "使得快速分裂细胞无需动用氧化段即可从糖酵解逆流拼凑 R-5-P 制造 DNA，且产芳香氨基酸必须原料 E4P。",
+  "properties": [
+   "全程无需任何 ATP 或分子氧",
+   "转酮酶活性常做临床评估 Vit B₁ 营养指标"
+  ],
+  "confusions": "不要将转醛酶与转酮酶搬运碳块数目（3C vs 2C）及辅助因子需求搞反。",
+  "related": [
+   "g6pd-favism"
+  ],
+  "source": "第25章 · 磷酸戊糖途径"
+ },
+ {
+  "slug": "gluconeogenesis-bypasses",
+  "zh": "糖异生三大绕行酶系",
+  "en": "Gluconeogenic bypasses",
+  "category": "糖代谢",
+  "definition": "克服糖酵解三步不可逆高放能关卡而专设的四位绕行酶（线粒体丙酮酸羧化酶+PEPCK、FBPase-1、内质网腔 G6Pase），总耗 6 ~P 键倒造 1 Glc。",
+  "expanded": "确保净流出主要限于肝肾内质网且能靠 F-2,6-BP 完美达成“糖酵解与糖异生非此即彼”的镜像安全控流。",
+  "properties": [
+   "借糖酵解七步可逆酶，换四酶越三大关",
+   "偶数碳脂肪酸碳架绝不可净入糖异生"
+  ],
+  "confusions": "肌肉既无完整旁路（尤缺 G6Pase）故不能像肝那样向全身血循环净输出游离葡萄糖。",
+  "related": [
+   "cori-cycle",
+   "fructose-2-6-bisphosphate"
+  ],
+  "source": "第26章 · 糖异生"
+ },
+ {
+  "slug": "cori-cycle",
+  "zh": "Cori 乳酸循环",
+  "en": "Cori cycle",
+  "category": "糖代谢",
+  "definition": "外周骨骼肌剧烈无氧冲刺或红细胞糖酵解生成的海量乳酸入血汇往肝脏，经肝脏耗 6 ~P 糖异生重新造为葡萄糖再回馈肌肉与红细胞的跨器官接力。",
+  "expanded": "同步配套的葡萄糖–丙氨酸循环更把肌肉氨基酸毒氨一并带往肝尿素循环安全解毒。",
+  "properties": [
+   "减轻骨骼肌乳酸聚集酸中毒",
+   "把高耗能糖异生重担完全集中外包给肝脏"
+  ],
+  "confusions": "Cori 循环全环路净效果相当于肝脏每搬运一趟亏掉 4 ATP，是以肝脏有氧耗能换肌肉爆发续航。",
+  "related": [
+   "gluconeogenesis-bypasses"
+  ],
+  "source": "第26章 · 糖异生"
+ },
+ {
+  "slug": "fructose-2-6-bisphosphate",
+  "zh": "果糖-2,6-二磷酸",
+  "en": "Fructose-2,6-bisphosphate",
+  "category": "糖代谢",
+  "definition": "由同一双功能串联酶（PFK-2/FBPase-2）受胰岛素/胰高血糖素磷酸化开关动态合成或拆毁的强效别构调节信使：激活 PFK-1 的同时强力刹车 FBPase-1。",
+  "expanded": "在饥饿时高胰高血糖素诱导 PKA 磷酸化双功能酶激活其磷酸酶域迅速清零 F-2,6-BP，即刻刹停肝脏耗糖酵解、全开糖异生护血糖。",
+  "properties": [
+   "不进入糖酵解碳水主线本身，纯任调节信号分子",
+   "一分子同向倒拨双向两个相反限速阀"
+  ],
+  "confusions": "绝不能与真正的糖酵解第 3 步碳代谢中间物 F-1,6-BP 搞混！",
+  "related": [
+   "gluconeogenesis-bypasses"
+  ],
+  "source": "第26章 · 糖异生"
+ },
+ {
+  "slug": "rubisco-photorespiration",
+  "zh": "Rubisco 与光呼吸",
+  "en": "Rubisco & Photorespiration",
+  "category": "光合作用",
+  "definition": "固碳主帅 Rubisco 在高温强光缺水气孔闭合、局部 O₂/CO₂ 升高时频频错抓氧气将 RuBP 劈为 3-PGA 加毒性 2-磷酸乙醇酸，迫使叶片横跨叶绿体-过氧化物酶体-线粒体耗能抢救并浪费已固定 CO₂。",
+  "expanded": "该古老历史漏洞催生出玉米 C₄ 空间泵与沙漠仙人掌 CAM 昼夜时间泵等用 PEP 羧化酶提前富集 CO₂ 的完美补救演化。",
+  "properties": [
+   "地球含量最丰富蛋白质却效率缓慢兼误抓 O₂",
+   "全套光呼吸抢救回路损失四分之一固定碳"
+  ],
+  "confusions": "即使光呼吸损耗产能，其在极端烈日缺碳时能消耗过剩高能电子防止自由基炸毁叶绿素。",
+  "related": [
+   "c4-cam-pathways"
+  ],
+  "source": "第27章 · 光合作用"
+ },
+ {
+  "slug": "c4-cam-pathways",
+  "zh": "C₄ 与 CAM 光合固碳策略",
+  "en": "C4 & CAM photosynthesis",
+  "category": "光合作用",
+  "definition": "借助绝不与 O₂ 反应的 PEP 羧化酶预先生成 4 碳苹果酸富集浓缩 CO₂ 输送至 Rubisco 身边——C₄ 在两类细胞实现空间隔离，CAM 在同一细胞实现昼夜时间隔离。",
+  "expanded": "虽然固定每 1 CO₂ 多耗 2–2.5 份额外 ATP，却在酷热或极旱地域把光呼吸压低近零、保水与稳产完胜 C₃ 作物。",
+  "properties": [
+   "均采用不认 O₂ 的 PEP 羧化酶打头阵",
+   "C₄ 如玉米甘蔗花环结构；CAM 如仙人掌菠萝夜闭白储"
+  ],
+  "confusions": "C₄ 和 CAM 依然绝少不了最后的经典 Calvin 循环与 Rubisco 来最终成糖！它们只是外接在前面的一道高压浓缩增压器。",
+  "related": [
+   "rubisco-photorespiration"
+  ],
+  "source": "第27章 · 光合作用"
+ },
+ {
+  "slug": "glycogen-phosphorylase",
+  "zh": "糖原磷酸化酶（PLP 非席夫碱机制）",
+  "en": "Glycogen phosphorylase",
+  "category": "糖代谢",
+  "definition": "执行糖原分解主力的限速二聚体，借无机磷酸 Pᵢ 直接磷酸解非还原端 α(1→4) 键产 Glc-1-P 省下 1 ATP；辅酶 PLP 锁于 Lys679 仅以末端 5′-磷酸参与酸碱催化。",
+  "expanded": "磷酸化为高活性 a 态激活，受高血糖与高 ATP/G6P 抑制、肌肉中受 AMP 紧急拉动，碰到距 α(1→6) 支点前 4 糖停步交接双功能脱支酶。",
+  "properties": [
+   "不耗 ATP 即直接生产磷酸化糖基 G1P",
+   "仅使用 PLP 磷酸基传递质子而非形成氨基酸席夫碱"
+  ],
+  "confusions": "注意与糖原合酶被磷酸化后的命运完全颠倒（磷酸化酶受磷酸化开启，合酶受磷酸化关闭）。",
+  "related": [
+   "glycogenin-primer",
+   "glycogen-storage-diseases"
+  ],
+  "source": "第28章 · 糖原代谢"
+ },
+ {
+  "slug": "glycogenin-primer",
+  "zh": "糖原蛋白引物",
+  "en": "Glycogenin",
+  "category": "糖代谢",
+  "definition": "弥补糖原合酶无法白手起家的自糖基化起始蛋白：二聚体用自身 Tyr194 酚羟基自催化接上首颗葡萄糖并向非还原端延伸出至多约 7 糖短链作为引物。",
+  "expanded": "随后续糖原合酶接手迅速拉长与分支酶搬枝建树，Glycogenin 始终留守在整颗巨大糖原分子颗粒的唯一还原端核心处。",
+  "properties": [
+   "自充催化转移酶兼充引物受体底座",
+   "催化依赖 UDP-葡萄糖"
+  ],
+  "confusions": "正因每颗糖原都绑着一颗 Glycogenin，一个糖原树无论多庞大，永远只带这唯一的“被锁住还原端”。",
+  "related": [
+   "glycogen-phosphorylase"
+  ],
+  "source": "第28章 · 糖原代谢"
+ },
+ {
+  "slug": "glycogen-storage-diseases",
+  "zh": "糖原累积症（GSD）",
+  "en": "Glycogen storage diseases",
+  "category": "糖代谢",
+  "definition": "先天基因突变导致糖原合成、分解、分支或溶酶体清理途中任意特定关键酶丧失活性引起组织异常糖原堆积或严重低血糖的遗传疾病群。",
+  "expanded": "I 型 von Gierke 病（缺肝肾 G6Pase 严重空腹低血糖）；II 型 Pompe 病（缺溶酶体酸性麦芽糖酶破坏心肌与骨骼肌）；V 型 McArdle 病（仅缺肌磷酸化酶致运动痛痉挛）。",
+  "properties": [
+   "精确映射酶在肝脏 vs 肌肉 vs 溶酶体的区室特异功能",
+   "I 型致命空腹低血糖而 V 型血糖完全如常"
+  ],
+  "confusions": "不要将溶酶体降解途径 II 型 Pompe 病误归因于胞质糖原磷酸化酶缺陷。",
+  "related": [
+   "glycogen-phosphorylase"
+  ],
+  "source": "第28章 · 糖原代谢"
  }
 ]

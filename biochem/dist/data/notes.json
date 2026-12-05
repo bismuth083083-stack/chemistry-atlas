@@ -588,5 +588,215 @@
   "title": "7. 六大跨膜与胞内信号转导通路核心节点总表",
   "href": "chapter-18.html#ch18-summary",
   "keywords": "7. 六大跨膜与胞内信号转导通路核心节点总表 id=\"ch18-summary\"> 7. 六大跨膜与胞内信号转导通路核心节点总表 信号通路类别 受体与核心转导器 第二信使与蛋白激酶 关键靶效应 / 经典调控与药物干扰 胞内受体（甾体 / T₃） 胞质（伴 HSP90）或胞核 Zn-指核受体 无第二信使（激素即配体直接进核） 识别靶基因 HRE 回文序列招募 HAT"
+ },
+ {
+  "title": "1. 代谢的三大基本格局与分解代谢三阶段",
+  "href": "chapter-19.html#concepts",
+  "keywords": "1. 代谢的三大基本格局与分解代谢三阶段 id=\"concepts\">1. 代谢的三大基本格局与分解代谢三阶段 新陈代谢（metabolism） 涵盖生命体细胞内部发生的所有化学反应网络。依据物质氧化还原方向与自由能流向，细胞将千头万绪的酶促反应清晰编排为两大相互拮抗又遥相呼应的支流，以及一座身兼两职的中间枢纽： 分解代谢（catabolism） ：氧化降解糖"
+ },
+ {
+  "title": "2. 代谢途径的八项普适法则与真核细胞区室化",
+  "href": "chapter-19.html#features-compartmentation",
+  "keywords": "2. 代谢途径的八项普适法则与真核细胞区室化 id=\"features-compartmentation\">2. 代谢途径的八项普适法则与真核细胞区室化 尽管地球物种千差万别，细胞核心代谢通路（糖酵解、TCA 循环等）高度保守并严守一系列普适架构原则：反应条件温和；整条通路因包含至少一个高度放能的 关键限速步（committed step，即不可逆决速步） 而整体"
+ },
+ {
+  "title": "3. 代谢解析工具箱与多组学“代谢组”金字塔",
+  "href": "chapter-19.html#methods-metabolomics",
+  "keywords": "3. 代谢解析工具箱与多组学“代谢组”金字塔 id=\"methods-metabolomics\">3. 代谢解析工具箱与多组学“代谢组”金字塔 理解任何一条未知代谢途径需依次回答七个坐标问题：发生地点、反应步序、不可逆限速步、特征抑制剂、单步反应有机化学机理、受谁调控以及生理功能。生物化学家为此配备了五大经典实验武器与前沿组学策略： 同位素示踪（Isotope T"
+ },
+ {
+  "title": "4. 代谢基本规律、研究工具与区室对照总表",
+  "href": "chapter-19.html#ch19-summary",
+  "keywords": "4. 代谢基本规律、研究工具与区室对照总表 id=\"ch19-summary\"> 4. 代谢基本规律、研究工具与区室对照总表 核心维度 关键规则与概念 经典生理或研究示例 代谢大方向 分解代谢放能产 ATP/NADH；合成代谢耗 ATP/NADPH 组装还原高分子 糖酵解/β-氧化 vs 糖异生/脂肪酸合成；TCA 为典型双向代谢 三大分解阶段 大分子单体化（无"
+ },
+ {
+  "title": "1. 生命的热力学定位与生物化学标准态",
+  "href": "chapter-20.html#thermodynamics-basics",
+  "keywords": "1. 生命的热力学定位与生物化学标准态 id=\"thermodynamics-basics\">1. 生命的热力学定位与生物化学标准态 生物能学（bioenergetics） 是从热力学第一、第二定律出发定量分析活细胞内能量吸收、转换与做功极限的物理学基石。依据体系与外界环境是否交换物质和热量，热力学严格划分三种模型：既不交换能量也不交换物质的 孤立系统（is"
+ },
+ {
+  "title": "2. 氧化还原电位与代谢化学偶联的两大底层原理",
+  "href": "chapter-20.html#redox-coupling",
+  "keywords": "2. 氧化还原电位与代谢化学偶联的两大底层原理 id=\"redox-coupling\">2. 氧化还原电位与代谢化学偶联的两大底层原理 在呼吸链、光合作用和一切生物氧化中，自由能变化以电子流动的形式结算，通过经典的法拉第–能斯特方程把 标准还原电位差 Δ E °′ 与热力学 Δ G °′ 无缝连通： Δ G °′ = − n F Δ E °′ &nbsp;（其中 F"
+ },
+ {
+  "title": "3. 为什么是 ATP：居中磷酰转移势的演化智慧与能量周转",
+  "href": "chapter-20.html#atp-currency",
+  "keywords": "3. 为什么是 ATP：居中磷酰转移势的演化智慧与能量周转 id=\"atp-currency\">3. 为什么是 ATP：居中磷酰转移势的演化智慧与能量周转 在生物化学名词中，习惯将水解释放标准自由能负值大于约 −25 kJ/mol（约 −6 kcal/mol）的磷酸酯、硫酯、酸酐称为“高能生物分子”。人们常误以为 ATP 之所以能当全局能量通用货币是因为它“高能到顶天”；查看真"
+ },
+ {
+  "title": "4. 核心生物能学公式与高能磷酸势能总表",
+  "href": "chapter-20.html#ch20-summary",
+  "keywords": "4. 核心生物能学公式与高能磷酸势能总表 id=\"ch20-summary\"> 4. 核心生物能学公式与高能磷酸势能总表 核心关系或代表物种 定量表达式或标准水解 Δ G °′ 物理意义与代谢工程推论 实际自由能 vs 平衡常数 Δ G = Δ G °′ + RT ln Q ；Δ G °′ = − RT ln K ′ eq 胞内实际流向由 Δ G 决定；压低产"
+ },
+ {
+  "title": "1. 生物氧化特性与呼吸链电子传递载体的化学武装",
+  "href": "chapter-21.html#bio-oxidation-carriers",
+  "keywords": "1. 生物氧化特性与呼吸链电子传递载体的化学武装 id=\"bio-oxidation-carriers\">1. 生物氧化特性与呼吸链电子传递载体的化学武装 活细胞内将有机物质脱氢、失电子直至与氧结合生成水释放自由能的氧化反应称为 生物氧化（biological oxidation） 。与体外火焰燃烧共享相同始末化学本质（总失电子/得氧与总释放自由能严格遵循 Hess "
+ },
+ {
+  "title": "2. 呼吸链四大超分子复合体、超复合体及质子泵机制",
+  "href": "chapter-21.html#etc-complexes",
+  "keywords": "2. 呼吸链四大超分子复合体、超复合体及质子泵机制 id=\"etc-complexes\">2. 呼吸链四大超分子复合体、超复合体及质子泵机制 生物化学家先后依靠测量各载体 E °′ 排序（电子流顺 E °′ 低 → E °′ 高 ）、无氧/加抑制剂光谱吸光度交叉点扫描、以及用去垢剂温和拆解再于人工脂质体分别重组测活，精确测定了呼吸链四大巨型复合体（现代冷冻电镜与天然电泳"
+ },
+ {
+  "title": "3. 化学渗透假说与 Boyer 分子旋转马达 ATP 合酶",
+  "href": "chapter-21.html#chemiosmotic-atp-synthase",
+  "keywords": "3. 化学渗透假说与 Boyer 分子旋转马达 ATP 合酶 id=\"chemiosmotic-atp-synthase\">3. 化学渗透假说与 Boyer 分子旋转马达 ATP 合酶 整整三十年间，生物化学界都在线粒体碎渣里徒劳搜寻类似糖酵解 1,3-BPG 那样的共价“高能化学中间体”而全军覆没。1961 年英国孤胆科学家 Peter Mitchell 提出颠覆性的 化学渗透"
+ },
+ {
+  "title": "4. P/O 比核算、氧化磷酸化抑制剂及棕色脂肪解偶联产热",
+  "href": "chapter-21.html#inhibitors-uncouplers-po",
+  "keywords": "4. P/O 比核算、氧化磷酸化抑制剂及棕色脂肪解偶联产热 id=\"inhibitors-uncouplers-po\">4. P/O 比核算、氧化磷酸化抑制剂及棕色脂肪解偶联产热 核算 1 分子 NADH 与 FADH₂ 究竟换来多少 ATP，切不可遗漏内膜的 腺苷酸转位酶（ATP-ADP translocase）与磷酸载体 费用！由于胞浆膜间隙偏正电而基质偏负电，把带 4 个"
+ },
+ {
+  "title": "5. 呼吸链各复合体参数与氧化磷酸化抑制机制总结表",
+  "href": "chapter-21.html#ch21-summary",
+  "keywords": "5. 呼吸链各复合体参数与氧化磷酸化抑制机制总结表 id=\"ch21-summary\"> 5. 呼吸链各复合体参数与氧化磷酸化抑制机制总结表 组件 / 干扰类别 包含核心辅基 / 靶点 泵出 H⁺ (每 2e⁻) / 生理表现 专一抑制剂 / 关键机理特征 复合体 I NADH-CoQ 还原酶 FMN、多个 Fe-S 簇 4 H⁺ （靠水平 HL 螺旋蒸汽机活塞效应） "
+ },
+ {
+  "title": "1. 糖类的分级水解与肠上皮极性转运物流",
+  "href": "chapter-22.html#carbs-digestion",
+  "keywords": "1. 糖类的分级水解与肠上皮极性转运物流 id=\"carbs-digestion\">1. 糖类的分级水解与肠上皮极性转运物流 动物细胞膜只能摄取单糖，一切多糖与双糖必须在消化道内拆解至单糖终点。淀粉与糖原的消化采取 两段式接力酶系 ：先由唾液 α-淀粉酶与胰液大量分泌的 胰 α-淀粉酶 随机从链内劈开 α(1→4) 糖苷键（注意它既切不动 β(1→4) 纤维素"
+ },
+ {
+  "title": "2. 脂质的五大攻坚环节：乳化、微团、重组与乳糜微粒",
+  "href": "chapter-22.html#lipids-digestion",
+  "keywords": "2. 脂质的五大攻坚环节：乳化、微团、重组与乳糜微粒 id=\"lipids-digestion\">2. 脂质的五大攻坚环节：乳化、微团、重组与乳糜微粒 水溶性的胰脂肪酶根本无法直接渗透进抱团聚成硕大疏水油滴的三酰甘油内部——只得借助胃肠蠕动加上肝脏分泌、胆囊排入十二指肠的两亲分子 胆汁盐（bile salts） 与卵磷脂执行物理化学破局。全过程严格环环相扣五步走： STE"
+ },
+ {
+  "title": "3. 蛋白质的协同剥解与核酸去磷酸吸收逻辑",
+  "href": "chapter-22.html#protein-nucleic-acid",
+  "keywords": "3. 蛋白质的协同剥解与核酸去磷酸吸收逻辑 id=\"protein-nucleic-acid\">3. 蛋白质的协同剥解与核酸去磷酸吸收逻辑 蛋白质消化 先靠胃壁主细胞分泌、经胃酸（pH 1.5–2.5，既促使蛋白折叠变性敞开肽键，又促胃蛋白酶原自我切割激活）启动胃蛋白酶作第一轮大块切段；食糜流入小肠后被胰液与肠黏膜重重围攻——首先由 内肽酶（endopeptid"
+ },
+ {
+  "title": "4. 四大生物大分子消化与吸收路径对照总表",
+  "href": "chapter-22.html#ch22-summary",
+  "keywords": "4. 四大生物大分子消化与吸收路径对照总表 id=\"ch22-summary\"> 4. 四大生物大分子消化与吸收路径对照总表 营养素类别 消化场所与关键酶系 跨越顶膜吸收形态与机理 出胞与循环走向 糖类（淀粉/双糖） 唾液/胰 α-淀粉酶 + 刷状缘二糖酶（麦芽糖酶、蔗糖酶、乳糖酶等） 单糖 ：Glc/Gal 走 SGLT1 （Na⁺ 继发主动）；Fru 走 G"
+ },
+ {
+  "title": "1. 糖酵解全局逻辑：两阶段十步、两收支铁律与必记框架",
+  "href": "chapter-23.html#glycolysis-overview",
+  "keywords": "1. 糖酵解全局逻辑：两阶段十步、两收支铁律与必记框架 id=\"glycolysis-overview\">1. 糖酵解全局逻辑：两阶段十步、两收支铁律与必记框架 糖酵解（glycolysis，又名 Embden–Meyerhof–Parnas 途径） 在一切生物的 细胞质（cytosol） 内进行，把一分子 6 碳的 D-葡萄糖不耗氧气一分为二转化为两分子 3 碳的 丙酮酸"
+ },
+ {
+  "title": "2. 能量投资阶段（Steps 1–5）：装弹、异构与 I 类醛缩酶对称裂解",
+  "href": "chapter-23.html#phase-1",
+  "keywords": "2. 能量投资阶段（Steps 1–5）：装弹、异构与 I 类醛缩酶对称裂解 id=\"phase-1\">2. 能量投资阶段（Steps 1–5）：装弹、异构与 I 类醛缩酶对称裂解 STEP 1 · 不可逆 己糖激酶 / 葡糖激酶 Glc + ATP → G6P + ADP；将血糖带负电“锁死”在胞内 STEP 2 · 可逆 磷酸己糖异构酶 G6P (醛糖) ⇌ F6P (酮糖)；暴露出 C1 "
+ },
+ {
+  "title": "3. 能量收获阶段（Steps 6–10）：高能磷酸铸造与两次底物磷酸化",
+  "href": "chapter-23.html#phase-2",
+  "keywords": "3. 能量收获阶段（Steps 6–10）：高能磷酸铸造与两次底物磷酸化 id=\"phase-2\">3. 能量收获阶段（Steps 6–10）：高能磷酸铸造与两次底物磷酸化 STEP 6 · 唯一氧化还原 3-磷酸甘油醛脱氢酶 (GAPDH) GAP + P i + NAD⁺ → 1,3-BPG + NADH + H⁺；借 Cys 共价硫酯保存能量；惧碘乙酸与砷酸盐 STEP 7 · 第一次"
+ },
+ {
+  "title": "4. NADH 两条穿线胞桥、丙酮酸三条命运与 Warburg 效应/乳酸化前沿",
+  "href": "chapter-23.html#fates-shuttles-warburg",
+  "keywords": "4. NADH 两条穿线胞桥、丙酮酸三条命运与 Warburg 效应/乳酸化前沿 id=\"fates-shuttles-warburg\">4. NADH 两条穿线胞桥、丙酮酸三条命运与 Warburg 效应/乳酸化前沿 一旦跑完第十步，糖酵解留下的两笔关键资产—— 胞质里的 NADH 与丙酮酸 ——绝不能无止境淤积在细胞质中：如果 NAD⁺ 耗尽，第 6 步 GAPDH 会立刻彻底熄火瘫痪！因此根据"
+ },
+ {
+  "title": "5. 糖酵解三大限速阀、关键抑制剂及双穿梭对照总表",
+  "href": "chapter-23.html#ch23-summary",
+  "keywords": "5. 糖酵解三大限速阀、关键抑制剂及双穿梭对照总表 id=\"ch23-summary\"> 5. 糖酵解三大限速阀、关键抑制剂及双穿梭对照总表 核心步骤或枢纽 催化酶与反应本质 能量收支与化学机制要点 调控 / 特异性抑制或临床意义 Step 1 （不可逆） 己糖激酶 HK / 肝葡糖激酶 GK −1 ATP ；诱导契合闭合挤干水分子 HK 被产物 G6P 抑制；GK ("
+ },
+ {
+  "title": "1. 入炉门户：丙酮酸脱氢酶复合体（PDH）的五步五辅酶接力",
+  "href": "chapter-24.html#pdh-entry",
+  "keywords": "1. 入炉门户：丙酮酸脱氢酶复合体（PDH）的五步五辅酶接力 id=\"pdh-entry\">1. 入炉门户：丙酮酸脱氢酶复合体（PDH）的五步五辅酶接力 糖酵解产生的丙酮酸必须经内膜转运进入线粒体基质，再通过 丙酮酸脱氢酶复合体（Pyruvate Dehydrogenase Complex, PDC/PDH） 催化不可逆的氧化脱羧，正式转化为二碳的 乙酰 CoA（Acetyl-C"
+ },
+ {
+  "title": "2. TCA 循环八步全程详解：规律提纲与立体化学秘密",
+  "href": "chapter-24.html#tca-steps",
+  "keywords": "2. TCA 循环八步全程详解：规律提纲与立体化学秘密 id=\"tca-steps\">2. TCA 循环八步全程详解：规律提纲与立体化学秘密 进入炉膛的乙酰 CoA（2C）迎面遇上四碳受体草酰乙酸（OAA），经历八步环状反应后放掉两分子 CO₂ 重新变回完全一模一样的 OAA 迎接下一轮。先用一句朗朗上口的量化坐标提纲总揽全局： “一步底物磷酸化（Step 5）、两步氧化脱"
+ },
+ {
+  "title": "3. 碳原子示踪、回补反应与肿瘤突变 IDH/非典型 TCA 前沿",
+  "href": "chapter-24.html#stoichiometry-anaplerotic-cancer",
+  "keywords": "3. 碳原子示踪、回补反应与肿瘤突变 IDH/非典型 TCA 前沿 id=\"stoichiometry-anaplerotic-cancer\">3. 碳原子示踪、回补反应与肿瘤突变 IDH/非典型 TCA 前沿 合并化学计量总式写为： Acetyl-CoA + 3 NAD⁺ + FAD + GDP + P i + 2 H₂O → 2 CO₂ + 3 NADH + FADH₂ + GTP"
+ },
+ {
+  "title": "4. PDH 与柠檬酸循环关键限速酶、辅酶及总产能总结表",
+  "href": "chapter-24.html#ch24-summary",
+  "keywords": "4. PDH 与柠檬酸循环关键限速酶、辅酶及总产能总结表 id=\"ch24-summary\"> 4. PDH 与柠檬酸循环关键限速酶、辅酶及总产能总结表 引擎步骤 反应转化与不可逆性 必需辅因子与特殊机械原理 别构 / 共价调控与特征毒物 PDH 复合体 （入口） Pyr + CoA + NAD⁺ → Acetyl-CoA + CO₂ + NADH（ 不可逆 ） 5 辅酶 ："
+ },
+ {
+  "title": "1. 定位与定位哲学：只产 NADPH 与 R-5-P，绝不触碰 ATP",
+  "href": "chapter-25.html#ppp-overview-ox",
+  "keywords": "1. 定位与定位哲学：只产 NADPH 与 R-5-P，绝不触碰 ATP id=\"ppp-overview-ox\">1. 定位与定位哲学：只产 NADPH 与 R-5-P，绝不触碰 ATP 进入细胞被磷酸化困住的 6-磷酸葡萄糖（G6P）在正常生理下约有 70% 直奔糖酵解，另约 30% 在细胞质（cytosol；植物兼在质体 plastids）中分流闯入磷酸戊糖途径（Pentose Pho"
+ },
+ {
+  "title": "2. 非氧化阶段：转酮酶与转醛酶的四通八达碳骨架魔方",
+  "href": "chapter-25.html#ppp-nonox",
+  "keywords": "2. 非氧化阶段：转酮酶与转醛酶的四通八达碳骨架魔方 id=\"ppp-nonox\">2. 非氧化阶段：转酮酶与转醛酶的四通八达碳骨架魔方 如果细胞正处在快速分裂阶段急需大量核糖却不怎么需要多余 NADPH，或者红细胞疯狂索要 NADPH 去抵抗双氧水却根本不需要合成新 DNA（堆积过多 5-磷酸核糖简直有害！），细胞怎么解决这一对产物的供求剪刀差？答案全部藏在极富弹性且 "
+ },
+ {
+  "title": "3. 生理功能、G6PD 缺乏症（蚕豆病）与抑癌基因 p53 调控",
+  "href": "chapter-25.html#ppp-physiology-regulation",
+  "keywords": "3. 生理功能、G6PD 缺乏症（蚕豆病）与抑癌基因 p53 调控 id=\"ppp-physiology-regulation\">3. 生理功能、G6PD 缺乏症（蚕豆病）与抑癌基因 p53 调控 把氧化端与非氧化端合在一起看，PPP 的三大核心生理价值和医学机制显得极其清晰：第一，制造高还原力 NADPH 用于还原性生物合成（脂肪酸、胆固醇、类固醇激素、脱氧核糖核苷酸及肝脏细胞色素 "
+ },
+ {
+  "title": "4. 磷酸戊糖途径两阶段核心酶、辅酶与生理适应总结表",
+  "href": "chapter-25.html#ch25-summary",
+  "keywords": "4. 磷酸戊糖途径两阶段核心酶、辅酶与生理适应总结表 id=\"ch25-summary\"> 4. 磷酸戊糖途径两阶段核心酶、辅酶与生理适应总结表 阶段 / 重点节点 核心反应与催化酶 关键辅酶 / 调节机制 生物学功能与缺陷病例 氧化阶段（不可逆） G6P → 6PG-内酯 → 6PG → Ru5P + CO₂（G6PD + 内酯酶 + 6PGDH） 专一用 NADP⁺ "
+ },
+ {
+  "title": "1. 为什么不能原路倒车与动物的生糖前体边界",
+  "href": "chapter-26.html#gng-logic-substrates",
+  "keywords": "1. 为什么不能原路倒车与动物的生糖前体边界 id=\"gng-logic-substrates\">1. 为什么不能原路倒车与动物的生糖前体边界 糖异生（gluconeogenesis） 是指在生物体内（哺乳动物几乎 约 80% 在肝脏、约 20% 在肾脏皮质 ，而肌肉和大脑均无法净生成释放入血的游离葡萄糖）以非糖物质为碳骨架净合成新葡萄糖的过程。必须打破“糖异生只"
+ },
+ {
+  "title": "2. 三大能源绕行旁路逐一拆解",
+  "href": "chapter-26.html#gng-three-bypasses",
+  "keywords": "2. 三大能源绕行旁路逐一拆解 id=\"gng-three-bypasses\">2. 三大能源绕行旁路逐一拆解 2.1 第一道绕行：丙酮酸 → PEP（耗时双酶跨线粒体区室接力） 跨越丙酮酸激酶的巨大陡坡（PEP + ADP → Pyr + ATP）甚至连单独耗费 1 枚 ATP 都推不动，细胞果断拆成两步“花掉两份高能键（1 ATP + 1 GTP"
+ },
+ {
+  "title": "3. Cori/丙氨酸跨器官分工与“果糖-2,6-二磷酸”双向互逆魔术",
+  "href": "chapter-26.html#cycles-reciprocal",
+  "keywords": "3. Cori/丙氨酸跨器官分工与“果糖-2,6-二磷酸”双向互逆魔术 id=\"cycles-reciprocal\">3. Cori/丙氨酸跨器官分工与“果糖-2,6-二磷酸”双向互逆魔术 生命借空间分工优雅解决了极端供需矛盾。当骨骼肌剧烈冲刺无氧糖酵解涌出大量乳酸（或红细胞整日靠糖酵解制造乳酸）且无力自我再生时，乳酸穿入血液奔向肝脏，由肝脏糖异生消耗 6 ATP 重新组装回鲜活葡萄糖再经"
+ },
+ {
+  "title": "4. 糖异生三大绕行旁路、能耗成本与互逆调控总结表",
+  "href": "chapter-26.html#ch26-summary",
+  "keywords": "4. 糖异生三大绕行旁路、能耗成本与互逆调控总结表 id=\"ch26-summary\"> 4. 糖异生三大绕行旁路、能耗成本与互逆调控总结表 对应糖酵解步 糖异生绕行酶与亚细胞位置 消耗高能货币 / 热力学性质 互逆别构与激素调控开关 Step 10 (PK) PEP ⇌ Pyr 1) 丙酮酸羧化酶 （线粒体，Biotin） 2) PEPCK （线粒体/胞质，无净固 C"
+ },
+ {
+  "title": "1. 叶绿体解剖、光合色素阵列与光能共振吸收物理",
+  "href": "chapter-27.html#chloroplast-pigments",
+  "keywords": "1. 叶绿体解剖、光合色素阵列与光能共振吸收物理 id=\"chloroplast-pigments\">1. 叶绿体解剖、光合色素阵列与光能共振吸收物理 植物和蓝细菌 光合作用（photosynthesis） 绝非呼吸作用简单的字面逆写，而是时空高度协调的两幕联动工程：镶嵌在叶绿体 类囊体膜（thylakoid membrane） 上的 光反应（Light Reacti"
+ },
+ {
+  "title": "2. 光系统 I/II 与“Z-型”串联电子链及水裂解四步魔术",
+  "href": "chapter-27.html#light-reactions-z-scheme",
+  "keywords": "2. 光系统 I/II 与“Z-型”串联电子链及水裂解四步魔术 id=\"light-reactions-z-scheme\">2. 光系统 I/II 与“Z-型”串联电子链及水裂解四步魔术 为什么产氧光合作用一定要麻烦地配齐两套串联的光系统——即先后发现的 光系统 I（PSI，反应中心叶绿素 a 对最大吸收 700 nm 称 P700） 与 光系统 II（PSII，反应中心吸收 68"
+ },
+ {
+  "title": "3. 暗反应 Calvin 循环、Rubisco 尴尬的“光呼吸”及 C4/CAM 对策",
+  "href": "chapter-27.html#calvin-photorespiration-c4",
+  "keywords": "3. 暗反应 Calvin 循环、Rubisco 尴尬的“光呼吸”及 C4/CAM 对策 id=\"calvin-photorespiration-c4\">3. 暗反应 Calvin 循环、Rubisco 尴尬的“光呼吸”及 C4/CAM 对策 由 Melvin Calvin 与 Andrew Bassham 用 14 CO 2 追踪绿藻毫秒级放射自显影破译的 卡尔文循环（Calvin / C₃ 循环） 发生"
+ },
+ {
+  "title": "4. 光合作用光反应与 C3 / C4 / CAM 固碳体系总结总表",
+  "href": "chapter-27.html#ch27-summary",
+  "keywords": "4. 光合作用光反应与 C3 / C4 / CAM 固碳体系总结总表 id=\"ch27-summary\"> 4. 光合作用光反应与 C3 / C4 / CAM 固碳体系总结总表 系统 / 途径 亚细胞 / 组织定位 关键酶 / 反应中心与主要载体 能量收支与生理演化意义 光反应非循环 类囊体膜（水在腔侧裂解） PSII(P680)+ Mn 簇 → PQ → Cyt b₆f → PC → "
+ },
+ {
+  "title": "1. 为什么动物需要糖原，以及精巧省钱的“磷酸解”三步分解",
+  "href": "chapter-28.html#glycogen-breakdown",
+  "keywords": "1. 为什么动物需要糖原，以及精巧省钱的“磷酸解”三步分解 id=\"glycogen-breakdown\">1. 为什么动物需要糖原，以及精巧省钱的“磷酸解”三步分解 既然 1 g 干重三酰甘油能量比含水糖原高出整整六倍，为什么哺乳动物进化过程中依旧在肝脏（占湿重高达 10%）和骨骼肌（1%–2%）保留了硕大的 糖原（glycogen） 分子颗粒？三条硬核生化学限制给出了答案："
+ },
+ {
+  "title": "2. 糖原合成：UDP-Glc 焦磷酸酶双键驱动、糖原蛋白自打底与分支艺术",
+  "href": "chapter-28.html#glycogen-synthesis",
+  "keywords": "2. 糖原合成：UDP-Glc 焦磷酸酶双键驱动、糖原蛋白自打底与分支艺术 id=\"glycogen-synthesis\">2. 糖原合成：UDP-Glc 焦磷酸酶双键驱动、糖原蛋白自打底与分支艺术 按照代谢不可逆分轨铁律，把 G6P 往糖原非还原端组装绝不能逆用磷酸化酶。不仅如此，糖合成进化出统一的高能“核苷二磷酸糖激活货币”策略（动物糖原采用 UDP-Glc ，植物淀粉偏爱 ADP-Glc"
+ },
+ {
+  "title": "3. 糖原分解与合成的镜像互逆调控及糖原累积症（GSD）",
+  "href": "chapter-28.html#glycogen-regulation-gsd",
+  "keywords": "3. 糖原分解与合成的镜像互逆调控及糖原累积症（GSD） id=\"glycogen-regulation-gsd\">3. 糖原分解与合成的镜像互逆调控及糖原累积症（GSD） 同为糖原调节核心， 糖原磷酸化酶（分解主闸）与糖原合酶（合成主闸） 必须受制于绝不并存的镜像双向开关：在 共价磷酸化 层面上，饱餐后高 胰岛素 激活 PP1 蛋白磷酸酶，脱去两酶磷酸集团——结果 糖原合酶"
+ },
+ {
+  "title": "4. 糖原分解与合成两套独立引擎及互逆调控总表",
+  "href": "chapter-28.html#ch28-summary",
+  "keywords": "4. 糖原分解与合成两套独立引擎及互逆调控总表 id=\"ch28-summary\"> 4. 糖原分解与合成两套独立引擎及互逆调控总表 代谢流程 核心催化酶与特殊辅因子 共价磷酸化活性变化 别构效应与主要遗传疾病 糖原分解引擎 1) 糖原磷酸化酶 （借 PLP 5′-磷酸酸碱质子穿梭，产 Glc-1-P 省 1 ATP） 2) 双功能脱支酶 （转三糖 + α1,6 水"
  }
 ]

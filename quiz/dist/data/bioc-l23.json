@@ -1,0 +1,631 @@
+{
+  "id": "BIOC-L23",
+  "title": "糖酵解",
+  "description": "对应第23章笔记的22题练习：十步催化机理、HK/PFK-1/PK 调控、砷酸/碘乙酸抑制、NADH 穿梭与肿瘤代谢。",
+  "subject": "biochemistry",
+  "chapter": "Chapter 23 · 糖酵解",
+  "version": "1.0.0",
+  "totalPoints": 30,
+  "selection": {
+    "mode": "fixed"
+  },
+  "sources": [
+    {
+      "title": "糖酵解 · Chemistry Atlas 笔记",
+      "url": "https://biochem.chemistryatlas.xyz/chapter-23.html",
+      "role": "章节知识体系"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "type": "single-choice",
+      "question": "一分子 D-葡萄糖在细胞质彻底经糖酵解转化成两分子丙酮酸的过程中，直接产出的“总净 ATP”与“NADH”分子数分别是？",
+      "points": 1,
+      "explanation": "前 5 步耗 2 ATP，后 5 步产出 4 ATP 与 2 NADH。",
+      "difficulty": "easy",
+      "tags": [
+        "糖酵解账本"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "净 4 ATP + 2 NADH"
+        },
+        {
+          "id": "B",
+          "text": "净 2 ATP + 2 NADH（投资 2 ATP、收获 4 ATP）"
+        },
+        {
+          "id": "C",
+          "text": "净 2 ATP + 0 NADH"
+        },
+        {
+          "id": "D",
+          "text": "净 32 ATP + 6 NADH"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q002",
+      "type": "single-choice",
+      "question": "整个糖酵解途径中“真正把碳链承诺死守走向分解、绝无分流他用”的核心限速承诺控制酶是？",
+      "points": 1,
+      "explanation": "G6P 还能去糖原或 PPP；一旦经 PFK-1 变为 F-1,6-BP 便不可逆注定拆分走糖酵解。",
+      "difficulty": "easy",
+      "tags": [
+        "糖酵解调控"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "己糖激酶"
+        },
+        {
+          "id": "B",
+          "text": "磷酸果糖激酶-1（PFK-1）"
+        },
+        {
+          "id": "C",
+          "text": "醛缩酶"
+        },
+        {
+          "id": "D",
+          "text": "丙酮酸激酶"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q003",
+      "type": "single-choice",
+      "question": "肝脏里专门高 Km 值（~10 mM）、不受产物 G6P 反馈抑制、只在餐后高血糖时大举开启抢购储糖的同工酶是？",
+      "points": 1,
+      "explanation": "普通己糖激酶 Km ≈ 0.1 mM 平时早满载且受 G6P 遏制，唯肝胰葡糖激酶担当血糖缓冲器。",
+      "difficulty": "medium",
+      "tags": [
+        "己糖激酶"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "普通己糖激酶 HK I/II"
+        },
+        {
+          "id": "B",
+          "text": "葡糖激酶（Glucokinase, HK IV）"
+        },
+        {
+          "id": "C",
+          "text": "果糖激酶"
+        },
+        {
+          "id": "D",
+          "text": "丙酮酸激酶"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q004",
+      "type": "single-choice",
+      "question": "己糖激酶结合葡萄糖后两结构叶大幅靠拢合拢，最深刻的一条催化物理保真机制意义在于？",
+      "points": 1,
+      "explanation": "若错用少一个羟甲基的木糖留出缝隙让水滑入，酶果真发生废烧 ATP 水解反应。",
+      "difficulty": "medium",
+      "tags": [
+        "诱导契合"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "加速水分子进入活性位点"
+        },
+        {
+          "id": "B",
+          "text": "通过诱导契合将溶剂水分子狠狠挤出门外，防止 ATP 被白白水解放空浪费"
+        },
+        {
+          "id": "C",
+          "text": "促使细胞核裂解"
+        },
+        {
+          "id": "D",
+          "text": "改变葡萄糖 L/D 构型"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q005",
+      "type": "single-choice",
+      "question": "动物体内的 I 类醛缩酶将六碳 F-1,6-BP 裂解为两个磷酸丙糖时，采用的核心共价中间体机制依靠活性中心哪一残基？",
+      "points": 1,
+      "explanation": "质子化亚胺盐扮演超级电子穴稳定逆羟醛断键产物烯胺碳负离子（细菌 II 类才用 Zn²⁺）。",
+      "difficulty": "medium",
+      "tags": [
+        "醛缩酶"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Ser 羟基磷酸酯"
+        },
+        {
+          "id": "B",
+          "text": "Lys ε-氨基与底物酮基生成的质子化席夫碱（Schiff base）"
+        },
+        {
+          "id": "C",
+          "text": "Cys 巯基"
+        },
+        {
+          "id": "D",
+          "text": "Zn²⁺ 螯合"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q006",
+      "type": "single-choice",
+      "question": "糖酵解第 6 步（GAPDH）能在完全不消耗 ATP 的前提下把无机磷酸直接装上醛氧化产物造出高能 1,3-BPG，高能量储存在哪个短暂中间体里？",
+      "points": 2,
+      "explanation": "半硫缩醛被 NAD⁺ 氧化为高能硫酯，再由 Pᵢ 磷解抢下保留全额高能。",
+      "difficulty": "hard",
+      "tags": [
+        "GAPDH机理"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "3-磷酸甘油醇"
+        },
+        {
+          "id": "B",
+          "text": "GAPDH 活性中心 Cys 侧链生成的“高能酰基硫酯共价中间体”"
+        },
+        {
+          "id": "C",
+          "text": "磷酸组氨酸"
+        },
+        {
+          "id": "D",
+          "text": "席夫碱"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q007",
+      "type": "single-choice",
+      "question": "为什么剧毒砷酸盐（AsO₄³⁻）能够令正在运转糖酵解的细胞在不熄火的情况下把净 ATP 产出直接跌归于零？",
+      "points": 2,
+      "explanation": "氧化步依然耗糖耗 NAD⁺ 产生热，但绕过了第 7 步的 2 ATP 回本，导致净收为 2−2=0 ATP！",
+      "difficulty": "hard",
+      "tags": [
+        "砷酸盐中毒"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "不可逆封闭己糖激酶"
+        },
+        {
+          "id": "B",
+          "text": "顶替无机磷酸参加 GAPDH 反应产生极不稳定的 1-砷酸-3-磷酸甘油酸，后者瞬间自发水解跳过 PGK 产 ATP 步"
+        },
+        {
+          "id": "C",
+          "text": "直接破坏线粒体膜"
+        },
+        {
+          "id": "D",
+          "text": "抢走所有葡萄糖"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q008",
+      "type": "single-choice",
+      "question": "骨骼肌细胞和红细胞在极度剧烈缺氧运动中必须把 2 分子丙酮酸交由 LDH 还原成乳酸，这一步在能量账本里表面看好像浪费能量，实际唯一不可或缺的生命线目的在于？",
+      "points": 1,
+      "explanation": "没有氧呼吸链兜底回收，发酵是胞质极速续命回收 NAD⁺ 让产 2 ATP 不熄火的唯一救急路。",
+      "difficulty": "easy",
+      "tags": [
+        "无氧发酵"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "因为乳酸热量比丙酮酸高"
+        },
+        {
+          "id": "B",
+          "text": "迫切地原地消耗 NADH 迅速再生氧化型 NAD⁺，否则第 6 步 GAPDH 会立刻彻底卡死熄火"
+        },
+        {
+          "id": "C",
+          "text": "因为葡萄糖必须直接转成脂肪"
+        },
+        {
+          "id": "D",
+          "text": "产生额外 38 ATP"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q009",
+      "type": "single-choice",
+      "question": "对比胞质 NADH 向线粒体递交还原当量的两条穿梭走廊，在“骨骼肌与脑”主用及在“肝、心、肾”主用的体系和最终折算 ATP 数分别是？",
+      "points": 1,
+      "explanation": "磷酸甘油绕开 Complex I 少泵 4 H⁺ 换来极高速单向拉动，苹果酸天冬氨酸穿梭保住全额 2.5 ATP。",
+      "difficulty": "medium",
+      "tags": [
+        "NADH穿梭"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "肌肉/脑用苹果酸穿梭(2.5)；肝用磷酸甘油(1.5)"
+        },
+        {
+          "id": "B",
+          "text": "肌肉/脑主用磷酸甘油穿梭(电子直馈 FAD/CoQ 得 1.5 ATP)；肝/心/肾主用苹果酸–天冬氨酸穿梭(无损得 2.5 ATP)"
+        },
+        {
+          "id": "C",
+          "text": "均得 3 ATP"
+        },
+        {
+          "id": "D",
+          "text": "均不能运入"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q010",
+      "type": "single-choice",
+      "question": "临床采血管为了精确测出受试者真实的即时空腹血糖，常预先滴入少量氟化钠（NaF），利用它协同磷酸盐卡死哪一个糖酵解酶防止红细胞采血后继续吃光血糖？",
+      "points": 1,
+      "explanation": "NaF 专一封锁烯醇化酶使得采样管内体外血糖值久置不掉。",
+      "difficulty": "medium",
+      "tags": [
+        "糖酵解抑制剂"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "己糖激酶"
+        },
+        {
+          "id": "B",
+          "text": "醛缩酶"
+        },
+        {
+          "id": "C",
+          "text": "第 9 步烯醇化酶（Enolase，形成氟磷酸镁堵死活性 Mg²⁺）"
+        },
+        {
+          "id": "D",
+          "text": "乳酸脱氢酶"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "q011",
+      "type": "single-choice",
+      "question": "糖酵解第 10 步丙酮酸激酶催化的 PEP → 丙酮酸 + ATP 之所以释放极其巨大的自由能成为彻底不可逆步，背后的核心物理有机驱动力在于？",
+      "points": 2,
+      "explanation": "烯醇→酮互变占去了绝大部分负 ΔG，将第 9 步积累的势能全部兑现。",
+      "difficulty": "hard",
+      "tags": [
+        "丙酮酸激酶"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "PEP 含有三个磷酸基"
+        },
+        {
+          "id": "B",
+          "text": "释放磷酸后产出的极不稳定烯醇式丙酮酸立刻不可阻挡地大幅放能互变为极其稳定的酮式丙酮酸"
+        },
+        {
+          "id": "C",
+          "text": "ADP 在此步释放水"
+        },
+        {
+          "id": "D",
+          "text": "丙酮酸带着正电荷"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q012",
+      "type": "single-choice",
+      "question": "磷酸甘油酸变位酶（第 8 步）将 3-PG 变为 2-PG 必经活性中心磷酸组氨酸中介，反应瞬间形成的必需游离或酶绑双磷酸小分子是？",
+      "points": 1,
+      "explanation": "酶先把己身磷酸安上 C2 生成 2,3-BPG 再摘下 C3 复原。",
+      "difficulty": "medium",
+      "tags": [
+        "变位酶机理"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "1,3-BPG"
+        },
+        {
+          "id": "B",
+          "text": "2,3-二磷酸甘油酸（2,3-BPG）"
+        },
+        {
+          "id": "C",
+          "text": "F-1,6-BP"
+        },
+        {
+          "id": "D",
+          "text": "Glc-1,6-BP"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q013",
+      "type": "single-choice",
+      "question": "食用过量富含半乳糖的乳制品患者若遗传性缺乏半乳糖-1-磷酸尿苷酰转移酶引发半乳糖血症，正常状态下细胞借助何种巧妙载体循环改造半乳糖进入糖酵解（Leloir 途径）？",
+      "points": 1,
+      "explanation": "把难以直接翻转糖环 C4 的糖接在 UDP 手柄上完成翻面。",
+      "difficulty": "medium",
+      "tags": [
+        "Leloir途径"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "直接异构酶一步把半乳糖改写成葡萄糖"
+        },
+        {
+          "id": "B",
+          "text": "利用 UDP-葡萄糖作为催化底座置换出 G-1-P 与 UDP-半乳糖，由 4-差向异构酶翻转 C4 羟基复原 UDP-Glc"
+        },
+        {
+          "id": "C",
+          "text": "全部由肾小管排出"
+        },
+        {
+          "id": "D",
+          "text": "直接氧化为乳酸"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q014",
+      "type": "single-choice",
+      "question": "即便在动脉氧分压完全充足的情况下，大量恶性肿瘤依然偏爱高速运行糖酵解并大肆向外分泌乳酸（Warburg 效应），从合成生物学看肿瘤细胞的最大收益是？",
+      "points": 1,
+      "explanation": "对于疯长增殖癌细胞，“快速攒齐造新细胞所需的核苷酸与脂质砖块”比极限榨干每分子糖多拿 ATP 要紧得多。",
+      "difficulty": "medium",
+      "tags": [
+        "Warburg效应"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "为了节省葡萄糖"
+        },
+        {
+          "id": "B",
+          "text": "用极快周转速率的糖酵解源源不断抽出中间体（G6P 走 PPP 造核糖 NADPH、3-PG 造丝氨酸）喂饱疯长的细胞分裂建筑材料需求"
+        },
+        {
+          "id": "C",
+          "text": "肿瘤根本没有线粒体酶"
+        },
+        {
+          "id": "D",
+          "text": "为了降低体温"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q015",
+      "type": "single-choice",
+      "question": "近年细胞代谢前沿在免疫及神经领域证明糖酵解终点产物乳酸绝不仅是个酸废料——它能经活化对染色质组蛋白赖氨酸施加何种崭新的表观修饰调控基因表达？",
+      "points": 2,
+      "explanation": "乳酸化（Lactylation）直接连接糖酵解流向与表观遗传开关。",
+      "difficulty": "hard",
+      "tags": [
+        "前沿代谢"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "组蛋白乳酸化（Histone lactylation）"
+        },
+        {
+          "id": "B",
+          "text": "组蛋白二硫键交联"
+        },
+        {
+          "id": "C",
+          "text": "RNA 剪接"
+        },
+        {
+          "id": "D",
+          "text": "DNA 双链切断"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "q016",
+      "type": "multiple-choice",
+      "question": "糖酵解全路径中严格不可逆、标准/实际 ΔG 呈现大幅负值并共同受控的“三道调节限速阀”是？",
+      "points": 2,
+      "explanation": "Step 7 PGK 虽合成 ATP，但实际细胞 ΔG 近零完全可逆（糖异生直接倒用之！）；唯有 1, 3, 10 三步彻底不可逆。",
+      "difficulty": "easy",
+      "tags": [
+        "不可逆步骤"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "第 1 步 己糖激酶 / 葡糖激酶"
+        },
+        {
+          "id": "B",
+          "text": "第 3 步 磷酸果糖激酶-1（PFK-1）"
+        },
+        {
+          "id": "C",
+          "text": "第 7 步 磷酸甘油酸激酶（PGK）"
+        },
+        {
+          "id": "D",
+          "text": "第 10 步 丙酮酸激酶（PK）"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "D"
+      ]
+    },
+    {
+      "id": "q017",
+      "type": "multiple-choice",
+      "question": "以下抑制剂或毒物与糖酵解受阻位点对应正确的有？",
+      "points": 2,
+      "explanation": "四项各自击中糖酵解不同关键环节。",
+      "difficulty": "medium",
+      "tags": [
+        "抑制机制"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "碘乙酸 — 共价烷化第 6 步 GAPDH 活性中心 Cys"
+        },
+        {
+          "id": "B",
+          "text": "氟化钠（F⁻）— 协同磷酸根堵死第 9 步烯醇化酶"
+        },
+        {
+          "id": "C",
+          "text": "砷酸盐 — 在第 6 步替代 Pᵢ 引起 1-砷酸-3-PG 瞬间空耗自发水解（解偶联）"
+        },
+        {
+          "id": "D",
+          "text": "高浓度 6-磷酸葡萄糖（G6P）— 反馈抑制肌肉/大脑己糖激酶"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "q018",
+      "type": "multiple-choice",
+      "question": "关于红细胞内绕开第 7 步（PGK）而特异激活的 2,3-BPG 旁路（Rapoport–Luebering 分流）的叙述，正确的有？",
+      "points": 2,
+      "explanation": "红细胞宁肯牺牲半数或全部净 ATP 收率也要靠 2,3-BPG 精准调节血红蛋白 P₅₀ 履行全身供氧使命！",
+      "difficulty": "hard",
+      "tags": [
+        "红细胞旁路"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "合成高浓度 2,3-BPG 结合脱氧血红蛋白促进外周组织放氧"
+        },
+        {
+          "id": "B",
+          "text": "每绕开 1 分子 1,3-BPG 即牺牲了第 7 步本应产出的 1 分子底物水平 ATP"
+        },
+        {
+          "id": "C",
+          "text": "当全走该分流途径时，糖酵解净产能恰为 2 − 2 = 0 ATP"
+        },
+        {
+          "id": "D",
+          "text": "导致红细胞立即全部发生溶血"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q019",
+      "type": "true-false",
+      "question": "磷酸丙糖异构酶（TIM）催化速度接近底物在水中的物理扩散碰壁极限，因此被誉为“催化完美酶”。",
+      "points": 1,
+      "explanation": "TIM 的 kcat/Km 达 ~2×10⁸ M⁻¹s⁻¹，任何进一步改造活性中心都无法提高总速度。",
+      "difficulty": "easy",
+      "tags": [
+        "完美酶"
+      ],
+      "answer": true
+    },
+    {
+      "id": "q020",
+      "type": "true-false",
+      "question": "相比葡萄糖尿症患者摄入过量葡萄糖，暴食大量高果糖玉米糖浆时肝脏因为缺乏限速闸门阻拦果糖激酶产物绕过 PFK-1 直奔裂解和脂肪酸合成，往往更容易迅速诱发脂肪肝。",
+      "points": 1,
+      "explanation": "肝脏果糖直接经果糖激酶变 F-1-P 劈为 GAP/DHAP 绕过了受胰岛素与柠檬酸精控的 PFK-1 总闸。",
+      "difficulty": "medium",
+      "tags": [
+        "果糖代谢"
+      ],
+      "answer": true
+    },
+    {
+      "id": "q021",
+      "type": "fill-in-the-blank",
+      "question": "糖酵解第 6 步 3-磷酸甘油醛脱氢酶（GAPDH）之所以惧怕碘乙酸不可逆失活，是因为其催化机制绝对依赖活性中心一位关键的____残基（写三字母缩写）先与醛基缩合为半硫缩醛。",
+      "points": 2,
+      "explanation": "Cys–SH 亲核进攻生成的硫酯键是锁住氧化能量进而接上无机磷酸的核心桥梁。",
+      "difficulty": "medium",
+      "tags": [
+        "GAPDH机理"
+      ],
+      "answer": "Cys",
+      "acceptableAnswers": [
+        "Cys",
+        "半胱氨酸",
+        "C"
+      ]
+    },
+    {
+      "id": "q022",
+      "type": "fill-in-the-blank",
+      "question": "糖酵解投资阶段花费了 2 分子 ATP，收割阶段总产出 4 分子 ATP，且有一步产生还原型辅酶 ____（共 2 分子），并在有氧时入线粒体放能。",
+      "points": 1,
+      "explanation": "注意是胞质 NADH，有氧靠穿梭机进线粒体，无氧靠 LDH 原地消耗再生 NAD⁺。",
+      "difficulty": "easy",
+      "tags": [
+        "糖酵解账本"
+      ],
+      "answer": "NADH",
+      "acceptableAnswers": [
+        "NADH",
+        "NADH+H+"
+      ]
+    }
+  ]
+}

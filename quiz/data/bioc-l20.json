@@ -1,0 +1,632 @@
+{
+  "id": "BIOC-L20",
+  "title": "生物能学",
+  "description": "对应第20章笔记的22题练习：热力学系统、ΔG°′ vs 实际 ΔG、K′eq 与 ΔE°′ 换算、化学偶联与 ATP 居中磷酰势。",
+  "subject": "biochemistry",
+  "chapter": "Chapter 20 · 生物能学",
+  "version": "1.0.0",
+  "totalPoints": 29,
+  "selection": {
+    "mode": "fixed"
+  },
+  "sources": [
+    {
+      "title": "生物能学 · Chemistry Atlas 笔记",
+      "url": "https://biochem.chemistryatlas.xyz/chapter-20.html",
+      "role": "章节知识体系"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "type": "single-choice",
+      "question": "在生物化学标准态（ΔG°′）的规定中，为了贴近活细胞内部液相微环境，特意将标准氢离子浓度 pH 规定为多少（而非传统物理化学的 0）？",
+      "points": 1,
+      "explanation": "生物化学标准态定在 pH 7.0（298 K, 101 kPa, 其他溶质 1 M）。",
+      "difficulty": "easy",
+      "tags": [
+        "标准态"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "pH = 0"
+        },
+        {
+          "id": "B",
+          "text": "pH = 4.0"
+        },
+        {
+          "id": "C",
+          "text": "pH = 7.0"
+        },
+        {
+          "id": "D",
+          "text": "pH = 14.0"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "q002",
+      "type": "single-choice",
+      "question": "对于一个标准自由能变化为正值（ΔG°′ = +29.7 kJ/mol）的反应（如苹果酸氧化），它在活细胞内依然能够顺利向正方向自发推进的唯一数学热力学原因在于？",
+      "points": 1,
+      "explanation": "催化剂从不改变 ΔG°′；真实流向由瞬时实际 ΔG = ΔG°′ + RT ln Q 决定。",
+      "difficulty": "easy",
+      "tags": [
+        "自由能方向"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "酶降低了它的 ΔG°′ 使之变成负数"
+        },
+        {
+          "id": "B",
+          "text": "活细胞内产物浓度极低而底物极高（使 Q ≪ K′eq），导致负值 RT ln Q 项压过正值 ΔG°′ 使实际 ΔG < 0"
+        },
+        {
+          "id": "C",
+          "text": "温度自动降到零下 200 摄氏度"
+        },
+        {
+          "id": "D",
+          "text": "催化剂直接向反应注入热量做功"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q003",
+      "type": "single-choice",
+      "question": "下面哪一句话精准概括了热力学与动力学的独立分工？",
+      "points": 1,
+      "explanation": "金刚石变石墨 ΔG < 0 热力学可行，却因极大动力学活化能垒而极稳；两者决定不同侧面。",
+      "difficulty": "easy",
+      "tags": [
+        "热力学与动力学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "ΔG°′ 越负，反应在室温下实际发生速率必定极快"
+        },
+        {
+          "id": "B",
+          "text": "热力学（ΔG）判定反应在能量上“能不能（Can）”自发，动力学（Ea / ΔG‡）决定“多快/会不会在有生之年发生（Rate）”"
+        },
+        {
+          "id": "C",
+          "text": "动力学决定反应的平衡常数 K′eq"
+        },
+        {
+          "id": "D",
+          "text": "只要加上酶就能把 ΔG > 0 的反应强行变为自发"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q004",
+      "type": "single-choice",
+      "question": "已知标准还原电位差 ΔE°′ 与标准自由能变关系式为 ΔG°′ = −nFΔE°′。若一个氧化还原反应从供体向受体自发进行，必须满足？",
+      "points": 1,
+      "explanation": "只有电子向更高（更正）标准还原电位滑落时，ΔE°′ > 0，进而保证 ΔG°′ < 0 放能自发。",
+      "difficulty": "medium",
+      "tags": [
+        "氧化还原电位"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "ΔE°′ < 0，电子由正电位流向负电位"
+        },
+        {
+          "id": "B",
+          "text": "ΔE°′ > 0（E°′受体 > E°′供体），电子总是从更负的电位滑向更正的电位"
+        },
+        {
+          "id": "C",
+          "text": "转移电子数 n = 0"
+        },
+        {
+          "id": "D",
+          "text": "与电位毫无关系"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q005",
+      "type": "single-choice",
+      "question": "活细胞推动吸能合成（如葡萄糖磷酸化 +13.8 kJ/mol）与放能 ATP 水解（−30.5 kJ/mol）发生真有效“偶联”的核心微观化学手段是？",
+      "points": 1,
+      "explanation": "恒温体热无法做有效化学功，生物偶联必须靠酶内共享化学中间体完成集团转移势能传递。",
+      "difficulty": "medium",
+      "tags": [
+        "偶联反应"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "在恒温细胞里先利用 ATP 产热煮沸细胞质加快碰撞"
+        },
+        {
+          "id": "B",
+          "text": "借由单一酶活性中心形成共享共价高能磷酰化或过渡态中间体，利用状态函数自由能可加性合成净总反应（−16.7 kJ/mol）"
+        },
+        {
+          "id": "C",
+          "text": "分开在两个互不连通的细胞器独立发生"
+        },
+        {
+          "id": "D",
+          "text": "把所有产物同时稀释 100 亿倍"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q006",
+      "type": "single-choice",
+      "question": "对照磷酸化合物标准水解自由能表，ATP → ADP + Pᵢ（−30.5 kJ/mol）在众多含磷化合物中的热力学排位是？",
+      "points": 1,
+      "explanation": "居中能量面额让 ATP 既能在高能代谢中接受充值再生，又游刃有余地去磷酸化激活各类生物合成前体。",
+      "difficulty": "easy",
+      "tags": [
+        "ATP能量货币"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "高高居于全表最顶端的最高能分子"
+        },
+        {
+          "id": "B",
+          "text": "排在最低端最低能磷酸单酯"
+        },
+        {
+          "id": "C",
+          "text": "恰恰居于磷酰转移势梯阶的“中间位置”（显著低于 PEP −61.9、1,3-BPG −49.4，又显著高于 G6P −13.8）"
+        },
+        {
+          "id": "D",
+          "text": "标准水解自由能等于 0"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "q007",
+      "type": "single-choice",
+      "question": "为什么细胞在催化核酸聚合、脂肪酸酰基活化等迫切要求绝对正向锁死的步骤时，常舍弃 ATP→ADP+Pᵢ 而宁可耗 ATP 裂解成 AMP + PPᵢ？",
+      "points": 1,
+      "explanation": "双磷酸酐键连续切裂将热力学拉偏几万倍，彻底杜绝基因或脂肪酸合成半途逆转。",
+      "difficulty": "medium",
+      "tags": [
+        "ATP耗能"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "AMP 水解更难"
+        },
+        {
+          "id": "B",
+          "text": "胞内无机焦磷酸酶随即高速水解 PPᵢ → 2 Pᵢ（额外释放 −19 kJ/mol 以上），等价耗用两枚高能键强推不可逆"
+        },
+        {
+          "id": "C",
+          "text": "PPᵢ 是优良的能量货币"
+        },
+        {
+          "id": "D",
+          "text": "为了避免产水"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q008",
+      "type": "single-choice",
+      "question": "某反应 A ⇌ B 在 298 K 时测得标准平衡常数 K′eq = 100。估算其 ΔG°′ 约为？（已知 RT ln 10 ≈ 5.71 kJ/mol）",
+      "points": 2,
+      "explanation": "ΔG°′ = −RT ln(100) = −2 × (2.303 RT) ≈ −2 × 5.71 = −11.4 kJ/mol。",
+      "difficulty": "medium",
+      "tags": [
+        "平衡常数计算"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "+11.4 kJ/mol"
+        },
+        {
+          "id": "B",
+          "text": "−11.4 kJ/mol"
+        },
+        {
+          "id": "C",
+          "text": "−5.71 kJ/mol"
+        },
+        {
+          "id": "D",
+          "text": "+5.71 kJ/mol"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q009",
+      "type": "single-choice",
+      "question": "下列高能含磷分子按标准水解自由能绝对值“从高到低”排列正确的一组是？",
+      "points": 1,
+      "explanation": "PEP (−61.9) > 1,3-BPG (−49.4) > CrP (−43.1) > ATP (−30.5) > G1P (−20.9) > G6P (−13.8)。",
+      "difficulty": "medium",
+      "tags": [
+        "磷酸转移势"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "G6P > ATP > CrP > PEP"
+        },
+        {
+          "id": "B",
+          "text": "PEP > 1,3-BPG > 磷酸肌酸 (CrP) > ATP > Glc-6-P"
+        },
+        {
+          "id": "C",
+          "text": "ATP > PEP > 1,3-BPG > Glc-1-P"
+        },
+        {
+          "id": "D",
+          "text": "磷酸肌酸 > PEP > ATP > 1,3-BPG"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q010",
+      "type": "single-choice",
+      "question": "细胞内线粒体等所有“活细胞生物系统”严格归属于哪种热力学模型，且若某天停止交换落入化学死平衡 ΔG=0 意味着什么？",
+      "points": 1,
+      "explanation": "生命依赖高能流持续维持远非平衡的稳态（Steady state）。",
+      "difficulty": "easy",
+      "tags": [
+        "系统分类"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "孤立系统；代表精力最充沛"
+        },
+        {
+          "id": "B",
+          "text": "开放系统；落入整体死平衡 ΔG=0 意味着细胞功能彻底停转死亡"
+        },
+        {
+          "id": "C",
+          "text": "封闭系统；说明达到最稳健康态"
+        },
+        {
+          "id": "D",
+          "text": "绝热系统"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q011",
+      "type": "single-choice",
+      "question": "关于 ATP 在细胞质真正生理状态下的实际水解自由能 ΔG（考虑活体低浓 ADP 与高 ATP 以及胞内 [Mg²⁺]），通常比标准态 −30.5 kJ/mol 会怎样？",
+      "points": 2,
+      "explanation": "稳态高磷酸能荷赋予活体 ATP 比标准 1 M 状态更加充沛的可用做功能力。",
+      "difficulty": "hard",
+      "tags": [
+        "细胞ATP势"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "缩水减小到 −5 kJ/mol"
+        },
+        {
+          "id": "B",
+          "text": "因为活细胞始终竭力维护极高 [ATP]/([ADP][Pi]) 比值（Q 远小于 1），实际 ΔG 更负，高达约 −50 至 −54 kJ/mol"
+        },
+        {
+          "id": "C",
+          "text": "变成正值 +15 kJ/mol"
+        },
+        {
+          "id": "D",
+          "text": "一模一样毫不变化"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q012",
+      "type": "single-choice",
+      "question": "计算 298 K 下 NADH 氧化至 O₂ 的两电子传递标准自由能变（已知 E°′(NAD⁺/NADH)=−0.32 V, E°′(O₂/H₂O)=+0.82 V, F=96.5 kJ/(V·mol)）约等于？",
+      "points": 2,
+      "explanation": "ΔE°′ = +0.82 − (−0.32) = 1.14 V；ΔG°′ = −2 × 96.5 × 1.14 ≈ −220 kJ/mol。",
+      "difficulty": "hard",
+      "tags": [
+        "电位计算"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "−55 kJ/mol"
+        },
+        {
+          "id": "B",
+          "text": "+110 kJ/mol"
+        },
+        {
+          "id": "C",
+          "text": "−220 kJ/mol"
+        },
+        {
+          "id": "D",
+          "text": "−440 kJ/mol"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "q013",
+      "type": "single-choice",
+      "question": "以下哪类高能化合物不属于“磷酰化高能分子”，却因自身硫的 3p 与羰基 2p 共轭微弱而在能量代谢中充当关键高能载体？",
+      "points": 1,
+      "explanation": "硫酯键水解释放比普通氧酯高得多、近似等于 ATP 磷酸酐的自由能。",
+      "difficulty": "medium",
+      "tags": [
+        "高能生物分子"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "磷酸烯醇式丙酮酸"
+        },
+        {
+          "id": "B",
+          "text": "乙酰 CoA（高能硫酯键，ΔG°′ ≈ −31.4 kJ/mol）"
+        },
+        {
+          "id": "C",
+          "text": "磷酸肌酸"
+        },
+        {
+          "id": "D",
+          "text": "焦磷酸"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q014",
+      "type": "single-choice",
+      "question": "以下哪种产能途径是所有生物细胞生成 ATP 的三大常规渠道之一，且完全不依赖细胞膜质子动力势直接转移高能磷酸基团？",
+      "points": 1,
+      "explanation": "底物水平磷酸化（如 PK、PGK、琥珀酰 CoA 合成酶）直接在水相活性口袋内交接磷酸基。",
+      "difficulty": "easy",
+      "tags": [
+        "ATP生成方式"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "底物水平磷酸化"
+        },
+        {
+          "id": "B",
+          "text": "氧化磷酸化"
+        },
+        {
+          "id": "C",
+          "text": "光合磷酸化"
+        },
+        {
+          "id": "D",
+          "text": "铁硫簇单电子跃迁"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "q015",
+      "type": "single-choice",
+      "question": "ATP 分子之所以在水解后放出显著能量（并非所谓“高能键一碰就爆炸”），真正的化学物理驱动因素有哪些？",
+      "points": 2,
+      "explanation": "静电解除、产物共振稳定和优异溶剂化水合共同赋予磷酸酐负自由能。",
+      "difficulty": "hard",
+      "tags": [
+        "ATP化学原理"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "① 中性 pH 四个邻近负电荷之间的静电排斥在劈开后骤减；② 无机磷酸 Pᵢ 水解产物获得远更优的共振稳定态；③ 产物 ADP 与 Pᵢ 水合能大且迅速质子解离放热"
+        },
+        {
+          "id": "B",
+          "text": "仅源于磷酸原子极度不稳定发生核裂变"
+        },
+        {
+          "id": "C",
+          "text": "只由于核糖环发生断裂"
+        },
+        {
+          "id": "D",
+          "text": "仅因为腺嘌呤碱基发生了氧化"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "q016",
+      "type": "multiple-choice",
+      "question": "下列关于自由能变化 ΔG 与催化剂酶关系的描述，完全准确的有？",
+      "points": 2,
+      "explanation": "任何催化剂绝不能改写反应始末态的 ΔG°′ 或平衡常数。",
+      "difficulty": "easy",
+      "tags": [
+        "热力学通则"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "ΔG 仅由始末状态性质决定，与反应途径完全无关"
+        },
+        {
+          "id": "B",
+          "text": "多个串联步骤的总 ΔG 等于各步 ΔG 的代数累加"
+        },
+        {
+          "id": "C",
+          "text": "当 ΔG < 0 时反应在热力学上允许自发正向推进，但若没有催化酶速率依然可能慢若停滞"
+        },
+        {
+          "id": "D",
+          "text": "好酶能够将 ΔG°′ > 0 的反应转变为 ΔG°′ < 0"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q017",
+      "type": "multiple-choice",
+      "question": "依据标准水解自由能大小，可以直接在底物水平上强力向 ADP 转移磷酸合成 ATP（无需质子梯度）的高能磷酸代谢物有？",
+      "points": 2,
+      "explanation": "只有转移势显著高于 ATP（−30.5 kJ/mol）的高能底物方可在酶口袋内顺梯度充电生成 ATP。",
+      "difficulty": "medium",
+      "tags": [
+        "磷酸转移势"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "磷酸烯醇式丙酮酸（PEP, −61.9 kJ/mol）"
+        },
+        {
+          "id": "B",
+          "text": "1,3-二磷酸甘油酸（1,3-BPG, −49.4 kJ/mol）"
+        },
+        {
+          "id": "C",
+          "text": "磷酸肌酸（Creatine phosphate, −43.1 kJ/mol）"
+        },
+        {
+          "id": "D",
+          "text": "6-磷酸葡萄糖（Glc-6-P, −13.8 kJ/mol）"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q018",
+      "type": "multiple-choice",
+      "question": "以下哪些是活细胞用来把热力学本身吸能或艰难可逆的反应推动向前的合法有效手段？",
+      "points": 2,
+      "explanation": "活细胞基本是恒温化学引擎，绝不能通过构建温度梯度充当热机做功。",
+      "difficulty": "medium",
+      "tags": [
+        "偶联机制"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "通过共享中间体与 ATP 水解或 PEP 水解直接偶联"
+        },
+        {
+          "id": "B",
+          "text": "由下游酶连续迅速移走产物降低质量作用比 Q"
+        },
+        {
+          "id": "C",
+          "text": "与无机焦磷酸水解（PPᵢ → 2Pᵢ）捆绑加码推进"
+        },
+        {
+          "id": "D",
+          "text": "在恒温下靠烧掉热能上升局部 500℃ 推反应"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q019",
+      "type": "true-false",
+      "question": "反应的标准自由能变 ΔG°′ = −50 kJ/mol 时，该反应在水溶液任何浓度下都绝无可能逆向进行。",
+      "points": 1,
+      "explanation": "虽然很负，只要人为极度抬高产物相对反应物比值使 RT ln Q 足够大（超过 +50 kJ/mol），实际 ΔG 仍可翻正。",
+      "difficulty": "medium",
+      "tags": [
+        "标准态vs实际态"
+      ],
+      "answer": false
+    },
+    {
+      "id": "q020",
+      "type": "true-false",
+      "question": "在氧化还原反应中，还原电位更负的一对电对天生更容易把电子捐献给还原电位更正的另一对电对。",
+      "points": 1,
+      "explanation": "更负的 E°′ 意味着更强还原剂倾向交出电子。",
+      "difficulty": "easy",
+      "tags": [
+        "氧化还原电位"
+      ],
+      "answer": true
+    },
+    {
+      "id": "q021",
+      "type": "fill-in-the-blank",
+      "question": "描述热力学系统分类时，与外界既交换能量（热量/功）又持续吞吐物质（如所有活细胞）的体系称为____系统。",
+      "points": 1,
+      "explanation": "唯有开放系统能在不断制造外部环境熵增的同时在自身维持低熵有序稳态。",
+      "difficulty": "easy",
+      "tags": [
+        "热力学基础"
+      ],
+      "answer": "开放",
+      "acceptableAnswers": [
+        "开放",
+        "开放系统",
+        "open"
+      ]
+    },
+    {
+      "id": "q022",
+      "type": "fill-in-the-blank",
+      "question": "把 1 mol 物质标准态自由能变与平衡常数衔接起来的热力学对数方程 ΔG°′ = −RT ln ____。",
+      "points": 1,
+      "explanation": "当实际体系达成化学平衡时 ΔG = 0 且 Q 等于平衡常数。",
+      "difficulty": "easy",
+      "tags": [
+        "热力学公式"
+      ],
+      "answer": "K'eq",
+      "acceptableAnswers": [
+        "K'eq",
+        "Keq",
+        "K′eq",
+        "K"
+      ]
+    }
+  ]
+}

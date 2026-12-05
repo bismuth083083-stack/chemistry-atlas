@@ -1,0 +1,635 @@
+{
+  "id": "BIOC-L24",
+  "title": "柠檬酸循环（TCA）",
+  "description": "对应第24章笔记的22题练习：PDH 复合体与 5 辅酶、TCA 八步与砒霜/丙二酸抑制、三点附着手性、回补与致癌 IDH。",
+  "subject": "biochemistry",
+  "chapter": "Chapter 24 · 柠檬酸循环（TCA）",
+  "version": "1.0.0",
+  "totalPoints": 29,
+  "selection": {
+    "mode": "fixed"
+  },
+  "sources": [
+    {
+      "title": "柠檬酸循环（TCA） · Chemistry Atlas 笔记",
+      "url": "https://biochem.chemistryatlas.xyz/chapter-24.html",
+      "role": "章节知识体系"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "type": "single-choice",
+      "question": "丙酮酸进入线粒体由丙酮酸脱氢酶复合体（PDH）氧化脱羧转化为乙酰 CoA 时，所必需的五种辅酶“精确清单”是？",
+      "points": 1,
+      "explanation": "依次由 E₁ 绑 TPP、E₂ 绑硫辛酰胺并递交 CoA、E₃ 绑 FAD 并最终还原 NAD⁺。",
+      "difficulty": "easy",
+      "tags": [
+        "PDH复合体"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "PLP、THF、CoA、ATP、NADP⁺"
+        },
+        {
+          "id": "B",
+          "text": "TPP、硫辛酰胺（Lipoamide）、CoA–SH、FAD、NAD⁺"
+        },
+        {
+          "id": "C",
+          "text": "生物素、FMN、Vit C、CoA、GTP"
+        },
+        {
+          "id": "D",
+          "text": "仅仅 NAD⁺ 与 CoA"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q002",
+      "type": "single-choice",
+      "question": "剧毒砒霜（亚砷酸盐）能同步卡死丙酮酸脱氢酶复合体和 α-酮戊二酸脱氢酶复合体引起急性细胞能源崩溃，其分子毒性精准锁定哪一结构？",
+      "points": 1,
+      "explanation": "两个相邻的 –SH 极易被三价砷和汞离子等重金属死锁。",
+      "difficulty": "medium",
+      "tags": [
+        "毒理机制"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "E₁ 亚基上的焦磷酸"
+        },
+        {
+          "id": "B",
+          "text": "E₂ 亚基还原型二氢硫辛酰胺摆臂上相邻的两个游离巯基（形成稳固螯合环）"
+        },
+        {
+          "id": "C",
+          "text": "E₃ 亚基上的异咯嗪"
+        },
+        {
+          "id": "D",
+          "text": "复合体 I 铁硫簇"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q003",
+      "type": "single-choice",
+      "question": "在 TCA 循环中，唯一一处直接嵌入线粒体内膜兼作呼吸链“复合体 II”直接产生 FADH₂ 而非 NADH 的酶是？",
+      "points": 1,
+      "explanation": "烷烃氧化为双键能量不足以还原 NAD⁺，改由共价 FAD 接收电子直接输入 CoQ 池。",
+      "difficulty": "easy",
+      "tags": [
+        "琥珀酸脱氢酶"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "柠檬酸合酶"
+        },
+        {
+          "id": "B",
+          "text": "异柠檬酸脱氢酶"
+        },
+        {
+          "id": "C",
+          "text": "琥珀酸脱氢酶（受丙二酸经典竞争抑制）"
+        },
+        {
+          "id": "D",
+          "text": "苹果酸脱氢酶"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "q004",
+      "type": "single-choice",
+      "question": "一分子乙酰 CoA 完整跑完一圈 TCA 循环，净产出多少还原当量与高能磷酸核苷酸？",
+      "points": 1,
+      "explanation": "两次脱羧放 2 CO₂，三次 NAD 脱氢得 3 NADH，一步 FAD 脱氢得 FADH₂，一步琥珀酰 CoA 产出 1 GTP。",
+      "difficulty": "easy",
+      "tags": [
+        "TCA计量"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "1 CO₂、2 NADH、1 FADH₂、2 GTP"
+        },
+        {
+          "id": "B",
+          "text": "2 CO₂、3 NADH、1 FADH₂、1 GTP（或 ATP）"
+        },
+        {
+          "id": "C",
+          "text": "2 CO₂、4 NADH、2 FADH₂、1 ATP"
+        },
+        {
+          "id": "D",
+          "text": "3 CO₂、3 NADH、0 FADH₂、2 ATP"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q005",
+      "type": "single-choice",
+      "question": "顺乌头酸酶为何必须费神先脱水再翻转水分子位置将“柠檬酸”重排为“异柠檬酸”才能进入下一轮氧化脱羧？",
+      "points": 1,
+      "explanation": "有机化学常识：叔醇不能不破骨架直接脱氢为羰基。",
+      "difficulty": "medium",
+      "tags": [
+        "顺乌头酸酶"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "柠檬酸绝对不溶于线粒体水相"
+        },
+        {
+          "id": "B",
+          "text": "柠檬酸中的 –OH 位于无法直接氧化成酮的“叔碳”上（除非断碳骨），移至 C2 变为仲醇异柠檬酸方能被 NAD⁺ 温和脱氢"
+        },
+        {
+          "id": "C",
+          "text": "只有异柠檬酸有三个羧基"
+        },
+        {
+          "id": "D",
+          "text": "柠檬酸带有正电荷"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q006",
+      "type": "single-choice",
+      "question": "用 [1-¹⁴C]-乙酰 CoA（标记羧基碳）投入 TCA 循环，经历完整“第一圈”流出的两分子 CO₂ 带有放射性吗？为什么酶能精确区分完全对称的前手性柠檬酸两臂？",
+      "points": 2,
+      "explanation": "新添的羧基碳直到第 2 圈循环才释放出，证实前手性对称底物在手性酶口袋内呈现完全不对称定位。",
+      "difficulty": "hard",
+      "tags": [
+        "立体化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "第一圈即流出 100% 放射性；完全随机碰巧"
+        },
+        {
+          "id": "B",
+          "text": "第一圈流出的 2 CO₂ 完全不带放射性（全来自原 OAA 臂！）；靠手性活性口袋“三点附着（Three-point attachment）”精确辨识柠檬酸两对称羧基臂"
+        },
+        {
+          "id": "C",
+          "text": "要到第 10 圈才流出"
+        },
+        {
+          "id": "D",
+          "text": "顺乌头酸酶根本不挑臂"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q007",
+      "type": "single-choice",
+      "question": "TCA 循环哪一个反应在标准状态下热力学最为不利（ΔG°′ ≈ +29.7 kJ/mol），却能顺利向右运行维持循环连续？",
+      "points": 1,
+      "explanation": "OAA 在基质浓度低至微摩尔以下，将 MDH 质量作用比拉到极小推动反应向前。",
+      "difficulty": "medium",
+      "tags": [
+        "热力学拉动"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "柠檬酸合酶（−32.2）"
+        },
+        {
+          "id": "B",
+          "text": "α-酮戊二酸脱氢酶"
+        },
+        {
+          "id": "C",
+          "text": "琥珀酸脱氢酶"
+        },
+        {
+          "id": "D",
+          "text": "第 8 步苹果酸脱氢酶（MDH）：全靠第 1 步柠檬酸合酶疯狂耗尽产物 OAA 拉动实际 ΔG 转负"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "q008",
+      "type": "single-choice",
+      "question": "柠檬酸合酶遵循严谨的“先结合 OAA 再大幅度闭合构造乙酰 CoA 结合袋”诱导契合顺序，核心防御目的是？",
+      "points": 2,
+      "explanation": "先锁定草酰乙酸诱导闭合排挤水分后再放乙酰 CoA 进门缩合，是节俭代谢设计的典范。",
+      "difficulty": "hard",
+      "tags": [
+        "诱导契合"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "加速 OAA 在溶液中自身脱羧"
+        },
+        {
+          "id": "B",
+          "text": "严防乙酰 CoA 的高能硫酯键在没有等候缩合的 OAA 时被酶口袋里的水分子白白水解耗尽"
+        },
+        {
+          "id": "C",
+          "text": "使柠檬酸迅速离开线粒体"
+        },
+        {
+          "id": "D",
+          "text": "防止 NADH 进入口袋"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q009",
+      "type": "single-choice",
+      "question": "一分子葡萄糖通过有氧完全氧化（糖酵解+PDH+2轮TCA+呼吸链），依据胞质 NADH 穿梭路径差异（磷酸甘油 vs 苹果酸-天冬氨酸），总净产出 ATP 分子数分别为？",
+      "points": 1,
+      "explanation": "现代公认 P/O 比计得 30 ATP（经 G3P 穿梭）或 32 ATP（经 Mal–Asp 穿梭）。",
+      "difficulty": "easy",
+      "tags": [
+        "ATP核算"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "36 与 38 ATP（旧 P/O 算法）"
+        },
+        {
+          "id": "B",
+          "text": "30 或 32 ATP（按现代每 NADH = 2.5 ATP、每 FADH₂ = 1.5 ATP 标准计）"
+        },
+        {
+          "id": "C",
+          "text": "2 或 4 ATP"
+        },
+        {
+          "id": "D",
+          "text": "15 或 20 ATP"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q010",
+      "type": "single-choice",
+      "question": "在动物肝肾中，负责往抽血失衡的 TCA 循环及时填补碳骨架总库容（把丙酮酸直接拐成 OAA）的最首要“回补反应（Anaplerotic reaction）”催化酶是？",
+      "points": 1,
+      "explanation": "一旦乙酰 CoA 堆积卡住急缺 OAA 接收，高浓乙酰 CoA 瞬间激活丙酮酸羧化酶制造 OAA。",
+      "difficulty": "medium",
+      "tags": [
+        "回补反应"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "乳酸脱氢酶"
+        },
+        {
+          "id": "B",
+          "text": "丙酮酸羧化酶（需生物素，且被过量累积的乙酰 CoA 强力前馈激活）"
+        },
+        {
+          "id": "C",
+          "text": "柠檬酸合酶"
+        },
+        {
+          "id": "D",
+          "text": "琥珀酸硫激酶"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q011",
+      "type": "single-choice",
+      "question": "尽管整个 TCA 循环八步反应方程式里彻底看不到游离分子氧（O₂）出现，为何它在活细胞生理环境下依然“绝对依赖有氧呼吸”？",
+      "points": 1,
+      "explanation": "电子链最终交接站 O₂ 缺席会瞬间在下游引发交通彻底堵死反向憋停整个 TCA。",
+      "difficulty": "easy",
+      "tags": [
+        "氧气依赖"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "氧气直接当作第 1 步底物"
+        },
+        {
+          "id": "B",
+          "text": "循环连续需要大量氧化态 NAD⁺ 与 FAD，一旦断氧呼吸链瘫痪，线粒体基质 NADH 瞬间塞满、NAD⁺ 枯竭，三大脱氢酶全军覆没停转"
+        },
+        {
+          "id": "C",
+          "text": "无氧时细胞pH会升至13"
+        },
+        {
+          "id": "D",
+          "text": "柠檬酸合酶在无氧会自动解体"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q012",
+      "type": "single-choice",
+      "question": "人类脑胶质瘤和急性白血病高频检测出异柠檬酸脱氢酶（IDH1/IDH2）单个错义突变，突变体获得的崭新致癌（Oncometabolite）能力是？",
+      "points": 2,
+      "explanation": "D-2-HG 像结构拟似阻断剂堵死依赖 α-KG 的核内染色质重塑酶，锁死细胞分化。",
+      "difficulty": "hard",
+      "tags": [
+        "癌代谢"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "不再进线粒体并完全失去所有催化能力"
+        },
+        {
+          "id": "B",
+          "text": "疯狂消耗 NADPH 将正常中间体 α-酮戊二酸错误还原为结构逼真的癌代谢物 D-2-羟戊二酸（D-2-HG），竞争性毒杀 TET/JmjC 表观去甲基化酶"
+        },
+        {
+          "id": "C",
+          "text": "强力促进糖原大量合成"
+        },
+        {
+          "id": "D",
+          "text": "把葡萄糖直接变为维生素 C"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q013",
+      "type": "single-choice",
+      "question": "第 5 步琥珀酰 CoA 合成酶在完成 TCA 唯一一次底物水平磷酸化产 GTP 过程中，酶自身活性中心瞬间形成的共价中间体类型是？",
+      "points": 1,
+      "explanation": "Pᵢ 切下 CoA 成琥珀酰磷酸后再暂存给酶 His 咪唑环转给 GDP。",
+      "difficulty": "medium",
+      "tags": [
+        "底物磷酸化"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "半硫缩醛"
+        },
+        {
+          "id": "B",
+          "text": "磷酸组氨酸酶（Phosphohistidine）+ 先前的琥珀酰磷酸混合酸酐"
+        },
+        {
+          "id": "C",
+          "text": "磷酸化 Ser"
+        },
+        {
+          "id": "D",
+          "text": "席夫碱"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q014",
+      "type": "single-choice",
+      "question": "比较异柠檬酸脱氢酶（IDH）与 α-酮戊二酸脱氢酶（α-KGDH）调控特性，整条 TCA 环中扮演最受 ADP/Ca²⁺ 激活且受 ATP/NADH 严控的“总限速刹车之一”并串联后半程调节的分别是？",
+      "points": 1,
+      "explanation": "与代谢总论原则完全契合：环上唯独三处不可逆高放能反应担任总控调节阀门。",
+      "difficulty": "easy",
+      "tags": [
+        "TCA调控"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "仅步骤 7 延胡索酸酶"
+        },
+        {
+          "id": "B",
+          "text": "柠檬酸合酶（Step 1）、异柠檬酸脱氢酶（Step 3）与 α-KGDH（Step 4）这三步不可逆放能关口"
+        },
+        {
+          "id": "C",
+          "text": "仅仅步 8 MDH"
+        },
+        {
+          "id": "D",
+          "text": "磷酸丙糖异构酶"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q015",
+      "type": "single-choice",
+      "question": "除极少数天然剧毒灭鼠剂如氟乙酸（在体内借 CS 合成为氟柠檬酸）卡死哪一个含铁硫簇 TCA 酶致使柠檬酸疯狂暴涨停转死亡？",
+      "points": 1,
+      "explanation": "氟柠檬酸是顺乌头酸酶的致死级“自杀/致死合成”竞争抑制剂，彻底卡死 TCA 第二步。",
+      "difficulty": "medium",
+      "tags": [
+        "TCA抑制"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "第 2 步顺乌头酸酶（Aconitase）"
+        },
+        {
+          "id": "B",
+          "text": "第 5 步琥珀酰 CoA 合成酶"
+        },
+        {
+          "id": "C",
+          "text": "第 7 步延胡索酸酶"
+        },
+        {
+          "id": "D",
+          "text": "第 1 步丙酮酸激酶"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "q016",
+      "type": "multiple-choice",
+      "question": "概括 TCA 循环全貌的四个关键数字特征“一、二、三、四”，以下匹配完全准确的有？",
+      "points": 2,
+      "explanation": "数字规律“1-2-3-4”极其精准地锁死整个 TCA 循环的骨架核心。",
+      "difficulty": "easy",
+      "tags": [
+        "TCA总览"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "一步底物水平磷酸化 — 第 5 步琥珀酰 CoA 合成酶产 1 GTP/ATP"
+        },
+        {
+          "id": "B",
+          "text": "两步氧化脱羧 — 第 3 步 IDH 与第 4 步 α-KGDH 各自释出 1 分子 CO₂ 并产 NADH"
+        },
+        {
+          "id": "C",
+          "text": "三步不可逆调控限速反应 — 第 1、3、4 步（CS, IDH, α-KGDH）"
+        },
+        {
+          "id": "D",
+          "text": "四种脱氢酶 — IDH (NADH), α-KGDH (NADH), SDH (FADH₂), MDH (NADH)"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "q017",
+      "type": "multiple-choice",
+      "question": "除纯粹氧化燃烧碳源供能外，TCA 循环在生物界还扮演以下哪些至关重要的多功能生理角色？",
+      "points": 2,
+      "explanation": "TCA 远非一根封闭燃烧管，而是联结全身生物合成与信号调节的中枢转盘。",
+      "difficulty": "medium",
+      "tags": [
+        "TCA功能"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "两用代谢：外送柠檬酸造脂、α-KG/OAA 造氨基酸/核苷酸、琥珀酰 CoA 造血红素卟啉"
+        },
+        {
+          "id": "B",
+          "text": "部分代谢中间体（如柠檬酸出胞抑制 PFK-1 并聚合激活 ACC1）充当跨区室信号效应物"
+        },
+        {
+          "id": "C",
+          "text": "某些细菌和化能自养生物拥有由 ATP-柠檬酸裂解酶等驱动逆向转动的“还原性 TCA 循环”固碳"
+        },
+        {
+          "id": "D",
+          "text": "酶兼职功能与非典型 TCA 循环参与决定胚胎细胞分化与癌基因重塑"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "q018",
+      "type": "multiple-choice",
+      "question": "关于丙酮酸脱氢酶复合体（PDH）在体内的严格调控方式，以下正确的有？",
+      "points": 2,
+      "explanation": "别构快速微调加激素/Ca²⁺ 共价磷酸化双重调控 PDH 这道单行门户。",
+      "difficulty": "hard",
+      "tags": [
+        "PDH调控"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "受反应直接终产物乙酰 CoA 与 NADH 的强力负反馈抑制"
+        },
+        {
+          "id": "B",
+          "text": "受 ADP/CoA/NAD⁺ 等贫能前体激活"
+        },
+        {
+          "id": "C",
+          "text": "真核受专职 PDH 激酶（PDK）磷酸化失活，并受 Ca²⁺ 激活的 PDH 磷酸酶去磷唤醒"
+        },
+        {
+          "id": "D",
+          "text": "肌肉缩紧 Ca²⁺ 飙升立即激发 PDH 脱磷全开加速烧糖"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "q019",
+      "type": "true-false",
+      "question": "由于 PDH 反应不可逆且一轮 TCA 循环恰恰又脱出等量的两分子 CO₂，人类细胞无法净把偶数碳脂肪酸分解得到的乙酰 CoA 转变为草酰乙酸合成新葡萄糖。",
+      "points": 1,
+      "explanation": "净碳增量为零：二碳进，二碳脱羧出。",
+      "difficulty": "easy",
+      "tags": [
+        "糖异生边界"
+      ],
+      "answer": true
+    },
+    {
+      "id": "q020",
+      "type": "true-false",
+      "question": "延胡索酸酶催化延胡索酸水合生成苹果酸既能产生 L-苹果酸也能等比例生成 D-苹果酸消旋体。",
+      "points": 1,
+      "explanation": "高度立体专一反式水合仅产生生理单一光学活性的 L-苹果酸。",
+      "difficulty": "medium",
+      "tags": [
+        "立体化学"
+      ],
+      "answer": false
+    },
+    {
+      "id": "q021",
+      "type": "fill-in-the-blank",
+      "question": "在顺乌头酸酶中不直接参加氧化还原电子传递，却伸出一颗缺配位裸露铁离子扮演 Lewis 酸协助羟基移位的是____簇（写元素简式如 [4Fe-4S]）。",
+      "points": 2,
+      "explanation": "[4Fe-4S] 铁硫簇在生物界亦能担纲非氧化还原类型的脱水配位催化。",
+      "difficulty": "hard",
+      "tags": [
+        "顺乌头酸酶"
+      ],
+      "answer": "[4Fe-4S]",
+      "acceptableAnswers": [
+        "[4Fe-4S]",
+        "4Fe-4S",
+        "铁硫簇",
+        "Fe-S"
+      ]
+    },
+    {
+      "id": "q022",
+      "type": "fill-in-the-blank",
+      "question": "用游离的____酸（结构极其近似琥珀酸的双羧酸小分子）处理细胞或组织匀浆，会强力竞争性阻断复合物 II / 琥珀酸脱氢酶从而在体系里大量积累琥珀酸。",
+      "points": 1,
+      "explanation": "丙二酸仅少一个 –CH₂–，成为酶动力学教材最经典竞争性抑制标本。",
+      "difficulty": "easy",
+      "tags": [
+        "TCA抑制"
+      ],
+      "answer": "丙二",
+      "acceptableAnswers": [
+        "丙二",
+        "丙二酸",
+        "malonate"
+      ]
+    }
+  ]
+}

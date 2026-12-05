@@ -1,0 +1,632 @@
+{
+  "id": "BIOC-L21",
+  "title": "生物氧化与氧化磷酸化",
+  "description": "对应第21章笔记的22题练习：呼吸链复合体 I–IV、Q 循环与蒸汽机模型、化学渗透与 Boyer 旋转催化、P/O 与解偶联。",
+  "subject": "biochemistry",
+  "chapter": "Chapter 21 · 生物氧化与氧化磷酸化",
+  "version": "1.0.0",
+  "totalPoints": 29,
+  "selection": {
+    "mode": "fixed"
+  },
+  "sources": [
+    {
+      "title": "生物氧化与氧化磷酸化 · Chemistry Atlas 笔记",
+      "url": "https://biochem.chemistryatlas.xyz/chapter-21.html",
+      "role": "章节知识体系"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "type": "single-choice",
+      "question": "线粒体内膜电子传递链中，唯一不向膜间隙泵送质子（0 H⁺）、同时身兼 TCA 循环第 6 步酶的是？",
+      "points": 1,
+      "explanation": "复合体 II 电子能隙不足以驱动质子泵，因此经其入链的 FADH₂ 少泵 4 H⁺。",
+      "difficulty": "easy",
+      "tags": [
+        "呼吸链复合体"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "复合体 I"
+        },
+        {
+          "id": "B",
+          "text": "复合体 II（琥珀酸–CoQ 氧化还原酶）"
+        },
+        {
+          "id": "C",
+          "text": "复合体 III"
+        },
+        {
+          "id": "D",
+          "text": "复合体 IV"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q002",
+      "type": "single-choice",
+      "question": "呼吸链中能够跨过严格“2 电子载体（NADH）”向后续“单电子载体（铁硫簇/血红素）”递交电子并兼能游走内膜内的两大关键双态载体是？",
+      "points": 1,
+      "explanation": "NADH 只能一步过两粒电子；FMN（在 I 内）与 CoQ（连接 I/II 与 III）依靠半醌态实现平滑单电子拆包。",
+      "difficulty": "medium",
+      "tags": [
+        "电子载体"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "仅 NADH"
+        },
+        {
+          "id": "B",
+          "text": "FMN/FAD 与泛醌 CoQ（均可稳定容纳半醌 1e⁻ 与全还原 2e⁻ 两态）"
+        },
+        {
+          "id": "C",
+          "text": "仅仅是细胞色素 c"
+        },
+        {
+          "id": "D",
+          "text": "仅仅是 O₂"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q003",
+      "type": "single-choice",
+      "question": "复合体 III（Cyt bc₁）将一对电子从 QH₂ 转交给 2 分子细胞色素 c 时，向膜间隙净泵送出多少个质子？采用什么著名机制？",
+      "points": 1,
+      "explanation": "一分子 QH₂ 放 2 H⁺ 兵分高低两路，经两轮周转净耗 1 QH₂ 向膜间隙实排 4 H⁺。",
+      "difficulty": "medium",
+      "tags": [
+        "Q循环"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "2 H⁺；质子导线"
+        },
+        {
+          "id": "B",
+          "text": "4 H⁺；双分流路径的 Q 循环（Q cycle）"
+        },
+        {
+          "id": "C",
+          "text": "0 H⁺"
+        },
+        {
+          "id": "D",
+          "text": "10 H⁺；分子蒸汽机"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q004",
+      "type": "single-choice",
+      "question": "复合体 IV（细胞色素 c 氧化酶）直接面向 O₂ 执行四电子安全还原水时，依赖的双核活性金属中心及膜内质子跳跃方式分别为？",
+      "points": 1,
+      "explanation": "Cu_A 收 Cyt c 电子送 Heme a 至 Heme a₃–Cu_B，水分子链靠质子接力泵出 2 H⁺/2e⁻。",
+      "difficulty": "medium",
+      "tags": [
+        "复合体IV"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "仅单 Fe 中心；简单扩散"
+        },
+        {
+          "id": "B",
+          "text": "Heme a₃–Cu_B 双核中心；水分子氢键连成的 Grotthus 质子跳跃机制"
+        },
+        {
+          "id": "C",
+          "text": "Zn²⁺；螺旋活塞推拉"
+        },
+        {
+          "id": "D",
+          "text": "Mg²⁺ 螯合；半醌"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q005",
+      "type": "single-choice",
+      "question": "Peter Mitchell 的“化学渗透假说”成功揭示电子传递释放能量的直接去向是？",
+      "points": 1,
+      "explanation": "pmf 由 ΔpH（浓度差）与 Δψ（电势差）共同组成。",
+      "difficulty": "easy",
+      "tags": [
+        "化学渗透"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "合成高能共价磷酸中间体 X~P"
+        },
+        {
+          "id": "B",
+          "text": "将质子从基质逆浓度与电位差跨过紧闭线粒体内膜泵至膜间隙，积蓄跨膜电化学质子动力势 (pmf)"
+        },
+        {
+          "id": "C",
+          "text": "直接把热量烧开变成蒸汽推动细胞质"
+        },
+        {
+          "id": "D",
+          "text": "仅靠 NADH 撞击 ATP 合酶"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q006",
+      "type": "single-choice",
+      "question": "在 Paul Boyer 获得的 1997 诺贝尔化学奖“结合变构（Binding Change）旋转催化机制”里，跨膜质子流所提供的自由能最主要耗费于哪一关键热力学步？",
+      "points": 2,
+      "explanation": "T 态口袋里 ADP+Pᵢ → ATP 本身平衡常数近 1；难的是把高亲和死抱住的成品 ATP 从 β 亚基抠放出来！",
+      "difficulty": "hard",
+      "tags": [
+        "结合变构机制"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "强行在酶活性位点外合成磷酸"
+        },
+        {
+          "id": "B",
+          "text": "旋转 γ 轴推动 β 亚基从紧密 T 态转为开放 O 态，从而强行掰开口袋释放早已紧密结合合成好的产物 ATP"
+        },
+        {
+          "id": "C",
+          "text": "将氧气分子拆分"
+        },
+        {
+          "id": "D",
+          "text": "加速 NADH 从细胞质直接穿进基质"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q007",
+      "type": "single-choice",
+      "question": "将纯化细菌视紫红质（光驱质子泵）与纯化线粒体 ATP 合酶共嵌入同一不含呼吸链任何成员的人工脂质体，照光后竟然合成出大量 ATP！这著名实验（Racker & Stoeckenius）铁证了？",
+      "points": 1,
+      "explanation": "物理验证化学渗透耦合学说的里程碑级无细胞重建实证。",
+      "difficulty": "medium",
+      "tags": [
+        "化学渗透证据"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "视紫红质能直接合成 ATP"
+        },
+        {
+          "id": "B",
+          "text": "跨膜质子电化学梯度本身即可作为唯一充分的驱动力驱动 ATP 合酶产出 ATP（无需直接电子接触）"
+        },
+        {
+          "id": "C",
+          "text": "光能可以直接把水变成葡萄糖"
+        },
+        {
+          "id": "D",
+          "text": "脂质体自己能氧化呼吸"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q008",
+      "type": "single-choice",
+      "question": "算入 ATP-ADP 转位酶向外交换 ATP⁴⁻ 换进 ADP³⁻ 所额外花费的净电荷质子税（1 H⁺），目前标准代谢核算中每经线粒体内合成并运出一分子胞质可用 ATP 总需耗流多少质子，以及每分子基质 NADH 与 FADH₂ 的现代公认 P/O 产出比为？",
+      "points": 1,
+      "explanation": "10 H⁺ / 4 H⁺ = 2.5 ATP (NADH)；6 H⁺ / 4 H⁺ = 1.5 ATP (FADH₂)。",
+      "difficulty": "medium",
+      "tags": [
+        "P/O比核算"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "消耗 2 H⁺；3 和 2"
+        },
+        {
+          "id": "B",
+          "text": "消耗 4 H⁺（~3 H⁺ 旋转合成 + 1 H⁺ 转运支出）；NADH = 2.5 ATP，琥珀酸/FADH₂ = 1.5 ATP"
+        },
+        {
+          "id": "C",
+          "text": "消耗 10 H⁺；1 和 0.5"
+        },
+        {
+          "id": "D",
+          "text": "不耗任何质子"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q009",
+      "type": "single-choice",
+      "question": "一氧化碳（CO）与剧毒氰化钾（KCN）引发呼吸链瞬间窒息致死，它们精准扼杀了呼吸链哪一具体靶点？",
+      "points": 1,
+      "explanation": "CN⁻ 与 CO 死死锁定复合体 IV 的 Heme a₃–Cu_B 位点彻底阻断最终向 O₂ 卸电子。",
+      "difficulty": "easy",
+      "tags": [
+        "呼吸链抑制剂"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "复合体 I"
+        },
+        {
+          "id": "B",
+          "text": "复合体 II"
+        },
+        {
+          "id": "C",
+          "text": "复合体 III 的 Cyt b"
+        },
+        {
+          "id": "D",
+          "text": "复合体 IV（细胞色素 c 氧化酶还原 O₂ 中心）"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "q010",
+      "type": "single-choice",
+      "question": "在呼吸活跃的离体线粒体反应池中加入“寡霉素（Oligomycin）”后，电子传递和耗氧率迅速同步跌零；若紧接着往池内滴入少量“2,4-二硝基苯酚（DNP）”会观察到什么现象？",
+      "points": 2,
+      "explanation": "寡霉素堵死 F₀ 致使高质子梯度反压刹停电子链；DNP 捅破质子墙卸掉背压，解放电子链飞速狂奔耗氧却只产热不产 ATP。",
+      "difficulty": "hard",
+      "tags": [
+        "抑制与解偶联"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "耗氧继续死寂且温度骤降"
+        },
+        {
+          "id": "B",
+          "text": "虽然依然完全合成不出 ATP，但线粒体耗氧率瞬间猛飙狂冲并大量发热"
+        },
+        {
+          "id": "C",
+          "text": "突然产出翻倍的 ATP"
+        },
+        {
+          "id": "D",
+          "text": "复合体 I 解体"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q011",
+      "type": "single-choice",
+      "question": "冬眠棕熊、人类新生儿棕色脂肪（BAT）得以通过燃烧脂肪酸非战栗性产热维持体温的核心分子开关是？",
+      "points": 1,
+      "explanation": "去甲肾上腺素促脂解产生的游离脂肪酸既当燃料又触发 UCP1 开闸产热。",
+      "difficulty": "easy",
+      "tags": [
+        "UCP1产热"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "完全灭活线粒体 ATP 合酶"
+        },
+        {
+          "id": "B",
+          "text": "激活定居于内膜的解偶联蛋白 1（UCP1 / 产热素），导通质子漏泄将呼吸自由能直接转为热能"
+        },
+        {
+          "id": "C",
+          "text": "将细胞质改为无氧糖酵解"
+        },
+        {
+          "id": "D",
+          "text": "让肌肉剧烈强直痉挛"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q012",
+      "type": "single-choice",
+      "question": "早春冰天雪地里开花的臭菘（Skunk cabbage）就算遇到氰化物抑制也能照常狂热融雪散香吸引昆虫，因为它运行着植物界特殊的？",
+      "points": 1,
+      "explanation": "交替氧化酶跳过质子泵站 III 和 IV 把泛醌池还原能直接化作温暖花香。",
+      "difficulty": "medium",
+      "tags": [
+        "交替呼吸链"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "交替呼吸链（含耐鱼藤酮 NADH 脱氢酶及耐氰化物交替氧化酶直接把 UQH₂ 电子交给 O₂ 产热）"
+        },
+        {
+          "id": "B",
+          "text": "叶绿体光合反向分解水"
+        },
+        {
+          "id": "C",
+          "text": "无氧乙醇发酵产热"
+        },
+        {
+          "id": "D",
+          "text": "超高浓度磷脂解偶联"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "q013",
+      "type": "single-choice",
+      "question": "若用鱼藤酮（Rotenone）封死复合体 I，分别向该线粒体提供苹果酸（产 NADH）与琥珀酸作为燃料，耗氧情况如何？",
+      "points": 1,
+      "explanation": "复合体 I 与 II 呈平行并列输入 CoQ 池，互不前后挡路。",
+      "difficulty": "medium",
+      "tags": [
+        "呼吸链抑制剂"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "两者耗氧全部归零"
+        },
+        {
+          "id": "B",
+          "text": "苹果酸耗氧彻底停摆，但琥珀酸依然能够通过复合体 II 绕过 I 正常走通 III–IV 并正常产 1.5 ATP"
+        },
+        {
+          "id": "C",
+          "text": "琥珀酸受阻而苹果酸照常"
+        },
+        {
+          "id": "D",
+          "text": "两者速率全部翻倍"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q014",
+      "type": "single-choice",
+      "question": "复合体 I 利用亲水端氧化还原电子跃迁推动几十埃之外的膜域同步向外泵出质子的核心机械结构设计常被比喻作？",
+      "points": 2,
+      "explanation": "Cryo-EM 结构解析证实水平 HL 杆将局部构象推力机械传递至串联膜内质子通道。",
+      "difficulty": "hard",
+      "tags": [
+        "复合体I"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "水车"
+        },
+        {
+          "id": "B",
+          "text": "借助长水平 HL 螺旋如同“分子蒸汽机活塞杆”同步撬开三个不连续跨膜质子半通道"
+        },
+        {
+          "id": "C",
+          "text": "糖苷转运"
+        },
+        {
+          "id": "D",
+          "text": "G 蛋白偶联"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q015",
+      "type": "single-choice",
+      "question": "在 F₁F₀-ATP 合酶的 F₀ 质子马达环上，质子究竟靠哪一化学键或残基切换驱动 c 环沿着唯一方向转动而不致倒转？",
+      "points": 2,
+      "explanation": "电荷中和—进脂膜—低酸出口脱质子构成极其严密的热力学物理单向棘轮。",
+      "difficulty": "hard",
+      "tags": [
+        "旋转马达"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "c 亚基丝氨酸磷酸化"
+        },
+        {
+          "id": "B",
+          "text": "c 亚基保守酸性残基（Asp/Glu）从 P 侧接质子电荷中和后方能滑入非极性脂双层转动一圈，抵达低质子 N 侧出口立即脱去质子恢复负电锁定不回滑"
+        },
+        {
+          "id": "C",
+          "text": "二硫键反复断连"
+        },
+        {
+          "id": "D",
+          "text": "c 环共价水解"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q016",
+      "type": "multiple-choice",
+      "question": "下列细胞色素亚型与各自辅基、结合方式特征匹配正确的有？",
+      "points": 2,
+      "explanation": "细胞色素铁原子中心严格执行 Fe³⁺/Fe²⁺ 单电子跃迁。",
+      "difficulty": "medium",
+      "tags": [
+        "细胞色素"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Cyt b — 含 Heme b（同血红蛋白原卟啉 IX），非共价结合蛋白"
+        },
+        {
+          "id": "B",
+          "text": "Cyt c — 含 Heme c，借两条 Cys 硫醚键与多肽共价焊牢，且本身作为外周移动蛋白游走膜间隙"
+        },
+        {
+          "id": "C",
+          "text": "Cyt a/a₃ — 含长植烷链兼甲酰基修饰的 Heme a，推高电位逼近 O₂"
+        },
+        {
+          "id": "D",
+          "text": "所有细胞色素全都严格一次同时转移两个电子"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q017",
+      "type": "multiple-choice",
+      "question": "下列直接证明化学渗透与 F₁ 旋转催化机制的经典物理实验证据有？",
+      "points": 2,
+      "explanation": "寻找共价中间体 X~P 的老式假说最终失败被化学渗透彻底淘汰。",
+      "difficulty": "medium",
+      "tags": [
+        "实验证据"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Yoshida 等将荧光肌动蛋白丝挂载至贴玻片 F₁ 的 γ 轴，实拍出逆时针离散 120° 阶跃旋转"
+        },
+        {
+          "id": "B",
+          "text": "水分子 ¹⁸O 同位素交换试验表明 ATP 酶合成与水解在口袋里高度可逆，pmf 主要推动终末释放"
+        },
+        {
+          "id": "C",
+          "text": "人工制造 pH 跃变（9→7）配钾载体缬氨霉素驱动无氧线粒体合出 ATP"
+        },
+        {
+          "id": "D",
+          "text": "在体内发现共价稳定高能磷酰化蛋白 X~P 长达数年不变"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q018",
+      "type": "multiple-choice",
+      "question": "以下抑制剂或工具化合物属于阻断呼吸链电子流动（而非单纯充当质子载体解偶联）的有？",
+      "points": 2,
+      "explanation": "DNP 是典型的脂溶性解偶联质子载体，相反还会解放并飙升电子流速。",
+      "difficulty": "easy",
+      "tags": [
+        "抑制剂分类"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "鱼藤酮、阿米妥（阻断 Complex I）"
+        },
+        {
+          "id": "B",
+          "text": "抗霉素 A（阻断 Complex III Qᵢ 位点）"
+        },
+        {
+          "id": "C",
+          "text": "氰化物 CN⁻、CO、叠氮化钠（阻断 Complex IV）"
+        },
+        {
+          "id": "D",
+          "text": "2,4-二硝基苯酚 DNP（穿膜质子穿梭）"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q019",
+      "type": "true-false",
+      "question": "线粒体内膜上的呼吸链复合体 I、III₂ 和 IV 在活细胞内常组装成紧致超分子“呼吸体（Respirasome）”，从而提高传递效率并大幅压制自由基泄漏。",
+      "points": 1,
+      "explanation": "冷冻电镜原位重构与温和蓝绿天然电泳确认呼吸体是功能核心装配态。",
+      "difficulty": "easy",
+      "tags": [
+        "呼吸体"
+      ],
+      "answer": true
+    },
+    {
+      "id": "q020",
+      "type": "true-false",
+      "question": "当抗霉素 A 完全卡死复合体 III 时，此时位于其上游的所有电子载体（NADH、CoQH₂、Cyt b）都会变成完全氧化状态，而下游 Cyt c 与 IV 全变还原态。",
+      "points": 1,
+      "explanation": "恰恰颠倒！上游电子流被截停堆积，全处于饱含电子的“还原态”；下游无法获得补给而被 O₂ 抽干，全呈“氧化态”。",
+      "difficulty": "medium",
+      "tags": [
+        "光谱交叉分析"
+      ],
+      "answer": false
+    },
+    {
+      "id": "q021",
+      "type": "fill-in-the-blank",
+      "question": "线粒体跨膜质子动力势（pmf）由质子跨膜化学浓度差 ΔpH 与跨膜____差 Δψ 两股合力共同贡献。",
+      "points": 1,
+      "explanation": "ΔG_H+ = 2.3 RT ΔpH + F Δψ，由于基质偏负电且偏碱，两项联手拉动 H⁺ 内流做功。",
+      "difficulty": "easy",
+      "tags": [
+        "质子动力势"
+      ],
+      "answer": "电位",
+      "acceptableAnswers": [
+        "电位",
+        "电势",
+        "电荷",
+        "电压"
+      ]
+    },
+    {
+      "id": "q022",
+      "type": "fill-in-the-blank",
+      "question": "阻断 F₁F₀-ATP 合酶 F₀ 质子通道的经典抗生素抑制剂名称是____（该亚基字母“o”正是纪念它）。",
+      "points": 1,
+      "explanation": "Oligomycin-sensitivity conferring protein (OSCP) 与 F₀ 皆以它得名。",
+      "difficulty": "easy",
+      "tags": [
+        "抑制剂"
+      ],
+      "answer": "寡霉素",
+      "acceptableAnswers": [
+        "寡霉素",
+        "Oligomycin",
+        "oligomycin"
+      ]
+    }
+  ]
+}

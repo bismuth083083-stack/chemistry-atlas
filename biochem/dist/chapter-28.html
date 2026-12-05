@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第28章 糖原代谢 · 生物化学</title>
+<link rel="canonical" href="https://biochem.chemistryatlas.xyz/chapter-28.html">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="content.css">
+<link rel="stylesheet" href="biochem-labs.css">
+</head>
+<body>
+<header class="topbar">
+<a class="brand" href="index.html"><span class="mark">B</span><span>生物化学 · Memory Atlas</span></a>
+<label class="search">⌕ <input id="global-search" placeholder="搜索笔记、中文名或英文名…"><kbd>⌘ K</kbd></label>
+<button id="theme">◐</button>
+</header>
+<aside class="sidebar">
+<nav>
+<p class="nav-label">自学空间</p>
+<a href="index.html">◫　学习总览</a>
+<a href="lesson-01.html">01　章节学习</a>
+<a href="recall.html">↻　主动回忆</a>
+<a href="practice.html">✓　练习中心</a>
+<a href="terms.html">Aa　双语词条库</a>
+<p class="nav-label">当前章节</p>
+<a href="chapter-02.html">02　氨基酸</a>
+<a href="chapter-03.html">03　蛋白质的结构</a>
+<a href="chapter-04.html">04　蛋白质的功能</a>
+<a href="chapter-05.html">05　性质与研究方法</a>
+<a href="chapter-06.html">06　核苷酸</a>
+<a href="chapter-07.html">07　核酸的结构与功能</a>
+<a href="chapter-08.html">08　核酸的性质与研究方法</a>
+<a href="chapter-09.html">09　酶学概论</a>
+<a href="chapter-10.html">10　酶动力学</a>
+<a href="chapter-11.html">11　酶的催化机制</a>
+<a href="chapter-12.html">12　核酶</a>
+<a href="chapter-13.html">13　酶活性的调节机制</a>
+<a href="chapter-14.html">14　维生素与辅酶</a>
+<a href="chapter-15.html">15　酶的应用及研究方法</a>
+<a href="chapter-16.html">16　糖类</a>
+<a href="chapter-17.html">17　脂质与生物膜</a>
+<a href="chapter-18.html">18　激素与信号转导</a>
+<a href="chapter-19.html">19　代谢总论</a>
+<a href="chapter-20.html">20　生物能学</a>
+<a href="chapter-21.html">21　生物氧化与氧化磷酸化</a>
+<a href="chapter-22.html">22　消化与吸收</a>
+<a href="chapter-23.html">23　糖酵解</a>
+<a href="chapter-24.html">24　柠檬酸循环（TCA）</a>
+<a href="chapter-25.html">25　磷酸戊糖途径（PPP）</a>
+<a href="chapter-26.html">26　糖异生</a>
+<a href="chapter-27.html">27　光合作用</a>
+<a class="active" href="chapter-28.html">28　糖原代谢</a>
+</nav>
+<div class="privacy"><b>●　私人知识库</b><small>仅所有者可访问</small></div>
+</aside>
+<main class="workspace article">
+<a class="back" href="lesson-01.html">← 返回章节学习</a>
+<header class="article-head">
+<p class="eyebrow">CHAPTER 28 · GLYCOGEN METABOLISM</p>
+<h1>糖原代谢：PLP 特殊磷酸解、糖原蛋白自引物与激素互逆精准控制</h1>
+<p>动物虽然全身绝大多数长效能量储藏在脂肪滴里，却绝不在肝脏与骨骼肌缺席高度分枝的糖原大颗粒——原因在于肌肉短跑缺氧绝无法燃烧脂肪且动物绝不能拿脂肪酸制造维持大脑生死线的血糖！本章完整拆解糖原分解与从头合成两套彻底独立的机制（包括令人拍案叫绝的磷酸吡哆醛非席夫碱作用模式、双功能脱支酶的“三切一转+α1,6水解”、以及自催化打底糖原蛋白 Glycogenin），并汇总全部常见糖原累积症病理定位。</p>
+<div><span>糖原磷酸化酶 PLP</span><span>双功能脱支酶</span><span>UDP-葡萄糖与焦磷酸酶</span><span>糖原蛋白 Glycogenin</span><span>互逆激素调控与 GSD</span></div>
+</header>
+
+<section>
+<h2 id="glycogen-breakdown">1. 为什么动物需要糖原，以及精巧省钱的“磷酸解”三步分解</h2>
+<p>既然 1 g 干重三酰甘油能量比含水糖原高出整整六倍，为什么哺乳动物进化过程中依旧在肝脏（占湿重高达 10%）和骨骼肌（1%–2%）保留了硕大的<strong>糖原（glycogen）</strong>分子颗粒？三条硬核生化学限制给出了答案：① <strong>极限动员速率碾压脂肪</strong>——肌肉爆发短跑瞬间释放葡萄糖的速度比动员脂肪快得多；② <strong>无氧应急存活能力</strong>——缺氧短跑骨骼肌（及绝无线粒体的红细胞）依靠糖原分解走无氧糖酵解照样迅速爆产 ATP，而脂肪酸 β-氧化在无氧状态下寸步难行；③ <strong>维护血糖底线防脑死亡</strong>——动物缺乏乙醛酸循环，绝对无法将乙酰 CoA 净转化为血糖，而脑组织每天铁定消耗约 120 g 葡萄糖！此外，极繁茂的 α(1→6) 分支结构确保颗粒表面布满上百个<strong>非还原端</strong>供磷酸化酶全线同时开工。</p>
+<div class="figure-card"><img src="assets/28-glycogen-branching-arch.webp" alt="高度分枝的糖原颗粒拥有唯一还原端（常连接糖原蛋白）和海量可供酶并发切下的非还原端"><p>糖原三维架构：整棵糖原只有 1 个藏在核心连着引物蛋白的还原端，表面四面八方伸出海量 α(1→4) 末梢非还原端，大幅缩短爆发供能响应延迟。</p></div>
+
+<p>糖原动用绝不是请胃肠道里那种浪费能量的水解酶来砍（如果用 H₂O 水解出游离葡萄糖，肌肉细胞立刻还得花掉 1 分子宝贵的 ATP 用己糖激酶磷酸化它！），细胞内聪明的分解仅依赖三位成员协同实施<strong>“磷酸解（phosphorolysis）”直接省下 1 枚 ATP</strong>：</p>
+<ul>
+<li><strong>① 糖原磷酸化酶（Glycogen phosphorylase, 二聚体 2×97 kDa）</strong>：直接拽来一粒无机磷酸 <strong>P<sub>i</sub></strong> 对非还原端 α(1→4) 糖苷键发动进攻，不消耗一分钱 ATP 便切下高能磷酸化的<strong>α-D-1-磷酸葡萄糖（Glc-1-P）</strong>！更令酶学家拍案叫绝的是，它的 C-结构域 Lys679 共价绑有一枚源自维生素 B₆ 的 <strong>磷酸吡哆醛（PLP）</strong>——但这里<strong>完全不使用 PLP 经典的醛基席夫碱电子穴</strong>（醛基已被 Lys679 锁死！），反而只动用 PLP 末端的那个<strong>5′-磷酸基团本身充当质子供体/受体广义酸碱催化剂</strong>！P<sub>i</sub> 先将质子传给氧糖苷键形成碳氧正离子（半椅式过渡态），同时被 PLP 磷酸精准调控质子归属，以严格的立体<strong>构型保持（α→α）</strong>顺利接回 P<sub>i</sub> 产生 α-Glc-1-P！该酶受阻的底线在于：一遇到离 α(1→6) 分支点还剩 <strong>4 个葡萄糖残基（极限糊精 limit branch）</strong>时即被庞大位阻挡住熄火停步！</li>
+<li><strong>② 双功能糖原脱支酶（Glycogen-debranching enzyme）</strong>：单一多肽链身兼两处独立活性口袋拯救剩余的 4 颗障碍糖：首先利用 <strong>α(1→4) 葡聚糖转移酶活性</strong>把分枝末端紧挨分支点的那块<strong>三糖（trisaccharide）完整搬运拼接到另一根相邻主链的非还原端</strong>，让磷酸化酶继续往下大啃；然后动用第二处的 <strong>α(1→6) 糖苷酶水解活性</strong>一刀切下残余留在分枝根部的最后一粒葡萄糖直接释放为<strong>游离葡萄糖</strong>（注意：糖原分解约 90% 产物直接省钱变 Glc-1-P，约 10% 来自于分支根部释放的自由葡萄糖！）。</li>
+<li><strong>③ 磷酸葡萄糖变位酶（Phosphoglucomutase）</strong>：完全仿照糖酵解第 8 步变位酶机理——用酶活性中心<strong>磷酸化的 Ser</strong> 先给 Glc-1-P 垫上第二个磷酸制成 <strong>Glc-1,6-二磷酸</strong>中间体再拆下 C1 磷酸，顺利产出通用大宗货币 <strong>6-磷酸葡萄糖（G6P）</strong>！随后在肌肉直接拐进糖酵解冲刺放能，而在<strong>肝脏</strong>则进一步经内质网腔 G6Pase 切掉磷酸变成自由葡萄糖释放入血救济大脑。（另外约极少量出错纠缠成死结的糖原被吞入溶酶体靠<strong>酸性 α-1,4-葡萄糖苷酶/酸性麦芽糖酶</strong>清理——缺少此溶酶体酶即引起致命婴儿型糖原病 <strong>II 型庞贝病 Pompe’s disease</strong>！）。</li>
+</ul>
+<div class="figure-card"><img src="assets/28-phosphorylase-plp.webp" alt="磷酸吡哆醛PLP通过席夫碱共价绑在糖原磷酸化酶Lys679位点暴露磷酸参与酸碱催化"><p>糖原磷酸化酶中稀罕的 PLP 用法：PLP 醛基永久与 Lys679 锁成死席夫碱，唯一干活的是末端伸向底物裂隙的 5′-磷酸基团充当广义酸碱质子穿梭。</p></div>
+<div class="figure-card"><img src="assets/28-phosphorylase-mechanism.webp" alt="糖原磷酸化酶催化无机磷酸Pi经半椅式氧碳正离子中间体保持α构型切下Glc-1-P"><p>磷酸解立体保型原理：通过非还原端糖苷氧受质子离去生成平面半椅式氧碳正离子中间体，无机磷酸从同面（正面）迅速攻入完美保留 α-(C1) 构型。</p></div>
+<div class="figure-card"><img src="assets/28-debranching-enzyme.webp" alt="双功能脱支酶先转移α(1→4)三糖再水解α(1→6)单糖彻底铲平极限分支"><p>双功能脱支酶接力解围：当分支缩短至 4 个残基“极限支链”卡死磷酸化酶时，脱支酶一把抓走外端三糖甩给邻链延展，随后就地水解放出最后 1 颗分支单糖。</p></div>
+<div class="figure-card"><img src="assets/28-phosphoglucomutase.webp" alt="磷酸葡萄糖变位酶借磷酸丝氨酸形成Glc-1,6-BP中间体把Glc-1-P转为G6P"><p>磷酸葡萄糖变位酶：依靠酶 Ser-OPO₃²⁻ 形成瞬态 Glc-1,6-BP 双磷酸中间体完成磷酸位点互换（若双磷酸偶尔脱离可由磷酸葡糖激酶补充维持活化）。</p></div>
+</section>
+
+<section>
+<h2 id="glycogen-synthesis">2. 糖原合成：UDP-Glc 焦磷酸酶双键驱动、糖原蛋白自打底与分支艺术</h2>
+<p>按照代谢不可逆分轨铁律，把 G6P 往糖原非还原端组装绝不能逆用磷酸化酶。不仅如此，糖合成进化出统一的高能“核苷二磷酸糖激活货币”策略（动物糖原采用 <strong>UDP-Glc</strong>，植物淀粉偏爱 ADP-Glc，植物纤维素多用 GDP/UDP-Glc）：</p>
+<div class="pathway-flow">
+<div class="pf-step"><small>STEP 1</small><b>G6P ⇌ Glc-1-P</b><span>由磷酸葡萄糖变位酶逆向催化</span></div>
+<div class="pf-step pf-reg"><small>STEP 2 · 热力学强推</small><b>UDP-Glc 焦磷酸化酶 + 无机焦磷酸酶</b><span>Glc-1-P + UTP → UDP-Glc + PP<sub>i</sub> (Δ<em>G</em>°′≈0)；立刻水解 PP<sub>i</sub>→2 P<sub>i</sub> (−19.2 kJ/mol) 把激活拉死向单行道！</span></div>
+<div class="pf-step"><small>STEP 3 · 从头打底引物</small><b>糖原蛋白（Glycogenin）</b><span>糖原合酶只能延长已有链（≥4 糖）不能白手起家！Glycogenin 用其自身 <strong>Tyr194–OH</strong> 自催化连上首颗糖并延长约 7 颗引物</span></div>
+<div class="pf-step pf-reg"><small>STEP 4 · 限速延伸</small><b>糖原合酶（Glycogen synthase）</b><span>将 UDP-Glc 的葡萄糖逐颗以 α(1→4) 键嫁接至引物/糖原的非还原端，放出 UDP</span></div>
+<div class="pf-step"><small>STEP 5 · 分支建库</small><b>糖原分支酶（Branching enzyme）</b><span>从至少含 11 残基的老链末端剪下一段约 7 糖寡糖块，以 α(1→6) 键重新安插到至少隔开 4 糖的分支节点</span></div>
+</div>
+<div class="figure-card"><img src="assets/28-udp-glc-synthesis.webp" alt="G1P亲核进攻UTP的α-磷酸生成UDP-Glc并借无机焦磷酸酶水解PPi拉动整体强烈放能"><p>UDP-葡萄糖合成驱动奥秘：单看 UDPG 生成步本身 Δ<em>G</em>°′ ≈ 0 几乎可逆；全靠随后焦磷酸酶狂暴水解 PP<sub>i</sub> 释放 −19.2 kJ/mol 瞬间消除产物把总反应彻底焊死不可逆。</p></div>
+<div class="figure-card"><img src="assets/28-glycogen-synthase-mech.webp" alt="糖原合酶催化UDP-Glc通过氧碳正离子过渡态把葡萄糖转移至糖原非还原端形成α(1→4)键"><p>糖原合酶延伸化学：同样经过半椅式氧碳正离子中间体把活化的糖基塞进不断长大的非还原端，换出高能载体 UDP（再经 NDPK 用 1 ATP 充回 UTP，总体每存 1 糖等价耗 2 ATP）。</p></div>
+<div class="figure-card"><img src="assets/28-glycogenin-primer.webp" alt="糖原蛋白Glycogenin利用Tyr194羟基从UDP-Glc自催化糖基化延伸出约7残基引物链"><p>解决“先有鸡还是先有蛋”引物难题：二聚体蛋白 Glycogenin 既是催化剂也是底物——往自己链上的 Tyr194 接枝第一颗葡萄糖并自延伸出最多 7 糖短链引物底座，方可召唤糖原合酶全面开工。</p></div>
+<div class="figure-card"><img src="assets/28-branching-enzyme.webp" alt="糖原分支酶将至少11糖长的末端7糖段转移并嫁接成距邻支不少于4残基的α(1→6)新分支"><p>分支酶空间尺规法则：从 ≥11 糖直链剪下一段寡糖转嫁成 α(1→6) 分枝，新支点与既有节点至少隔开 4 颗葡萄糖以保留最适酶切空间密度。</p></div>
+</section>
+
+<section>
+<h2 id="glycogen-regulation-gsd">3. 糖原分解与合成的镜像互逆调控及糖原累积症（GSD）</h2>
+<p>同为糖原调节核心，<strong>糖原磷酸化酶（分解主闸）与糖原合酶（合成主闸）</strong>必须受制于绝不并存的镜像双向开关：在<strong>共价磷酸化</strong>层面上，饱餐后高<strong>胰岛素</strong>激活 PP1 蛋白磷酸酶，脱去两酶磷酸集团——结果<strong>糖原合酶被开启激活（a 态），糖原磷酸化酶同步被去磷关闭（b 态）</strong>；反之在饥饿受惊吓时，<strong>胰高血糖素（作用于肝）/ 肾上腺素（作用于肝和肌肉）</strong>通过 cAMP–PKA 磷酸化激活磷酸化酶激酶（兼感肌肉收缩涌出的 Ca²⁺ 借 CaM 激活！），把两者双双磷酸化——结果<strong>磷酸化酶飙向全活性 a 态大举拆糖，合酶同步落入无活性 b 态熄火停产！</strong>而在局部<strong>别构微调</strong>层面，肌肉缺能飙升的 <strong>AMP</strong> 强力拉高无活性磷酸化酶 b 态活性急产 ATP，高浓度 <strong>ATP 与 G6P</strong> 强力刹车磷酸化酶并同时激活糖原合酶把多余血糖存起来！</p>
+<p>一旦这一精密机器的任何酶因遗传突变失效，即在肝细胞或肌纤维内部酿成九大类临床特征各异的<strong>糖原累积症（Glycogen Storage Diseases, GSD）</strong>（如 <strong>I 型 von Gierke 病</strong>缺肝肾 G6Pase 造成严重空腹低血糖、高尿酸乳酸与肝肿大；<strong>II 型 Pompe 病</strong>缺溶酶体酸性麦芽糖酶破坏心肺肌纤维致婴儿早夭；<strong>V 型 McArdle 病</strong>缺肌糖原磷酸化酶引起运动后痛苦肌痉挛与肌红蛋白尿但肝脏完全正常）。</p>
+<div class="figure-card"><img src="assets/28-gsd-table.webp" alt="I至VI型常见人类遗传性糖原累积症（GSD）缺失酶、病变器官与临床症状总表"><p>临床糖原累积症（GSD）病理谱：清晰映照肝脏 G6Pase、溶酶体麦芽糖酶、脱支酶、分支酶及肌肉/肝脏型磷酸化酶在全身生理代谢里的不可替代分工。</p></div>
+</section>
+
+<section id="ch28-summary">
+<h2>4. 糖原分解与合成两套独立引擎及互逆调控总表</h2>
+<div class="compare-table-wrap"><table class="compare-table">
+<thead><tr><th>代谢流程</th><th>核心催化酶与特殊辅因子</th><th>共价磷酸化活性变化</th><th>别构效应与主要遗传疾病</th></tr></thead>
+<tbody>
+<tr><td><b>糖原分解引擎</b></td><td>1) <strong>糖原磷酸化酶</strong>（借 PLP 5′-磷酸酸碱质子穿梭，产 Glc-1-P 省 1 ATP）<br>2) <strong>双功能脱支酶</strong>（转三糖 + α1,6 水解游离 Glc）<br>3) <strong>磷酸葡萄糖变位酶</strong>（Ser-P 变 G6P）</td><td><strong>磷酸化（a 型）→ 激活！</strong><br>（由 PKA → 磷酸化酶激酶触发，并受肌收缩 Ca²⁺/CaM 加速）</td><td>激活：AMP（肌内急能）；抑制：ATP、G6P、高血糖(肝)<br><strong>V 型 McArdle</strong>（缺肌磷酸化酶） / <strong>III 型 Cori</strong>（缺脱支酶）</td></tr>
+<tr><td><b>糖原合成引擎</b></td><td>1) <strong>UDP-Glc 焦磷酸化酶</strong>（+焦磷酸酶强推不可逆）<br>2) <strong>糖原蛋白 Glycogenin</strong>（Tyr194 自接 ≤7 糖引物）<br>3) <strong>糖原合酶</strong> + <strong>分支酶</strong></td><td><strong>磷酸化（b 型）→ 失活！</strong><br>（唯有胰岛素诱导 PP1 <strong>去磷酸化</strong>方可开启合成）</td><td>激活：G6P 强力激活甚至克服磷酸化抑制<br><strong>IV 型 Andersen</strong>（缺分支酶致无分枝长链积聚肝硬化）</td></tr>
+<tr><td><b>其它关键点</b></td><td>肝肾专享 G6Pase（供血糖） / 溶酶体酸性麦芽糖酶</td><td>胰岛素：促合抑分；胰高血糖素/肾上腺素：促分抑合</td><td><strong>I 型 von Gierke</strong>（缺 G6Pase 空腹致命低血糖） / <strong>II 型 Pompe</strong>（缺溶酶体酸性麦芽糖酶）</td></tr>
+</tbody></table></div>
+</section>
+
+<section class="next-step">
+<p class="eyebrow">CONTINUITY</p>
+<h2>知识衔接与巩固</h2>
+<p>梳理完本章代谢机理、反应路线图与对照总表后，建议立刻完成章节测验核验掌握度。</p>
+<a class="primary" href="lesson-01.html">返回章节总览 →</a>
+</section>
+<section id="chapter-quiz">
+<h2>章节测验</h2>
+<p><a href="https://quiz.chemistryatlas.xyz/index.html?quiz=BIOC-L28">第28章测验：糖原代谢（22题） →</a></p>
+<p>涵盖代谢步序推导、热力学与穿梭定量计算、病理/毒理机理分析及激素调控，交卷即附详尽逐题解析。</p>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

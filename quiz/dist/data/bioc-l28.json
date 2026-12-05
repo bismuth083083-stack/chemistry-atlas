@@ -1,0 +1,632 @@
+{
+  "id": "BIOC-L28",
+  "title": "糖原代谢",
+  "description": "对应第28章笔记的22题练习：糖原磷酸解、PLP 特殊催化、双功能脱支酶、UDP-Glc 与糖原蛋白、互逆调控及 GSD。",
+  "subject": "biochemistry",
+  "chapter": "Chapter 28 · 糖原代谢",
+  "version": "1.0.0",
+  "totalPoints": 31,
+  "selection": {
+    "mode": "fixed"
+  },
+  "sources": [
+    {
+      "title": "糖原代谢 · Chemistry Atlas 笔记",
+      "url": "https://biochem.chemistryatlas.xyz/chapter-28.html",
+      "role": "章节知识体系"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "type": "single-choice",
+      "question": "体内动用糖原主力酶“糖原磷酸化酶”并不是用水去水解糖苷键，而是直接拿无机磷酸 Pᵢ 进攻非还原端，这一巧妙化学策略直接为细胞省下多少高能键？",
+      "points": 1,
+      "explanation": "磷酸解把糖苷键自身能量保留在磷酸单酯中，极大提升了肌肉冲刺的能量性价比。",
+      "difficulty": "easy",
+      "tags": [
+        "糖原分解"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "多耗费 2 分子 ATP"
+        },
+        {
+          "id": "B",
+          "text": "直接产出的 Glc-1-P 无需消耗任何 ATP 即可变位为 G6P 进糖酵解，比水解成自由糖净省下 1 分子 ATP"
+        },
+        {
+          "id": "C",
+          "text": "产生 2 分子 NADH"
+        },
+        {
+          "id": "D",
+          "text": "把分子彻底分解成 CO₂"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q002",
+      "type": "single-choice",
+      "question": "糖原磷酸化酶（二聚体）分子中 Lys679 共价连接了一枚维生素 B₆ 衍生辅酶磷酸吡哆醛（PLP），与氨基酸代谢中用法截然反常的奇特之处在于？",
+      "points": 2,
+      "explanation": "非席夫碱模式：PLP 的 5′-磷酸与无机磷酸协同完成保 α-构型的半椅式氧碳正离子磷酸解。",
+      "difficulty": "hard",
+      "tags": [
+        "磷酸化酶机理"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "此处 PLP 醛基直接形成底物氨基酸席夫碱"
+        },
+        {
+          "id": "B",
+          "text": "PLP 醛基永久与酶 Lys 锁死，催化全程竟然只依靠它暴露在外端的“5′-磷酸基团本身”充当广义酸碱质子中继泵！"
+        },
+        {
+          "id": "C",
+          "text": "这里 PLP 直接将糖磷酸化后自己脱落"
+        },
+        {
+          "id": "D",
+          "text": "PLP 把糖原直接变为乳酸"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q003",
+      "type": "single-choice",
+      "question": "糖原磷酸化酶沿糖原非还原端逐颗切下 Glc-1-P，一旦推进到距离 α(1→6) 分支点还剩多少个葡萄糖残基的“极限分支”处就再也啃不动了？",
+      "points": 1,
+      "explanation": "庞大蛋白裂隙空间位阻迫使其在分支点前 4 残基处戛然止步，须请出双功能脱支酶解围。",
+      "difficulty": "medium",
+      "tags": [
+        "脱支酶"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "还剩 1 个残基"
+        },
+        {
+          "id": "B",
+          "text": "还剩 4 个残基"
+        },
+        {
+          "id": "C",
+          "text": "还剩 12 个残基"
+        },
+        {
+          "id": "D",
+          "text": "可一口气直达分支核心完全不需停手"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q004",
+      "type": "single-choice",
+      "question": "紧接着双功能“糖原脱支酶（Debranching enzyme）”如何两步合作彻底铲平这 4 个遗留分支糖块？",
+      "points": 1,
+      "explanation": "三糖整搬接力 + 根部单糖水解放生游离 Glc（故糖原分解产物约 90% G1P、约 10% 游离葡萄糖）。",
+      "difficulty": "medium",
+      "tags": [
+        "脱支酶"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "一刀全切为 4 个游离糖"
+        },
+        {
+          "id": "B",
+          "text": "先用 α(1→4) 葡聚糖转移酶活性搬走外侧 3 个相连葡萄糖嫁接到另一条邻链，再用 α(1→6) 糖苷酶活性水解放出最后 1 颗游离葡萄糖"
+        },
+        {
+          "id": "C",
+          "text": "直接磷酸解剩下的 4 颗全变成 G6P"
+        },
+        {
+          "id": "D",
+          "text": "先合成 UDP-Glc"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q005",
+      "type": "single-choice",
+      "question": "磷酸葡萄糖变位酶催化 Glc-1-P ⇌ Glc-6-P 借助活性中心磷酸化 Ser 形成何种必不可少的中间体，机制与糖酵解第 8 步极其酷似？",
+      "points": 1,
+      "explanation": "由酶携带磷酸基先加到 C6 产生双磷酸中间体再摘回 C1。",
+      "difficulty": "easy",
+      "tags": [
+        "变位酶"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "1,3-BPG"
+        },
+        {
+          "id": "B",
+          "text": "1,6-二磷酸葡萄糖（Glc-1,6-BP）"
+        },
+        {
+          "id": "C",
+          "text": "2,3-BPG"
+        },
+        {
+          "id": "D",
+          "text": "F-1,6-BP"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q006",
+      "type": "single-choice",
+      "question": "糖原从头合成第一步将 Glc-1-P 转化为高能糖基供体“UDP-葡萄糖（UDP-Glc）”时，为何一个本来近似 ΔG°′ ≈ 0 可逆的反应能被强力焊死向正向合成方向单行？",
+      "points": 1,
+      "explanation": "几乎所有生物大分子合成（糖原、脂肪、核酸、蛋白质）共用这套“伴随焦磷酸水解买断单向不可逆性”的黄金法则。",
+      "difficulty": "medium",
+      "tags": [
+        "UDP-Glc合成"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "UTP 本身水解释放 500 kJ/mol"
+        },
+        {
+          "id": "B",
+          "text": "反应同步释放的副产物焦磷酸（PPᵢ）立即被胞内高活性的“无机焦磷酸酶”彻底水解成 2 Pᵢ（额外释放 −19.2 kJ/mol），彻底消除产物强推平衡"
+        },
+        {
+          "id": "C",
+          "text": "UDP-Glc 一出炉就挥发掉"
+        },
+        {
+          "id": "D",
+          "text": "糖原磷酸化酶在旁催化推动"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q007",
+      "type": "single-choice",
+      "question": "由于糖原合酶（Glycogen synthase）只能延长至少含 4 颗以上葡萄糖的现成链而绝对不能白手起家，细胞解决“首个引物从何而来”依赖的核心自糖基化引物蛋白及其自连接位点残基分别是？",
+      "points": 1,
+      "explanation": "糖原蛋白既当引物底座又充当酪氨酸葡糖基转移酶自造出可供糖原合酶搭手的引物尾巴（至今仍被包埋在糖原核心唯一的还原端上！）。",
+      "difficulty": "medium",
+      "tags": [
+        "糖原蛋白"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "铁蛋白；Cys"
+        },
+        {
+          "id": "B",
+          "text": "糖原蛋白（Glycogenin），利用自身核心保守的 Tyr194 酚羟基（–OH）从 UDP-Glc 自催化接上首糖并自延伸至 ~7 残基短链"
+        },
+        {
+          "id": "C",
+          "text": "肌红蛋白；His F8"
+        },
+        {
+          "id": "D",
+          "text": "丙酮酸羧化酶；Lys"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q008",
+      "type": "single-choice",
+      "question": "糖原分支酶（Branching enzyme）打造高度紧凑分支糖原时遵守的空间尺规是：从至少多少残基长的非还原端母枝上剪下一段约 7 糖寡聚物，按 α(1→6) 转移至距离邻近支点至少隔开多少残基的位置？",
+      "points": 2,
+      "explanation": "每 8–12 残基均匀间隔分布的枝桠最大化非还原端密度兼保证合酶和磷酸化酶互不撞车。",
+      "difficulty": "hard",
+      "tags": [
+        "分支酶"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "≥ 5 残基；隔 ≥ 1 残基"
+        },
+        {
+          "id": "B",
+          "text": "≥ 11 残基；隔 ≥ 4 残基"
+        },
+        {
+          "id": "C",
+          "text": "≥ 100 残基；隔 ≥ 50 残基"
+        },
+        {
+          "id": "D",
+          "text": "随机乱剪"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q009",
+      "type": "single-choice",
+      "question": "关于糖原磷酸化酶（分解）和糖原合酶（合成）在共价“磷酸化修饰”作用下的截然对立命运规律，最精准的一句话总结是？",
+      "points": 1,
+      "explanation": "同受胰岛素 PP1 去磷激活合酶、关磷酸化酶；同受胰高血糖素/肾上腺素 PKA 级联磷酸化开磷酸化酶、关合酶。",
+      "difficulty": "easy",
+      "tags": [
+        "互逆调节"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "两者被蛋白激酶磷酸化后统统双双激活"
+        },
+        {
+          "id": "B",
+          "text": "糖原磷酸化酶磷酸化激活（变为 a 型）、去磷酸化失活（b 型）；而糖原合酶恰恰相反——磷酸化失活（b 型）、去磷酸化激活（a 型）！"
+        },
+        {
+          "id": "C",
+          "text": "两者全受去磷酸化激活"
+        },
+        {
+          "id": "D",
+          "text": "两者均完全不受磷酸化控制"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q010",
+      "type": "single-choice",
+      "question": "细胞除正常胞质磷酸解拆糖原外，极少数错误纠缠打死结的糖原微粒也会被包裹进溶酶体由“酸性麦芽糖酶”清理。临床婴儿若先天缺乏这一溶酶体酶导致的极严重心脏及肌无力糖原病称为？",
+      "points": 1,
+      "explanation": "溶酶体糖原爆满压毁横纹肌与心肌纤维引发 Pompe 病。",
+      "difficulty": "medium",
+      "tags": [
+        "糖原病"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "I 型 von Gierke 病"
+        },
+        {
+          "id": "B",
+          "text": "II 型庞贝病（Pompe’s disease）"
+        },
+        {
+          "id": "C",
+          "text": "V 型 McArdle 病"
+        },
+        {
+          "id": "D",
+          "text": "蚕豆病"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q011",
+      "type": "single-choice",
+      "question": "当人处于剧烈肌肉爆发收缩运动初期、甚至还没来得及等到肾上腺素信号完全到达时，肌细胞内部哪一个局部瞬时离子信号就能直接绕过 PKA 先一步把“磷酸化酶激酶”拧开半分速促肌糖原急拆？",
+      "points": 2,
+      "explanation": "钙离子同时发令“肌肉拉动”与“拆糖原供 ATP”，做到供需秒级同步！（这正是第 18 章学过 CaM 担任磷酸化酶激酶 δ 亚基的巧妙应用）。",
+      "difficulty": "hard",
+      "tags": [
+        "骨骼肌调控"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "高浓度葡萄糖"
+        },
+        {
+          "id": "B",
+          "text": "肌浆网释放激发肌动蛋白收缩的胞质钙离子 Ca²⁺ 浪潮（直接绑定磷酸化酶激酶的 δ 亚基钙调蛋白 CaM！）"
+        },
+        {
+          "id": "C",
+          "text": "大量生成的乳酸"
+        },
+        {
+          "id": "D",
+          "text": "胰岛素突然暴增"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q012",
+      "type": "single-choice",
+      "question": "下列哪一项最能揭示为什么演化不允许人体完全丢弃占体重不到 1% 的糖原而仅凭全身十几公斤脂肪滴过活？",
+      "points": 1,
+      "explanation": "缺糖瞬间脑功能昏迷，无氧冲刺全赖肌糖原底物磷酸化急救。",
+      "difficulty": "easy",
+      "tags": [
+        "生理意义"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "脂肪比水轻无法留在人体内"
+        },
+        {
+          "id": "B",
+          "text": "脂肪无法用于骨骼肌高速爆发供能且无氧完全不能燃烧脂肪酸；更致命的是动物不能净将偶数脂肪酸转化为葡萄糖维持每天强吃 120 g 糖的大脑和红细胞生存线"
+        },
+        {
+          "id": "C",
+          "text": "糖原可提供全部必需氨基酸"
+        },
+        {
+          "id": "D",
+          "text": "糖原熔点极低"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q013",
+      "type": "single-choice",
+      "question": "分别对比肝脏和骨骼肌里面“高浓度葡萄糖（血糖升高）”与“高浓度 AMP（缺能报警）”对糖原磷酸化酶的别构控制差异是？",
+      "points": 2,
+      "explanation": "肝脏担任全身血糖稳压池，看重血糖浓高信号急关放糖闸；肌肉担任自私爆发马达，看重胞内 AMP/ATP 能荷危机拉满拆糖放能。",
+      "difficulty": "hard",
+      "tags": [
+        "组织差异调控"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "在肌肉中 AMP 极强激活缺磷酸化酶 b 急需产 ATP；在肝脏中游离葡萄糖直接结合肝脏型磷酸化酶促其暴露出易被 PP1 切掉磷酸而熄火的构象！"
+        },
+        {
+          "id": "B",
+          "text": "两者都被 AMP 锁死抑制"
+        },
+        {
+          "id": "C",
+          "text": "肝脏磷酸化酶主要被大量氧气激活"
+        },
+        {
+          "id": "D",
+          "text": "葡萄糖加速糖原分解"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "q014",
+      "type": "single-choice",
+      "question": "糖原累积症 I 型（von Gierke 病，严重空腹低血糖伴肝肿大与乳酸性酸中毒）与 V 型（McArdle 病，仅运动肌肉痉挛肌痛而血糖完全正常）各自缺陷的靶酶分别是？",
+      "points": 1,
+      "explanation": "不同组织特异表达不同同工酶或区室酶清晰决定疾病受累谱。",
+      "difficulty": "medium",
+      "tags": [
+        "糖原病"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "前者缺糖原分支酶；后者缺合酶"
+        },
+        {
+          "id": "B",
+          "text": "I 型缺肝肾 6-磷酸葡萄糖酶（G6Pase）；V 型仅缺肌肉特异性同工酶——肌糖原磷酸化酶"
+        },
+        {
+          "id": "C",
+          "text": "两者都是缺乏糖原蛋白"
+        },
+        {
+          "id": "D",
+          "text": "两者都是缺少果糖激酶"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q015",
+      "type": "single-choice",
+      "question": "每拿胞内 1 分子游离葡萄糖先经己糖激酶存入糖原颗粒，随后再从糖原磷酸解切出 G1P→G6P 送进糖酵解跑一趟，这趟“先储后取”的净仓储能耗税相当于仅白白多花了？",
+      "points": 2,
+      "explanation": "磷酸解绕过分解再用 HK，因此整个“葡萄糖储存再取用”仓储循环高效率地只需缴 1 ATP 过路费！",
+      "difficulty": "hard",
+      "tags": [
+        "能量算账"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "0 个 ATP"
+        },
+        {
+          "id": "B",
+          "text": "恰好耗费 1 分子高能键（UTP 等效 1 ATP，因为存储用了 HK 1 ATP + UTP 1 ATP = 2，取用靠磷酸解直接省回 HK 的 1 ATP，净多花仅 1 ATP！）"
+        },
+        {
+          "id": "C",
+          "text": "损失 12 ATP"
+        },
+        {
+          "id": "D",
+          "text": "反而多赚了 4 ATP"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q016",
+      "type": "multiple-choice",
+      "question": "糖原分解全流程所需的三大协同关键酶及其核心反应产物匹配正确的有？",
+      "points": 2,
+      "explanation": "肌肉与肝糖原共用前三位分解酶，唯肝脏多了最后一把放糖入血的总钥匙 G6Pase。",
+      "difficulty": "easy",
+      "tags": [
+        "糖原分解"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "糖原磷酸化酶 — 劈开 α(1→4) 链产 α-D-Glc-1-P（贡献 ~90% 切出糖）"
+        },
+        {
+          "id": "B",
+          "text": "糖原脱支酶 — 转移 3 糖再水解 α(1→6) 产游离葡萄糖（贡献 ~10% 糖）"
+        },
+        {
+          "id": "C",
+          "text": "磷酸葡萄糖变位酶 — 将 Glc-1-P 转为糖酵解核心入口物 G6P"
+        },
+        {
+          "id": "D",
+          "text": "6-磷酸葡萄糖酶 — 仅肝/肾拥有，切磷释放游离葡萄糖入血供大脑"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "q017",
+      "type": "multiple-choice",
+      "question": "下列属于糖原合成核心酶系及热力学特征描述正确的有？",
+      "points": 2,
+      "explanation": "引物自催化—活化供体—延链—搬移成枝完美闭合。",
+      "difficulty": "medium",
+      "tags": [
+        "糖原合成"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "需要首先由 UDP-葡萄糖焦磷酸化酶与焦磷酸酶联手产高能 UDP-Glc"
+        },
+        {
+          "id": "B",
+          "text": "糖原合酶向现有链非还原端添加 α(1→4) 糖苷键"
+        },
+        {
+          "id": "C",
+          "text": "初建新糖原颗粒必须由糖原蛋白（Glycogenin）自催化提供带 7 个左右葡萄糖的寡糖引物"
+        },
+        {
+          "id": "D",
+          "text": "每在支链长出 ≥11 糖时由分支酶移剪 ~7 糖接成新 α(1→6) 分枝"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "q018",
+      "type": "multiple-choice",
+      "question": "下列刺激会立刻压抑肝细胞糖原合酶、全面提速肝糖原分解向血液外吐葡萄糖的有？",
+      "points": 2,
+      "explanation": "餐后高胰岛素作用完全相反：打开 PP1 把合酶脱磷唤醒大举存糖。",
+      "difficulty": "easy",
+      "tags": [
+        "激素调控"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "饥饿引发的胰岛高血糖素（Glucagon）上升"
+        },
+        {
+          "id": "B",
+          "text": "恐惧打斗释放的肾上腺素（Epinephrine）"
+        },
+        {
+          "id": "C",
+          "text": "胞内 PKA 激酶强力磷酸化并激活磷酸化酶激酶（继而活化磷酸化酶 a 与关闭合酶 b）"
+        },
+        {
+          "id": "D",
+          "text": "餐后高胰岛素激起蛋白磷酸酶 1（PP1）全面去磷酸化"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q019",
+      "type": "true-false",
+      "question": "无论是糖原合酶还是糖原磷酸化酶，它们的催化加糖或切糖操作全都严格集中在糖原大分子表面成百上千的“非还原端”开展，绝不去碰芯内唯一的还原端。",
+      "points": 1,
+      "explanation": "唯一还原端被死死锁在 Glycogenin Tyr194 上，所有代谢增减只发生在无数对外露的非还原端。",
+      "difficulty": "easy",
+      "tags": [
+        "反应方向"
+      ],
+      "answer": true
+    },
+    {
+      "id": "q020",
+      "type": "true-false",
+      "question": "和人体糖原一样，植物叶片合成淀粉粒同样严格依赖高能核苷糖 UDP-葡萄糖作为直接糖基供体。",
+      "points": 1,
+      "explanation": "植物合成淀粉优先使用的直接供体是“ADP-葡萄糖（ADP-Glc）”，而非动物糖原偏爱的 UDP-葡萄糖。",
+      "difficulty": "medium",
+      "tags": [
+        "合成供体"
+      ],
+      "answer": false
+    },
+    {
+      "id": "q021",
+      "type": "fill-in-the-blank",
+      "question": "在缺乏已知糖原引物链的细胞里，由具备酪氨酸糖基转移酶活性的二聚体蛋白____利用自身 Tyr194 残基从头接上首批葡萄糖充当糖原合酶起跑引物。",
+      "points": 2,
+      "explanation": "该蛋白最终就地嵌在成熟糖原球体最核心。",
+      "difficulty": "medium",
+      "tags": [
+        "糖原蛋白"
+      ],
+      "answer": "糖原蛋白",
+      "acceptableAnswers": [
+        "糖原蛋白",
+        "Glycogenin",
+        "glycogenin"
+      ]
+    },
+    {
+      "id": "q022",
+      "type": "fill-in-the-blank",
+      "question": "剧烈运动肌细胞缺能导致 ATP 分解产生的大量____（三字母高能能荷报警分子）会迅速别构唤醒肌肉内的糖原磷酸化酶 b 立即动员拆糖。",
+      "points": 1,
+      "explanation": "AMP 在肌肉内的飙升是最迅捷的局部能量枯竭警报。",
+      "difficulty": "easy",
+      "tags": [
+        "别构调节"
+      ],
+      "answer": "AMP",
+      "acceptableAnswers": [
+        "AMP",
+        "一磷酸腺苷"
+      ]
+    }
+  ]
+}

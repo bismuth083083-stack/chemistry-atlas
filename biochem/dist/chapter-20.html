@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第20章 生物能学 · 生物化学</title>
+<link rel="canonical" href="https://biochem.chemistryatlas.xyz/chapter-20.html">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="content.css">
+<link rel="stylesheet" href="biochem-labs.css">
+</head>
+<body>
+<header class="topbar">
+<a class="brand" href="index.html"><span class="mark">B</span><span>生物化学 · Memory Atlas</span></a>
+<label class="search">⌕ <input id="global-search" placeholder="搜索笔记、中文名或英文名…"><kbd>⌘ K</kbd></label>
+<button id="theme">◐</button>
+</header>
+<aside class="sidebar">
+<nav>
+<p class="nav-label">自学空间</p>
+<a href="index.html">◫　学习总览</a>
+<a href="lesson-01.html">01　章节学习</a>
+<a href="recall.html">↻　主动回忆</a>
+<a href="practice.html">✓　练习中心</a>
+<a href="terms.html">Aa　双语词条库</a>
+<p class="nav-label">当前章节</p>
+<a href="chapter-02.html">02　氨基酸</a>
+<a href="chapter-03.html">03　蛋白质的结构</a>
+<a href="chapter-04.html">04　蛋白质的功能</a>
+<a href="chapter-05.html">05　性质与研究方法</a>
+<a href="chapter-06.html">06　核苷酸</a>
+<a href="chapter-07.html">07　核酸的结构与功能</a>
+<a href="chapter-08.html">08　核酸的性质与研究方法</a>
+<a href="chapter-09.html">09　酶学概论</a>
+<a href="chapter-10.html">10　酶动力学</a>
+<a href="chapter-11.html">11　酶的催化机制</a>
+<a href="chapter-12.html">12　核酶</a>
+<a href="chapter-13.html">13　酶活性的调节机制</a>
+<a href="chapter-14.html">14　维生素与辅酶</a>
+<a href="chapter-15.html">15　酶的应用及研究方法</a>
+<a href="chapter-16.html">16　糖类</a>
+<a href="chapter-17.html">17　脂质与生物膜</a>
+<a href="chapter-18.html">18　激素与信号转导</a>
+<a href="chapter-19.html">19　代谢总论</a>
+<a class="active" href="chapter-20.html">20　生物能学</a>
+<a href="chapter-21.html">21　生物氧化与氧化磷酸化</a>
+<a href="chapter-22.html">22　消化与吸收</a>
+<a href="chapter-23.html">23　糖酵解</a>
+<a href="chapter-24.html">24　柠檬酸循环（TCA）</a>
+<a href="chapter-25.html">25　磷酸戊糖途径（PPP）</a>
+<a href="chapter-26.html">26　糖异生</a>
+<a href="chapter-27.html">27　光合作用</a>
+<a href="chapter-28.html">28　糖原代谢</a>
+</nav>
+<div class="privacy"><b>●　私人知识库</b><small>仅所有者可访问</small></div>
+</aside>
+<main class="workspace article">
+<a class="back" href="lesson-01.html">← 返回章节学习</a>
+<header class="article-head">
+<p class="eyebrow">CHAPTER 20 · BIOENERGETICS</p>
+<h1>生物能学：自由能、氧化还原电位与生命能量货币 ATP</h1>
+<p>活细胞是一台恒温恒压开放运行的热力学机器——它无法违背热力学第二定律，却巧妙借助“反应自由能偶联”让耗能生命合成顺利起飞。本章精确辨析 ΔG°′ 与实际细胞 ΔG 的物理鸿沟，建立化学反应自由能与电化学氧化还原电位之间的桥梁，并阐明为何居于能量阶梯正中位置的 ATP 能担任通行全宇宙的生化能量货币。</p>
+<div><span>开放热力学系统</span><span>ΔG 与 K′eq</span><span>ΔG 与 ΔE 换算</span><span>化学偶联机制</span><span>ATP 居中磷酰转移势</span></div>
+</header>
+
+<section>
+<h2 id="thermodynamics-basics">1. 生命的热力学定位与生物化学标准态</h2>
+<p><strong>生物能学（bioenergetics）</strong>是从热力学第一、第二定律出发定量分析活细胞内能量吸收、转换与做功极限的物理学基石。依据体系与外界环境是否交换物质和热量，热力学严格划分三种模型：既不交换能量也不交换物质的<strong>孤立系统（isolated system）</strong>、只许热量出入不许物质穿界的<strong>封闭系统（closed system）</strong>，以及时刻吞吐食物、氧气并排放热量、CO<sub>2</sub> 的<strong>开放系统（open system）</strong>——所有活细胞和生物体统统属于高度远离平衡态、靠连续外排熵来换取内部高度有序的开放系统（一旦细胞跌落进化学死平衡，生命即告终结！）。</p>
+<div class="figure-card"><img src="assets/20-thermodynamic-systems.webp" alt="孤立系统、封闭系统与生命体所处的开放系统热量与物质交换对比"><p>三类热力学系统边界对比：生命体是典型的开放系统，源源不断与外界交换物质与能量以维持稳态低熵结构。</p></div>
+<p>在生物体内接近恒温、恒压的水相条件下，决定任意化学过程能否自发进行的唯一热力学判据是 <strong>Gibbs 自由能变化 Δ<em>G</em> = Δ<em>H</em> − <em>T</em>Δ<em>S</em></strong>（Δ<em>H</em> 为焓变即吸放热，Δ<em>S</em> 为系统无序度熵变）。为了将标准物理化学数据适配细胞生理微环境，生物化学定义了一套<strong>生物化学标准自由能变 Δ<em>G</em>°′</strong>：压力 101.3 kPa (1 atm)、温度 298 K (25 °C)、除质子和纯水以外所有反应物与产物起始浓度皆为 1.0 mol/L，最核心的区别是 <strong>pH 固定在生理中性 7.0</strong>（即 [H⁺] = 10<sup>−7</sup> mol/L，区别于化学标准的 pH 0，以及纯水活度定为 1 并且习惯将 [Mg²⁺] 隐含在代谢条件内）。</p>
+<p>初学者常犯一个致命概念混淆——把教材附录背下来的正值 <strong>Δ<em>G</em>°′ &gt; 0 当成细胞里绝对不可能发生的死刑判决</strong>！请务必分清<strong>Δ<em>G</em>°′（固定在 1 M 人造基准浓度下衡量分子内在趋势与平衡常数的常数）</strong>与<strong>Δ<em>G</em>（真正决定活细胞实时流向的瞬时自由能变）</strong>之间的数学纽带：</p>
+<div class="formula">Δ<i>G</i> = Δ<i>G</i>°′ + <i>RT</i> ln([C][D] / [A][B]) = Δ<i>G</i>°′ + <i>RT</i> ln <i>Q</i> &nbsp;&nbsp;|&nbsp;&nbsp; 平衡态 Δ<i>G</i> = 0 ⇒ Δ<i>G</i>°′ = −<i>RT</i> ln <i>K</i>′<sub>eq</sub> = −2.303 <i>RT</i> lg <i>K</i>′<sub>eq</sub></div>
+<p>哪怕某一反应的 Δ<em>G</em>°′ 高达 +30 kJ/mol（比如 TCA 循环里苹果酸氧化生成草酰乙酸，在标准 1 M 下几乎纹丝不动），只要下一刻酶疯狂消耗掉产物使得活细胞内质量作用比 <em>Q</em> ≪ <em>K</em>′<sub>eq</sub>（即远低于平衡比值），负值的 <em>RT</em> ln <em>Q</em> 项就会硬生生把总 <strong>Δ<em>G</em> 拽成负值</strong>驱动反应畅行无阻！反之，若一个 <strong>Δ<em>G</em> 呈现巨大负值</strong>的反应（如己糖激酶、PFK-1），在生理浓度起伏范围内始终无法逆转，便成为不可逆的代谢控流闸门。</p>
+<p>同时永远不要忘记<strong>热力学与动力学的独立分工</strong>：<strong>Δ<em>G</em> &lt; 0（热力学自发 / exergonic 放能）只说明反应“在能量上允许发生（CAN happen）”，绝不承诺“它现在就会迅速发生（WILL happen rapidly）”</strong>——就像常温常压下金刚石转化为石墨的 Δ<em>G</em>° &lt; 0 却因活化能垒高不可攀而千万年巍然不动；自由能是仅取决于始末态的<strong>状态函数（与途径无关）</strong>，而反应快慢则是由催化剂决定的<strong>途径相关动力学参数（活化能 Δ<em>G</em><sup>‡</sup>）</strong>。</p>
+<div class="figure-card"><img src="assets/20-spontaneity-diagram.webp" alt="放能反应ΔG<0可自发与吸能反应ΔG>0热力学不可自发的自由能水位比较"><p>自发方向的热力学图像：(a) 产物自由能低于反应物，Δ<em>G</em> &lt; 0 热力学可行；(b) 产物水位更高（Δ<em>G</em> &gt; 0 吸能），孤立状态下不可能自发爬坡，必须借助偶联。</p></div>
+</section>
+
+<section>
+<h2 id="redox-coupling">2. 氧化还原电位与代谢化学偶联的两大底层原理</h2>
+<p>在呼吸链、光合作用和一切生物氧化中，自由能变化以电子流动的形式结算，通过经典的法拉第–能斯特方程把<strong>标准还原电位差 Δ<em>E</em>°′</strong>与热力学<strong>Δ<em>G</em>°′</strong>无缝连通：</p>
+<div class="formula">Δ<i>G</i>°′ = −<i>n F</i> Δ<i>E</i>°′ &nbsp;（其中 <i>F</i> = 96.485 kJ·V<sup>−1</sup>·mol<sup>−1</sup>，<i>n</i> 为转移电子数，Δ<i>E</i>°′ = <i>E</i>°′<sub>受体</sub> − <i>E</i>°′<sub>供体</sub>）</div>
+<p>注意正负号逻辑：电子总是<strong>热力学自发地从还原电位更低（更负、更慷慨交出电子）的供体，流向还原电位更高（更正、更贪婪攫取电子）的受体</strong>（即 Δ<em>E</em>°′ &gt; 0 ⇒ Δ<em>G</em>°′ &lt; 0）。例如 NADH（<em>E</em>°′ = −0.320 V）向 O<sub>2</sub>（+0.816 V）交付 2 个电子时，Δ<em>E</em>°′ = +1.136 V，代入算得 Δ<em>G</em>°′ ≈ −219.2 kJ/mol，这相当于在生理条件下足足能够合成好几枚 ATP 的巨大落差！请利用本节末的交互计算器实测 <em>Q</em>、温度与 Δ<em>E</em>°′ 对 Δ<em>G</em> 的影响。</p>
+
+<p>当生物体不得不推进某项热力学极度逆风的合成反应（如把磷酸基团装上葡萄糖 Δ<em>G</em>°′ = +13.8 kJ/mol）时，热力学利用<strong>自由能变化具备严格可加性（additivity）</strong>这一状态函数铁律，实施<strong>偶联反应（coupled reactions）</strong>。但“偶联”并不是两支无关反应各自在烧杯角落发生、靠热能“碰巧撞在一起”——生化学上的真正化学偶联依靠<strong>共享同一高能反应中间体或酶催化过渡态直接执行基团转移</strong>！正如己糖激酶把 ATP（水解 Δ<em>G</em>°′ = −30.5 kJ/mol）的 γ-磷酸基在排除水分子的口袋里<strong>直接共价接给葡萄糖 C6–OH</strong>，两条反应合并成同一条拥有共同高能中间体的净总方程，自由能直接相加为 <strong>−30.5 + 13.8 = −16.7 kJ/mol</strong>，彻底扭亏为盈！</p>
+<div class="figure-card"><img src="assets/20-coupling-additivity.webp" alt="热力学自由能可加性使放能反应与吸能反应耦联推动总反应向前"><p>自由能可加性原理图：独立进行时 B 远高于 C；通过将高能物种分解（A→D 或 ATP 水解）与吸能合成连为一体的耦合通道，整体净 Δ<em>G</em> 转为负值。</p></div>
+<div class="figure-card"><img src="assets/20-coupling-intermediate.webp" alt="真正生化偶联必须依赖共同的高能生物中间体而非热能碰撞"><p>生化偶联物理本质：吸能步与放能步并非靠热量隔空传递（热量在恒温细胞内无法有效做功），而是通过酶催化下共享一个共价/高能磷酰化或酰基化中间体完成化学力传递。</p></div>
+</section>
+
+<section>
+<h2 id="atp-currency">3. 为什么是 ATP：居中磷酰转移势的演化智慧与能量周转</h2>
+<p>在生物化学名词中，习惯将水解释放标准自由能负值大于约 −25 kJ/mol（约 −6 kcal/mol）的磷酸酯、硫酯、酸酐称为“高能生物分子”。人们常误以为 ATP 之所以能当全局能量通用货币是因为它“高能到顶天”；查看真实的标准水解自由能阶梯却大吃一惊——ATP 恰恰排在整张表<strong>正中央不高不低的居中位置（−30.5 kJ/mol / −7.3 kcal/mol）</strong>！</p>
+<div class="figure-card"><img src="assets/20-atp-intermediate-scale.webp" alt="各类磷酸化合物标准水解自由能阶梯显示ATP恰好居于正中间位置"><p>磷酸化合物标准水解自由能天梯：PEP（−61.9 kJ/mol）、1,3-BPG（−49.4 kJ/mol）和磷酸肌酸（−43.1 kJ/mol）拥有远高于 ATP 的磷酰转移势，而普通磷酸单酯 G6P（−13.8 kJ/mol）远低于 ATP——居正中恰好让 ATP 既可轻松被上游“充值”，又能顺利向下游“付账”。</p></div>
+<p>这正是自然选择的绝顶高明之处：<strong>倘若选 PEP 当通用货币，它虽然能买得起一切糖合成，但细胞内没有任何更高能的普通糖酵解中间体能够逆向把磷酸塞回给丙酮酸重新“充电”再生；反之若选低能的 G6P 当货币，它自己毫无磷酰推力去激活氨基酸和核酸！唯有居中的 ATP（以及与 ATP 之间几乎无能量代价互相转换的 UTP、GTP、CTP 等 NTP），完美扮演了一枚面额恰如其分的“双面流通中间货币”</strong>——既能顺理成章在底物水平磷酸化（PEP、1,3-BPG、琥珀酰 CoA）与线粒体 ATP 合酶处由 ADP + P<sub>i</sub> 充能再生，又能稳定充当细胞质磷酰化一切糖、蛋白质与核酸前体的供体（何况胞内三个负电荷静电力排斥加上水解产物 ADP<sup>2−</sup>/HPO<sub>4</sub><sup>2−</sup> 的高水合共振稳定才造就了磷酸酐键天然的高转移势能，并非什么神秘的键内爆炸）。</p>
+<p>生物界合成 ATP 严丝合缝归纳为三大产能模式：① <strong>底物水平磷酸化（substrate-level phosphorylation）</strong>：直接把来自 PEP、1,3-BPG 等超高能中间体上的磷酸基不依赖膜与氧递交 ADP（如丙酮酸激酶催化的反应）；② <strong>氧化磷酸化（oxidative phosphorylation）</strong>：由电子传递链泵出跨膜质子动力势驱动 ATP 合酶生成；③ <strong>光合磷酸化（photophosphorylation）</strong>：叶绿体捕光泵出跨类囊体膜质子梯度驱动合成。而细胞消耗 ATP 时则视热力学需要分成两招：常规步消耗 1 份磷酸酐键生成 <strong>ADP + P<sub>i</sub></strong>（释放约 −30.5 kJ/mol）；若遇到像脂肪酸活化、氨基酸对接 tRNA 或核酸聚合成长链这种亟需一锤定音完全不可逆的重型吸能工程，酶果断切裂 α–β 磷酸酐键生成 <strong>AMP + PP<sub>i</sub>（焦磷酸）</strong>，再让胞内无所不在的<strong>无机焦磷酸酶（inorganic pyrophosphatase）</strong>立刻把 PP<sub>i</sub> 水解成两分子 P<sub>i</sub>（追加释放 −19 kJ/mol 以上），相当于痛快掏出两枚高能键双倍推力彻底把反应焊死在正向不可逆轨道上！</p>
+<div class="figure-card"><img src="assets/20-substrate-level-pep.webp" alt="丙酮酸激酶催化PEP将高能磷酸直接转交给ADP实现底物水平磷酸化"><p>底物水平磷酸化典范：丙酮酸激酶借助超高磷酰转移势的 PEP（−61.9 kJ/mol）直接给 ADP 充电，同时释放的自由能足以确保该步成为糖酵解不可逆终点。</p></div>
+<div data-biochem-lab="bioenergetics-calc" class="lab-box"></div>
+</section>
+
+<section id="ch20-summary">
+<h2>4. 核心生物能学公式与高能磷酸势能总表</h2>
+<div class="compare-table-wrap"><table class="compare-table">
+<thead><tr><th>核心关系或代表物种</th><th>定量表达式或标准水解 Δ<em>G</em>°′</th><th>物理意义与代谢工程推论</th></tr></thead>
+<tbody>
+<tr><td><b>实际自由能 vs 平衡常数</b></td><td>Δ<em>G</em> = Δ<em>G</em>°′ + <em>RT</em> ln <em>Q</em>；Δ<em>G</em>°′ = −<em>RT</em> ln <em>K</em>′<sub>eq</sub></td><td>胞内实际流向由 Δ<em>G</em> 决定；压低产物或堆高底物可驱动 Δ<em>G</em>°′ &gt; 0 反应顺行</td></tr>
+<tr><td><b>氧化还原电位换算</b></td><td>Δ<em>G</em>°′ = −<em>n F</em> Δ<em>E</em>°′</td><td>电子由负 <em>E</em>°′ 流向正 <em>E</em>°′；NADH→O₂ 约放 219 kJ/mol</td></tr>
+<tr><td><b>超高能磷酰供体</b></td><td>PEP (−61.9), 1,3-BPG (−49.4), CrP (−43.1) kJ/mol</td><td>磷酸转移势远高于 ATP，可直接在底物水平上强行磷酸化 ADP 生成 ATP（及骨骼肌磷酸肌酸缓冲）</td></tr>
+<tr><td><b>通用能量货币</b></td><td>ATP → ADP + P<sub>i</sub> (−30.5 kJ/mol；胞内实际约 −50 kJ/mol)</td><td>居于梯阶正中，“上能收钱（充电）、下能花钱（驱动合成）”；切至 AMP+PP<sub>i</sub> 配焦磷酸酶可得双倍热力学推动</td></tr>
+<tr><td><b>普通磷酸单酯</b></td><td>Glc-1-P (−20.9), Glc-6-P (−13.8), G3P (−9.2) kJ/mol</td><td>稳定低能贮存，通过与 ATP 水解偶联易于磷酸化留在胞内防止膜渗漏</td></tr>
+</tbody></table></div>
+</section>
+
+<section class="next-step">
+<p class="eyebrow">CONTINUITY</p>
+<h2>知识衔接与巩固</h2>
+<p>梳理完本章代谢机理、反应路线图与对照总表后，建议立刻完成章节测验核验掌握度。</p>
+<a class="primary" href="chapter-21.html">进入第21章 →</a>
+</section>
+<section id="chapter-quiz">
+<h2>章节测验</h2>
+<p><a href="https://quiz.chemistryatlas.xyz/index.html?quiz=BIOC-L20">第20章测验：生物能学（22题） →</a></p>
+<p>涵盖代谢步序推导、热力学与穿梭定量计算、病理/毒理机理分析及激素调控，交卷即附详尽逐题解析。</p>
+</section>
+</main>
+<script src="script.js"></script>
+<script src="biochem-labs.js"></script>
+</body>
+</html>

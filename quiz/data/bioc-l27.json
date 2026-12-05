@@ -1,0 +1,631 @@
+{
+  "id": "BIOC-L27",
+  "title": "光合作用",
+  "description": "对应第27章笔记的22题练习：叶绿体色素与光化学、Z-方案双光系统、放氧锰簇、循环磷酸化、Calvin 循环与光呼吸/C4/CAM。",
+  "subject": "biochemistry",
+  "chapter": "Chapter 27 · 光合作用",
+  "version": "1.0.0",
+  "totalPoints": 29,
+  "selection": {
+    "mode": "fixed"
+  },
+  "sources": [
+    {
+      "title": "光合作用 · Chemistry Atlas 笔记",
+      "url": "https://biochem.chemistryatlas.xyz/chapter-27.html",
+      "role": "章节知识体系"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "type": "single-choice",
+      "question": "产氧光合作用植物类囊体膜上，负责直接驱动裂解 H₂O 释放 O₂ 的光系统及其反应中心特殊叶绿素 a 分子对波长分别对应？",
+      "points": 1,
+      "explanation": "PSII 氧化光激发产生最强氧化剂 P680⁺•（> +1.2 V），方能从极稳定的水分子抢夺电子。",
+      "difficulty": "easy",
+      "tags": [
+        "光系统"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "光系统 I (PSI), P700"
+        },
+        {
+          "id": "B",
+          "text": "光系统 II (PSII), P680"
+        },
+        {
+          "id": "C",
+          "text": "细胞色素 b₆f, P550"
+        },
+        {
+          "id": "D",
+          "text": "捕光复合物 LHCII, P430"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q002",
+      "type": "single-choice",
+      "question": "从水分子向 PSII 自由基阳离子 P680⁺• 转移电子的过程中，紧挨在锰簇（Mn₄CaO₅）与 P680⁺• 之间担当瞬时单电子中继站的关键蛋白残基是？",
+      "points": 1,
+      "explanation": "Tyr_Z• 自由基从放氧锰簇逐次抽取 4 电子，令锰簇累计四步氧化一次性撕裂 2 H₂O。",
+      "difficulty": "medium",
+      "tags": [
+        "放氧复合体"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "D1 蛋白上的保守酪氨酸残基 Tyr_Z（生成 Tyr• 自由基）"
+        },
+        {
+          "id": "B",
+          "text": "半胱氨酸二硫键"
+        },
+        {
+          "id": "C",
+          "text": "丝氨酸磷酸化位点"
+        },
+        {
+          "id": "D",
+          "text": "赖氨酸席夫碱"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "q003",
+      "type": "single-choice",
+      "question": "植物光反应在两个光系统串联运转时（非循环光合磷酸化），跨类囊体膜电子链中与线粒体呼吸链复合体 III 高度同源、同样借助 Q 循环向腔内泵入质子的蛋白复合体是？",
+      "points": 1,
+      "explanation": "PQH₂ 通过 Cyt b₆f 执行 Q 循环翻倍向类囊体腔泵进质子后将电子递交水溶含铜质体蓝素 PC。",
+      "difficulty": "easy",
+      "tags": [
+        "光电子链"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "铁氧还蛋白–NADP⁺ 还原酶（FNR）"
+        },
+        {
+          "id": "B",
+          "text": "细胞色素 b₆f 复合体（Cytochrome b₆f）"
+        },
+        {
+          "id": "C",
+          "text": "CF₁F₀-ATP 合酶"
+        },
+        {
+          "id": "D",
+          "text": "核酮糖羧化酶 Rubisco"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q004",
+      "type": "single-choice",
+      "question": "与线粒体内膜相比，叶绿体光合磷酸化建立质子梯度 ΔpH 的几何方向与主要贡献组成有何显著独特之处？",
+      "points": 2,
+      "explanation": "类囊体腔对应高酸 P 侧，但伴随 Mg²⁺/Cl⁻ 跨膜中和电荷，于是植物主要依靠高达 3–3.5 pH 单位的巨幅 ΔpH 做功！",
+      "difficulty": "hard",
+      "tags": [
+        "光合磷酸化"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "质子从叶绿体基质泵入密闭的“类囊体腔（Lumen）”，基质偏向碱性（pH≈8）且主要靠陡峭 ΔpH（而非极高 Δψ）驱动 CF₁F₀ 合成 ATP"
+        },
+        {
+          "id": "B",
+          "text": "质子泵出到细胞质外"
+        },
+        {
+          "id": "C",
+          "text": "基质酸化至 pH 2"
+        },
+        {
+          "id": "D",
+          "text": "完全不产生质子梯度"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "q005",
+      "type": "single-choice",
+      "question": "当叶片白天 Calvin 循环或其他生物合成耗尽 ATP 而 NADPH 尚堆积充裕时，叶绿体切换开启“循环光合磷酸化（Cyclic photophosphorylation）”，该循环的独特之处是？",
+      "points": 1,
+      "explanation": "循环电子流巧妙补足非循环路略微偏低的 ATP/NADPH 产出比以精准匹配 C₃/C₄ 需求。",
+      "difficulty": "medium",
+      "tags": [
+        "循环磷酸化"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "需要水继续不断分解并狂放氧气"
+        },
+        {
+          "id": "B",
+          "text": "仅靠 PSI、Fd、Cyt b₆f 与 PC 空转绕圈泵质子：只生产额外 ATP，既不放 O₂ 也不产 NADPH"
+        },
+        {
+          "id": "C",
+          "text": "直接固定 CO₂ 生成淀粉"
+        },
+        {
+          "id": "D",
+          "text": "逆转 F₁F₀ 水解所有 ATP"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q006",
+      "type": "single-choice",
+      "question": "卡尔文循环（C₃ 循环）每净固定 1 分子 CO₂ 生成糖类（若折算成净导出 1/6 个葡萄糖，或固定 3 CO₂ 得 1 GAP 需 9 ATP+6 NADPH），平均需消耗的光反应产物定量为？",
+      "points": 1,
+      "explanation": "每固定 3 CO₂ 需消耗 6+3 = 9 ATP 与 6 NADPH，平均每 1 CO₂ 刚好 3 ATP + 2 NADPH。",
+      "difficulty": "easy",
+      "tags": [
+        "Calvin循环"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "1 ATP + 1 NADPH"
+        },
+        {
+          "id": "B",
+          "text": "2 ATP + 1 NADPH"
+        },
+        {
+          "id": "C",
+          "text": "3 ATP + 2 NADPH"
+        },
+        {
+          "id": "D",
+          "text": "18 ATP + 12 NADPH（这是 1 分子葡萄糖）"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "q007",
+      "type": "single-choice",
+      "question": "卡尔文循环固定 CO₂ 的限速关键酶 Rubisco 在结构与演化上极其尴尬、引发耗能浪费“光呼吸（Photorespiration）”的双重活性在于它同时催化？",
+      "points": 1,
+      "explanation": "高浓度 O₂ 及高温闭孔导致 Rubisco 频频抓错氧气产生磷酸乙醇酸，迫使植物横跨三细胞器耗能挽救。",
+      "difficulty": "easy",
+      "tags": [
+        "光呼吸"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "乙醇发酵与糖酵解"
+        },
+        {
+          "id": "B",
+          "text": "RuBP 羧化反应（加 CO₂ 成 2 分子 3-PGA）与竞争性的 RuBP 加氧反应（误加 O₂ 成 3-PGA + 有毒 2-磷酸乙醇酸）"
+        },
+        {
+          "id": "C",
+          "text": "水裂解与氧合成"
+        },
+        {
+          "id": "D",
+          "text": "二硫键氧化与还原"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q008",
+      "type": "single-choice",
+      "question": "光呼吸挽救那两碳废弃物 2-磷酸乙醇酸的漫长路线一共依次穿越了植物叶片细胞内的哪三大细胞器？",
+      "points": 1,
+      "explanation": "三大细胞器协作每救 2 个磷酸乙醇酸勉强保住 1 个 3-PGA 并不得不吐回 1 CO₂ 和 1 NH₃。",
+      "difficulty": "medium",
+      "tags": [
+        "光呼吸"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "仅细胞核和液泡"
+        },
+        {
+          "id": "B",
+          "text": "叶绿体 → 过氧化物酶体 → 线粒体（随后逆返至叶绿体，共损失 25% 碳成 CO₂ 兼耗能）"
+        },
+        {
+          "id": "C",
+          "text": "高尔基体 → 溶酶体 → 内质网"
+        },
+        {
+          "id": "D",
+          "text": "细胞壁 → 细胞膜 → 质体"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q009",
+      "type": "single-choice",
+      "question": "热带高产作物玉米和甘蔗属于“C₄ 植物”，它们之所以能把光呼吸压低到几乎微不足道，核心绝招是在“叶肉细胞”率先使用了哪一种完全不认 O₂ 的超级捕捉酶？",
+      "points": 1,
+      "explanation": "空间隔离泵把维管束鞘局部 CO₂ 浓度狠狠堆高 10 倍，彻底挤走氧气竞争。",
+      "difficulty": "easy",
+      "tags": [
+        "C4植物"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "固氮酶"
+        },
+        {
+          "id": "B",
+          "text": "PEP 羧化酶（PEP Carboxylase，固定 HCO₃⁻ 生成四碳草酰乙酸再转为苹果酸送入深处维管束鞘细胞释放高浓 CO₂）"
+        },
+        {
+          "id": "C",
+          "text": "乙酰 CoA 羧化酶"
+        },
+        {
+          "id": "D",
+          "text": "苹果酸脱氢酶"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q010",
+      "type": "single-choice",
+      "question": "生活在极度干旱沙漠的仙人掌、龙舌兰、菠萝采取 CAM（景天科酸代谢）策略存活，它与玉米 C₄ 途径最根本的统筹机制区别在于？",
+      "points": 1,
+      "explanation": "空间分治（C4）vs 时间分时（CAM），同源异曲的旱热演化奇迹。",
+      "difficulty": "medium",
+      "tags": [
+        "C4与CAM"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "CAM 使用叶绿素 d 而全无叶绿素 a"
+        },
+        {
+          "id": "B",
+          "text": "C₄ 通过不同细胞类型实现“空间隔离”；CAM 在同一个细胞里靠昼夜切换实现“时间隔离”（夜凉开气孔用 PEP 羧化酶囤苹果酸入大液泡，白天紧闭气孔脱羧跑 Calvin）"
+        },
+        {
+          "id": "C",
+          "text": "CAM 彻底不需要 Rubisco 与光反应"
+        },
+        {
+          "id": "D",
+          "text": "CAM 白天大开气孔蒸发全部水分"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q011",
+      "type": "single-choice",
+      "question": "早晨阳光初照叶片，黑暗里沉睡的卡尔文循环诸多关键限速酶（如 FBPase, SBPase, PRK 等）如何在几秒内迅速接收到“天亮开机”化学号令？",
+      "points": 2,
+      "explanation": "铁氧还蛋白–硫氧还蛋白系统与基质光致“pH 升至 8 + Mg²⁺ 外涌”及 Rubisco 活化酶三路共控光暗开关。",
+      "difficulty": "hard",
+      "tags": [
+        "暗反应调控"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "太阳紫外线直接烤化酶晶"
+        },
+        {
+          "id": "B",
+          "text": "PSI 还原态铁氧还蛋白经过“铁氧还蛋白–硫氧还蛋白还原酶”还原硫氧还蛋白，瞬间将靶酶抑制性的二硫键劈开变成活化游离双巯基（–SH）！"
+        },
+        {
+          "id": "C",
+          "text": "根部连夜泵送大量肾上腺素上来"
+        },
+        {
+          "id": "D",
+          "text": "线粒体停止一切运作"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q012",
+      "type": "single-choice",
+      "question": "为什么叶绿素呈现出鲜亮的绿色，而类囊体捕光天线还需要额外费心配备大量黄橙色的类胡萝卜素（β-胡萝卜素和叶黄素）？",
+      "points": 1,
+      "explanation": "类胡萝卜素集辅佐捕光与极其致命的光保护淬灭双重职责于一身。",
+      "difficulty": "medium",
+      "tags": [
+        "光合色素"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "叶绿素自己根本不能吸收红光"
+        },
+        {
+          "id": "B",
+          "text": "叶绿素几乎完全漏过中间 500–600 nm 绿黄波段；类胡萝卜素不仅帮补采蓝绿光，最关键的是在强光过剩时充当抗氧化淬灭三线态叶绿素和单线态氧保护膜免受光漂白炸毁！"
+        },
+        {
+          "id": "C",
+          "text": "为了吸引昆虫啃食叶片"
+        },
+        {
+          "id": "D",
+          "text": "用来催化水裂解"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q013",
+      "type": "single-choice",
+      "question": "以下关于“叶绿素 a 激发态能量耗散”的四条可能去向中，直接构成光合原初光化学电子分离驱动光合作用的核心两步是？",
+      "points": 1,
+      "explanation": "捕光天线绝不随便自己抛电子，只靠无辐射共振把激子汇向中心，唯有中心叶绿素对能执行电荷分离。",
+      "difficulty": "medium",
+      "tags": [
+        "光化学物理"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "全部靠发射荧光与产热散热"
+        },
+        {
+          "id": "B",
+          "text": "天线分子间的“激子共振能量转移（聚集激发能）”与反应中心 P680/P700 上的“光致氧化（真正甩出一颗电子转交原初电子受体）”"
+        },
+        {
+          "id": "C",
+          "text": "仅发生红外热内转换"
+        },
+        {
+          "id": "D",
+          "text": "分子分解破碎"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q014",
+      "type": "single-choice",
+      "question": "强蓝光持续暴晒导致 PSII 运转过快而 PSI 消化不及使得泛醌池（PQH₂）堆积过还原时，类囊体膜发生“状态转换（State Transition）”动态均衡两光系统的机理是？",
+      "points": 2,
+      "explanation": "动态可逆磷酸化迁移 LHCII 完美平衡双串联泵负荷。",
+      "difficulty": "hard",
+      "tags": [
+        "光系统平衡"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "彻底破坏 PSII 反应中心蛋白"
+        },
+        {
+          "id": "B",
+          "text": "过剩 PQH₂ 激活类囊体膜蛋白激酶磷酸化 LHCII 天线复合体，促使其脱离堆叠基粒区滑向非堆叠区直接对接 PSI 均匀分流光能"
+        },
+        {
+          "id": "C",
+          "text": "把所有电子直接排给 O₂"
+        },
+        {
+          "id": "D",
+          "text": "关闭全部气孔"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q015",
+      "type": "single-choice",
+      "question": "Rubisco 酶彻底活性启动前，必须在活性中心某保守 Lys 残基的 ε-氨基发生氨基甲酰化（绑定 CO₂——此分子并非去固定成糖的底物 CO₂！），再精确配位哪一种二价阳离子才能绑定底物 RuBP？",
+      "points": 2,
+      "explanation": "光驱高基质 pH 8.0 兼伴高 [Mg²⁺] 精准满足活化态 Rubisco 的全套条件（兼靠 Rubisco 活化酶清理错误卡死在口袋上的糖磷酸抑制物）。",
+      "difficulty": "hard",
+      "tags": [
+        "Rubisco调控"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Zn²⁺"
+        },
+        {
+          "id": "B",
+          "text": "Mg²⁺（恰好白昼光致 H⁺ 泵入腔内促使 Mg²⁺ 从类囊体腔顺电位补偿外涌至基质！）"
+        },
+        {
+          "id": "C",
+          "text": "Cu²⁺"
+        },
+        {
+          "id": "D",
+          "text": "Mn²⁺"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q016",
+      "type": "multiple-choice",
+      "question": "下列关于 Calvin 循环三个阶段的反应实质与产物对应正确的有？",
+      "points": 2,
+      "explanation": "暗反应 Calvin 循环全部定居于水溶性叶绿体基质（Stroma），且需注意消耗的 NADH/NADPH 实为光反应所赐 NADPH。",
+      "difficulty": "easy",
+      "tags": [
+        "Calvin循环"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "第一阶段（羧化固定）：3 RuBP + 3 CO₂ → 6 3-PGA（由 Rubisco 催化）"
+        },
+        {
+          "id": "B",
+          "text": "第二阶段（还原）：消耗 6 ATP 与 6 NADPH 将 6 3-PGA 还原为 6 分子 GAP（只吐出 1 GAP 净产品）"
+        },
+        {
+          "id": "C",
+          "text": "第三阶段（RuBP 再生）：余下 5 分子 GAP (15C) 借助类 PPP 可逆糖重排酶耗 3 ATP 重筑 3 分子 RuBP"
+        },
+        {
+          "id": "D",
+          "text": "所有阶段均发生于类囊体内部腔液中"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q017",
+      "type": "multiple-choice",
+      "question": "下列对比线粒体氧化磷酸化与叶绿体光合磷酸化的共通点与本质规律正确的有？",
+      "points": 2,
+      "explanation": "两条地球最伟大型能量转化引擎本质遵循同一化学渗透物理学定律。",
+      "difficulty": "medium",
+      "tags": [
+        "能量转换共性"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "均以完整的磷脂双分子封闭生物膜阻遏质子渗透"
+        },
+        {
+          "id": "B",
+          "text": "均经跨膜电子传递利用 Q 循环/质子泵筑成化学渗透质子动力势 (pmf)"
+        },
+        {
+          "id": "C",
+          "text": "均使用结构高度同源的旋转式 F₁F₀ / CF₁F₀-ATP 合酶在基质侧合成 ATP"
+        },
+        {
+          "id": "D",
+          "text": "光合磷酸化利用水做极高电位初始电子供体借助两级光子推升给 NADP⁺，而线粒体则是从 NADH 下滑至终末受体 O₂"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "q018",
+      "type": "multiple-choice",
+      "question": "尽管光呼吸看似浪费高达 25%–50% 的固碳产量且植物不断演化出 C4/CAM 绕避，保留一部分光呼吸通道在强光高温缺水闭孔危局下可能赋予植物的一线保护价值在于？",
+      "points": 2,
+      "explanation": "光呼吸具备安全泄压防光抑制和排毒副产物的演化缓冲意义。",
+      "difficulty": "hard",
+      "tags": [
+        "光呼吸意义"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "充当高能电子发泄安全阀消耗过剩还原力 NADPH 与 ATP，防止彻底过还原引发活性氧（ROS）自毁光系统"
+        },
+        {
+          "id": "B",
+          "text": "持续回收有毒 2-磷酸乙醇酸防止堵塞卡尔文循环酶"
+        },
+        {
+          "id": "C",
+          "text": "大量产生维生素 C"
+        },
+        {
+          "id": "D",
+          "text": "让植物彻底摆脱对氮肥需求"
+        }
+      ],
+      "answers": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "q019",
+      "type": "true-false",
+      "question": "由于 C₄ 植物需要花费额外 ATP 启动叶肉细胞里的 PEP 羧化浓缩泵，在温凉湿润、CO₂ 充足的普通环境下，C₄ 植物的每分子 CO₂ 固定能耗反而高于普通 C₃ 植物（5 ATP vs 3 ATP）。",
+      "points": 1,
+      "explanation": "C₄ 的净优势完全爆发在热带高温、干旱强光使 C₃ 光呼吸失控暴增的逆境中。",
+      "difficulty": "medium",
+      "tags": [
+        "C4代价"
+      ],
+      "answer": true
+    },
+    {
+      "id": "q020",
+      "type": "true-false",
+      "question": "植物暗反应之所以被称为“暗反应”，是因为酶系统必须在全黑的夜晚关闭阳光方能启动碳固定反应。",
+      "points": 1,
+      "explanation": "恰恰相反！“暗反应”仅指这些酶自身不直接吸光子而已，实际运作强依赖于光反应供应 ATP/NADPH、高基质 pH/Mg²⁺ 及硫氧还蛋白唤醒，故真正旺季全在白天光明时刻！",
+      "difficulty": "easy",
+      "tags": [
+        "暗反应名实"
+      ],
+      "answer": false
+    },
+    {
+      "id": "q021",
+      "type": "fill-in-the-blank",
+      "question": "植物与藻类中催化 CO₂ 固定到 RuBP 上生成两分子 3-磷酸甘油酸，并兼具可恶加氧副反应导致光呼吸的双面关键酶简称为____。",
+      "points": 1,
+      "explanation": "Rubisco 据估算占叶片可溶总蛋白 30%–50%，是地球总生物量最庞大的酶。",
+      "difficulty": "easy",
+      "tags": [
+        "Rubisco"
+      ],
+      "answer": "Rubisco",
+      "acceptableAnswers": [
+        "Rubisco",
+        "RuBisCO",
+        "核酮糖-1,5-二磷酸羧化酶/加氧酶"
+      ]
+    },
+    {
+      "id": "q022",
+      "type": "fill-in-the-blank",
+      "question": "把两光系统串联电势梯度可视化绘出像躺卧英文字母般的经典图解模型，在植物生物化学界通常称作“____型（scheme）”电子传递图。",
+      "points": 1,
+      "explanation": "从 PSII P680→P680*→PQ→Cyt b₆f→PC→PSI P700→P700*→NADP⁺ 恰成英文字母 Z 轮廓。",
+      "difficulty": "easy",
+      "tags": [
+        "Z型方案"
+      ],
+      "answer": "Z",
+      "acceptableAnswers": [
+        "Z",
+        "Z-",
+        "Z型"
+      ]
+    }
+  ]
+}

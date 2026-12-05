@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第27章 光合作用 · 生物化学</title>
+<link rel="canonical" href="https://biochem.chemistryatlas.xyz/chapter-27.html">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="content.css">
+<link rel="stylesheet" href="biochem-labs.css">
+</head>
+<body>
+<header class="topbar">
+<a class="brand" href="index.html"><span class="mark">B</span><span>生物化学 · Memory Atlas</span></a>
+<label class="search">⌕ <input id="global-search" placeholder="搜索笔记、中文名或英文名…"><kbd>⌘ K</kbd></label>
+<button id="theme">◐</button>
+</header>
+<aside class="sidebar">
+<nav>
+<p class="nav-label">自学空间</p>
+<a href="index.html">◫　学习总览</a>
+<a href="lesson-01.html">01　章节学习</a>
+<a href="recall.html">↻　主动回忆</a>
+<a href="practice.html">✓　练习中心</a>
+<a href="terms.html">Aa　双语词条库</a>
+<p class="nav-label">当前章节</p>
+<a href="chapter-02.html">02　氨基酸</a>
+<a href="chapter-03.html">03　蛋白质的结构</a>
+<a href="chapter-04.html">04　蛋白质的功能</a>
+<a href="chapter-05.html">05　性质与研究方法</a>
+<a href="chapter-06.html">06　核苷酸</a>
+<a href="chapter-07.html">07　核酸的结构与功能</a>
+<a href="chapter-08.html">08　核酸的性质与研究方法</a>
+<a href="chapter-09.html">09　酶学概论</a>
+<a href="chapter-10.html">10　酶动力学</a>
+<a href="chapter-11.html">11　酶的催化机制</a>
+<a href="chapter-12.html">12　核酶</a>
+<a href="chapter-13.html">13　酶活性的调节机制</a>
+<a href="chapter-14.html">14　维生素与辅酶</a>
+<a href="chapter-15.html">15　酶的应用及研究方法</a>
+<a href="chapter-16.html">16　糖类</a>
+<a href="chapter-17.html">17　脂质与生物膜</a>
+<a href="chapter-18.html">18　激素与信号转导</a>
+<a href="chapter-19.html">19　代谢总论</a>
+<a href="chapter-20.html">20　生物能学</a>
+<a href="chapter-21.html">21　生物氧化与氧化磷酸化</a>
+<a href="chapter-22.html">22　消化与吸收</a>
+<a href="chapter-23.html">23　糖酵解</a>
+<a href="chapter-24.html">24　柠檬酸循环（TCA）</a>
+<a href="chapter-25.html">25　磷酸戊糖途径（PPP）</a>
+<a href="chapter-26.html">26　糖异生</a>
+<a class="active" href="chapter-27.html">27　光合作用</a>
+<a href="chapter-28.html">28　糖原代谢</a>
+</nav>
+<div class="privacy"><b>●　私人知识库</b><small>仅所有者可访问</small></div>
+</aside>
+<main class="workspace article">
+<a class="back" href="lesson-01.html">← 返回章节学习</a>
+<header class="article-head">
+<p class="eyebrow">CHAPTER 27 · PHOTOSYNTHESIS</p>
+<h1>光合作用：光能驱动水裂解的 Z-型瀑布、Calvin 固碳与 C4/CAM 演化智慧</h1>
+<p>地球几乎全部生物圈自由能的终极源泉并非来自石油煤炭，而是绿色植物、蓝细菌和藻类将太阳光子捕入镁卟啉叶绿素、硬把地球最稳定的小分子 H₂O 撕开夺取电子并固定空气 CO₂ 变成蔗糖与淀粉的辉煌化学工程。本章完整拆解光反应“Z-型双光系统串联”（含水裂解 Mn₄CaO₅ 簇、Cyt b₆f Q 循环与天平调节的循环光合磷酸化）与暗反应 Calvin 循环三阶段、Rubisco 尴尬的氧合副反应（光呼吸），以及玉米甘蔗 C4 与仙人掌 CAM 的高效率防渴对策。</p>
+<div><span>Z-型光反应</span><span>Mn 放氧复合体</span><span>Cyt b6f 与循环磷酸化</span><span>Calvin 循环与 Rubisco</span><span>光呼吸、C4 与 CAM</span></div>
+</header>
+
+<section>
+<h2 id="chloroplast-pigments">1. 叶绿体解剖、光合色素阵列与光能共振吸收物理</h2>
+<p>植物和蓝细菌<strong>光合作用（photosynthesis）</strong>绝非呼吸作用简单的字面逆写，而是时空高度协调的两幕联动工程：镶嵌在叶绿体<strong>类囊体膜（thylakoid membrane）</strong>上的<strong>光反应（Light Reactions）</strong>捕获可见光光子裂解水放出 O<sub>2</sub>，直接将光能转为化学储能币 <strong>ATP 与 NADPH</strong>；随即排入水溶性<strong>基质（stroma）</strong>的<strong>暗反应（Calvin 循环）</strong>消耗那批现造的 ATP 与 NADPH 把气态 CO<sub>2</sub> 还原固定成三碳与六碳糖类。</p>
+<p>太阳光谱跨越紫外至红外，类囊体膜排布了彼此互补吸收窗口的色素捕手阵列：主帅<strong>叶绿素 a / b（Chlorophyll a/b）</strong>（以 <strong>Mg²⁺</strong> 居中配位卟啉样氯环加上第五个环戊酮环与植醇长尾锚膜，吸收蓝紫 430–450 nm 与红光 650–680 nm 而反射绿光！）；辅助抗氧化防强光损伤兼拓宽蓝绿光吸收带的<strong>类胡萝卜素（β-胡萝卜素与叶黄素 lutein）</strong>；以及红藻/蓝细菌独有的开链四吡咯高捕光蛋白<strong>藻胆素（phycobilins）</strong>。</p>
+<div class="figure-card"><img src="assets/27-chloroplast-pigments.webp" alt="叶绿素a/b、β-胡萝卜素、叶黄素与藻胆素各自覆盖互补的太阳光谱吸收峰"><p>色素光谱互补交响曲：叶绿素专吃两头红蓝波段，类胡萝卜素和藻胆素精准填满中间“绿黄吸收空窗”，兼任过剩光强淬灭保护盾。</p></div>
+<p>当一个天线捕光复合物（LHC）色素分子吸光跃迁至激发态后，可经由散热内转换、发红光荧光、<strong>激子/共振能量转移（exciton transfer，只传振动能不传电子，高效汇总至反应中心！）</strong>以及最终发生在反应中心特殊叶绿素对上的<strong>光致氧化（photooxidation，真正跳出电子完成光电转换！）</strong>这四条路径消散激发能。</p>
+</section>
+
+<section>
+<h2 id="light-reactions-z-scheme">2. 光系统 I/II 与“Z-型”串联电子链及水裂解四步魔术</h2>
+<p>为什么产氧光合作用一定要麻烦地配齐两套串联的光系统——即先后发现的<strong>光系统 I（PSI，反应中心叶绿素 a 对最大吸收 700 nm 称 P700）</strong>与<strong>光系统 II（PSII，反应中心吸收 680 nm 称 P680）</strong>？答案在于热力学电位跨度太惊人了！水分子 O₂/H₂O 的标准还原电位高达 +0.82 V，而把 NADP⁺ 还原为强还原剂 NADPH 所需电位低至 −0.32 V（再加上跨膜推动损耗总跨距逾 1.5–2 V），单颗红光光子（680 nm ≈ 1.82 eV）无法一步强行把电子跨越整个山峰并兼带泵出质子！进化于是把两座光泵巧妙用质体醌（PQ）、类似呼吸链复合体 III 的 <strong>细胞色素 b₆f（Cytochrome b₆f）</strong> 和含铜小蛋白<strong>质体蓝素（PC）</strong>串接成横躺的英文字母 <strong>Z-型电子瀑布图（Z-scheme）</strong>！</p>
+<div class="figure-card"><img src="assets/27-z-scheme.webp" alt="植物叶绿体PSII与PSI经由PQ-Cyt b6f-PC串联还原NADP+的Z-型氧化还原电位阶梯图"><p>光合“Z-图”全貌：PSII 吸收光子把电子从极其稳定的水（+0.82 V）拔升，沿 Cyt b₆f 下坡下滑并向类囊体腔泵入质子后由 PSI 接收第 2 个光子再次跃升至 −1.2 V 以上顺理成章还原铁氧还蛋白（Fd）与 NADP⁺。</p></div>
+<div class="figure-card"><img src="assets/27-thylakoid-complexes.webp" alt="类囊体膜上PSII、PQ、Cyt b6f、PC、PSI与CF1F0-ATP合酶空间分工全貌"><p>类囊体膜能量工厂排布：4 分子水裂解共需 8 颗光子驱动（每电子走过 PSII 与 PSI 各吸收 1 光子），产出 1 O₂、2 NADPH 及大量积累于类囊体腔（Lumen）内的质子驱动 CF₁F₀-ATP 合酶在基质侧合成 ATP。</p></div>
+
+<p>整个地球大气富氧的终极命脉握在 PSII 腔侧一套令化学家垂涎百年的纳米催化剂——<strong>放氧复合体（Oxygen-Evolving Complex, Mn₄CaO₅ 锰簇）</strong>手里。每当 P680 受光激发把电子抛给脱镁叶绿素（Pheophytin）→ PQA → 质体醌池 PQB 生成 PQB H₂ 后，留下一颗具有生物界最强氧化抢夺能力（E°′ &gt; +1.2 V）的阳离子自由基 <strong>P680⁺•</strong>！为了迅速填满 P680⁺• 上的电子空穴又不让剧毒羟基自由基逃出撕裂蛋白，PSII D1 蛋白上的保守 <strong>Tyr<sub>Z</sub>（Tyr161）</strong>先瞬时交出电子形成 Tyr• 自由基，再顺次从锰簇连续抽取 4 次单电子使锰簇逐级蓄能爬坡至高价 S₄ 态；集齐 4 个正电荷后，一鼓作气协同将 2 分子 H<sub>2</sub>O 一步撕裂放出 1 分子 <strong>O₂</strong> 与 4 H⁺！</p>
+<div class="figure-card"><img src="assets/27-water-splitting-mn.webp" alt="PSII放氧复合体锰簇经Tyr残基逐级蓄积4个氧化当量裂解两分子水释放O2和4H+"><p>Kok S-态放氧水钟模型：4 次光激发累计向 P680 抽走 4 颗电子，锰簇从 S₀ 蓄电至 S₄ 后一次性四电子完全氧化两分子水产氧。</p></div>
+<p>紧接着，正如呼吸链依靠质子动力势一般，类囊体膜（注意方向与线粒体恰好内外翻了个个——<strong>类囊体“腔 Lumen”高酸对应线粒体“膜间隙 P 侧”</strong>，而叶绿体 <strong>“基质 Stroma”高碱对应线粒体基质 N 侧</strong>，质子同样回流进基质侧的 CF₁F₀-ATP 合酶大头制造供 Calvin 消耗的 ATP！）不仅运行产生 O₂+NADPH+ATP 的<strong>非循环光合磷酸化</strong>，而且当暗反应或其它代谢觉得 ATP 不够而 NADPH 已经堆积过剩时，PSI 还原态铁氧还蛋白（Fd）立即开闸倒把电子甩回 <strong>Cyt b₆f 跑起“循环光合磷酸化（cyclic photophosphorylation）”</strong>——纯产额外 ATP 不产半分子 NADPH 也绝不放 O₂！不仅如此，植物还依靠堆叠基粒（主驻 PSII）与非堆叠间质片层（主驻 PSI 与 ATP 合酶）的空间隔离及由过还原 PQH₂ 激活蛋白激酶磷酸化移走 LHCII（状态转换 State transition）灵活平衡两光系统光子分配防过载光损伤！</p>
+<div class="figure-card"><img src="assets/27-photophosphorylation-compare.webp" alt="线粒体、叶绿体类囊体与细菌质膜建立质子梯度及ATP合酶朝向几何对比"><p>跨界能量转换共性与几何：无论线粒体、叶绿体还是好氧细菌，质子永远由 P 侧（酸性蓄库）穿回合成酶主头所在 N 侧（中性偏碱反应器基质）释放 ATP。</p></div>
+<div class="figure-card"><img src="assets/27-cyt-b6f-q-cycle.webp" alt="叶绿体Cyt b6f复合物运行酷似Complex III的Q循环将PQH2电子送PC并泵入4H+"><p>植物版的 Q 循环：Cyt b₆f 与线粒体复合物 III 几乎同源同模，每一对 PQH₂ 电子往类囊体腔泵进双倍质子强化 ΔpH。</p></div>
+<div class="figure-card"><img src="assets/27-lhcii-state-transition.webp" alt="强蓝光导致PQH2增多激活激酶磷酸化LHCII促使天线下移至PSI实现双光系统平衡"><p>LHCII 状态转换调控：当 PSII 过载导致 PQH₂ 泛醌池过还原堆积时，激活的激酶磷酸化 LHCII 使其从堆叠基粒（PSII）解离滑向 PSI 分流光能。</p></div>
+</section>
+
+<section>
+<h2 id="calvin-photorespiration-c4">3. 暗反应 Calvin 循环、Rubisco 尴尬的“光呼吸”及 C4/CAM 对策</h2>
+<p>由 Melvin Calvin 与 Andrew Bassham 用 <sup>14</sup>CO<sub>2</sub> 追踪绿藻毫秒级放射自显影破译的<strong>卡尔文循环（Calvin / C₃ 循环）</strong>发生在叶绿体基质，由严谨的三幕组成：① <strong>固定（Fixation）</strong>：地球上含量最庞大却也以低效著称的蛋白质酶——<strong>核酮糖-1,5-二磷酸羧化酶/加氧酶（Rubisco）</strong>把气态 CO<sub>2</sub>（经先烯醇化 5 碳受体 <strong>RuBP</strong> 再加水裂解不稳定的 β-酮酸）固定切出两分子 3 碳的 <strong>3-磷酸甘油酸（3-PGA，这就是为什么称 C₃ 植物！）</strong>；② <strong>还原（Reduction）</strong>：耗费每 3-PGA 1 ATP（激酶）与 1 NADPH（GAPDH，注意光合用 NADPH！）还原产高能 3-磷酸甘油醛 <strong>GAP</strong>（每固定 <strong>3 CO₂</strong> 共生成 6 分子 GAP，其中仅仅允许吐出 <strong>1 分子净赚 GAP</strong> 去胞质合蔗糖或在基质留存合淀粉，其余 <strong>5 分子必须留下！</strong>）；③ <strong>受体再生（Regeneration）</strong>：留下来的 5 分子 C₃（15C）像第 25 章 PPP 非氧化阶段逆翻过来一样，借助转酮酶（TPP）、醛缩酶和景天庚酮糖-1,7-二磷酸酶再耗费 <strong>3 ATP</strong> 拼回 <strong>3 分子 5 碳 RuBP（3×C₅ = 15C）</strong>重启下一轮！核算下来，每净固定 1 分子 CO₂ 需消耗 <strong>3 ATP + 2 NADPH</strong>（合 1 分子 6 碳葡萄糖须消耗 <strong>18 ATP + 12 NADPH</strong>）。</p>
+<div class="figure-card"><img src="assets/27-calvin-cycle-overview.webp" alt="Calvin循环固定、还原与RuBP再生三大阶段及每3CO2净产出1GAP耗用9ATP与6NADPH账本"><p>Calvin 循环定量全景：3 CO₂ + 3 RuBP → 6 3-PGA → 耗 6 ATP &amp; 6 NADPH 还原为 6 GAP → 导出 1 GAP 净产物，余 5 GAP 经磷酸戊糖重排再耗 3 ATP 复位为 3 RuBP。</p></div>
+<div class="figure-card"><img src="assets/27-rubisco-mechanism.webp" alt="Rubisco通过氨基甲酰化Lys-Mg2+诱导RuBP烯二醇进攻CO2再水合裂解生成两分子3-PGA"><p>Rubisco 羧化化学机制：CO₂ 进攻烯二醇形成 6 碳 β-酮酸中间体，随后立即水合断键出双份 3-PGA。</p></div>
+
+<p>然而演化在数十亿年前低氧高碳的远古海洋留给今天农作物一个头痛至极的隐患——<strong>光呼吸（Photorespiration）</strong>！Rubisco 的活性中心烯二醇中间体竟无法完全拒绝尺寸与电性逼真的氧气 O<sub>2</sub>，随着大气氧气浓度高出 CO₂ 五百倍兼气温攀升使 CO₂ 溶解度暴跌兼植物怕干关闭气孔，Rubisco 平均每 3–4 次羧化就会误抢一次 O<sub>2</sub> 发生加氧副反应——生成的不再是两分子 3-PGA，而是一分子 3-PGA 加一分子毒性的<strong>2-磷酸乙醇酸（2-phosphoglycolate）</strong>！为了拯救这白扔的 2 碳碎片不致窒息植物，植物不得不横跨<strong>叶绿体 → 过氧化物酶体 → 线粒体</strong>三大细胞器绕一大圈（还需耗额外 ATP 并白白放出宝贵已固定的 <strong>CO₂ 和 NH₃</strong>！）回收四分之三碳链！</p>
+<div class="figure-card"><img src="assets/27-photorespiration.webp" alt="Rubisco错误加氧产生2-磷酸乙醇酸经叶绿体-过氧化物酶体-线粒体三细胞器挽救损耗碳能的光呼吸路径"><p>代价高昂的挽救路（光呼吸）：错吸 O₂ 产出的磷酸乙醇酸必须跨越三层细胞器转化成甘氨酸、丝氨酸回收 75% 碳骨架，代价是放回珍贵 CO₂、氨与 ATP。</p></div>
+
+<p>为了在热带烈日与干旱环境下剿灭光呼吸，玉米、甘蔗、高粱等高产热带禾本科发明了精妙绝伦的 <strong>C₄ 途径（空间隔离泵）</strong>，而仙人掌、菠萝等多肉干旱植物发明了 <strong>CAM 途径（时间隔离泵）</strong>：两者的共用高招是在外围或夜晚率先起用绝不认识 O<sub>2</sub>、哪怕 CO₂ 浓度极低也照抓不误的 <strong>PEP 羧化酶（PEP Carboxylase）</strong>把碳先固定成四碳苹果酸（或天冬氨酸），再运去专一避氧环境或趁白天闭紧气孔后在 Rubisco 鼻子底下当场脱羧制造超高浓度 CO₂ 饱和气氛从而一举碾压光呼吸！</p>
+<div class="figure-card"><img src="assets/27-c4-pathway.webp" alt="C4植物借助叶肉细胞PEP羧化酶泵入苹果酸到维管束鞘细胞脱羧富集CO2抑制光呼吸"><p>C₄ 空间双室 CO₂ 超级泵：叶肉细胞（外）以绝不认氧的 PEP 羧化酶做“捕捉浓缩器”造出苹果酸送入深处紧闭的维管束鞘细胞（内），脱羧瞬间将局部 CO₂ 抬高十倍喂饱 Rubisco（代价是多耗 2 ATP/CO₂）。</p></div>
+<div class="figure-card"><img src="assets/27-c4-vs-cam.webp" alt="C4途径（空间隔离：叶肉vs维管束鞘）与CAM途径（时间隔离：夜间固碳存液泡vs白天闭孔脱羧）对比"><p>植物应对炎热干旱的双胞胎演化奇迹：(a) C₄ 通过同一时间不同细胞器空间接力实现连续昼光高速固碳；(b) 沙漠 CAM 植物选择夜晚凉爽开孔固定大量苹果酸暂存巨型液泡，烈日白昼闭孔保水脱羧运行 Calvin 循环。</p></div>
+<p>最后，绝不可让夜间的基质把白昼辛苦攒下的糖拆回呼吸或跟暗反应空转——光反应恰通过三大信号链同步激活暗反应五大核心限速酶（包括 Rubisco 及其辅助伴侣）：① 光泵入质子进类囊体腔令<strong>基质 pH 由 7 飙至 8</strong>、同步促使<strong>Mg²⁺ 涌入基质</strong>，恰好满足 Rubisco 活性中心 Lys 氨基甲酰化后结合 Mg²⁺ 的严苛激活条件；② <strong>Rubisco 活化酶（Rubisco activase）</strong>耗费 ATP 撬除静息 Rubisco 口袋里的抑制性糖磷酸塞子（RuBP/CA1P）；③ 经 PSI 还原态铁氧还蛋白触发<strong>铁氧还蛋白–硫氧还蛋白还原酶</strong>将四个关键 Calvin 酶（FBPase, SBPase, GAPDH, 核酮糖-5-P 激酶）上的抑制性<strong>二硫键还原成活性游离双巯基（–SH）</strong>，天一黑即自动氧化重新上锁停工！</p>
+<div class="figure-card"><img src="assets/27-thioredoxin-rubisco-reg.webp" alt="PSI光还原铁氧还蛋白驱动硫氧还蛋白还原二硫键瞬时唤醒Calvin循环限速酶"><p>光暗直接化学连线（硫氧还蛋白开关）：阳光刚一照下，PSI 的电子流在几秒内通过还原硫氧还蛋白劈开关键固碳酶二硫锁，做到“光起酶醒、日落锁闭”。</p></div>
+</section>
+
+<section id="ch27-summary">
+<h2>4. 光合作用光反应与 C3 / C4 / CAM 固碳体系总结总表</h2>
+<div class="compare-table-wrap"><table class="compare-table">
+<thead><tr><th>系统 / 途径</th><th>亚细胞 / 组织定位</th><th>关键酶 / 反应中心与主要载体</th><th>能量收支与生理演化意义</th></tr></thead>
+<tbody>
+<tr><td><b>光反应非循环</b></td><td>类囊体膜（水在腔侧裂解）</td><td>PSII(P680)+<strong>Mn 簇</strong> → PQ → <strong>Cyt b₆f</strong> → PC → PSI(P700) → Fd → FNR</td><td>8 光子裂 2 H₂O → 1 O₂ + 2 NADPH + 泵质子产 ~3 ATP（供 C3 所需 3:2 比例基干）</td></tr>
+<tr><td><b>循环光合磷酸化</b></td><td>基质片层 PSI + Cyt b₆f</td><td>PSI 受光后将 Fd 电子倒回 Cyt b₆f/PQ 循环泵质子</td><td><strong>只产 ATP</strong>，无 O₂、无 NADPH；精准补齐 C3/C4 消耗多余 ATP 缺口</td></tr>
+<tr><td><b>C₃ / Calvin 循环</b></td><td>所有绿色植物叶绿体基质</td><td><strong>Rubisco</strong>（兼具羧化与讨厌的加氧双活性）+ 转酮酶等</td><td>固定 1 CO₂ 耗 <strong>3 ATP + 2 NADPH</strong>；高温/强光易引发高耗能光呼吸损失高达 25%–50% 固定碳</td></tr>
+<tr><td><b>C₄ 途径</b>（玉米/甘蔗）</td><td>叶肉细胞 + 维管束鞘细胞（花环结构）</td><td><strong>PEP 羧化酶</strong>（完全不认 O₂）+ 丙酮酸磷酸二激酶 (PPDK)</td><td>空间泵浓缩 CO₂ 彻底压制光呼吸；固定 1 CO₂ 总耗 <strong>5 ATP + 2 NADPH</strong>，极适高温强光</td></tr>
+<tr><td><b>CAM 途径</b>（仙人掌）</td><td>同一多肉叶肉细胞（昼夜分工）</td><td>夜间 PEP 羧化酶蓄积苹果酸入巨型液泡；白昼闭孔脱羧</td><td><strong>时间隔离</strong>保水防干死，耗 <strong>5.5 ATP + 2 NADPH / CO₂</strong></td></tr>
+</tbody></table></div>
+</section>
+
+<section class="next-step">
+<p class="eyebrow">CONTINUITY</p>
+<h2>知识衔接与巩固</h2>
+<p>梳理完本章代谢机理、反应路线图与对照总表后，建议立刻完成章节测验核验掌握度。</p>
+<a class="primary" href="chapter-28.html">进入第28章 →</a>
+</section>
+<section id="chapter-quiz">
+<h2>章节测验</h2>
+<p><a href="https://quiz.chemistryatlas.xyz/index.html?quiz=BIOC-L27">第27章测验：光合作用（22题） →</a></p>
+<p>涵盖代谢步序推导、热力学与穿梭定量计算、病理/毒理机理分析及激素调控，交卷即附详尽逐题解析。</p>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

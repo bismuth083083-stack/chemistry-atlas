@@ -1,0 +1,631 @@
+{
+  "id": "BIOC-L25",
+  "title": "磷酸戊糖途径（PPP）",
+  "description": "对应第25章笔记的22题练习：氧化/非氧化两阶段反应、NADPH 与 R-5-P 供应、蚕豆病机制及 p53 抑制。",
+  "subject": "biochemistry",
+  "chapter": "Chapter 25 · 磷酸戊糖途径（PPP）",
+  "version": "1.0.0",
+  "totalPoints": 28,
+  "selection": {
+    "mode": "fixed"
+  },
+  "sources": [
+    {
+      "title": "磷酸戊糖途径（PPP） · Chemistry Atlas 笔记",
+      "url": "https://biochem.chemistryatlas.xyz/chapter-25.html",
+      "role": "章节知识体系"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "type": "single-choice",
+      "question": "在真核细胞中，磷酸戊糖途径（PPP）的全部催化酶系定位于哪一亚细胞区室（植物兼有质体）？",
+      "points": 1,
+      "explanation": "细胞质也是脂肪酸、胆固醇合成急需使用 NADPH 的主战场，区室完美一致。",
+      "difficulty": "easy",
+      "tags": [
+        "区室定位"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "线粒体基质"
+        },
+        {
+          "id": "B",
+          "text": "细胞质（Cytosol）"
+        },
+        {
+          "id": "C",
+          "text": "高尔基体腔"
+        },
+        {
+          "id": "D",
+          "text": "细胞核仁"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q002",
+      "type": "single-choice",
+      "question": "磷酸戊糖途径直接产出的两条核心终极代谢财富是（记住全通路既不产也不耗 1 ATP）？",
+      "points": 1,
+      "explanation": "PPP 不直接动用 ATP，专门制造还原剂 NADPH 与五碳糖前体。",
+      "difficulty": "easy",
+      "tags": [
+        "生理意义"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "大量 ATP 与 NADH"
+        },
+        {
+          "id": "B",
+          "text": "高还原力 NADPH 与合成核酸骨架的 5-磷酸核糖（R-5-P）"
+        },
+        {
+          "id": "C",
+          "text": "乙酰 CoA 与尿素"
+        },
+        {
+          "id": "D",
+          "text": "乳酸与葡萄糖"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q003",
+      "type": "single-choice",
+      "question": "PPP 氧化阶段最先催化不可逆限速步骤、并受终产物 NADPH 与抑癌基因 p53 双重紧密把关的控制酶是？",
+      "points": 1,
+      "explanation": "G6PD 决定从糖酵解干道往支路拨流多少 G6P。",
+      "difficulty": "easy",
+      "tags": [
+        "PPP调控"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "内酯酶"
+        },
+        {
+          "id": "B",
+          "text": "6-磷酸葡萄糖脱氢酶（G6PD）"
+        },
+        {
+          "id": "C",
+          "text": "转酮酶"
+        },
+        {
+          "id": "D",
+          "text": "转醛酶"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q004",
+      "type": "single-choice",
+      "question": "为什么 6-磷酸葡萄糖脱氢酶（G6PD）不会误将大量存在于糖酵解中的 NAD⁺ 拿去还原成 NADH？",
+      "points": 1,
+      "explanation": "腺苷核糖 2′-磷酸指纹彻底隔离了分解货币 NADH 与合成货币 NADPH。",
+      "difficulty": "medium",
+      "tags": [
+        "辅酶专一"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "NAD⁺ 进不去细胞质"
+        },
+        {
+          "id": "B",
+          "text": "G6PD 结合口袋对 NADP⁺ 的专一亲和力极高（其对 NAD⁺ 的 Km 比对 NADP⁺ 高出上千倍），凭 2′-磷酸标签严格识别"
+        },
+        {
+          "id": "C",
+          "text": "糖酵解没有 NAD⁺"
+        },
+        {
+          "id": "D",
+          "text": "反应需要在无水环境发生"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q005",
+      "type": "single-choice",
+      "question": "临床所谓“蚕豆病（Fabism）”患者误食新鲜蚕豆或某些氧化药物后爆发急性致命溶血性贫血，核心遗传递增的酶缺陷是？",
+      "points": 1,
+      "explanation": "红细胞没有线粒体，一旦缺 G6PD 断绝 NADPH 补给，氧化型谷胱甘肽 GSSG 无法再生 GSH 抵抗过氧化氢直接炸裂细胞膜。",
+      "difficulty": "easy",
+      "tags": [
+        "蚕豆病"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "丙酮酸激酶缺乏"
+        },
+        {
+          "id": "B",
+          "text": "红细胞 6-磷酸葡萄糖脱氢酶（G6PD）遗传性缺乏"
+        },
+        {
+          "id": "C",
+          "text": "己糖激酶超表达"
+        },
+        {
+          "id": "D",
+          "text": "乳糖酶缺失"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q006",
+      "type": "single-choice",
+      "question": "在 PPP 非氧化阶段负责将 3 分子 C5 戊糖灵巧改写成 2 分子 F6P (C6) + 1 分子 GAP (C3) 退回糖酵解的两位主力酶依次按什么单位搬运碳块？",
+      "points": 1,
+      "explanation": "记住 C5+C5→C7+C3 (2C)；C7+C3→C6+C4 (3C)；C5+C4→C6+C3 (2C)。",
+      "difficulty": "medium",
+      "tags": [
+        "非氧化重组"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "转酮酶搬 1 碳；转醛酶搬 4 碳"
+        },
+        {
+          "id": "B",
+          "text": "转酮酶（需辅酶 TPP）每次搬 2 碳单元；转醛酶（靠 Lys 席夫碱）每次搬 3 碳单元"
+        },
+        {
+          "id": "C",
+          "text": "两者都搬 5 碳"
+        },
+        {
+          "id": "D",
+          "text": "都需要生物素搬 CO₂"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q007",
+      "type": "single-choice",
+      "question": "非氧化阶段转酮酶（Transketolase）的活性临床上常被当作人体是否缺乏哪一种 B 族维生素的极其灵敏血液功能检测指标？",
+      "points": 1,
+      "explanation": "红细胞转酮酶对体内 TPP 水平高度敏感，缺乏 B₁ 时活性骤跌。",
+      "difficulty": "medium",
+      "tags": [
+        "辅酶TPP"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "维生素 B₁₂"
+        },
+        {
+          "id": "B",
+          "text": "维生素 B₁（硫胺素，衍生辅酶 TPP）"
+        },
+        {
+          "id": "C",
+          "text": "维生素 C"
+        },
+        {
+          "id": "D",
+          "text": "生物素"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q008",
+      "type": "single-choice",
+      "question": "非氧化重组第二回合诞生的一分子特殊四碳单糖磷酸化产物“4-磷酸赤藓糖（E4P）”，它在细胞生物合成中的极其核心出路在于（尤其植物与微生物）？",
+      "points": 2,
+      "explanation": "E4P + PEP 是生物界芳香苯环氨基酸生物合成的核心起点。",
+      "difficulty": "hard",
+      "tags": [
+        "非氧化产物"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "直接还原为脂肪"
+        },
+        {
+          "id": "B",
+          "text": "结合 PEP 进入莽草酸途径合成芳香族氨基酸（Phe、Tyr、Trp）"
+        },
+        {
+          "id": "C",
+          "text": "组成核糖核酸链"
+        },
+        {
+          "id": "D",
+          "text": "直接变为血红素"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q009",
+      "type": "single-choice",
+      "question": "人类知名抑癌蛋白 p53 如何从代谢层面直接给肿瘤细胞“断粮”以抑制其高速增殖？",
+      "points": 2,
+      "explanation": "p53 丢失是许多肿瘤能狂飙突进并抵抗化疗氧化杀伤（因 NADPH 暴增保护）的重要代谢机理。",
+      "difficulty": "hard",
+      "tags": [
+        "p53调控"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "直接把所有丙酮酸氧化成乳酸"
+        },
+        {
+          "id": "B",
+          "text": "在胞质直接物理结合并阻止 G6PD 形成有活性的寡聚酶，踩停 PPP 减少 NADPH 与 R-5-P 供应"
+        },
+        {
+          "id": "C",
+          "text": "疯狂激活糖异生 G6Pase"
+        },
+        {
+          "id": "D",
+          "text": "开启所有核糖体翻译"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q010",
+      "type": "single-choice",
+      "question": "如果某快速分裂肿瘤或干细胞极度需要大量 5-磷酸核糖（R-5-P）组装新 DNA，却发现自己根本不缺多余 NADPH（甚至高 NADPH 早就反向锁死了 G6PD！），此时它如何照常源源不断获取 R-5-P？",
+      "points": 2,
+      "explanation": "由于非氧化段所有步骤高度可逆（ΔG ≈ 0），极易靠 2 C₆ + C₃ ⇌ 3 C₅ 逆转单取核糖！",
+      "difficulty": "hard",
+      "tags": [
+        "PPP灵活模式"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "只得完全停下不合成 DNA"
+        },
+        {
+          "id": "B",
+          "text": "将糖酵解的 F6P 与 GAP 逆向倒推进可逆的“非氧化 PPP 阶段”，不走氧化端照样合出大量 R-5-P！"
+        },
+        {
+          "id": "C",
+          "text": "拆解老的线粒体膜获得五碳糖"
+        },
+        {
+          "id": "D",
+          "text": "直接将脂肪酸截短成五碳糖"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q011",
+      "type": "single-choice",
+      "question": "反过来，若成熟脂肪细胞疯狂需要大量 NADPH 把糖变为脂肪，或成熟红细胞只为抗氧需要 NADPH 而完全不需核酸 R-5-P 时，多余的 Ru5P 会怎样高效回收免于爆仓？",
+      "points": 1,
+      "explanation": "碳链完好送回主流糖途径（在高度需要 NADPH 时甚至能实现 1 葡萄糖完全氧化产 12 NADPH + 6 CO₂ 的纯粹循环）。",
+      "difficulty": "medium",
+      "tags": [
+        "PPP灵活模式"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "随尿液全数排泄扔掉"
+        },
+        {
+          "id": "B",
+          "text": "经非氧化阶段变成 F6P 和 GAP 顺畅退回糖酵解（甚至在脂肪合成组织走回 G6P 循环再产一轮 NADPH！）"
+        },
+        {
+          "id": "C",
+          "text": "直接转化成尿素"
+        },
+        {
+          "id": "D",
+          "text": "沉积在溶酶体"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q012",
+      "type": "single-choice",
+      "question": "氧化阶段第 3 步 6-磷酸葡萄糖酸脱氢酶催化产生的第一分子小分子气体副产物是什么，它源自原有葡萄糖的哪一号碳原子？",
+      "points": 1,
+      "explanation": "C1 醛基经 G6PD 氧化为内酯羧酸再在第 3 步被 6PGDH 脱羧化为 CO₂ 飞走。",
+      "difficulty": "medium",
+      "tags": [
+        "氧化反应"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "O₂；C6 碳"
+        },
+        {
+          "id": "B",
+          "text": "CO₂；来自原葡萄糖 C1 号碳（曾最先被氧化成羧基的那个碳）"
+        },
+        {
+          "id": "C",
+          "text": "CO；来自 C3 碳"
+        },
+        {
+          "id": "D",
+          "text": "CO₂；来自 C4 碳"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q013",
+      "type": "single-choice",
+      "question": "以下哪类人体器官/细胞内的 G6PD 酶活性和 PPP 通量通常最低，仅保持微弱基础流？",
+      "points": 1,
+      "explanation": "骨骼肌主攻分解烧糖供机械能，而乳腺、肾上腺皮质、脂肪、肝脏和红细胞是全人体最依赖 NADPH 的一线阵地。",
+      "difficulty": "medium",
+      "tags": [
+        "组织分布"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "泌乳期乳腺"
+        },
+        {
+          "id": "B",
+          "text": "肾上腺皮质（合成甾体激素）"
+        },
+        {
+          "id": "C",
+          "text": "脂肪组织和肝脏"
+        },
+        {
+          "id": "D",
+          "text": "不怎么需要主动进行脂肪酸大量从头合成的静息骨骼肌"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "q014",
+      "type": "single-choice",
+      "question": "以下关于糖酵解与磷酸戊糖途径（PPP）协同或竞争对比的叙述，完全正确的一条是？",
+      "points": 1,
+      "explanation": "G6P 是胞质碳水化合物代谢名副其实的超级三通中心！",
+      "difficulty": "easy",
+      "tags": [
+        "代谢网络"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "PPP 的全部反应必须严格等待线粒体供给大量氧气方能动工"
+        },
+        {
+          "id": "B",
+          "text": "PPP 氧化阶段 2 步脱氢产出的 NADPH 可直接投入呼吸链复合物 I 各赚回 2.5 ATP"
+        },
+        {
+          "id": "C",
+          "text": "G6P 既是糖酵解第 2 步原料、又是 PPP 氧化第 1 步底物，也是糖原合酶的间接起点"
+        },
+        {
+          "id": "D",
+          "text": "两者彻底分布在不同器官绝不在同一个胞质共存"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "q015",
+      "type": "single-choice",
+      "question": "红细胞内维持高比例还原型谷胱甘肽（GSH/GSSG > 100）需要谷胱甘肽还原酶不断把氧化型 GSSG 拆回 2 GSH，该酶直接依赖的辅酶供体是？",
+      "points": 1,
+      "explanation": "NADPH → GSH 还原 → GPX 清除 H₂O₂ 为水。",
+      "difficulty": "easy",
+      "tags": [
+        "抗氧化机制"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "NADH"
+        },
+        {
+          "id": "B",
+          "text": "NADPH（来自 PPP）"
+        },
+        {
+          "id": "C",
+          "text": "FADH₂"
+        },
+        {
+          "id": "D",
+          "text": "ATP 水解"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q016",
+      "type": "multiple-choice",
+      "question": "概括磷酸戊糖途径氧化阶段（Steps 1–3）的三个反应与核心酶特征，正确的叙述包括？",
+      "points": 2,
+      "explanation": "氧化阶段绝不消耗 O₂（电子直接交由 NADP⁺），亦不产生或消耗 ATP。",
+      "difficulty": "medium",
+      "tags": [
+        "氧化阶段"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "G6PD 催化 6-磷酸葡萄糖氧化为 6-磷酸葡萄糖酸-δ-内酯并产生 1 NADPH"
+        },
+        {
+          "id": "B",
+          "text": "内酯酶水解开环产生 6-磷酸葡萄糖酸（无酶时亦能较慢自发进行）"
+        },
+        {
+          "id": "C",
+          "text": "6-磷酸葡萄糖酸脱氢酶催化氧化脱羧生 5-磷酸核酮糖，放 CO₂ 与第 2 份 NADPH"
+        },
+        {
+          "id": "D",
+          "text": "全程产出净 2 分子 ATP 并消耗 1 分子 O₂"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q017",
+      "type": "multiple-choice",
+      "question": "下列属于 PPP 非氧化重排阶段核心参与酶及辅助因子正确匹配的有哪些？",
+      "points": 2,
+      "explanation": "非氧化四位老师傅全部精确协作即可随意重构 C3/C4/C5/C6/C7 糖库。",
+      "difficulty": "medium",
+      "tags": [
+        "非氧化阶段"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "5-磷酸核酮糖异构酶 — 把酮糖 Ru5P 异构为醛糖 R5P"
+        },
+        {
+          "id": "B",
+          "text": "5-磷酸核酮糖 3-差向异构酶 — 翻转 C3 构型为 5-磷酸木酮糖（Xu5P）"
+        },
+        {
+          "id": "C",
+          "text": "转酮酶（Transketolase）— 需 TPP，每次迁移二碳羟乙酰单元"
+        },
+        {
+          "id": "D",
+          "text": "转醛酶（Transaldolase）— 活性中心用 Lys 席夫碱每次迁移三碳二羟丙酮单元"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "q018",
+      "type": "multiple-choice",
+      "question": "温和 G6PD 酶活性缺陷等位基因（蚕豆病携带者）在非洲、地中海等热带高流行地带未被自然选择淘汰，反而保持相当高频率的原因与镰状细胞 HbS 极为类似，主要包括？",
+      "points": 2,
+      "explanation": "平衡选择压力下的抗疟演化优势完美解释了其地理流行分布。",
+      "difficulty": "hard",
+      "tags": [
+        "演化医学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "红细胞面对轻微氧化即易发生畸形破裂及高氧化张力环境"
+        },
+        {
+          "id": "B",
+          "text": "使得寄居红细胞内的恶性疟原虫无法完成发育繁殖而获得显着抗疟疾存活优势"
+        },
+        {
+          "id": "C",
+          "text": "未食用特定氧化食物/药物时携带者平时完全如常人健康存活"
+        },
+        {
+          "id": "D",
+          "text": "患者因此对所有癌症天然免疫"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q019",
+      "type": "true-false",
+      "question": "哪怕在 PPP 途径的氧化阶段完全被关闭的状态下，由于非氧化阶段全部可逆，细胞依然能把糖酵解中间体 F6P 和 GAP 倒转拼出核苷酸合成需要的 5-磷酸核糖。",
+      "points": 1,
+      "explanation": "只要细胞拥有足够 NADPH 不需开启氧化段，非氧化反流直通 R-5-P 既省事又免排 CO₂。",
+      "difficulty": "medium",
+      "tags": [
+        "PPP灵活模式"
+      ],
+      "answer": true
+    },
+    {
+      "id": "q020",
+      "type": "true-false",
+      "question": "和 G6PD 不同，非氧化阶段的转醛酶（Transaldolase）工作时绝对需要生物素与 ATP 的协助方能搬运三碳片段。",
+      "points": 1,
+      "explanation": "转醛酶无需任何小分子辅酶！它单凭活性中心 Lys 与酮糖形成的质子化席夫碱就能直接完成三碳搬运（同 I 类醛缩酶逻辑）。",
+      "difficulty": "medium",
+      "tags": [
+        "非氧化阶段"
+      ],
+      "answer": false
+    },
+    {
+      "id": "q021",
+      "type": "fill-in-the-blank",
+      "question": "在磷酸戊糖途径非氧化阶段，唯一严格依赖维生素 B₁ 衍生物焦磷酸硫胺素（____）作为辅酶去迁移二碳单位的是转酮酶。",
+      "points": 1,
+      "explanation": "记住“转酮酶靠 TPP 搬 2C，转醛酶靠 Lys 搬 3C”。",
+      "difficulty": "easy",
+      "tags": [
+        "非氧化阶段"
+      ],
+      "answer": "TPP",
+      "acceptableAnswers": [
+        "TPP",
+        "焦磷酸硫胺素"
+      ]
+    },
+    {
+      "id": "q022",
+      "type": "fill-in-the-blank",
+      "question": "PPP 氧化阶段产出的全部 NADPH 除供脂肪酸/甾体还原合成外，在红细胞最关键的救命任务是不断将氧化型 GSSG 还原回还原型____（三字母缩写），以防 H₂O₂ 摧毁红细胞膜。",
+      "points": 1,
+      "explanation": "GSH 维持血红蛋白亚铁还原态及磷脂过氧化物清除。",
+      "difficulty": "easy",
+      "tags": [
+        "抗氧化机制"
+      ],
+      "answer": "GSH",
+      "acceptableAnswers": [
+        "GSH",
+        "谷胱甘肽",
+        "还原型谷胱甘肽"
+      ]
+    }
+  ]
+}

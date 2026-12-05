@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第24章 柠檬酸循环（TCA） · 生物化学</title>
+<link rel="canonical" href="https://biochem.chemistryatlas.xyz/chapter-24.html">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="content.css">
+<link rel="stylesheet" href="biochem-labs.css">
+</head>
+<body>
+<header class="topbar">
+<a class="brand" href="index.html"><span class="mark">B</span><span>生物化学 · Memory Atlas</span></a>
+<label class="search">⌕ <input id="global-search" placeholder="搜索笔记、中文名或英文名…"><kbd>⌘ K</kbd></label>
+<button id="theme">◐</button>
+</header>
+<aside class="sidebar">
+<nav>
+<p class="nav-label">自学空间</p>
+<a href="index.html">◫　学习总览</a>
+<a href="lesson-01.html">01　章节学习</a>
+<a href="recall.html">↻　主动回忆</a>
+<a href="practice.html">✓　练习中心</a>
+<a href="terms.html">Aa　双语词条库</a>
+<p class="nav-label">当前章节</p>
+<a href="chapter-02.html">02　氨基酸</a>
+<a href="chapter-03.html">03　蛋白质的结构</a>
+<a href="chapter-04.html">04　蛋白质的功能</a>
+<a href="chapter-05.html">05　性质与研究方法</a>
+<a href="chapter-06.html">06　核苷酸</a>
+<a href="chapter-07.html">07　核酸的结构与功能</a>
+<a href="chapter-08.html">08　核酸的性质与研究方法</a>
+<a href="chapter-09.html">09　酶学概论</a>
+<a href="chapter-10.html">10　酶动力学</a>
+<a href="chapter-11.html">11　酶的催化机制</a>
+<a href="chapter-12.html">12　核酶</a>
+<a href="chapter-13.html">13　酶活性的调节机制</a>
+<a href="chapter-14.html">14　维生素与辅酶</a>
+<a href="chapter-15.html">15　酶的应用及研究方法</a>
+<a href="chapter-16.html">16　糖类</a>
+<a href="chapter-17.html">17　脂质与生物膜</a>
+<a href="chapter-18.html">18　激素与信号转导</a>
+<a href="chapter-19.html">19　代谢总论</a>
+<a href="chapter-20.html">20　生物能学</a>
+<a href="chapter-21.html">21　生物氧化与氧化磷酸化</a>
+<a href="chapter-22.html">22　消化与吸收</a>
+<a href="chapter-23.html">23　糖酵解</a>
+<a class="active" href="chapter-24.html">24　柠檬酸循环（TCA）</a>
+<a href="chapter-25.html">25　磷酸戊糖途径（PPP）</a>
+<a href="chapter-26.html">26　糖异生</a>
+<a href="chapter-27.html">27　光合作用</a>
+<a href="chapter-28.html">28　糖原代谢</a>
+</nav>
+<div class="privacy"><b>●　私人知识库</b><small>仅所有者可访问</small></div>
+</aside>
+<main class="workspace article">
+<a class="back" href="lesson-01.html">← 返回章节学习</a>
+<header class="article-head">
+<p class="eyebrow">CHAPTER 24 · CITRIC ACID CYCLE (TCA)</p>
+<h1>柠檬酸循环（TCA）：有氧代谢中心熔炉、碳原子命运与癌代谢重编程</h1>
+<p>丙酮酸、脂肪酸和氨基酸的碳骨架在有氧状态下全部汇聚成乙酰辅酶 A 投入线粒体基质，由 Hans Krebs 破译的柠檬酸循环将其拆解焚尽。本章逐帧剖析 PDH 复合体与硫辛酸摆臂、TCA 循环的“一步底物磷酸化、两步氧化脱羧、三步不可逆、四种脱氢酶”化学细节、顺乌头酸酶三点识别、回补反应逻辑，以及逆向还原 TCA 循环与致癌突变酶产生 2-羟戊二酸的前沿突破。</p>
+<div><span>PDH 复合体</span><span>顺乌头酸酶手性</span><span>TCA 八步</span><span>回补反应</span><span>致癌 IDH 与 2-HG</span></div>
+</header>
+
+<section>
+<h2 id="pdh-entry">1. 入炉门户：丙酮酸脱氢酶复合体（PDH）的五步五辅酶接力</h2>
+<p>糖酵解产生的丙酮酸必须经内膜转运进入线粒体基质，再通过<strong>丙酮酸脱氢酶复合体（Pyruvate Dehydrogenase Complex, PDC/PDH）</strong>催化不可逆的氧化脱羧，正式转化为二碳的<strong>乙酰 CoA（Acetyl-CoA）</strong>方可闯入 TCA 炉膛。注意在动物体内，因这一步释放 Δ<em>G</em>°′ = −33.4 kJ/mol 彻底不可逆且没有旁路绕回，意味着<strong>一旦跨越 PDH 变成乙酰 CoA，这些碳就绝不能净回流成葡萄糖</strong>（这也是为何偶数碳脂肪酸不能异生出糖的分子枷锁之一）。</p>
+<p>PDH 是一台由上百个多肽亚基精密组装的无膜超级流水线，包含三大催化酶亚基（<strong>E₁ 丙酮酸脱氢酶、E₂ 二氢硫辛酰胺转乙酰酶、E₃ 二氢硫辛酰胺脱氢酶</strong>）与紧扣其间的五种辅酶：紧固辅基 <strong>TPP（在 E₁）、硫辛酰胺长臂（共价连于 E₂ Lys ε-NH₂ 上）、FAD（在 E₃）</strong>，以及游离扩散底物 <strong>CoA–SH 与 NAD⁺</strong>！其中的核心机械部件 <strong>硫辛酰胺（lipoamide）</strong>是一条长约 1.4 nm、自带可逆二硫键氧化还原弹头的柔性摇臂，按顺序甩过 E₁、E₂、E₃ 三个口袋完成“零泄露”五步流水线接力：</p>
+<div class="pathway-flow">
+<div class="pf-step pf-reg"><small>STEP 1 · E₁ (TPP)</small><b>脱羧生成羟乙基-TPP</b><span>TPP 碳负离子进攻丙酮酸羰基，放出 1 分子 CO₂</span></div>
+<div class="pf-step"><small>STEP 2 · E₁ → E₂</small><b>氧化并转移乙酰基</b><span>羟乙基边氧化为乙酰基边劈开 E₂ 氧化态硫辛酰胺二硫键生成乙酰硫酯</span></div>
+<div class="pf-step pf-reg"><small>STEP 3 · E₂ (CoA–SH)</small><b>硫酯交换释出乙酰 CoA</b><span>CoA 接管高能乙酰基生成 Acetyl-CoA，留下还原态二氢硫辛酰胺</span></div>
+<div class="pf-step"><small>STEP 4 · E₃ (FAD)</small><b>再氧化修复二硫键</b><span>E₃ 内 FAD 夺回二氢硫辛酰胺的两个氢复位摇臂</span></div>
+<div class="pf-step"><small>STEP 5 · E₃ (NAD⁺)</small><b>FADH₂ 交接给 NAD⁺</b><span>最终生成 1 分子 <strong>NADH + H⁺</strong> 投入呼吸链</span></div>
+</div>
+<div class="figure-card"><img src="assets/24-pdh-lipoamide.webp" alt="硫辛酸通过酰胺键共价连接E2赖氨酸ε-氨基形成柔性二硫键摆臂"><p>E₂ 摇臂结构：硫辛酸羧基与 E₂ 特定 Lys 侧链形成 1.4 nm 长的柔韧“手腕”，末端二硫杂环既可作为氧化剂接受乙酰基又充当高能硫酯传递桥。</p></div>
+<div class="figure-card"><img src="assets/24-pdh-complex-reactions.webp" alt="PDH复合体E1、E2和E3五步反应循环及五种辅酶精准配合"><p>PDH 复合体五步全循环：底物碳链与电子一刻也不脱离复合体表面，彻底避免高活性的乙酰自由基或羟乙基逃逸水相水解浪费。</p></div>
+<p>为何剧毒砒霜（亚砷酸盐 AsO₃³⁻ / 有机砷试剂路易氏毒气）能在几分钟内瘫痪线粒体能量代谢？因为还原态二氢硫辛酰胺的两个相邻自由巯基（–SH）恰好以极稳定螯合夹角死死咬住三价砷形成几乎不可逆的<strong>五元/六元砷环螯合物</strong>！不仅 PDH 瞬间瘫痪，结构与机理完全相同的 TCA 内部引擎 <strong>α-酮戊二酸脱氢酶复合体（α-KGDH）</strong>也同时遭到团灭！</p>
+<div class="figure-card"><img src="assets/24-arsenic-lipoamide.webp" alt="亚砷酸盐与有机砷化合物不可逆螯合锁定还原态二氢硫辛酰胺的双巯基"><p>三价砷剧毒机理：亚砷酸盐精准锁定 PDH 与 α-KGDH 中间必经的二氢硫辛酰胺相邻双巯基，一箭双雕切断进入与维持有氧中心代谢的两道命门。</p></div>
+</section>
+
+<section>
+<h2 id="tca-steps">2. TCA 循环八步全程详解：规律提纲与立体化学秘密</h2>
+<p>进入炉膛的乙酰 CoA（2C）迎面遇上四碳受体草酰乙酸（OAA），经历八步环状反应后放掉两分子 CO₂ 重新变回完全一模一样的 OAA 迎接下一轮。先用一句朗朗上口的量化坐标提纲总揽全局：<strong>“一步底物磷酸化（Step 5）、两步氧化脱羧（Steps 3, 4）、三步不可逆限速步（Steps 1, 3, 4）、四种脱氢酶（Steps 3, 4, 6, 8，前二者产 NADH，Step 6 产 FADH₂，Step 8 再产 NADH）”</strong>。</p>
+<div class="figure-card"><img src="assets/24-tca-overview-ring.webp" alt="柠檬酸循环八步全反应代谢物、酶与产能还原当量环形全景图"><p>TCA 循环八步全景环：每消耗 1 分子乙酰 CoA 与 2 分子 H₂O，即吐出 2 CO₂、3 NADH、1 FADH₂ 及 1 分子 GTP(ATP)。</p></div>
+
+<ul>
+<li><strong>第 1 步（不可逆）：柠檬酸合酶（Citrate Synthase）</strong>：将乙酰 CoA（2C）与草酰乙酸 OAA（4C）缩合再水解出 CoA–SH 得到六碳三羧酸<strong>柠檬酸</strong>（Δ<em>G</em>°′ = −32.2 kJ/mol，借助硫酯水解推动正向死锁）。该酶是<strong>诱导契合模型</strong>的又一经典典范：空载时双叶大敞（Open），乙酰 CoA 根本结合不稳；唯有率先嵌入 OAA 后酶才骤然闭合成密闭空腔（Closed），营造亲水隔水催化口袋——只有在内部形成了真正中间体<strong>柠檬酰 CoA（citroyl-CoA）</strong>后，微调才精准把 Asp 催化残基推到水解位点放掉 CoA！此巧妙序贯机制杜绝了贵重燃料乙酰 CoA 在没有 OAA 等候的情况下被白白水解放空浪费！</li>
+</ul>
+<div class="figure-card"><img src="assets/24-citrate-synthase-rxn.webp" alt="柠檬酸合酶催化乙酰CoA与草酰乙酸缩合生成柠檬酸的强放能反应"><p>第 1 步缩合反应：利用乙酰 CoA 高能硫酯水解自由能（−32.2 kJ/mol）克服 C–C 键生成的阻力。</p></div>
+<div class="figure-card"><img src="assets/24-citrate-synthase-induced-fit.webp" alt="柠檬酸合酶从开放空载构象（左）结合OAA后转变为闭合催化构象（右）"><p>柠檬酸合酶诱导契合（Open → Closed）：先绑 OAA 再闭合打造乙酰 CoA 结合位，有效锁防乙酰 CoA 无效水解。</p></div>
+
+<ul>
+<li><strong>第 2 步：顺乌头酸酶（Aconitase）与“三点附着”立体奇观</strong>：柠檬酸的 –OH 长在居中的 C3 叔碳上（<strong>叔醇绝不可能被温和脱氢酶直接氧化</strong>成酮，除非扯断碳碳骨架！）。于是顺乌头酸酶借助其活性中心含有一颗不稳铁的 <strong>[4Fe-4S] 铁硫簇</strong>（用其中缺配位的裸露 Fe 离子充当 Lewis 酸抓住柠檬酸羟基）执行“先脱水生成顺乌头酸中间体，再翻转水分子方向补回 C2 上”——成功转化为极易氧化的仲醇<strong>异柠檬酸（Isocitrate）</strong>！</li>
+<li>历史上，用 <sup>14</sup>C 标记乙酸羧基（[1-<sup>14</sup>C]-乙酰 CoA）投喂进入 TCA 循环的实验曾震撼化学界：柠檬酸本身是一个平面左右完全对称（即所谓“前手性 prochiral”）的分子，为什么酶绝不会乱加到原本 OAA 那两条一模一样的羧基臂上，而是 100% 精准无误地只脱掉当年属于 OAA 的那一侧、而暂时保留来自乙酰基的那两个新碳原子？Ogston 用第 9 章学过的<strong>“三点附着（three-point attachment）”模型</strong>一举给出解释——顺乌头酸酶手性活性中心至少从三个不可互换的几何点抓牢对称柠檬酸，彻底辨别并锁定了它的前手性两臂！</li>
+</ul>
+<div class="figure-card"><img src="assets/24-aconitase-mechanism.webp" alt="顺乌头酸酶利用[4Fe-4S]铁硫簇催化柠檬酸经顺乌头酸转化为异柠檬酸"><p>顺乌头酸酶铁硫簇化学：利用非氧化还原路线的 [4Fe-4S] 簇中第 4 颗特殊铁配位牵引，完成羟基向仲醇碳的精准移位。</p></div>
+<div class="figure-card"><img src="assets/24-aconitase-stereochem.webp" alt="14C同位素示踪证明顺乌头酸酶通过三点附着严格识别前手性柠檬酸的两个-CH2COO-臂"><p>三点附着决定碳命运：前手性对称分子在手性酶口袋内呈现完全不对称的几何抓握，于是第一轮脱掉的两分子 CO₂ 全部出自旧 OAA，刚入局的乙酰 CoA 两个碳整轮毫发无损存活下来！</p></div>
+
+<ul>
+<li><strong>第 3 步与第 4 步（两次不可逆氧化脱羧 + NADH 制造站）</strong>：第 3 步<strong>异柠檬酸脱氢酶（IDH）</strong>先从 C2 仲醇脱去氢负离子给 NAD⁺ 产生第 1 份 <strong>NADH</strong> 和不稳定的 β-酮酸中间体草酰琥珀酸（酶结合 Mg²⁺/Mn²⁺ 稳定烯醇中间体促进立即脱去 β-羧基），顺势放掉第 1 分子 <strong>CO₂</strong> 产生 <strong>α-酮戊二酸（5C）</strong>（此步是 TCA 全循环最主要别构限速总门！受 ADP、Ca²⁺ 激活，受 ATP、NADH 强烈抑制）。第 4 步 <strong>α-酮戊二酸脱氢酶复合体（α-KGDH，不可逆）</strong>结构与辅助因子（TPP、硫辛酰胺、FAD、NAD⁺、CoA）完全套用 PDH 模板，再放第 2 分子 <strong>CO₂</strong> 与第 2 份 <strong>NADH</strong>，并将能量锁入高能的 <strong>琥珀酰 CoA（Succinyl-CoA, 4C）</strong>！</li>
+</ul>
+<div class="figure-card"><img src="assets/24-idh-mechanism.webp" alt="异柠檬酸脱氢酶借助Mn2+稳定酮醇互变脱氢并迅速脱羧生成α-酮戊二酸与NADH"><p>第 3 步（IDH）：典型“先脱氢变成 β-酮酸，再借二价金属离子拉住负电荷顺手脱羧”的两连击设计。</p></div>
+<div class="figure-card"><img src="assets/24-akgdh-rxn.webp" alt="α-酮戊二酸脱氢酶复合体耗用5辅酶不可逆氧化脱羧生成琥珀酰CoA与第2份NADH"><p>第 4 步（α-KGDH）：机理完全复刻 PDH 五步接力，同样极怕亚砷酸盐锁定硫辛酰胺双巯基。</p></div>
+
+<ul>
+<li><strong>第 5 步（唯一底物水平磷酸化）</strong>：<strong>琥珀酰 CoA 合成酶（琥珀酸硫激酶）</strong>巧妙借助无水条件下 P<sub>i</sub> 先置换 CoA 生成极高能的<strong>琥珀酰磷酸中间体</strong>，再用酶活性中心 <strong>His</strong> 接过磷酸根变成<strong>磷酸组氨酸酶</strong>释放琥珀酸，最终由 GDP（或部分同工酶直接用 ADP）取走磷酸根生成 <strong>GTP（等效于 1 分子 ATP）</strong>！</li>
+<li><strong>第 6、7、8 步（经典“氧化–水合–再氧化”再生草酰乙酸三部曲）</strong>：请将这三步打包当作一个反复重现的有机生物氧化固定模块——<strong>第 6 步琥珀酸脱氢酶</strong>（正是直接嵌入内膜的呼吸链 <strong>复合体 II</strong>！专一受<strong>丙二酸</strong>竞争抑制！）把烷烃 C–C 单键脱氢为反式双键<strong>延胡索酸（Fumarate）</strong>并就地将电子传给共价结合的 <strong>FAD → FADH₂ → CoQ</strong>（为什么不用 NAD⁺？因为烷烃单键氧化电位太高不足以还原 NAD⁺！）；<strong>第 7 步延胡索酸酶（Fumarase）</strong>执行高度立体专一性的跨双键反式水合生成 <strong>L-苹果酸</strong>；<strong>第 8 步苹果酸脱氢酶（MDH）</strong>再从新增仲醇羟基上氧化还原出第 3 份 <strong>NADH</strong>，圆满回收 <strong>OAA</strong>！注意 MDH 的 Δ<em>G</em>°′ 高达 <strong>+29.7 kJ/mol</strong>，全靠第 1 步柠檬酸合酶（−32.2 kJ/mol）瞬间抽空极微量 OAA 硬把平衡拉动前行！</li>
+</ul>
+<div class="figure-card"><img src="assets/24-succinyl-coa-slp.webp" alt="琥珀酰CoA合成酶经历琥珀酰磷酸和磷酸组氨酸中间体完成底物水平磷酸化产GTP"><p>第 5 步底物水平磷酸化：利用磷酸组氨酸共价摆渡把琥珀酰 CoA 高能硫酯键势能安全兑现为高能磷酸货币 GTP。</p></div>
+<div class="figure-card"><img src="assets/24-sdh-complex-ii.webp" alt="琥珀酸脱氢酶（复合物II）利用共价FAD脱氢生成反式延胡索酸"><p>第 6 步（SDH / Complex II）：TCA 唯一直接镶死在线粒体内膜上的酶，借 FAD 氧化单键并直接馈入泛醌库。</p></div>
+<div class="figure-card"><img src="assets/24-fumarase-mdh.webp" alt="延胡索酸酶反式加水将延胡索酸水合为L-苹果酸"><p>第 7 步（延胡索酸酶）：精准立体特异的跨反式双键加成水合，仅产 L-苹果酸不产 D-苹果酸。</p></div>
+<div class="figure-card"><img src="assets/24-malate-dehydrogenase.webp" alt="苹果酸脱氢酶产生最后一份NADH并回收草酰乙酸（ΔG°'=+29.7kJ/mol由下游强负能拉动）"><p>第 8 步（MDH）再生 OAA：虽自身标准态极端不利（+30 kJ/mol 级），一旦 OAA 随即被第 1 步不可逆吞噬即刻畅通。</p></div>
+</section>
+
+<section>
+<h2 id="stoichiometry-anaplerotic-cancer">3. 碳原子示踪、回补反应与肿瘤突变 IDH/非典型 TCA 前沿</h2>
+<p>合并化学计量总式写为：<code>Acetyl-CoA + 3 NAD⁺ + FAD + GDP + P<sub>i</sub> + 2 H₂O → 2 CO₂ + 3 NADH + FADH₂ + GTP + 2 H⁺ + CoA-SH</code>。由于消耗水、循环产出全部靠氧为终端受体的 NADH 与 FADH₂ 再生 NAD⁺/FAD，哪怕整个循环 8 步自身毫无游离 O<sub>2</sub> 参入反应式，<strong>TCA 循环在生理上仍然绝对依赖氧气（缺氧则整个线粒体 NAD⁺ 池耗竭，循环瞬间全面停转）</strong>。另外回看碳同位素示踪结果：新进入的乙酸<strong>羧基碳</strong>直至<strong>第 2 圈循环</strong>方放出半数成 CO₂；而其<strong>甲基碳</strong>前两圈几乎稳稳活在四碳骨架里，自第 3 圈起才每一圈流出一半！按糖酵解 + PDH + TCA 全线汇总，1 分子葡萄糖彻底有氧分解依穿梭路线精准产出 <strong>30 或 32 ATP</strong>。</p>
+<div class="figure-card"><img src="assets/24-glucose-atp-stoichiometry.webp" alt="1分子葡萄糖经糖酵解、PDH和TCA循环彻底氧化的精确30或32 ATP核算表"><p>完全有氧氧化能量结算单：2 步糖酵解底物磷酸化 + 2 份胞质 NADH（经穿梭产 3 或 5 ATP）+ 2 PDH NADH（5 ATP）+ 2 轮 TCA（6 NADH=15, 2 FADH₂=3, 2 GTP=2）= 总计 30 或 32 ATP。</p></div>
+
+<p>作为典型的<strong>两用代谢中枢（amphibolic pathway）</strong>，TCA 不断把自己的中间体抽走合成别物（柠檬酸抽去胞质造脂肪酸、α-KG 与 OAA 造氨基酸与嘌呤/嘧啶、琥珀酰 CoA 造血红素！）。如果只抽不补，只要缺了一粒 OAA 整个循环立马卡死停摆——细胞为此配备了专门补充 TCA 碳骨架库容的<strong>回补反应（anaplerotic reactions）</strong>：最重要的是哺乳动物肝肾里的<strong>丙酮酸羧化酶（Pyruvate + HCO₃⁻ + ATP → OAA + ADP + P<sub>i</sub>，需生物素，且被过量累积的乙酰 CoA 强力前馈激活！）</strong>，以及心肌/骨骼肌里的 PEP 羧激酶（逆向）与广泛分布耗 NADPH 产苹果酸的苹果酸酶（Malic enzyme）。此外，某些自养细菌还能借助耗费 ATP 与强还原力逆向转动的<strong>还原性 TCA 循环（reductive TCA cycle）</strong>直接把 CO₂ 固定合成乙酰 CoA！</p>
+<div class="figure-card"><img src="assets/24-tca-amphibolic-hub.webp" alt="TCA循环各中间体向脂肪酸、氨基酸、嘌呤、嘧啶、血红素与糖异生分流的双向代谢总图"><p>TCA 双向代谢放射状枢纽：每个中间体同时扮演燃料氧化站与大分子构件供给港口。</p></div>
+<div class="figure-card"><img src="assets/24-anaplerotic-reactions.webp" alt="丙酮酸羧化酶、PEP羧激酶与苹果酸酶等四大回补反应补足TCA中间体库存"><p>四大回补（Anaplerotic）阀门：一旦乙酰 CoA 飙升而 OAA 匮乏，丙酮酸羧化酶立即受乙酰 CoA 别构唤醒把丙酮酸直接拐成 OAA 扩充炉膛转轮。</p></div>
+<div class="figure-card"><img src="assets/24-reductive-tca.webp" alt="部分细菌逆向运转的还原性TCA循环利用ATP-柠檬酸裂解酶固定CO2"><p>自然界惊艳的逆向引擎（还原性 TCA）：使用还原力强大的铁氧还蛋白等和 ATP-柠檬酸裂解酶强行把循环倒转过来实现化学自养固碳。</p></div>
+
+<p>现代癌症生物学更在 TCA 中心发现了一个震撼全世界的致癌机理（<strong>癌代谢物 Oncometabolite 概念</strong>）：在大量人类脑胶质瘤、急性髓系白血病（AML）与软骨肉瘤中，异柠檬酸脱氢酶（IDH1/IDH2）活性中心单个关键 Arg 残基高频发生体细胞杂合点突变！突变体不但丧失正常把异柠檬酸变成 α-KG 的功能，反而意外获得了崭新催化活性——疯狂耗费胞内抗氧宝库 NADPH 将好端端的 α-酮戊二酸（α-KG）错误还原生成大量在正常生理体几乎不存在的异常镜象代谢物——<strong>D-2-羟戊二酸（D-2-HG）</strong>！由于 D-2-HG 与 α-KG 结构高度逼真，它像毒草一样竞争性塞死细胞核里所有依赖 α-KG 作为共底物的<strong>DNA/组蛋白去甲基化酶（TET2 和 JmjC 家族）与缺氧脯氨酰羟化酶</strong>，诱发全基因组广泛超甲基化表观畸变并锁死细胞分化导致恶性癌症！最新研究亦发现（“非典型 TCA 循环”），胚胎干细胞与特定成熟细胞通过“柠檬酸–苹果酸穿梭”绕开线粒体部分全循环直接调控组蛋白乙酰化与细胞命运决定！</p>
+<div class="figure-card"><img src="assets/24-idh-oncometabolite.webp" alt="突变型IDH1/IDH2消耗NADPH将正常α-酮戊二酸错误还原为致癌代谢物D-2-羟戊二酸(D-2-HG)"><p>肿瘤代谢劫持（IDH 突变获得性新功能）：不再将异柠檬酸氧化为 α-KG 供能，反而耗尽 NADPH 将 α-KG 转化为癌代谢物 D-2-HG，全面毒杀表观遗传去甲基化酶。</p></div>
+</section>
+
+<section id="ch24-summary">
+<h2>4. PDH 与柠檬酸循环关键限速酶、辅酶及总产能总结表</h2>
+<div class="compare-table-wrap"><table class="compare-table">
+<thead><tr><th>引擎步骤</th><th>反应转化与不可逆性</th><th>必需辅因子与特殊机械原理</th><th>别构 / 共价调控与特征毒物</th></tr></thead>
+<tbody>
+<tr><td><b>PDH 复合体</b>（入口）</td><td>Pyr + CoA + NAD⁺ → Acetyl-CoA + CO₂ + NADH（<strong>不可逆</strong>）</td><td><strong>5 辅酶</strong>：TPP, 硫辛酰胺, CoA, FAD, NAD⁺</td><td>受产物 Acetyl-CoA/NADH 反馈抑制与 PDK 磷酸化关闭；<strong>亚砷酸盐</strong>螯合硫辛酰胺</td></tr>
+<tr><td><b>1. 柠檬酸合酶</b></td><td>OAA + Acetyl-CoA + H₂O → Citrate + CoA（<strong>不可逆</strong>）</td><td>OAA 诱导契合闭合后再造乙酰 CoA 口袋防空耗水解</td><td>抑制：ATP, NADH, 琥珀酰 CoA, 柠檬酸</td></tr>
+<tr><td><b>2. 顺乌头酸酶</b></td><td>Citrate ⇌ 顺乌头酸 ⇌ Isocitrate（叔醇→仲醇）</td><td>[4Fe-4S] 非氧化还原 Lewis 酸；<strong>三点附着</strong>精准辨手性臂</td><td><strong>氟乙酸</strong>合成氟柠檬酸死锁该酶（剧毒杀鼠剂）</td></tr>
+<tr><td><b>3. 异柠檬酸脱氢酶</b></td><td>Isocitrate + NAD⁺ → α-KG + CO₂ + <strong>NADH</strong>（<strong>不可逆</strong>）</td><td>需 Mg²⁺/Mn²⁺ 稳定草酰琥珀酸烯醇并脱羧</td><td><strong>主控速限步</strong>：ADP、Ca²⁺ 极力激活；ATP、NADH 强烈抑制（突变体造 2-HG 致癌）</td></tr>
+<tr><td><b>4. α-KGDH 复合体</b></td><td>α-KG + CoA + NAD⁺ → Succinyl-CoA + CO₂ + <strong>NADH</strong>（<strong>不可逆</strong>）</td><td>结构全同 PDH（5 辅酶，E₁/E₂/E₃）</td><td>激活：Ca²⁺；抑制：琥珀酰 CoA、NADH；惧<strong>亚砷酸盐</strong></td></tr>
+<tr><td><b>5. 琥珀酰 CoA 合成酶</b></td><td>Succinyl-CoA + GDP + P<sub>i</sub> ⇌ Succinate + <strong>GTP</strong> + CoA</td><td>经历高能琥珀酰磷酸与活性中心 <strong>磷酸组氨酸</strong> 中间体</td><td>TCA 循环唯一底物水平磷酸化步骤（1 GTP ≈ 1 ATP）</td></tr>
+<tr><td><b>6–8. 再生三步组</b></td><td>Succinate → Fumarate (+<strong>FADH₂</strong>) → L-Malate → OAA (+<strong>NADH</strong>)</td><td>SDH 即呼吸链复合物 II；Fumarase 专一反式水合</td><td>SDH 受结构类似物<strong>丙二酸</strong>经典竞争抑制；MDH (Δ<em>G</em>°′=+29.7) 靠 OAA 被迅速消耗拉行</td></tr>
+</tbody></table></div>
+</section>
+
+<section class="next-step">
+<p class="eyebrow">CONTINUITY</p>
+<h2>知识衔接与巩固</h2>
+<p>梳理完本章代谢机理、反应路线图与对照总表后，建议立刻完成章节测验核验掌握度。</p>
+<a class="primary" href="chapter-25.html">进入第25章 →</a>
+</section>
+<section id="chapter-quiz">
+<h2>章节测验</h2>
+<p><a href="https://quiz.chemistryatlas.xyz/index.html?quiz=BIOC-L24">第24章测验：柠檬酸循环（22题） →</a></p>
+<p>涵盖代谢步序推导、热力学与穿梭定量计算、病理/毒理机理分析及激素调控，交卷即附详尽逐题解析。</p>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

@@ -407,6 +407,108 @@
     draw();
   }
 
+  // 7. Chapter 20: Bioenergetics ΔG / Q / Redox ΔE Calculator
+  function mountBioenergetics(host) {
+    host.innerHTML = `<div class="lab-head"><h3>交互生物能学计算台：实际自由能 ΔG = ΔG°′ + RT ln Q 与氧化还原电位换算</h3><span>BIOENERGETICS</span></div>
+      <div class="lab-controls">
+        <div class="lab-ctrl"><label>反应底物/产物比例预设</label><select data-preset>
+          <option value="mdh">苹果酸脱氢酶 (ΔG°′ = +29.7 kJ/mol)</option>
+          <option value="hk">己糖激酶+ATP偶联 (ΔG°′ = −16.7 kJ/mol)</option>
+          <option value="atp">胞内实际 ATP→ADP+Pi (ΔG°′ = −30.5 kJ/mol)</option>
+          <option value="redox">呼吸链全反应 NADH+H⁺+½O₂ (ΔE°′ = +1.14 V, n=2)</option>
+        </select></div>
+        <div class="lab-ctrl"><label>质量作用比 log₁₀ Q = log₁₀([P]/[R]) <b data-vq>-3.0</b></label><input type="range" min="-6" max="4" step="0.2" value="-3.0" data-q></div>
+        <div class="lab-ctrl"><label>温度 T (K) <b data-vt>310</b></label><input type="range" min="273" max="320" step="1" value="310" data-t></div>
+      </div>
+      <div class="lab-readout" data-out></div>
+      <div class="lab-note" data-note></div>`;
+    const PRESETS = {
+      mdh: { dg0: 29.7, note: '线粒体内柠檬酸合酶疯狂消耗草酰乙酸（OAA），将 [OAA][NADH]/[Mal][NAD⁺] 压低到 Q ≈ 10⁻⁶ 数量级，使原本热力学极不利（ΔG°′=+29.7）的苹果酸氧化成功实现 ΔG &lt; 0 向前流动。' },
+      hk: { dg0: -16.7, note: '葡萄糖直接磷酸化原本耗能（+13.8 kJ/mol），通过与 ATP 水解（−30.5 kJ/mol）共享酶活性中心高能磷酸转移过渡态，利用自由能可加性转化为彻底自发的 −16.7 kJ/mol。' },
+      atp: { dg0: -30.5, note: '活细胞内维持着比标准态高得多的 [ATP]/([ADP][Pi]) 比值（常对应 log₁₀ Q ≈ −3 至 −4），因此活体内实际 ATP 水解自由能高达约 −50 至 −54 kJ/mol！' },
+      redox: { dg0: -220.0, note: '由 ΔG°′ = −nFΔE°′ 计算（n=2, F=96.485 kJ/(V·mol), ΔE°′=0.816−(−0.320)=1.136 V）：净释放 −219.2 kJ/mol，足够推动合成约 2.5 个甚至更多 ATP 并导出质膜。' }
+    };
+    const sel = host.querySelector('[data-preset]'), rq = host.querySelector('[data-q]'), rt = host.querySelector('[data-t]');
+    function draw() {
+      const P = PRESETS[sel.value];
+      const lq = parseFloat(rq.value), T = parseFloat(rt.value);
+      host.querySelector('[data-vq]').textContent = lq.toFixed(1);
+      host.querySelector('[data-vt]').textContent = T.toFixed(0);
+      const R = 8.3145e-3; // kJ/(mol*K)
+      const dg = P.dg0 + R * T * Math.LN10 * lq;
+      const keq = Math.exp(-P.dg0 / (R * T));
+      host.querySelector('[data-out]').innerHTML = `
+        <div class="lab-stat"><small>标准自由能 ΔG°′</small><strong>${P.dg0.toFixed(1)} kJ/mol</strong></div>
+        <div class="lab-stat"><small>实际自由能 ΔG</small><strong style="color:${dg < 0 ? 'var(--moss)' : '#e07a6d'}">${dg.toFixed(1)} kJ/mol</strong></div>
+        <div class="lab-stat"><small>自发方向判定</small><strong>${dg < -15 ? '单向极强自发' : dg < 0 ? '正向自发进行' : dg < 1 ? '接近平衡态' : '热力学逆向受阻'}</strong></div>
+        <div class="lab-stat"><small>理论 K′_eq</small><strong>${keq > 1e4 || keq < 1e-3 ? keq.toExponential(1) : keq.toFixed(2)}</strong></div>`;
+      host.querySelector('[data-note]').textContent = P.note;
+    }
+    [sel, rq, rt].forEach(el => el.addEventListener('input', draw));
+    sel.addEventListener('change', draw);
+    draw();
+  }
+
+  // 8. Chapter 21: Mitochondrial ETC & Oxidative Phosphorylation Inhibitor Lab
+  function mountOxPhosETC(host) {
+    const MODES = {
+      none: { name: '正常生理耦合态', hNadh: 10, hSucc: 6, atp: '2.5 / NADH · 1.5 / FADH₂', o2: '正常耗氧受 ADP 控制（呼吸控制）', msg: 'Complex I（4H⁺）、III（4H⁺）、IV（2H⁺）沿电势梯度泵出 10H⁺/2e⁻；合成并转运 1 分子 ATP 出线粒体共耗 4H⁺（3H⁺ 转动 c 环 + 1H⁺ ATP/ADP 转位酶），因此 NADH 得 10/4 = 2.5 ATP，琥珀酸得 6/4 = 1.5 ATP。' },
+      rotenone: { name: '鱼藤酮 / 阿米妥（阻断 Complex I）', hNadh: 0, hSucc: 6, atp: 'NADH → 0 ATP · 琥珀酸 → 1.5 ATP', o2: 'NADH 氧化受阻，但 FADH₂/琥珀酸通路照常耗氧', msg: '鱼藤酮、巴比妥（阿米妥）或杀粉蝶菌素阻断 Complex I Fe-S 向 CoQ 递电子：NADH 氧化耗氧完全停摆，但直接走 Complex II 的琥珀酸仍可正常绕过障碍驱动 III 和 IV！' },
+      antimycin: { name: '抗霉素 A（阻断 Complex III）', hNadh: 4, hSucc: 0, atp: '电子链彻底在 Q 循环前截断', o2: 'NADH 与琥珀酸耗氧双双停滞（可被 TMPD/抗坏血酸绕过）', msg: '抗霉素 A 卡死泛醌还原酶（Q_i 位点），无论来自 I 还是 II 的电子流全部撞墙堆积，其上游载体完全呈还原态，Cyt c 及 IV 全呈氧化态。' },
+      cyanide: { name: 'CN⁻ / CO / N₃⁻（阻断 Complex IV）', hNadh: 0, hSucc: 0, atp: '全部还原载体卡死还原态，ATP 合成归零', o2: '耗氧率瞬间跌至零（剧毒致细胞窒息）', msg: '氰化物、CO、叠氮化物死死咬住 Complex IV 的血红素 a₃–Cu_B 双核氧还原中心，令全线所有上游载体（NADH→QH₂→Cyt b→Cyt c）全部被迫停留在还原状态，彻底切断氧化供能。' },
+      oligomycin: { name: '寡霉素（阻塞 ATP 合酶 F₀ 质子通道）', hNadh: 0, hSucc: 0, atp: 'ATP 合酶瘫痪，电子链被巨大 pmf 背压反向逼停', o2: '紧密耦合状态下耗氧停滞（若加 DNP 则重新暴涨！）', msg: '寡霉素直接塞死 F₀ c-环，质子流不回基质导致膜内外 Δp 飙至极限反压逼停电子传递！若此时投入 DNP 解偶联剂开闸放走质子，电子链耗氧瞬间猛冲复通（经典的耦合证明实验）。' },
+      dnp: { name: '解偶联剂 DNP / 棕色脂肪 UCP1（产热素）', hNadh: 10, hSucc: 6, atp: '0 ATP（pmf 全数以热能消散！）', o2: '失控狂飙消耗大量 O₂ 与燃料，剧烈产热', msg: '2,4-二硝基苯酚（DNP）或新生儿棕色脂肪 UCP1（产热素）给内膜打通“质子旁路短路洞”，破坏质子梯度彻底解除了对电子链的背压刹车，燃料疯狂氧化产热却不产生任何 ATP（植物臭菘亦利用交替氧化酶产热融雪传粉）。' }
+    };
+    host.innerHTML = `<div class="lab-head"><h3>交互线粒体呼吸链与抑制剂/解偶联剂扰动模拟台</h3><span>ETC &amp; OXPHOS</span></div>
+      <div class="lab-tabs" data-tabs>${Object.entries(MODES).map(([k, v], i) => `<button class="lab-btn ${i === 0 ? 'active' : ''}" data-m="${k}">${v.name.split('（')[0]}</button>`).join('')}</div>
+      <div class="lab-readout" data-out></div>
+      <div class="lab-note" data-note></div>`;
+    let cur = 'none';
+    const tabs = host.querySelector('[data-tabs]');
+    function render() {
+      const M = MODES[cur];
+      tabs.querySelectorAll('button').forEach(b => b.classList.toggle('active', b.dataset.m === cur));
+      host.querySelector('[data-out]').innerHTML = `
+        <div class="lab-stat"><small>NADH 途径泵出质子</small><strong>${M.hNadh} H⁺</strong></div>
+        <div class="lab-stat"><small>琥珀酸途径泵出质子</small><strong>${M.hSucc} H⁺</strong></div>
+        <div class="lab-stat"><small>ATP 产出比 (P/O)</small><strong>${M.atp}</strong></div>
+        <div class="lab-stat"><small>O₂ 消耗表型</small><strong>${M.o2}</strong></div>`;
+      host.querySelector('[data-note]').innerHTML = `<strong>${M.name}：</strong>${M.msg}`;
+    }
+    tabs.querySelectorAll('button').forEach(b => b.addEventListener('click', () => { cur = b.dataset.m; render(); }));
+    render();
+  }
+
+  // 9. Chapter 23/24: Complete Glucose Oxidation ATP Yield & Shuttle Explorer
+  function mountGlucoseATP(host) {
+    const ROUTES = {
+      malate: { name: '有氧完全氧化 · 苹果酸–天冬氨酸穿梭（肝/心/肾）', glyAtp: 2, glyNadh: 2, shuttleYield: 2.5, pdhNadh: 2, tcaGtp: 2, tcaNadh: 6, tcaFadh: 2, total: 32, detail: '胞质 2 NADH 经苹果酸–天冬氨酸穿梭（无损转为线粒体基质 NADH）各产 2.5 ATP（共 5 ATP），加上 PDH（2 NADH=5）与 TCA（6 NADH=15, 2 FADH₂=3, 2 GTP=2）及糖酵解净 2 ATP，总计 <strong>32 ATP / 葡萄糖</strong>。' },
+      g3p: { name: '有氧完全氧化 · α-磷酸甘油穿梭（骨骼肌/脑）', glyAtp: 2, glyNadh: 2, shuttleYield: 1.5, pdhNadh: 2, tcaGtp: 2, tcaNadh: 6, tcaFadh: 2, total: 30, detail: '胞质 NADH 还原 DHAP 为 3-磷酸甘油并把电子直接交付线粒体内膜 FAD-甘油-3-磷酸脱氢酶进入 CoQ 池（绕过 Complex I），每份仅产 1.5 ATP（共 3 ATP），总计 <strong>30 ATP / 葡萄糖</strong>。' },
+      lactate: { name: '无氧糖酵解 · 乳酸发酵（剧烈冲刺肌肉/红细胞）', glyAtp: 2, glyNadh: 0, shuttleYield: 0, pdhNadh: 0, tcaGtp: 0, tcaNadh: 0, tcaFadh: 0, total: 2, detail: 'GAPDH 产生的 2 NADH 必须即刻在胞质内被 LDH 消耗以将丙酮酸还原为乳酸，唯一功能是<strong>紧急再生氧化型 NAD⁺</strong> 以免第 6 步卡死停工；每分子葡萄糖净得仅 <strong>2 ATP</strong>。' },
+      rbc23bpg: { name: '红细胞 Rapoport–Luebering 2,3-BPG 旁路', glyAtp: 0, glyNadh: 0, shuttleYield: 0, pdhNadh: 0, tcaGtp: 0, tcaNadh: 0, tcaFadh: 0, total: 0, detail: '1,3-BPG 绕开第 7 步磷酸甘油酸激酶（牺牲该步 2 分子 ATP 的底物水平磷酸化），转为合成大量 <strong>2,3-BPG</strong> 降低血红蛋白对氧的亲和力促进组织放氧；若全走此旁路净产为 <strong>0 ATP</strong>。' }
+    };
+    host.innerHTML = `<div class="lab-head"><h3>交互糖代谢能量账本：1 分子葡萄糖从胞质糖酵解到 TCA 的 ATP 全核算</h3><span>ATP ACCOUNTING</span></div>
+      <div class="lab-tabs" data-tabs>${Object.entries(ROUTES).map(([k, v], i) => `<button class="lab-btn ${i === 0 ? 'active' : ''}" data-r="${k}">${v.name.split(' · ')[1] || v.name}</button>`).join('')}</div>
+      <div class="lab-readout" data-out></div>
+      <div class="lab-note" data-note></div>`;
+    let cur = 'malate';
+    const tabs = host.querySelector('[data-tabs]');
+    function render() {
+      const R = ROUTES[cur];
+      tabs.querySelectorAll('button').forEach(b => b.classList.toggle('active', b.dataset.r === cur));
+      const glyCyt = (R.glyNadh * R.shuttleYield);
+      const mitoTot = R.pdhNadh * 2.5 + R.tcaGtp + R.tcaNadh * 2.5 + R.tcaFadh * 1.5;
+      host.querySelector('[data-out]').innerHTML = `
+        <div class="lab-stat"><small>糖酵解净底物水平</small><strong>${R.glyAtp} ATP</strong></div>
+        <div class="lab-stat"><small>胞质 NADH 穿梭折算</small><strong>${glyCyt.toFixed(1)} ATP</strong></div>
+        <div class="lab-stat"><small>PDH + TCA 线粒体产出</small><strong>${mitoTot.toFixed(1)} ATP</strong></div>
+        <div class="lab-stat"><small>总净产 ATP</small><strong style="color:var(--moss)">${R.total} ATP</strong></div>`;
+      host.querySelector('[data-note]').innerHTML = R.detail;
+    }
+    tabs.querySelectorAll('button').forEach(b => b.addEventListener('click', () => { cur = b.dataset.r; render(); }));
+    render();
+  }
+
   document.querySelectorAll('[data-biochem-lab]').forEach(host => {
     const kind = host.getAttribute('data-biochem-lab');
     if (kind === 'aa-titration') mountAATitration(host);
@@ -415,5 +517,8 @@
     else if (kind === 'allostery-mwc') mountAllosteryMWC(host);
     else if (kind === 'purification-calc') mountPurificationCalc(host);
     else if (kind === 'signal-cascade') mountSignalCascade(host);
+    else if (kind === 'bioenergetics-calc') mountBioenergetics(host);
+    else if (kind === 'oxphos-etc') mountOxPhosETC(host);
+    else if (kind === 'glycolysis-tca-atp') mountGlucoseATP(host);
   });
 })();

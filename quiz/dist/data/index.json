@@ -2702,6 +2702,316 @@
       ],
       "path": "bioc-l18.json",
       "mode": "fixed"
+    },
+    {
+      "id": "BIOC-L19",
+      "title": "代谢总论",
+      "description": "对应第19章笔记的22题练习：分解/合成/两用代谢、三阶段漏斗、区室化、多酶组装与代谢组学。",
+      "subject": "biochemistry",
+      "type": "lesson",
+      "lessonNumber": 19,
+      "topicNumber": null,
+      "examNumber": null,
+      "chapter": "Chapter 19 · Metabolism Overview",
+      "lesson": "代谢总论",
+      "questionCount": 22,
+      "difficulty": "intermediate",
+      "tags": [
+        "代谢特征",
+        "酶组织形式",
+        "代谢原则",
+        "三阶段分解",
+        "代谢组学"
+      ],
+      "knowledgePoints": [
+        "代谢总论"
+      ],
+      "createdAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "relatedNotes": [
+        "/biochem/dist/chapter-19.html"
+      ],
+      "path": "bioc-l19.json",
+      "mode": "fixed"
+    },
+    {
+      "id": "BIOC-L20",
+      "title": "生物能学",
+      "description": "对应第20章笔记的22题练习：热力学系统、ΔG°′ vs 实际 ΔG、K′eq 与 ΔE°′ 换算、化学偶联与 ATP 居中磷酰势。",
+      "subject": "biochemistry",
+      "type": "lesson",
+      "lessonNumber": 20,
+      "topicNumber": null,
+      "examNumber": null,
+      "chapter": "Chapter 20 · Bioenergetics",
+      "lesson": "生物能学",
+      "questionCount": 22,
+      "difficulty": "intermediate",
+      "tags": [
+        "ATP耗能",
+        "热力学基础",
+        "电位计算",
+        "高能生物分子",
+        "热力学通则"
+      ],
+      "knowledgePoints": [
+        "生物能学"
+      ],
+      "createdAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "relatedNotes": [
+        "/biochem/dist/chapter-20.html"
+      ],
+      "path": "bioc-l20.json",
+      "mode": "fixed"
+    },
+    {
+      "id": "BIOC-L21",
+      "title": "生物氧化与氧化磷酸化",
+      "description": "对应第21章笔记的22题练习：呼吸链复合体 I–IV、Q 循环与蒸汽机模型、化学渗透与 Boyer 旋转催化、P/O 与解偶联。",
+      "subject": "biochemistry",
+      "type": "lesson",
+      "lessonNumber": 21,
+      "topicNumber": null,
+      "examNumber": null,
+      "chapter": "Chapter 21 · Biological Oxidation & OxPhos",
+      "lesson": "生物氧化与氧化磷酸化",
+      "questionCount": 22,
+      "difficulty": "intermediate",
+      "tags": [
+        "电子载体",
+        "光谱交叉分析",
+        "结合变构机制",
+        "交替呼吸链",
+        "UCP1产热"
+      ],
+      "knowledgePoints": [
+        "生物氧化与氧化磷酸化"
+      ],
+      "createdAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "relatedNotes": [
+        "/biochem/dist/chapter-21.html"
+      ],
+      "path": "bioc-l21.json",
+      "mode": "fixed"
+    },
+    {
+      "id": "BIOC-L22",
+      "title": "生物大分子的消化与吸收",
+      "description": "对应第22章笔记的22题练习：淀粉与双糖水解及 SGLT1/GLUT5/GLUT2 转运、脂类乳化与乳糜微粒、蛋白与核酸吸收。",
+      "subject": "biochemistry",
+      "type": "lesson",
+      "lessonNumber": 22,
+      "topicNumber": null,
+      "examNumber": null,
+      "chapter": "Chapter 22 · Digestion & Absorption",
+      "lesson": "生物大分子的消化与吸收",
+      "questionCount": 22,
+      "difficulty": "intermediate",
+      "tags": [
+        "蛋白吸收",
+        "糖吸收",
+        "蛋白消化",
+        "乳糜微粒",
+        "脂肪水解"
+      ],
+      "knowledgePoints": [
+        "生物大分子的消化与吸收"
+      ],
+      "createdAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "relatedNotes": [
+        "/biochem/dist/chapter-22.html"
+      ],
+      "path": "bioc-l22.json",
+      "mode": "fixed"
+    },
+    {
+      "id": "BIOC-L23",
+      "title": "糖酵解",
+      "description": "对应第23章笔记的22题练习：十步催化机理、HK/PFK-1/PK 调控、砷酸/碘乙酸抑制、NADH 穿梭与肿瘤代谢。",
+      "subject": "biochemistry",
+      "type": "lesson",
+      "lessonNumber": 23,
+      "topicNumber": null,
+      "examNumber": null,
+      "chapter": "Chapter 23 · Glycolysis",
+      "lesson": "糖酵解",
+      "questionCount": 22,
+      "difficulty": "intermediate",
+      "tags": [
+        "无氧发酵",
+        "糖酵解调控",
+        "糖酵解账本",
+        "Warburg效应",
+        "己糖激酶"
+      ],
+      "knowledgePoints": [
+        "糖酵解"
+      ],
+      "createdAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "relatedNotes": [
+        "/biochem/dist/chapter-23.html"
+      ],
+      "path": "bioc-l23.json",
+      "mode": "fixed"
+    },
+    {
+      "id": "BIOC-L24",
+      "title": "柠檬酸循环（TCA）",
+      "description": "对应第24章笔记的22题练习：PDH 复合体与 5 辅酶、TCA 八步与砒霜/丙二酸抑制、三点附着手性、回补与致癌 IDH。",
+      "subject": "biochemistry",
+      "type": "lesson",
+      "lessonNumber": 24,
+      "topicNumber": null,
+      "examNumber": null,
+      "chapter": "Chapter 24 · Citric Acid Cycle (TCA)",
+      "lesson": "柠檬酸循环（TCA）",
+      "questionCount": 22,
+      "difficulty": "intermediate",
+      "tags": [
+        "TCA计量",
+        "回补反应",
+        "立体化学",
+        "热力学拉动",
+        "毒理机制"
+      ],
+      "knowledgePoints": [
+        "柠檬酸循环（TCA）"
+      ],
+      "createdAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "relatedNotes": [
+        "/biochem/dist/chapter-24.html"
+      ],
+      "path": "bioc-l24.json",
+      "mode": "fixed"
+    },
+    {
+      "id": "BIOC-L25",
+      "title": "磷酸戊糖途径（PPP）",
+      "description": "对应第25章笔记的22题练习：氧化/非氧化两阶段反应、NADPH 与 R-5-P 供应、蚕豆病机制及 p53 抑制。",
+      "subject": "biochemistry",
+      "type": "lesson",
+      "lessonNumber": 25,
+      "topicNumber": null,
+      "examNumber": null,
+      "chapter": "Chapter 25 · Pentose Phosphate Pathway",
+      "lesson": "磷酸戊糖途径（PPP）",
+      "questionCount": 22,
+      "difficulty": "intermediate",
+      "tags": [
+        "氧化反应",
+        "非氧化重组",
+        "代谢网络",
+        "非氧化阶段",
+        "组织分布"
+      ],
+      "knowledgePoints": [
+        "磷酸戊糖途径（PPP）"
+      ],
+      "createdAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "relatedNotes": [
+        "/biochem/dist/chapter-25.html"
+      ],
+      "path": "bioc-l25.json",
+      "mode": "fixed"
+    },
+    {
+      "id": "BIOC-L26",
+      "title": "糖异生",
+      "description": "对应第26章笔记的22题练习：三大绕行旁路酶系、生物素与 PEPCK 穿梭、Cori/丙氨酸循环及 F-2,6-BP 互逆调控。",
+      "subject": "biochemistry",
+      "type": "lesson",
+      "lessonNumber": 26,
+      "topicNumber": null,
+      "examNumber": null,
+      "chapter": "Chapter 26 · Gluconeogenesis",
+      "lesson": "糖异生",
+      "questionCount": 22,
+      "difficulty": "intermediate",
+      "tags": [
+        "生糖前体",
+        "糖异生耗能",
+        "G6Pase机理",
+        "F-2,6-BP调控",
+        "器官分工"
+      ],
+      "knowledgePoints": [
+        "糖异生"
+      ],
+      "createdAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "relatedNotes": [
+        "/biochem/dist/chapter-26.html"
+      ],
+      "path": "bioc-l26.json",
+      "mode": "fixed"
+    },
+    {
+      "id": "BIOC-L27",
+      "title": "光合作用",
+      "description": "对应第27章笔记的22题练习：叶绿体色素与光化学、Z-方案双光系统、放氧锰簇、循环磷酸化、Calvin 循环与光呼吸/C4/CAM。",
+      "subject": "biochemistry",
+      "type": "lesson",
+      "lessonNumber": 27,
+      "topicNumber": null,
+      "examNumber": null,
+      "chapter": "Chapter 27 · Photosynthesis",
+      "lesson": "光合作用",
+      "questionCount": 22,
+      "difficulty": "intermediate",
+      "tags": [
+        "暗反应调控",
+        "光系统平衡",
+        "光合磷酸化",
+        "C4代价",
+        "Rubisco调控"
+      ],
+      "knowledgePoints": [
+        "光合作用"
+      ],
+      "createdAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "relatedNotes": [
+        "/biochem/dist/chapter-27.html"
+      ],
+      "path": "bioc-l27.json",
+      "mode": "fixed"
+    },
+    {
+      "id": "BIOC-L28",
+      "title": "糖原代谢",
+      "description": "对应第28章笔记的22题练习：糖原磷酸解、PLP 特殊催化、双功能脱支酶、UDP-Glc 与糖原蛋白、互逆调控及 GSD。",
+      "subject": "biochemistry",
+      "type": "lesson",
+      "lessonNumber": 28,
+      "topicNumber": null,
+      "examNumber": null,
+      "chapter": "Chapter 28 · Glycogen Metabolism",
+      "lesson": "糖原代谢",
+      "questionCount": 22,
+      "difficulty": "intermediate",
+      "tags": [
+        "激素调控",
+        "互逆调节",
+        "变位酶",
+        "糖原蛋白",
+        "合成供体"
+      ],
+      "knowledgePoints": [
+        "糖原代谢"
+      ],
+      "createdAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "relatedNotes": [
+        "/biochem/dist/chapter-28.html"
+      ],
+      "path": "bioc-l28.json",
+      "mode": "fixed"
     }
   ]
 }

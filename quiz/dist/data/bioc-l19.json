@@ -1,0 +1,632 @@
+{
+  "id": "BIOC-L19",
+  "title": "代谢总论",
+  "description": "对应第19章笔记的22题练习：分解/合成/两用代谢、三阶段漏斗、区室化、多酶组装与代谢组学。",
+  "subject": "biochemistry",
+  "chapter": "Chapter 19 · 代谢总论",
+  "version": "1.0.0",
+  "totalPoints": 28,
+  "selection": {
+    "mode": "fixed"
+  },
+  "sources": [
+    {
+      "title": "代谢总论 · Chemistry Atlas 笔记",
+      "url": "https://biochem.chemistryatlas.xyz/chapter-19.html",
+      "role": "章节知识体系"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "type": "single-choice",
+      "question": "生物体内像柠檬酸循环（TCA）那样既参与燃料氧化供能、又向外提供碳骨架供生物合成的途径称为？",
+      "points": 1,
+      "explanation": "TCA 循环同时承担分解放能与供给合成前体的双重角色。",
+      "difficulty": "easy",
+      "tags": [
+        "代谢分类"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "单纯分解代谢"
+        },
+        {
+          "id": "B",
+          "text": "单纯合成代谢"
+        },
+        {
+          "id": "C",
+          "text": "两用代谢（Amphibolic pathway）"
+        },
+        {
+          "id": "D",
+          "text": "无效循环"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "q002",
+      "type": "single-choice",
+      "question": "分解代谢第二阶段把来自多糖、油脂和蛋白质的各式拆解分子高度收敛汇总为哪一个最核心的共通枢纽？",
+      "points": 1,
+      "explanation": "糖酵解丙酮酸、脂肪酸 β-氧化与多数氨基酸碳架都在第二阶段汇总为乙酰 CoA 投入 TCA。",
+      "difficulty": "easy",
+      "tags": [
+        "三阶段分解"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "核糖-5-磷酸"
+        },
+        {
+          "id": "B",
+          "text": "乙酰 CoA（Acetyl-CoA）"
+        },
+        {
+          "id": "C",
+          "text": "尿素"
+        },
+        {
+          "id": "D",
+          "text": "乳酸"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q003",
+      "type": "single-choice",
+      "question": "为什么活细胞内相向运转的合成代谢与分解代谢通路绝对不能完全复用同一套可逆酶原路倒车？",
+      "points": 1,
+      "explanation": "分开调控限速酶（如 PFK-1 vs FBPase-1）既是克服 ΔG 悬崖的热力学必须，又是协同互逆调控的前提。",
+      "difficulty": "medium",
+      "tags": [
+        "代谢原则"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "逆反应酶蛋白分子量太大"
+        },
+        {
+          "id": "B",
+          "text": "热力学上分解总放能极负，且必须独立设置不可逆限速旁路方能靠单一开关一开一关严防无效空转"
+        },
+        {
+          "id": "C",
+          "text": "分解只在细胞核内发生"
+        },
+        {
+          "id": "D",
+          "text": "所有合成反应都不需消耗能量"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q004",
+      "type": "single-choice",
+      "question": "下列真核细胞器与其核心定居代谢途径匹配错误的是？",
+      "points": 1,
+      "explanation": "脂肪酸氧化在真核位于线粒体基质（超长链兼在过氧化物酶体），细胞核专职基因复制转录加工。",
+      "difficulty": "easy",
+      "tags": [
+        "区室化"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "线粒体 — TCA 循环、氧化磷酸化与脂肪酸 β-氧化"
+        },
+        {
+          "id": "B",
+          "text": "细胞质 — 糖酵解、磷酸戊糖途径（PPP）与脂肪酸从头合成"
+        },
+        {
+          "id": "C",
+          "text": "细胞核 — 脂肪酸 β-氧化与糖原合成"
+        },
+        {
+          "id": "D",
+          "text": "内质网 — 分泌蛋白合成及肝肾糖异生终末 G6Pase"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "q005",
+      "type": "single-choice",
+      "question": "酶系在细胞内组装成多酶复合物或瞬时“代谢体（Metabolon）”最核心的物理学收益是？",
+      "points": 1,
+      "explanation": "底物通道化大幅提高局部有效浓度兼防止不稳定中间体逃逸。",
+      "difficulty": "medium",
+      "tags": [
+        "酶组织形式"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "改变总平衡常数"
+        },
+        {
+          "id": "B",
+          "text": "通过底物通道（substrate channeling）将产物直接递进下个口袋，防脆弱中间体扩散稀释或水解体相消耗"
+        },
+        {
+          "id": "C",
+          "text": "不再需要酶的活性中心"
+        },
+        {
+          "id": "D",
+          "text": "阻止任何调节信号"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q006",
+      "type": "single-choice",
+      "question": "在多组学金字塔（基因组→转录组→蛋白质组→代谢组）中，最能灵敏、直接、即时地折射出细胞当前生理或病理真实实时表型状态的是？",
+      "points": 1,
+      "explanation": "基因组代表“可能做啥”，而代谢组小分子动态谱代表环境与基因相互作用下“此刻正发生什么”。",
+      "difficulty": "easy",
+      "tags": [
+        "代谢组学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "基因组"
+        },
+        {
+          "id": "B",
+          "text": "蛋白质组序列全长"
+        },
+        {
+          "id": "C",
+          "text": "代谢组（Metabolome）"
+        },
+        {
+          "id": "D",
+          "text": "线粒体 DNA 长度"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "q007",
+      "type": "single-choice",
+      "question": "利用专一抑制剂阻断某一条未知代谢序列中的第 3 步酶后，通常可以在细胞内观察到什么特征信号帮助排列酶序？",
+      "points": 1,
+      "explanation": "抑制剂卡点堵水如同大坝截流，上游水库水位迅速升高。",
+      "difficulty": "medium",
+      "tags": [
+        "研究方法"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "第 5 步产物暴涨"
+        },
+        {
+          "id": "B",
+          "text": "紧挨第 3 步上游的中间底物异常大量堆积，而下游产物枯竭"
+        },
+        {
+          "id": "C",
+          "text": "整个途径逆转为合成方向"
+        },
+        {
+          "id": "D",
+          "text": "不需要任何底物即自发产生 ATP"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q008",
+      "type": "single-choice",
+      "question": "合成代谢（Anabolism）在整体能量与电子供给特征上往往高度依赖哪两种细胞通用货币？",
+      "points": 1,
+      "explanation": "合成工程一般需要 ATP 提供自由能推动，并由 NADPH 提供高度还原性的电子。",
+      "difficulty": "easy",
+      "tags": [
+        "代谢特征"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "ATP 与 NADPH"
+        },
+        {
+          "id": "B",
+          "text": "ADP 与 NAD⁺"
+        },
+        {
+          "id": "C",
+          "text": "PPi 与 FAD"
+        },
+        {
+          "id": "D",
+          "text": "cAMP 与氧气"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "q009",
+      "type": "single-choice",
+      "question": "消化道水解淀粉、油脂和蛋白质成单糖、脂肪酸和氨基酸的阶段对应分解代谢的哪一个阶段，能量转化有何特点？",
+      "points": 1,
+      "explanation": "分解第一阶段仅负责破除聚合物为单体，主要放热而不偶联 ATP 合成。",
+      "difficulty": "medium",
+      "tags": [
+        "三阶段分解"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "第三阶段，产出全身 90% 的 ATP"
+        },
+        {
+          "id": "B",
+          "text": "第一阶段，释放能量几乎全以热能散失，几乎不捕获生成净 ATP"
+        },
+        {
+          "id": "C",
+          "text": "第二阶段，产生全部 NADH"
+        },
+        {
+          "id": "D",
+          "text": "不属于代谢范畴"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q010",
+      "type": "single-choice",
+      "question": "同一条酶蛋白进化为“多功能酶”（如哺乳动物脂肪酸合酶 FAS）的分子结构机制是指？",
+      "points": 1,
+      "explanation": "基因融合把多步催化域串成同一分子长链，极大缩短中间体搬运距离。",
+      "difficulty": "medium",
+      "tags": [
+        "酶组织形式"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "不同蛋白各自靠静电飘浮碰撞"
+        },
+        {
+          "id": "B",
+          "text": "将催化一条通路多个连续步骤的不同活性中心结构域共价焊接在同一条巨型多肽链上"
+        },
+        {
+          "id": "C",
+          "text": "只能识别单一小分子底物"
+        },
+        {
+          "id": "D",
+          "text": "只存在核糖体 RNA 里"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q011",
+      "type": "single-choice",
+      "question": "追踪葡萄糖分子中 C1 号特定碳原子在进入红细胞后究竟跑去哪一产物，最经典的经典代谢研究技术是？",
+      "points": 1,
+      "explanation": "同位素标记特定原子位点是确定碳氮原子去向的金标准。",
+      "difficulty": "easy",
+      "tags": [
+        "研究方法"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "双向凝胶电泳"
+        },
+        {
+          "id": "B",
+          "text": "稳定性或放射性同位素示踪（如 [1-¹⁴C] 或 [1-¹³C] 葡萄糖）"
+        },
+        {
+          "id": "C",
+          "text": "免疫共沉淀"
+        },
+        {
+          "id": "D",
+          "text": "差速超速离心"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q012",
+      "type": "single-choice",
+      "question": "关于细胞内代谢区室化的优势，下列表述哪项最为精准？",
+      "points": 1,
+      "explanation": "通过膜屏障与可控转运载体分隔氧化与合成生态位，是真核高效复杂化的关键。",
+      "difficulty": "medium",
+      "tags": [
+        "区室化"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "完全阻断细胞器之间的一切分子交换"
+        },
+        {
+          "id": "B",
+          "text": "允许细胞器各自维持迥异的氧化还原比例（如胞质高 NADPH/NADP⁺ vs 线粒体 NADH 氧化池）并避免正逆冲突途径混战"
+        },
+        {
+          "id": "C",
+          "text": "消除酶对辅助因子的需求"
+        },
+        {
+          "id": "D",
+          "text": "让 DNA 复制在溶酶体完成"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q013",
+      "type": "single-choice",
+      "question": "从几何拓扑看，为什么柠檬酸循环和尿素循环采用“环状”而非糖酵解那样的“直链”模式？",
+      "points": 2,
+      "explanation": "受体催化剂式再生使极低浓度的 OAA 得以反复驱动无限循环燃烧。",
+      "difficulty": "hard",
+      "tags": [
+        "途径拓扑"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "环状永远不需要酶催化"
+        },
+        {
+          "id": "B",
+          "text": "通过不断循环再生起始受体分子（草酰乙酸/鸟氨酸），以极少催化底座持续吞吐海量乙酰基或氨基"
+        },
+        {
+          "id": "C",
+          "text": "直链途径绝不会受调控"
+        },
+        {
+          "id": "D",
+          "text": "环状途径不能被抑制"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q014",
+      "type": "single-choice",
+      "question": "比较基因组学发现糖酵解及核心中心碳代谢在人类、酵母和大肠杆菌中惊人保守，最合理的演化解释是？",
+      "points": 1,
+      "explanation": "核心底层代谢网络的保守性是生命演化同源性的强有力实证。",
+      "difficulty": "medium",
+      "tags": [
+        "代谢原则"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "所有物种后天各自独立重新发明"
+        },
+        {
+          "id": "B",
+          "text": "中心碳能量通道在极早期的共同祖先细胞中早已定型完善，后续剧烈改造将危及全局生存"
+        },
+        {
+          "id": "C",
+          "text": "微生物没有酶活性调节"
+        },
+        {
+          "id": "D",
+          "text": "人类偷取了酵母基因"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q015",
+      "type": "single-choice",
+      "question": "遗传代谢病（如缺乏苯丙氨酸羟化酶导致的苯丙酮尿症）之所以常被视为活体研究代谢流的“天然工具”，是因为？",
+      "points": 1,
+      "explanation": "Garrod 提出的“先天性代谢缺陷”理论正是遗传生化剖析途径的起点。",
+      "difficulty": "medium",
+      "tags": [
+        "研究方法"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "基因缺陷像极端专一的分子阻断点一样精准卡断单步，诱发上游有害中间体堆积供临床反向追踪途径节点"
+        },
+        {
+          "id": "B",
+          "text": "它会加快全线反应速度"
+        },
+        {
+          "id": "C",
+          "text": "患者可以自行跳过酶步骤"
+        },
+        {
+          "id": "D",
+          "text": "与环境完全无关"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "q016",
+      "type": "multiple-choice",
+      "question": "下列属于分解代谢特征描述的有？",
+      "points": 2,
+      "explanation": "消耗大量 NADPH 属于还原性合成代谢的典型特征。",
+      "difficulty": "easy",
+      "tags": [
+        "代谢分类"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "将复杂大分子氧化降解为 CO₂、H₂O、NH₃ 等贫能产物"
+        },
+        {
+          "id": "B",
+          "text": "总体热力学呈现明显放能（ΔG < 0）特征"
+        },
+        {
+          "id": "C",
+          "text": "将能量收集并存储入 ATP、NADH 与 FADH₂"
+        },
+        {
+          "id": "D",
+          "text": "需要持续投入大量 NADPH 还原双键"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q017",
+      "type": "multiple-choice",
+      "question": "解析一条全新生物代谢途径通常需要系统回答的核心问题包括？",
+      "points": 2,
+      "explanation": "空间位置、步序机理、限速门控与生理调控构成代谢分析全闭环。",
+      "difficulty": "easy",
+      "tags": [
+        "研究框架"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "发生的细胞/组织区室场所"
+        },
+        {
+          "id": "B",
+          "text": "反应步序与每个反应化学机制"
+        },
+        {
+          "id": "C",
+          "text": "关键限速承诺步（Committed step）及调控效应物"
+        },
+        {
+          "id": "D",
+          "text": "人类疾病或生物技术干扰点/抑制剂"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "q018",
+      "type": "multiple-choice",
+      "question": "分离与定量表征细胞全部小分子“代谢组”最常用的现代核心分析技术平台联合有？",
+      "points": 2,
+      "explanation": "现代代谢组学高度依托色谱分离与质谱/NMR 鉴定的高通量平台。",
+      "difficulty": "medium",
+      "tags": [
+        "代谢组学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "高效液相色谱–串联质谱联用（LC-MS/MS）"
+        },
+        {
+          "id": "B",
+          "text": "气相色谱–质谱联用（GC-MS）"
+        },
+        {
+          "id": "C",
+          "text": "高分辨核磁共振波谱（NMR）"
+        },
+        {
+          "id": "D",
+          "text": "光学显微镜直接肉眼计数细胞内 ATP"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q019",
+      "type": "true-false",
+      "question": "由于生物酶催化高度温和，绝大多数细胞代谢途径都可以沿着同一批酶双向可逆自由倒退完成合成与分解。",
+      "points": 1,
+      "explanation": "整条代谢途径整体通常不可逆，且合成与分解在限速门控处严格使用不同酶。",
+      "difficulty": "easy",
+      "tags": [
+        "代谢原则"
+      ],
+      "answer": false
+    },
+    {
+      "id": "q020",
+      "type": "true-false",
+      "question": "细胞质代谢途径与线粒体代谢途径之间的通讯需要跨内膜专职载体或代谢穿梭机制。",
+      "points": 1,
+      "explanation": "内膜对绝大多数极性与带电大分子（包括 NADH 本身）高度不透，必赖专属穿梭系统协调。",
+      "difficulty": "medium",
+      "tags": [
+        "区室化"
+      ],
+      "answer": true
+    },
+    {
+      "id": "q021",
+      "type": "fill-in-the-blank",
+      "question": "在一个多酶紧密装配的代谢复合体中，上一酶刚产出的中间物不扩散入溶液而直接递交下一酶口袋的现象称为____通道（substrate channeling）。",
+      "points": 2,
+      "explanation": "底物通道大幅加快局部有效周转并保护不稳定产物免于水解或副反应。",
+      "difficulty": "medium",
+      "tags": [
+        "酶组织形式"
+      ],
+      "answer": "底物",
+      "acceptableAnswers": [
+        "底物",
+        "substrate"
+      ]
+    },
+    {
+      "id": "q022",
+      "type": "fill-in-the-blank",
+      "question": "衡量代谢途径中第一个专门将底物引向唯一去路且几乎不可逆、最受核心调节的关键步骤通常称为该途径的____步（committed step）。",
+      "points": 2,
+      "explanation": "跨过承诺限速步后代谢物注定流向特定终产物。",
+      "difficulty": "medium",
+      "tags": [
+        "代谢原则"
+      ],
+      "answer": "承诺",
+      "acceptableAnswers": [
+        "承诺",
+        "限速",
+        "关键限速",
+        "定型"
+      ]
+    }
+  ]
+}

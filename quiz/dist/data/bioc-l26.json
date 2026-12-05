@@ -1,0 +1,633 @@
+{
+  "id": "BIOC-L26",
+  "title": "糖异生",
+  "description": "对应第26章笔记的22题练习：三大绕行旁路酶系、生物素与 PEPCK 穿梭、Cori/丙氨酸循环及 F-2,6-BP 互逆调控。",
+  "subject": "biochemistry",
+  "chapter": "Chapter 26 · 糖异生",
+  "version": "1.0.0",
+  "totalPoints": 29,
+  "selection": {
+    "mode": "fixed"
+  },
+  "sources": [
+    {
+      "title": "糖异生 · Chemistry Atlas 笔记",
+      "url": "https://biochem.chemistryatlas.xyz/chapter-26.html",
+      "role": "章节知识体系"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "type": "single-choice",
+      "question": "人体在饥饿期间能够真正将非糖原料合成游离葡萄糖并释放回血液维持大脑存活的两大主力器官及各自贡献比例约是？",
+      "points": 1,
+      "explanation": "唯有肝脏与肾脏内质网表达 6-磷酸葡萄糖酶（G6Pase）得以对外净输出游离葡萄糖。",
+      "difficulty": "easy",
+      "tags": [
+        "器官分工"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "骨骼肌 80%，大脑 20%"
+        },
+        {
+          "id": "B",
+          "text": "肝脏约 80%，肾脏皮质约 20%"
+        },
+        {
+          "id": "C",
+          "text": "心脏 50%，红细胞 50%"
+        },
+        {
+          "id": "D",
+          "text": "小肠 90%，脂肪 10%"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q002",
+      "type": "single-choice",
+      "question": "从两分子丙酮酸出发倒着经糖异生净合成 1 分子葡萄糖，总共需要消耗多少份高能磷酸核苷酸（ATP + GTP 合计）以及多少分子 NADH？",
+      "points": 1,
+      "explanation": "Pyruvate→OAA (2 ATP), OAA→PEP (2 GTP), 3-PG→1,3-BPG (2 ATP + 2 NADH)，总计 6 ~P + 2 NADH。",
+      "difficulty": "easy",
+      "tags": [
+        "糖异生耗能"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "消耗 2 ATP + 0 NADH"
+        },
+        {
+          "id": "B",
+          "text": "消耗 4 ATP + 2 GTP（合计 6 份高能键） + 2 NADH"
+        },
+        {
+          "id": "C",
+          "text": "仅耗 2 GTP + 2 FADH₂"
+        },
+        {
+          "id": "D",
+          "text": "反而净产 2 ATP"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q003",
+      "type": "single-choice",
+      "question": "下列各类非糖代谢底物中，哺乳动物细胞“绝不可能净合成”成新葡萄糖的一类是？",
+      "points": 1,
+      "explanation": "偶数脂肪酸无法提供任何净碳增量合成 OAA（唯有奇数碳脂肪酸末尾剩的 3 碳丙酰 CoA 可部分生糖）。",
+      "difficulty": "easy",
+      "tags": [
+        "生糖前体"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "丙酮酸与乳酸"
+        },
+        {
+          "id": "B",
+          "text": "生糖氨基酸（如丙氨酸）与甘油"
+        },
+        {
+          "id": "C",
+          "text": "绝大多数常规偶数碳脂肪酸（因完全分解成乙酰 CoA，PDH 不可逆且入 TCA 等价脱出 2 CO₂）"
+        },
+        {
+          "id": "D",
+          "text": "TCA 循环中间体如琥珀酸与 α-酮戊二酸"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "q004",
+      "type": "single-choice",
+      "question": "跨过糖酵解终末不可逆关口（PEP → Pyr）的糖异生第一道两步绕行酶组合及其各自所需的辅助因子与核苷酸分别为？",
+      "points": 1,
+      "explanation": "先花 1 ATP 暂时装上 CO₂ 把丙酮酸变“活化态”OAA，再借脱羧之势耗 1 GTP 拉成超高能 PEP。",
+      "difficulty": "medium",
+      "tags": [
+        "第一绕行"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "己糖激酶与 G6Pase"
+        },
+        {
+          "id": "B",
+          "text": "线粒体丙酮酸羧化酶（需生物素，耗 ATP）+ PEP 羧激酶（PEPCK，耗 GTP）"
+        },
+        {
+          "id": "C",
+          "text": "PFK-1 与 FBPase-1"
+        },
+        {
+          "id": "D",
+          "text": "醛缩酶与转酮酶"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q005",
+      "type": "single-choice",
+      "question": "丙酮酸羧化酶（Pyruvate Carboxylase）受哪一个关键代谢物强力别构激活，堪称能量充足切入脂肪供能时开启糖异生的精准信号？",
+      "points": 1,
+      "explanation": "脂肪大量动员产大量乙酰 CoA，一方面关闭 PDH 阻止再烧丙酮酸，一方面激活 PC 大举把丙酮酸引向糖异生。",
+      "difficulty": "medium",
+      "tags": [
+        "别构调节"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "AMP"
+        },
+        {
+          "id": "B",
+          "text": "乙酰 CoA（Acetyl-CoA，必须依赖它几乎才得以高效率运转）"
+        },
+        {
+          "id": "C",
+          "text": "果糖-2,6-二磷酸"
+        },
+        {
+          "id": "D",
+          "text": "丙氨酸"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q006",
+      "type": "single-choice",
+      "question": "如果动物以丙酮酸为起始原料经由胞质型 PEPCK 进行糖异生，线粒体内刚造出来的 OAA 为什么宁愿绕远路先变成“苹果酸”穿出线粒体内膜后再恢复为 OAA？",
+      "points": 2,
+      "explanation": "一箭双雕解决“无 OAA 转运体”及“胞质逆转 1,3-BPG→GAP 极缺 NADH”两大物流难题！",
+      "difficulty": "hard",
+      "tags": [
+        "线粒体穿梭"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "苹果酸不需要载体自由穿透一切细胞"
+        },
+        {
+          "id": "B",
+          "text": "内膜根本没有 OAA 转运体；同时经“OAA→苹果酸出线粒体→再氧化回 OAA”顺便偷偷把线粒体宝贵的 NADH 还原力一并捎带运出到胞质以喂饱逆向 GAPDH 步！"
+        },
+        {
+          "id": "C",
+          "text": "苹果酸比葡萄糖更甜"
+        },
+        {
+          "id": "D",
+          "text": "避免产生 CO₂"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q007",
+      "type": "single-choice",
+      "question": "若换作以血液大量送来的“乳酸（Lactate）”为原料做肝糖异生，肝细胞胞质内 OAA 常常反而改为先转氨成“天冬氨酸”穿梭出线粒体（或不需带出多余 NADH），精巧之处在于？",
+      "points": 2,
+      "explanation": "细胞懂得依据前体带不自带还原力精准切换苹果酸 vs 天冬氨酸两条穿梭桥，令人赞叹。",
+      "difficulty": "hard",
+      "tags": [
+        "线粒体穿梭"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "乳酸本身无电荷"
+        },
+        {
+          "id": "B",
+          "text": "乳酸进入胞质转变为丙酮酸的那一步（LDH 逆行）早已当场在胞质原地生成了足量 NADH！无需再从线粒体多偷渡 NADH 免得胞质失衡"
+        },
+        {
+          "id": "C",
+          "text": "天冬氨酸可直接变成糖原"
+        },
+        {
+          "id": "D",
+          "text": "线粒体停止 ATP 合成"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q008",
+      "type": "single-choice",
+      "question": "在整个肝糖代谢调控网络中，既能猛烈“激活糖酵解限速酶 PFK-1”、又能同一秒狠狠“抑制糖异生限速酶 FBPase-1”的双面神级小分子别构调节剂是？",
+      "points": 1,
+      "explanation": "F-2,6-BP 是防止第 3 步产生“ATP + H₂O → ADP + Pᵢ + 热”无效空转循环的核心统帅。",
+      "difficulty": "easy",
+      "tags": [
+        "F-2,6-BP调控"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "柠檬酸"
+        },
+        {
+          "id": "B",
+          "text": "AMP"
+        },
+        {
+          "id": "C",
+          "text": "果糖-2,6-二磷酸（F-2,6-BP）"
+        },
+        {
+          "id": "D",
+          "text": "丙氨酸"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "q009",
+      "type": "single-choice",
+      "question": "双功能蛋白酶（PFK-2 / FBPase-2）受饥饿信号胰高血糖素触发的 cAMP–PKA 磷酸化修饰之后，胞内 F-2,6-BP 水平及两条肝代谢路径的即时走向为？",
+      "points": 2,
+      "explanation": "胰高血糖素升高要求肝脏立即生产自由葡萄糖往血里放，因而同步停用糖酵解、全开糖异生与糖原分解。",
+      "difficulty": "hard",
+      "tags": [
+        "互逆调控"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "PFK-2 激酶域激活 → F-2,6-BP 暴涨 → 糖酵解狂飙"
+        },
+        {
+          "id": "B",
+          "text": "磷酸化瞬间激活其磷酸酶域 FBPase-2 拆光 F-2,6-BP → PFK-1 刹车关闭糖酵解，解除抑制全开 FBPase-1 狂飙糖异生"
+        },
+        {
+          "id": "C",
+          "text": "两条路径双双彻底瘫痪"
+        },
+        {
+          "id": "D",
+          "text": "糖原合成速度飙升十倍"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q010",
+      "type": "single-choice",
+      "question": "为什么肌肉剧烈运动奔跑后自己产生的乳酸必须送去肝脏做成葡萄糖再运回肌肉（Cori 循环），而肌肉自己不能就地把乳酸变回游离葡萄糖供别处？",
+      "points": 1,
+      "explanation": "肌肉只管专心爆发耗能，重建血糖这种 6 ~P 重资产工程全权外包给肝脏。",
+      "difficulty": "medium",
+      "tags": [
+        "Cori循环"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "肌肉没有醛缩酶"
+        },
+        {
+          "id": "B",
+          "text": "肌肉几乎不表达 PC/PEPCK 及最重要的是彻底缺乏最终释放游离葡萄糖所需的内质网 G6Pase，且短跑缺氧肌肉负担不起耗 6 ATP 的高价重建"
+        },
+        {
+          "id": "C",
+          "text": "乳酸在肌肉内是固态结晶"
+        },
+        {
+          "id": "D",
+          "text": "肌肉细胞膜不让葡萄糖进出"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q011",
+      "type": "single-choice",
+      "question": "肝脏内质网膜内腔特异安置的 6-磷酸葡萄糖酶（G6Pase）如果连同转运体 T1/T2/T3 一旦因遗传突变丧失活性（von Gierke 病），肌肉为何依然保有正常的糖原代谢功能？",
+      "points": 1,
+      "explanation": "骨骼肌与心肌的 G6P 从不出门，根本不需要用到 G6Pase。",
+      "difficulty": "medium",
+      "tags": [
+        "区室隔离"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "肌肉不用葡萄糖"
+        },
+        {
+          "id": "B",
+          "text": "肌肉本来就不靠 G6Pase 释放自由血糖入血；它拆糖原得 G1P → G6P 直接就地投入糖酵解自用"
+        },
+        {
+          "id": "C",
+          "text": "肌肉有两套多余的 G6Pase"
+        },
+        {
+          "id": "D",
+          "text": "肌肉直接用丙氨酸替糖"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q012",
+      "type": "single-choice",
+      "question": "葡萄糖–丙氨酸循环在饥饿与长期耐力跑期间相比单纯的乳酸 Cori 循环，还额外帮外周骨骼肌解决了一个什么极其棘手的安全问题？",
+      "points": 1,
+      "explanation": "既替肌肉把多余毒氨安全托运去肝尿素循环销毁，顺手把三碳链做成葡萄糖寄回来。",
+      "difficulty": "medium",
+      "tags": [
+        "丙氨酸循环"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "增加两倍糖产率"
+        },
+        {
+          "id": "B",
+          "text": "安全无毒地把肌肉拆解氨基酸产生的剧毒“氨基/氨”打包进中性丙氨酸捎往肝脏直接转入尿素循环排泄"
+        },
+        {
+          "id": "C",
+          "text": "节省肝脏 ATP 降为零消耗"
+        },
+        {
+          "id": "D",
+          "text": "产生更多维生素"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q013",
+      "type": "single-choice",
+      "question": "在糖异生第一步丙酮酸羧化酶催化中，作为“第一步花 ATP 临时安插 CO₂ 上去又在第二步 PEPCK 脱掉 CO₂ 拉出 PEP”的巧妙设计中，净固定的二氧化碳分子数是？",
+      "points": 1,
+      "explanation": "这一瞬态羧化—脱羧手法纯为把平庸的丙酮酸借能量升级为热力学高能“预活化中间体”。",
+      "difficulty": "medium",
+      "tags": [
+        "PEPCK机制"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "每分子 PEP 净耗 1 分子 CO₂"
+        },
+        {
+          "id": "B",
+          "text": "净固定数为 0（第一酶安上的那颗碳就是第二酶瞬间踢走的那颗高能离去手柄）"
+        },
+        {
+          "id": "C",
+          "text": "净固定 2 分子 CO₂"
+        },
+        {
+          "id": "D",
+          "text": "产生了 1 分子甲烷"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q014",
+      "type": "single-choice",
+      "question": "临床上为什么长期空腹饥饿容易引发代谢性酮症酸中毒，而肝脏糖异生正常运转反而有助于缓解酸中毒（“减轻饥饿酸中毒”）？",
+      "points": 2,
+      "explanation": "及时清走肌肉/红细胞生成的大量乳酸兼提供维持脑和TCA顺畅的草酰乙酸，减缓酮症酸中毒恶化。",
+      "difficulty": "hard",
+      "tags": [
+        "生理功能"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "糖异生直接吃掉大量 H⁺ 与乳酸/氨基酸酸根且减少过分猛烈的酮体累积"
+        },
+        {
+          "id": "B",
+          "text": "糖异生把丙氨酸变成盐酸"
+        },
+        {
+          "id": "C",
+          "text": "糖异生直接向血液泵碳酸氢钠"
+        },
+        {
+          "id": "D",
+          "text": "糖异生消耗氧气"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "q015",
+      "type": "single-choice",
+      "question": "胰岛素水平占主导的饱餐时刻，对肝脏糖酵解和糖异生各自关口上的四个标志代谢调节信号组合为？",
+      "points": 1,
+      "explanation": "饱餐必须抓紧消耗与储备过剩葡萄糖，绝不允许肝脏自产新血糖叠加高血糖危机。",
+      "difficulty": "medium",
+      "tags": [
+        "互逆调控"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "低 F-2,6-BP、高乙酰 CoA"
+        },
+        {
+          "id": "B",
+          "text": "高 F-2,6-BP、高 F-1,6-BP（激活 PK）、PK 去磷活化；同时抑制 FBPase-1 与降低 PEPCK 基因转录"
+        },
+        {
+          "id": "C",
+          "text": "高 cAMP 激活 PKA"
+        },
+        {
+          "id": "D",
+          "text": "只抑制己糖激酶"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q016",
+      "type": "multiple-choice",
+      "question": "完整构成绕开糖酵解三大不可逆关口（Hexokinase, PFK-1, PK）的四大糖异生专有旁路酶有？",
+      "points": 2,
+      "explanation": "正是这 4 位旁路酶加糖酵解 7 步可逆酶（共 11 步）拼出整条糖异生工程。",
+      "difficulty": "easy",
+      "tags": [
+        "糖异生酶系"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "丙酮酸羧化酶（PC）"
+        },
+        {
+          "id": "B",
+          "text": "磷酸烯醇式丙酮酸羧激酶（PEPCK）"
+        },
+        {
+          "id": "C",
+          "text": "果糖-1,6-二磷酸酶（FBPase-1）"
+        },
+        {
+          "id": "D",
+          "text": "6-磷酸葡萄糖酶（G6Pase）"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "q017",
+      "type": "multiple-choice",
+      "question": "以下哪些生理条件会强烈推高肝脏糖异生通量速率？",
+      "points": 2,
+      "explanation": "激素、底物供应和细胞内别构三线合围拉高糖异生保命血糖。",
+      "difficulty": "medium",
+      "tags": [
+        "糖异生调节"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "隔夜饥饿与长期禁食（低血糖导致胰高血糖素上升、胰岛素骤降）"
+        },
+        {
+          "id": "B",
+          "text": "长时间大强度运动后肌肉大量回送乳酸与丙氨酸进入肝脏"
+        },
+        {
+          "id": "C",
+          "text": "持续大量脂肪动员产生的过量乙酰 CoA（强烈激活丙酮酸羧化酶并抑制 PDH）"
+        },
+        {
+          "id": "D",
+          "text": "糖皮质激素（皮质醇）应激长期诱导 PEPCK 等糖异生酶基因表达"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "q018",
+      "type": "multiple-choice",
+      "question": "关于 G6P → 游离葡萄糖 这一糖异生终末步骤的亚细胞精微细节，正确的有？",
+      "points": 2,
+      "explanation": "ER 膜隔离使得糖酵解主阵地胞质里面的 G6P 绝不被盲目切掉磷酸漏跑。",
+      "difficulty": "hard",
+      "tags": [
+        "G6Pase机理"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "G6Pase 催化位点并不直接露在细胞质，而镶嵌于肝肾细胞内质网（ER）膜内腔面"
+        },
+        {
+          "id": "B",
+          "text": "依赖专职转运体 T1 送入 G6P 进内质网腔水解，再用 T2/T3 把葡萄糖和磷酸运出至细胞质"
+        },
+        {
+          "id": "C",
+          "text": "仅存在于具有维持全身血糖重任的肝脏与肾脏皮质细胞"
+        },
+        {
+          "id": "D",
+          "text": "若果糖直接替换 G6P 亦可被同一活性袋水解"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q019",
+      "type": "true-false",
+      "question": "由于糖异生中间共享了糖酵解 7 个可逆酶，因此若某位患者遗传性缺失“磷酸甘油酸激酶”或“烯醇化酶”，他的细胞不仅无法运行糖酵解，糖异生也将同步彻底报废。",
+      "points": 1,
+      "explanation": "双向共用的 7 步酶缺一不可，正逆两路都会卡死在同一瓶颈。",
+      "difficulty": "medium",
+      "tags": [
+        "双向共用酶"
+      ],
+      "answer": true
+    },
+    {
+      "id": "q020",
+      "type": "true-false",
+      "question": "脂肪水解释放出的那一部分三碳“甘油（Glycerol）”骨架同样不能在动物体内转化为葡萄糖。",
+      "points": 1,
+      "explanation": "错了！甘油经甘油激酶和甘油-3-磷酸脱氢酶变成 DHAP 后只需接上果糖-1,6-二磷酸酶半程路即可顺畅合成新葡萄糖！不能生糖的只是长链偶数碳脂肪酸部分。",
+      "difficulty": "medium",
+      "tags": [
+        "生糖前体"
+      ],
+      "answer": false
+    },
+    {
+      "id": "q021",
+      "type": "fill-in-the-blank",
+      "question": "在肝脏中，把同一条双功能调节酶（PFK-2 / FBPase-2）合成为高浓度____（写简称如 F-2,6-BP），能同步实现强烈开启糖酵解 PFK-1 并彻底封锁糖异生 FBPase-1 的镜像控制。",
+      "points": 1,
+      "explanation": "F-2,6-BP 是动物界糖碳流向最灵敏的双向拨动开关。",
+      "difficulty": "easy",
+      "tags": [
+        "F-2,6-BP"
+      ],
+      "answer": "F-2,6-BP",
+      "acceptableAnswers": [
+        "F-2,6-BP",
+        "果糖-2,6-二磷酸",
+        "F2,6BP"
+      ]
+    },
+    {
+      "id": "q022",
+      "type": "fill-in-the-blank",
+      "question": "动物肌肉无氧运动生成乳酸后入血送往肝脏通过糖异生再制成葡萄糖回输肌肉的跨器官代谢大循环称为____循环。",
+      "points": 1,
+      "explanation": "以 1947 年诺贝尔生理学或医学奖得主 Carl 和 Gerty Cori 夫妇命名。",
+      "difficulty": "easy",
+      "tags": [
+        "Cori循环"
+      ],
+      "answer": "Cori",
+      "acceptableAnswers": [
+        "Cori",
+        "科里",
+        "乳酸"
+      ]
+    }
+  ]
+}

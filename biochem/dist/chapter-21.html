@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第21章 生物氧化与氧化磷酸化 · 生物化学</title>
+<link rel="canonical" href="https://biochem.chemistryatlas.xyz/chapter-21.html">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="content.css">
+<link rel="stylesheet" href="biochem-labs.css">
+</head>
+<body>
+<header class="topbar">
+<a class="brand" href="index.html"><span class="mark">B</span><span>生物化学 · Memory Atlas</span></a>
+<label class="search">⌕ <input id="global-search" placeholder="搜索笔记、中文名或英文名…"><kbd>⌘ K</kbd></label>
+<button id="theme">◐</button>
+</header>
+<aside class="sidebar">
+<nav>
+<p class="nav-label">自学空间</p>
+<a href="index.html">◫　学习总览</a>
+<a href="lesson-01.html">01　章节学习</a>
+<a href="recall.html">↻　主动回忆</a>
+<a href="practice.html">✓　练习中心</a>
+<a href="terms.html">Aa　双语词条库</a>
+<p class="nav-label">当前章节</p>
+<a href="chapter-02.html">02　氨基酸</a>
+<a href="chapter-03.html">03　蛋白质的结构</a>
+<a href="chapter-04.html">04　蛋白质的功能</a>
+<a href="chapter-05.html">05　性质与研究方法</a>
+<a href="chapter-06.html">06　核苷酸</a>
+<a href="chapter-07.html">07　核酸的结构与功能</a>
+<a href="chapter-08.html">08　核酸的性质与研究方法</a>
+<a href="chapter-09.html">09　酶学概论</a>
+<a href="chapter-10.html">10　酶动力学</a>
+<a href="chapter-11.html">11　酶的催化机制</a>
+<a href="chapter-12.html">12　核酶</a>
+<a href="chapter-13.html">13　酶活性的调节机制</a>
+<a href="chapter-14.html">14　维生素与辅酶</a>
+<a href="chapter-15.html">15　酶的应用及研究方法</a>
+<a href="chapter-16.html">16　糖类</a>
+<a href="chapter-17.html">17　脂质与生物膜</a>
+<a href="chapter-18.html">18　激素与信号转导</a>
+<a href="chapter-19.html">19　代谢总论</a>
+<a href="chapter-20.html">20　生物能学</a>
+<a class="active" href="chapter-21.html">21　生物氧化与氧化磷酸化</a>
+<a href="chapter-22.html">22　消化与吸收</a>
+<a href="chapter-23.html">23　糖酵解</a>
+<a href="chapter-24.html">24　柠檬酸循环（TCA）</a>
+<a href="chapter-25.html">25　磷酸戊糖途径（PPP）</a>
+<a href="chapter-26.html">26　糖异生</a>
+<a href="chapter-27.html">27　光合作用</a>
+<a href="chapter-28.html">28　糖原代谢</a>
+</nav>
+<div class="privacy"><b>●　私人知识库</b><small>仅所有者可访问</small></div>
+</aside>
+<main class="workspace article">
+<a class="back" href="lesson-01.html">← 返回章节学习</a>
+<header class="article-head">
+<p class="eyebrow">CHAPTER 21 · BIOLOGICAL OXIDATION & OXPHOS</p>
+<h1>生物氧化与氧化磷酸化：电子传递链、化学渗透与旋转马达 ATP 合酶</h1>
+<p>如果把燃料直接烧掉，几千焦耳的热量瞬间把细胞烧焦；而线粒体内膜将这一巨大还原电位差拆分进由 FMN、铁硫簇、泛醌、血红素和铜中心接力的精密“电子瀑布”里，步步泵出质子蓄积成跨膜电化学电池，最终驱使堪称地球最小分子旋转蒸汽机——F₁F₀-ATP 合酶旋出海量 ATP。本章完整阐释呼吸链组装、化学渗透定量证据、旋转结合变构及各类毒物与棕色脂肪解偶联的调控机理。</p>
+<div><span>呼吸链 Complex I-IV</span><span>Q 循环与蒸汽机模型</span><span>化学渗透质子动力势</span><span>F1F0 旋转催化</span><span>抑制剂与 UCP1 解偶联</span></div>
+</header>
+
+<section>
+<h2 id="bio-oxidation-carriers">1. 生物氧化特性与呼吸链电子传递载体的化学武装</h2>
+<p>活细胞内将有机物质脱氢、失电子直至与氧结合生成水释放自由能的氧化反应称为<strong>生物氧化（biological oxidation）</strong>。与体外火焰燃烧共享相同始末化学本质（总失电子/得氧与总释放自由能严格遵循 Hess 定律完全一致）不同，生命体绝不容忍骤燃高温，而是演化出温和常压、多酶多步拆解、将能量精确打包为 ATP 而非白白化作废热的精微流程。</p>
+<p>在线粒体内膜执行有氧呼吸<strong>电子传递链（ETC / 呼吸链）</strong>的成员包含四大可移动与膜镶嵌电子中继武器，依标准还原电位 <em>E</em>°′ 由负到正（−0.32 V → +0.816 V）精密排布：① <strong>NAD⁺ 与可溶烟酰胺脱氢酶</strong>（仅执行单步 2 电子氢负离子 :H⁻ 转移生成 NADH）；② <strong>FMN/FAD 黄素脱氢酶</strong>（可容忍单电子半醌态与双电子全还原态，承担从严格 2e⁻ 向后续单电子传递的“转接变压器”）；③ <strong>泛醌（CoQ / UQ，脂溶性移动穿梭者）</strong>——带有极长异戊二烯疏水尾自由泳动于脂双层核心，同样跨越 QH• 半醌与 QH₂ 双电子态汇集来自复合物 I 和 II 的电子；④ <strong>铁硫蛋白（Fe-S 簇）与细胞色素类（Cytochromes b, c₁, c, a, a₃）</strong>——均靠中心 Fe³⁺/Fe²⁺ 可逆变价严格执行<strong>单电子（1e⁻）传递</strong>（其中<strong>细胞色素 c</strong> 为水溶性外周膜蛋白在膜间隙来回搬运电子；细胞色素 a/a₃ 尚配备 Cu<sub>A</sub>/Cu<sub>B</sub> 铜离子中心用于接通终末分子氧）。</p>
+<div class="figure-card"><img src="assets/21-nad-fadh-coq.webp" alt="脂溶性泛醌CoQ经半醌自由基中间体接受两个电子与两个质子变为CoQH2"><p>泛醌 CoQ 的自由基桥梁作用：既能从复合物 I/II 成对接收 2e⁻，又凭借稳定半醌自由基分次向单电子铁硫簇与血红素交接电子，并在递送中直接触发跨膜质子耦合。</p></div>
+<div class="figure-card"><img src="assets/21-iron-sulfur-clusters.webp" alt="2Fe-2S和4Fe-4S等非血红素铁硫簇配位几何图解"><p>铁硫簇（Fe–S Centers）：蛋白质半胱氨酸巯基（有时伴组氨酸）固定非血红素铁与无机硫构成的笼状簇，虽然含多颗铁原子，整体每轮往往严格执行 1 个电子跃迁。</p></div>
+<div class="figure-card"><img src="assets/21-heme-types-abc.webp" alt="细胞色素b、c与aa3中分别搭载的Heme b、共价结合Heme c与甲酰长链Heme a对比"><p>三类细胞色素血红素辅基指纹对比：Heme b（同血红蛋白）非共价结合；Heme c 藉 Cys 硫醚共价焊死于 Cyt c/c₁；Heme a 带有长异戊二烯尾与甲酰基大幅拉高还原电位直指 O₂。</p></div>
+</section>
+
+<section>
+<h2 id="etc-complexes">2. 呼吸链四大超分子复合体、超复合体及质子泵机制</h2>
+<p>生物化学家先后依靠测量各载体 <em>E</em>°′ 排序（电子流顺 <em>E</em>°′<sub>低</sub>→<em>E</em>°′<sub>高</sub>）、无氧/加抑制剂光谱吸光度交叉点扫描、以及用去垢剂温和拆解再于人工脂质体分别重组测活，精确测定了呼吸链四大巨型复合体（现代冷冻电镜与天然电泳更进一步证明 I、III₂、IV 常直接组装为贴近相连加快传递且抑制 ROS 泄露的超分子<strong>呼吸体 Respirasome</strong>）：</p>
+<ul>
+<li><strong>复合体 I（NADH–CoQ 还原酶）</strong>：L 形巨兽，接收 NADH 的 2 电子经 FMN 与 7 个以上 Fe-S 簇传给泛醌 CoQ，同步将 <strong>4 H⁺</strong> 从基质（N 侧）泵入膜间隙（P 侧）。它如何用远程电子跃迁推动跨越几十埃的质子泵？结构生物学揭示了一座令人拍案叫绝的<strong>“分子蒸汽机（steam engine）”活塞机制</strong>：亲水臂氧化还原引发构象位移推拉一根横贯膜域背部的长达十纳米的水平 <strong>HL 螺旋长活塞杆</strong>，同步翘动三个跨膜质子半通道的不连续跨膜螺旋开合，每循环同步泵出 3 个质子外加界面通道 1 个（共 <strong>4 H⁺</strong>）！</li>
+<li><strong>复合体 II（琥珀酸–CoQ 氧化还原酶 / 琥珀酸脱氢酶）</strong>：正是直接镶嵌于内膜的 TCA 循环第 6 步酶！将琥珀酸氧化电子经 FAD 与 Fe-S 簇（内含稳定防自由基泄露的 Heme b）顺手送入 CoQ 池。因这段电位落差过小不足以跨膜泵送任何质子（<strong>0 H⁺</strong>），FADH₂ 途径总共仅泵 4+2 = 6 H⁺。</li>
+<li><strong>复合体 III（CoQH₂–细胞色素 c 还原酶 / Cyt bc₁ 复合体）</strong>：二聚体酶把脂溶性双电子载体 QH₂ 中的电子转交给水溶性单电子载体 Cyt c（含 Rieske Fe-S、Cyt b<sub>L</sub>/b<sub>H</sub>、Cyt c₁）。为解决“2e⁻ 变 1e⁻”与高效率质子跨膜运输难题，它运行精妙绝伦的<strong>Q 循环（Q cycle）</strong>：第一分子 QH₂ 在 Q<sub>o</sub> 位点氧化释放 2 H⁺ 到 P 侧，两个电子一分为二——1 个电子走高电位支经 Rieske Fe-S → Cyt c₁ → 还原 1 分子 Cyt c；另 1 个电子走低电位支穿过 b<sub>L</sub> → b<sub>H</sub> 到达基质侧 Q<sub>i</sub> 位点把另一枚备用的氧化态 Q 半还原成半醌 Q•⁻；第二分子 QH₂ 在 Q<sub>o</sub> 再氧化一次释放另 2 H⁺（累计 P 侧 net 净增 <strong>4 H⁺</strong>）并产出第 2 份 Cyt c，而第二个低电位电子刚好把 Q<sub>i</sub> 上的半醌完全还原并从基质吸收 2 H⁺ 再生回 1 分子 QH₂！净账本完美定格：每传递 2e⁻ 从 QH₂ 到 2 Cyt c，即吸自基质 2 H⁺ 并向膜间隙排放 <strong>4 H⁺</strong>！</li>
+<li><strong>复合体 IV（细胞色素 c 氧化酶）</strong>：通过 <strong>Cu<sub>A</sub>、Heme a 与 Heme a₃–Cu<sub>B</sub> 双核活性中心</strong>谨慎收集来自 Cyt c 的 4 个连续单电子，把 1 分子 O<sub>2</sub> 毫发无损地四电子完全还原成 2 分子无毒水（严防剧毒超氧与过氧化氢自由基脱靶逃逸），同时借助水分子连成一串连续氢键网络构成的“质子导线”——<strong>Grotthus 质子跳跃接力机制（Grotthus mechanism）</strong>——净向膜间隙再泵出每 2e⁻ <strong>2 H⁺</strong>！</li>
+</ul>
+<div class="figure-card"><img src="assets/21-etc-redox-cascade.webp" alt="NADH与FADH2沿着三大自由能落差位点（I/III/IV）逐步释放自由能的电位台阶图"><p>电子传递热力学台阶：电子顺标准还原电位爬升释放的巨大 Δ<em>G</em>°′ 主要集中在 <strong>复合体 I、III、IV</strong> 三个能隙跌落处，恰与体内实测的三大 ATP 偶联泵质子位点一一重合。</p></div>
+<div class="figure-card"><img src="assets/21-etc-full-membrane.webp" alt="线粒体内膜呼吸链复合体I至IV电子流动路线与质子跨膜泵送全貌"><p>线粒体内膜 ETC 完整流路：两条平行输入道（NADH 走 I，琥珀酸/脂酰 CoA 等走 II）共同汇入泛醌 CoQ 池，而后串行经 III、移动蛋白 Cyt c 和 IV 汇于终末受体 O₂。</p></div>
+<div class="figure-card"><img src="assets/21-respirasome.webp" alt="由Complex I、Complex III二聚体与Complex IV共聚组成的线粒体呼吸体三维结构"><p>超分子呼吸体（Respirasome）：I + III₂ + IV 直接抱团装配提高 CoQ 与 Cyt c 局部迁移速率并封堵危险 ROS 生成。</p></div>
+<div class="figure-card"><img src="assets/21-complex-i-steam-engine.webp" alt="复合体I通过长水平HL螺旋活塞驱动多个质子半通道同步泵送的蒸汽机模型"><p>复合体 I“分子蒸汽机”机械耦合：亲水臂氧化还原能推拉横卧螺旋 HL，同时扭转膜域三个离散质子泵通道完成 4 H⁺ 外排。</p></div>
+<div class="figure-card"><img src="assets/21-q-cycle.webp" alt="复合体III利用双路径Q循环分流电子并向膜间隙净释放4H+的分子周期"><p>Q 循环拓扑：把 QH₂ 释放的两粒电子拆入高（至 Cyt c）、低（循环回 Q<sub>i</sub>）两条轨道，两轮净消耗 1 分子 QH₂ 向膜间隙精确净排 4 H⁺。</p></div>
+<div class="figure-card"><img src="assets/21-complex-iv-flow.webp" alt="细胞色素c氧化酶Complex IV内部CuA-Heme a-Heme a3/CuB中心将O2彻底还原为H2O"><p>复合体 IV 内部精细电路与质子 Grotthus 跳步：绝不允许半还原过氧化物脱离活性袋，每次 2e⁻ 从 Cyt c 进入顺水泵出 2 H⁺ 并消耗基质质子生成水。</p></div>
+<div class="figure-card"><img src="assets/21-grotthus-mechanism.webp" alt="Grotthus质子跳跃机制通过氢键连成连续水分子链快速穿膜传导质子"><p>Grotthus 质子“接力跳步”机制：复合体 IV 的 D-通道与 K-通道内排列着有序水分子链，只需氢键化学键顺序重排即可瞬间在膜两侧递交净质子，无需整颗 H₃O⁺ 笨重扩散。</p></div>
+</section>
+
+<section>
+<h2 id="chemiosmotic-atp-synthase">3. 化学渗透假说与 Boyer 分子旋转马达 ATP 合酶</h2>
+<p>整整三十年间，生物化学界都在线粒体碎渣里徒劳搜寻类似糖酵解 1,3-BPG 那样的共价“高能化学中间体”而全军覆没。1961 年英国孤胆科学家 Peter Mitchell 提出颠覆性的<strong>化学渗透假说（Chemiosmotic Hypothesis, 1978 诺奖）</strong>：<strong>根本不存在共价高能中间体！电子传递释放的自由能全部用来逆浓度与电荷将质子泵出紧闭的内膜，在线粒体内膜两侧蓄积成一道可观的跨膜质子电化学梯度——质子动力势（Proton Motive Force, <em>pmf</em>）：Δ<em>p</em> 兼含化学浓度差（ΔpH）与跨膜电位差（Δψ）两股合力！</strong></p>
+<div class="formula">Δ<i>G</i><sub>H⁺</sub> = <i>RT</i> ln([H⁺]<sub>P</sub> / [H⁺]<sub>N</sub>) + <i>Z F</i> Δ<i>ψ</i> = 2.3 <i>RT</i> ΔpH + <i>F</i> Δ<i>ψ</i></div>
+<p>三条硬核铁证一锤定音确立了化学渗透：第一，给耗竭氧气的完整线粒体突然脉冲注 O₂，电表瞬间测出膜外酸化飙升然后慢慢回落；第二，Racker 与 Stoeckenius 将纯化嗜盐古菌<strong>光驱动质子泵视紫红质（bacteriorhodopsin）</strong>与纯化线粒体 ATP 合酶共同嵌进人工脂质体——仅仅打光照射（彻底无任何呼吸链蛋白或食物！），单靠光泵制造的质子梯度就源源不断产出了 ATP！第三，给无氧密闭线粒体瞬间施行外部 pH 骤降（pH 9→7）配合缬氨霉素诱导 K⁺ 外流制造人为电势差，瞬间催生出 ATP！</p>
+<div class="figure-card"><img src="assets/21-chemiosmotic-pmf.webp" alt="质子泵建立膜间隙P侧富质子正电与基质N侧低质子负电的质子动力势"><p>线粒体电化学电池：泵出的质子令膜间隙（P 侧）既更酸又带正电，两项自由能共同驱动质子顺梯流回基质做功。</p></div>
+<p>紧接着谁来兑现这道质子流？大名鼎鼎的 <strong>F₁F₀-ATP 合酶（复合体 V）</strong>登场——结构分裂为两大严丝合缝的旋转机械组件：跨膜嵌合的质子马达底座 <strong>F₀</strong>（字母 o 纪念其受<strong>寡霉素 oligomycin</strong> 专一阻断，由 <em>ab</em>₂<em>c</em><sub>10–14</sub> 亚基组成，其中 <em>c</em> 环为旋转转子）与突向线粒体基质的球状催化头 <strong>F₁</strong>（由六个 <strong>α₃β₃</strong> 交替花瓣围绕不对称中央曲轴 <strong>γ</strong> 加上 δ、ε 组成）。</p>
+<p>1997 年诺贝尔化学奖得主 Paul Boyer 破译的<strong>结合变构机制（Binding Change Mechanism）与旋转催化</strong>解开了生命合成 ATP 最大的热力学惊喜：<strong>其实在 F₁ 催化位点紧紧咬合的表面，ADP + P<sub>i</sub> 自发缩合成 ATP 的平衡常数几乎就是 1（几乎不需额外能量推压就自发合成好了！）——真正高难度卡死整个反应、迫切需要消耗质子梯度能量去强行做功的一步，竟是把紧紧粘在催化口袋里的成品 ATP“暴力抠出来”！</strong>当质子顺着电化学梯度穿过 <em>a</em> 亚基半通道结合到旋转环 <strong><em>c</em> 亚基保守的天冬氨酸（Asp/Glu）负电羧基</strong>将其电荷中和后，被中和了的 <em>c</em> 环就能滑进疏水脂双层绕圈转上一周，直到转到出口通道遇到基质低 H⁺ 环境交还质子复原负电（确保单向不可逆旋转！）；旋转 <em>c</em> 环拖着中央弯曲不对称的 <strong>γ 轴</strong>在静止固定的 <strong>α₃β₃</strong> 定子内部每 120° 强行拨转一次，令三个 β 催化亚基严格依次轮流经历三种截然不同的构象循环：<strong>O 态（Open 开放释放旧 ATP 并接纳新 ADP+P<sub>i</sub>）→ L 态（Loose 松散握持等待）→ T 态（Tight 紧密挤压强制把 ADP+P<sub>i</sub> 压合成 ATP）→ 再次转回 O 态撬松释放 ATP</strong>！这一震撼机制不仅被 <sup>18</sup>O 同位素水分子彻底交换试验（证明逆转平衡迅速达成）证实，日本科学家 Yoshida 与 Noji 更用共聚焦显微镜亲眼在微玻片上拍到单分子 F₁-ATP 酶水解 ATP 时驱动连在 γ 轴顶端的荧光肌动蛋白细丝像螺旋桨一样逆时针狂转！</p>
+<div class="figure-card"><img src="assets/21-atp-synthase-architecture.webp" alt="细菌与哺乳动物线粒体F1F0-ATP合酶各亚基组成与质子转子-定子构型"><p>F₁F₀-ATP 合酶分子马达解剖：旋转部分（<em>c</em> 环 + γ/ε 中心轴）在定子（<em>ab</em>₂δ/OSCP 固定臂 + α₃β₃ 六聚花冠）内顺质子流高速空转机械做功。</p></div>
+<div class="figure-card"><img src="assets/21-c-ring-rotor.webp" alt="质子通过a亚基半通道中和c亚基Asp羧基驱使c环单向旋转的棘轮模型"><p>质子机械棘轮原理：带负电的 <em>c</em> 亚基 Asp 绝对不能闯入疏水脂双层；只有从 P 侧接获质子电荷中和后才能向右滑出旋转一圈，抵达 N 侧开口立即脱去质子实现定向扭矩输出。</p></div>
+<div class="figure-card"><img src="assets/21-binding-change-rotation.webp" alt="Paul Boyer结合变构模型：γ轴每旋转120度推动三个β亚基按O-L-T构象循环切换"><p>结合变构三态交响曲：任一时刻 α₃β₃ 的三个 β 活性位点分别处于开放（O）、松散（L）和紧密（T）态；γ 轴每扭转 120° 同步切换三者，每整圈 360° 精确产出 3 分子 ATP。</p></div>
+<div class="figure-card"><img src="assets/21-o18-exchange-actin-proof.webp" alt="贴壁F1-ATPase旋转驱动荧光标记肌动蛋白丝逆时针旋转的经典单分子物理实证"><p>旋转马达眼见为实：将 F₁ 锚于载玻片并把荧光标记肌动蛋白长丝架在 γ 轴顶端，显微镜直接捕捉到单分子步进 120° 的高速涡轮旋转。</p></div>
+</section>
+
+<section>
+<h2 id="inhibitors-uncouplers-po">4. P/O 比核算、氧化磷酸化抑制剂及棕色脂肪解偶联产热</h2>
+<p>核算 1 分子 NADH 与 FADH₂ 究竟换来多少 ATP，切不可遗漏内膜的<strong>腺苷酸转位酶（ATP-ADP translocase）与磷酸载体</strong>费用！由于胞浆膜间隙偏正电而基质偏负电，把带 4 个负电的 ATP⁴⁻ 换出线粒体换进带 3 个负电的 ADP³⁻ 相当于净向基质丢掉 1 个负电荷（等效流进 <strong>1 H⁺</strong> 驱动 P<sub>i</sub>/H⁺ 同向转运）。于是合成 1 分子胞质可用 ATP 总共须向基质交税约 <strong>~3 H⁺（转动 c 环合成）+ 1 H⁺（跨膜转运排出）= 4 H⁺</strong>！而复合体 I、III、IV 分别向膜外泵出 4、4、2 共 <strong>10 H⁺/NADH</strong> 与 4+2 = <strong>6 H⁺/FADH₂</strong>，据此精准落定现代标准 P/O 比：<strong>1 NADH ≈ 10/4 = 2.5 ATP；1 FADH₂ ≈ 6/4 = 1.5 ATP</strong>！</p>
+<p>围绕电子流、质子通道与转位蛋白三处靶点的强力抑制剂和<strong>解偶联剂（uncouplers）</strong>既为生化研究立下汗马功劳，也揭示了生理产热奥秘：</p>
+<div class="figure-card"><img src="assets/21-oxphos-inhibitors-map.webp" alt="呼吸链与氧化磷酸化四类抑制剂与解偶联剂精确作用位点全景图"><p>氧化磷酸化扰动图谱：必须严密区分（1）切断电子传递（鱼藤酮、抗霉素 A、氰化物）；（2）塞死 ATP 合酶质子通道（寡霉素）；（3）破坏质子梯度短路产热（DNP、FCCP、UCP1）；（4）卡死 ATP/ADP 外运（苍术苷）。</p></div>
+<div class="figure-card"><img src="assets/21-dnp-uncoupler.webp" alt="2,4-二硝基苯酚（DNP）作为亲脂质子穿梭载体跨过内膜直接摧毁pmf梯度"><p>人工化学解偶联剂 DNP 机制：因带硝基大共轭苯环结构，质子化中性态与去质子化阴离子态均能自由穿溶脂双层，像疯狂穿梭的小船把膜外 H⁺ 空手运回基质放空，导致电子链失去背压狂耗氧发热却产不出半颗 ATP。</p></div>
+<p>千万别以为解偶联全是致毒坏事——冬眠动物、人类新生儿肩胛间的<strong>棕色脂肪组织（Brown Adipose Tissue, BAT，富含密集线粒体而呈棕色）</strong>以及早春能在冰雪覆盖下自己开花发热融雪引虫授粉的<strong>臭菘（Eastern skunk cabbage）</strong>，偏偏巧妙利用天然解偶联来实现非战栗产热保命！寒冷刺激交感神经向棕色脂肪细胞释放去甲肾上腺素 → 激活 PKA → 水解脂肪放出大量游离脂肪酸（FFA）→ 一方面当作燃料喂饱呼吸链，另一方面直接开启线粒体内膜上特有的<strong>解偶联蛋白 1（UCP1 / 产热素 Thermogenin）</strong>质子漏洞，把氧化释出的全部能量瞬间精准转化为救命体热；而植物臭菘则直接动用对鱼藤酮不敏感的交替 NADH 脱氢酶以及对氰化物彻底免疫的<strong>交替氧化酶</strong>绕过质子泵，把电子能量直接释放为温热香气挥发。</p>
+<div class="figure-card"><img src="assets/21-ucp1-thermogenin.webp" alt="棕色脂肪内去甲肾上腺素刺激UCP1产热素开启质子泄漏直接将呼吸能量转化为体热"><p>新生儿和冬眠哺乳动物产热防冻机制：交感神经唤醒游离脂肪酸并启动 UCP1 产热素打开质子短路孔道，把质子电化学梯度化为救命热量。</p></div>
+<div data-biochem-lab="oxphos-etc" class="lab-box"></div>
+</section>
+
+<section id="ch21-summary">
+<h2>5. 呼吸链各复合体参数与氧化磷酸化抑制机制总结表</h2>
+<div class="compare-table-wrap"><table class="compare-table">
+<thead><tr><th>组件 / 干扰类别</th><th>包含核心辅基 / 靶点</th><th>泵出 H⁺ (每 2e⁻) / 生理表现</th><th>专一抑制剂 / 关键机理特征</th></tr></thead>
+<tbody>
+<tr><td><b>复合体 I</b><small>NADH-CoQ 还原酶</small></td><td>FMN、多个 Fe-S 簇</td><td><strong>4 H⁺</strong>（靠水平 HL 螺旋蒸汽机活塞效应）</td><td>鱼藤酮（Rotenone）、阿米妥、杀粉蝶菌素阻断向 CoQ 传递</td></tr>
+<tr><td><b>复合体 II</b><small>琥珀酸脱氢酶</small></td><td>FAD、3 个 Fe-S 簇、Heme b</td><td><strong>0 H⁺</strong>（兼任 TCA 循环第 6 步酶）</td><td>丙二酸竞争结合底物位点；萎锈灵阻断电子输出</td></tr>
+<tr><td><b>复合体 III</b><small>Cyt bc₁ 复合体</small></td><td>Rieske Fe-S、Cyt b<sub>L</sub>/b<sub>H</sub>、Cyt c₁</td><td><strong>4 H⁺</strong>（Q 循环分流双电子逐级还原 2 Cyt c）</td><td>抗霉素 A（阻断 Q<sub>i</sub> 位点）；粘噻唑菌素（阻断 Q<sub>o</sub>）</td></tr>
+<tr><td><b>复合体 IV</b><small>Cyt c 氧化酶</small></td><td>Cu<sub>A</sub>、Heme a、Heme a₃–Cu<sub>B</sub></td><td><strong>2 H⁺</strong>（4e⁻ 还原 O₂ → 2 H₂O，Grotthus 水链）</td><td>氰化物（CN⁻）、CO、叠氮化物（N₃⁻）锁死 O₂ 还原中心</td></tr>
+<tr><td><b>复合体 V</b><small>F₁F₀-ATP 合酶</small></td><td>F₀(<em>ab</em>₂<em>c</em><sub>10-14</sub>) + F₁(α₃β₃γδε)</td><td>耗 ~3 H⁺ 旋转 120° 释放 1 ATP (+1 H⁺ 转出 = <strong>4 H⁺</strong>)</td><td>寡霉素（Oligomycin）阻塞 F₀ 质子流并借高 pmf 反压拖停整个 ETC</td></tr>
+<tr><td><b>解偶联与转运阻断</b></td><td>内膜质子透性 / ATP-ADP 转位酶</td><td>解偶联使耗 O₂ 狂飙但 <strong>ATP=0</strong>、狂产热</td><td>DNP/FCCP、天然 UCP1 产热素 / 苍术苷（Atractyloside）卡死转运</td></tr>
+</tbody></table></div>
+</section>
+
+<section class="next-step">
+<p class="eyebrow">CONTINUITY</p>
+<h2>知识衔接与巩固</h2>
+<p>梳理完本章代谢机理、反应路线图与对照总表后，建议立刻完成章节测验核验掌握度。</p>
+<a class="primary" href="chapter-22.html">进入第22章 →</a>
+</section>
+<section id="chapter-quiz">
+<h2>章节测验</h2>
+<p><a href="https://quiz.chemistryatlas.xyz/index.html?quiz=BIOC-L21">第21章测验：生物氧化与氧化磷酸化（22题） →</a></p>
+<p>涵盖代谢步序推导、热力学与穿梭定量计算、病理/毒理机理分析及激素调控，交卷即附详尽逐题解析。</p>
+</section>
+</main>
+<script src="script.js"></script>
+<script src="biochem-labs.js"></script>
+</body>
+</html>

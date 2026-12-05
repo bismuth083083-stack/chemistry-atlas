@@ -1,0 +1,627 @@
+{
+  "id": "BIOC-L43",
+  "title": "基因表达调控",
+  "description": "对应第43章笔记的22题练习：lac/ara/trp 操纵子与衰减、λ 噬菌体 cI/Cro 开关与 SOS 解除阻遏、核糖开关、组蛋白乙酰/甲基化与 CpG 岛调控、增强子成环及 miRNA/siRNA/IRP-IRE 调控。",
+  "subject": "biochemistry",
+  "chapter": "Chapter 43 · 基因表达调控",
+  "version": "1.0.0",
+  "totalPoints": 26,
+  "selection": {
+    "mode": "fixed"
+  },
+  "sources": [
+    {
+      "title": "基因表达调控 · Chemistry Atlas 笔记",
+      "url": "https://biochem.chemistryatlas.xyz/chapter-43.html",
+      "role": "章节知识体系"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "type": "single-choice",
+      "question": "大肠杆菌乳糖操纵子（lac operon）中，编码 β-半乳糖苷酶、半乳糖苷透性酶与硫代半乳糖苷转乙酰基酶的三个结构基因排列顺序是：",
+      "points": 1,
+      "explanation": "lac 操纵子受单一启动子 P_lac 调控，按 lacZ（β-半乳糖苷酶）- lacY（透性酶）- lacA（转乙酰酶）顺序转录一条多顺反子 mRNA。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "lacA - lacY - lacZ"
+        },
+        {
+          "id": "B",
+          "text": "lacZ - lacY - lacA"
+        },
+        {
+          "id": "C",
+          "text": "lacI - lacZ - lacA"
+        },
+        {
+          "id": "D",
+          "text": "lacY - lacZ - lacI"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q002",
+      "type": "single-choice",
+      "question": "真正与大肠杆菌乳糖阻遏蛋白（LacI）结合并诱导其构象变化而从操纵基因（O）解离的天然生理诱导剂是：",
+      "points": 1,
+      "explanation": "天然真正效应分子是异乳糖（Allolactose）；实验室常用的非代谢型强诱导剂是异丙基-β-D-硫代半乳糖苷（IPTG）。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "乳糖本身（4-O-β-D-吡喃半乳糖-D-葡萄糖）"
+        },
+        {
+          "id": "B",
+          "text": "由微弱本底水平的 β-半乳糖苷酶将乳糖异构化生成的异乳糖（Allolactose，1,6-糖苷键）"
+        },
+        {
+          "id": "C",
+          "text": "葡萄糖-6-磷酸"
+        },
+        {
+          "id": "D",
+          "text": "cAMP（环腺苷酸）"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q003",
+      "type": "single-choice",
+      "question": "当培养基中同时存在葡萄糖和乳糖时，大肠杆菌表现为“二次生长”（diauxic growth），优先耗尽葡萄糖后才开启 lac 操纵子高表达，这一葡萄糖效应的分子机制是：",
+      "points": 1,
+      "explanation": "lac 操纵子的完全高效表达受到双重调控：既需有乳糖解除 LacI 负调控，又需无葡萄糖使胞内 cAMP 升高并与 CAP 蛋白结合发挥正调控（招募 RNA Pol α-CTD）。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "葡萄糖直接结合并降解 LacZ 蛋白"
+        },
+        {
+          "id": "B",
+          "text": "高葡萄糖抑制腺苷酸环化酶使胞内 cAMP 水平极低，导致 CAP/CRP 无法形成活性二聚体结合 P_lac 上游，同时阻遏诱导物进入（inducer exclusion）"
+        },
+        {
+          "id": "C",
+          "text": "高葡萄糖激活 LacI 的甲基化"
+        },
+        {
+          "id": "D",
+          "text": "葡萄糖促进核糖体优先翻译 lacA"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q004",
+      "type": "single-choice",
+      "question": "若大肠杆菌发生基因突变，使其产生一种完全丧失结合诱导剂（异乳糖/IPTG）能力但仍能高亲和结合操纵基因 O 的超阻遏突变体（lacI^s），该突变体表型为：",
+      "points": 1,
+      "explanation": "lacI^s（super-repressor）永远锁死操纵基因，即便出现大量诱导物也不脱落；因为它形成可扩散的蛋白四聚体，能同时关闭反式定位野生型拷贝（除非对方拥有不结合 LacI 的顺式 O^c 操纵基因突变）。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "lac 操纵子组成型持续高表达"
+        },
+        {
+          "id": "B",
+          "text": "即便同时存在大量乳糖且缺乏葡萄糖，lac 操纵子仍持续关闭（不可诱导表型），且在部分二倍体中呈反式显性"
+        },
+        {
+          "id": "C",
+          "text": "仅对葡萄糖敏感"
+        },
+        {
+          "id": "D",
+          "text": "O^c 突变的双倍体可被反式恢复"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q005",
+      "type": "single-choice",
+      "question": "大肠杆菌阿拉伯糖操纵子（araBAD）中关键调节蛋白 AraC 呈现经典的“双重调节开关”，在缺乏阿拉伯糖时 AraC 如何阻遏 araBAD 转录？",
+      "points": 1,
+      "explanation": "无阿拉伯糖时 AraC 跨越 O₂ 与 I₁ 形成抑制环；加入阿拉伯糖后 AraC 发生 N 端臂构象重排，改而紧密结合相邻的 I₁ 和 I₂（靠近 -35 区），解除环化并协同 CAP 蛋白激活 RNA Pol 转录。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "直接降解 araBAD mRNA"
+        },
+        {
+          "id": "B",
+          "text": "AraC 二聚体分别结合相距约 210 bp 的 araO₂ 与 araI₁ 两个半位点，通过 DNA 成环（DNA looping）从空间上阻碍 RNA Pol 结合 P_BAD 启动子"
+        },
+        {
+          "id": "C",
+          "text": "招募 Rho 因子直接终止"
+        },
+        {
+          "id": "D",
+          "text": "磷酸化修饰 CAP 蛋白"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q006",
+      "type": "single-choice",
+      "question": "大肠杆菌色氨酸操纵子（trp operon）除了由 TrpR 阻遏蛋白调节转录起始外，还具备更精细的衰减调控（Attenuation），该机制得以发生的本质先决条件是：",
+      "points": 1,
+      "explanation": "胞内高 Trp→充足 Trp-tRNA^Trp→核糖体快速越过 1 区串联 UGG 停在终止子并遮蔽 2 区→促成 3:4 终止发夹形成使 RNA Pol 提前脱落（衰减）；缺 Trp→核糖体停滞于 1 区 Trp 密码子→释放 2 区与 3 区形成 2:3 抗终止环→RNA Pol 继续通读下游 trpE-A。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "真核核膜的存在使转录与翻译分离"
+        },
+        {
+          "id": "B",
+          "text": "细菌转录与翻译相偶联：核糖体能否顺畅通过前导肽（trpL，含两个串联 Trp 密码子）决定新生 mRNA 形成 2:3 抗终止茎环还是 3:4 Rho 非依赖型终止发夹"
+        },
+        {
+          "id": "C",
+          "text": "色氨酸直接降解 RNA 聚合酶 σ70 亚基"
+        },
+        {
+          "id": "D",
+          "text": "衰减调控消耗大量 ATP"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q007",
+      "type": "single-choice",
+      "question": "λ 噬菌体感染大肠杆菌后决定进入裂解周期（Lytic cycle）还是溶原周期（Lysogenic cycle）的核心双稳态遗传开关是哪对相互拮抗的调控蛋白？",
+      "points": 1,
+      "explanation": "cI 与 Cro 争夺同一个右操纵区 OR 的三个位点（OR1, OR2, OR3）但亲和顺序相反（cI 优先结合 OR1>OR2>>OR3；Cro 优先结合 OR3>OR2≈OR1），构成典型的双稳态拨动开关。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "LacI 与 CAP"
+        },
+        {
+          "id": "B",
+          "text": "λ 阻遏蛋白 cI（维持溶原状态，抑制 P_L/P_R 并自激活 P_RM）与 Cro 蛋白（促进裂解，优先抑制 P_RM）"
+        },
+        {
+          "id": "C",
+          "text": "LexA 与 RecA"
+        },
+        {
+          "id": "D",
+          "text": "N 蛋白与 Q 蛋白"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q008",
+      "type": "single-choice",
+      "question": "在溶原化的细菌遭受紫外线（UV）照射造成大量 DNA 损伤时，前噬菌体 λ 如何被触发脱离宿主基因组进入裂解周期（溶原诱导）？",
+      "points": 1,
+      "explanation": "λ cI 蛋白借用了宿主 SOS 反应通路，像 LexA 一样被 RecA* 诱导自裂解，在宿主细胞濒危时“弃船逃生”转入裂解扩增。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "UV 直接切断 OR 操纵基因"
+        },
+        {
+          "id": "B",
+          "text": "激活的 RecA* 核蛋白丝作为共蛋白酶诱导 λ cI 阻遏蛋白发生自身蛋白水解切割，解除对裂解基因（cro 等）的抑制"
+        },
+        {
+          "id": "C",
+          "text": "UV 使宿主合成过量 cAMP"
+        },
+        {
+          "id": "D",
+          "text": "Cro 蛋白自动变成内切酶"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q009",
+      "type": "single-choice",
+      "question": "细菌核糖开关（Riboswitch）调控基因表达的核心分子设计原理是：",
+      "points": 1,
+      "explanation": "核糖开关利用自身 RNA 三维构象充当直接配体传感器与执行器，实现快速的、零蛋白质合成中间成本的反馈抑制。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "依赖特异蛋白质转录因子结合 DNA 启动子"
+        },
+        {
+          "id": "B",
+          "text": "mRNA 5'-UTR 的适体结构域（Aptamer domain）无需任何蛋白辅因子，直接高精度结合小分子代谢物（如 TPP, SAM, FMN, 鸟嘌呤），诱发下游表达平台构象重排（决定转录终止/反终止，或遮蔽/暴露 SD 序列抑制/允许翻译起始）"
+        },
+        {
+          "id": "C",
+          "text": "通过真核 miRNA RISC 复合物切割 mRNA"
+        },
+        {
+          "id": "D",
+          "text": "依赖组蛋白乙酰化"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q010",
+      "type": "single-choice",
+      "question": "在真核基因转录表观遗传调控中，组蛋白乙酰转移酶（HAT）在核心组蛋白 N 端尾巴赖氨酸 ε-NH₃⁺ 上添加乙酰基，是如何促进染色质开放和转录激活的？",
+      "points": 1,
+      "explanation": "乙酰化（多为激活标记）对应 Bromodomain 识别；甲基化（视位点可激活如 H3K4me3 或抑制如 H3K9me3/H3K27me3）则多由 Chromodomain、PHD finger 等结构域识别（组蛋白密码假说）。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "增加赖氨酸残基的正电荷以紧密结合带负电的 DNA"
+        },
+        {
+          "id": "B",
+          "text": "中和赖氨酸的正电荷削弱组蛋白与带负电 DNA 磷酸骨架之间的静电引力（松弛 30 nm 染色质纤维与核小体包裹），同时为含有溴结构域（Bromodomain）的染色质重塑与共激活复合物提供锚定位点"
+        },
+        {
+          "id": "C",
+          "text": "诱导 DNA CpG 岛发生高度甲基化"
+        },
+        {
+          "id": "D",
+          "text": "直接替代 RNA Pol II 启动转录"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q011",
+      "type": "single-choice",
+      "question": "下列关于真核生物基因组 DNA 甲基化修饰及 CpG 岛调控的描述，正确的是：",
+      "points": 1,
+      "explanation": "DNMT3A/3B 负责发育早期从头甲基化；DNMT1 在 S 期忠实拷贝甲基化图谱；TET 家族双加氧酶可逐步氧化 5mC 启动主动去甲基化。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "主要发生在腺嘌呤的 N7 位点，且只在细胞质中维持"
+        },
+        {
+          "id": "B",
+          "text": "哺乳动物主要发生于 CpG 二核苷酸的胞嘧啶 C5 位（形成 5-mC）；维持甲基化由 DNMT1 在半保留复制后特异性识别半甲基化底物完成；启动子 CpG 岛高度甲基化通常招募 MeCP2/HDAC 并阻碍转录因子结合，导致基因长期稳定沉默"
+        },
+        {
+          "id": "C",
+          "text": "从头甲基化（de novo）完全不需要任何甲基转移酶"
+        },
+        {
+          "id": "D",
+          "text": "5-mC 甲基化永远激活临近基因转录"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q012",
+      "type": "single-choice",
+      "question": "真核生物增强子（Enhancer）能够跨越数万个碱基对远程激活靶基因启动子，下列对其工作机制描述最准确的是：",
+      "points": 1,
+      "explanation": "增强子作用无方向依赖性、可处于上下游或内含子；激活与转录需中介体桥接及 Cohesin/CTCF 介导的染色质环化并受绝缘子（Insulator）限制以防跨 TAD 误激活。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "增强子必需位于启动子紧邻上游 -35 区并具有严格的方向性"
+        },
+        {
+          "id": "B",
+          "text": "结合于增强子上的序列特异性激活因子通过 DNA 成环（辅以黏连蛋白 Cohesin 与 CTCF 划定的 TAD 拓扑结构域绝缘边界），借助中介体（Mediator）复合物直接将信号传递至启动子上的 RNA Pol II 基础转录机器"
+        },
+        {
+          "id": "C",
+          "text": "增强子自身必需编码酶蛋白去切开启动子"
+        },
+        {
+          "id": "D",
+          "text": "增强子在体内完全不转录 eRNA 也不受染色质结构影响"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q013",
+      "type": "single-choice",
+      "question": "以下哪类转录因子常拥有“碱性亮氨酸拉链（bZIP）”或“锌指（Zinc finger）”等模块化 DNA 结合结构域（DBD），并且其激活结构域（AD）通常可独立替换？",
+      "points": 1,
+      "explanation": "真核转录因子由可独立折叠的 DBD 与 AD/RD 构成（酵母双杂交即利用 Gal4 DBD 与 AD 分离后借诱饵-猎物互作重构而激活报告基因）。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "细菌 σ70 因子"
+        },
+        {
+          "id": "B",
+          "text": "真核序列特异性转录因子（经典如酵母 Gal4 证明 DBD 与 AD 可模块化交换，催生了酵母双杂交技术）"
+        },
+        {
+          "id": "C",
+          "text": "核糖体 S1 蛋白"
+        },
+        {
+          "id": "D",
+          "text": "E3 泛素连接酶"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q014",
+      "type": "single-choice",
+      "question": "RNA 干扰（RNAi）通路中，内源性 miRNA 与外源双链 siRNA 基因沉默机制的主要区别之一在于：",
+      "points": 1,
+      "explanation": "动物 miRNA 种子区配对使单个 miRNA 可多靶点微调基因网络；而完全互补的 siRNA（含人工 shRNA/siRNA 药物）则由具有切片酶（Slicer）活性的 Ago2 高效定点切断 mRNA。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "miRNA 完全不经过 Dicer 加工"
+        },
+        {
+          "id": "B",
+          "text": "典型动物 miRNA（~22 nt）通常与靶 mRNA 3'-UTR 发生不完全互补配对（主要依赖第 2–8 nt 种子区 seed sequence），主司抑制翻译起始及促进脱腺苷酸化降解；siRNA 通常完全互补引导 Ago2 直接于配对中心（第 10–11 nt 对面）内切切割靶 mRNA"
+        },
+        {
+          "id": "C",
+          "text": "只有 siRNA 进入 RISC 复合物，miRNA 进入蛋白酶体"
+        },
+        {
+          "id": "D",
+          "text": "miRNA 只存在于大肠杆菌"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q015",
+      "type": "single-choice",
+      "question": "铁代谢稳态（铁蛋白 ferritin 与转铁蛋白受体 TfR1 表达协调）是大肠杆菌之外经典的真核转录后（翻译与 mRNA 稳定性）调控范例，下列叙述正确的是：",
+      "points": 1,
+      "explanation": "同一调控蛋白 IRP 根据顺式 IRE 在 mRNA 上位置不同（5'-UTR 挡核糖体 vs 3'-UTR 护尾抗降解），实现了方向相反却生理高度协同的铁稳态调控。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "低铁时 IRP 结合 5'-UTR 的 IRE 激活铁蛋白翻译"
+        },
+        {
+          "id": "B",
+          "text": "低铁时铁调节蛋白（IRP）紧密结合铁蛋白 mRNA 5'-UTR 的铁应答元件（IRE）以阻遏其翻译（减少无谓贮铁），同时结合 TfR1 mRNA 3'-UTR 的多份 IRE 保护其免受核酸内切酶降解（增加铁摄取）；高铁时 IRP 解离使两者走向相反结果"
+        },
+        {
+          "id": "C",
+          "text": "铁直接作为转录因子结合核 DNA"
+        },
+        {
+          "id": "D",
+          "text": "高浓度铁降解所有核糖体"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q016",
+      "type": "multiple-choice",
+      "question": "关于大肠杆菌全局应激响应（Global regulatory networks）的调控信号对应关系，正确的有：",
+      "points": 2,
+      "explanation": "以上四项完整代表细菌通过替换 σ 因子、警报素 (p)ppGpp、cAMP 及蛋白水解解除阻遏所构建的全局调控网络。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "严谨反应（Stringent response，氨基酸饥饿）：空载 tRNA 进入核糖体 A 位触发 RelA 合成 (p)ppGpp 警报素，结合 RNA Pol 并协同 DksA 关闭 rRNA/tRNA 基因、上调氨基酸合成操纵子"
+        },
+        {
+          "id": "B",
+          "text": "热休克反应（Heat shock）：升温使 σ32（RpoH）翻译效率上升且稳定半衰期延长，指导 RNA Pol 转录分子伴侣（DnaK, GroEL）与蛋白酶"
+        },
+        {
+          "id": "C",
+          "text": "SOS 反应（DNA 严重损伤）：单链 DNA 激活 RecA* 促成 LexA 阻遏蛋白自裂解，释放 40 余个修复及跨损伤合成基因"
+        },
+        {
+          "id": "D",
+          "text": "cAMP-CRP 调控碳源分解代谢物阻遏：优先使用最快产生 ATP 的碳源"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "q017",
+      "type": "multiple-choice",
+      "question": "染色质重塑复合物（如 SWI/SNF, ISWI, INO80 等）共同依赖何种催化活性改变核小体可及性？",
+      "points": 2,
+      "explanation": "ATP 依赖的染色质重塑复合物通过非共价重排核小体位置或组成改变 DNA 暴露程度，与共价修饰酶协同调控染色质景观。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "都含有 ATPase 易位酶亚基，需要消耗 ATP 水解能"
+        },
+        {
+          "id": "B",
+          "text": "可驱动核小体沿 DNA 滑动（sliding）、组蛋白八聚体弹出（eviction）或变体交换（如 H2A.Z 掺入）"
+        },
+        {
+          "id": "C",
+          "text": "常带有识别乙酰化/甲基化组蛋白的读码结构域（如 Bromodomain）从而被特定组蛋白修饰招募"
+        },
+        {
+          "id": "D",
+          "text": "通过切碎基因组 DNA 双链清除核小体"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q018",
+      "type": "multiple-choice",
+      "question": "下列关于 X 染色体失活（X-chromosome inactivation）及基因组印记（Genomic imprinting）等长程表观遗传现象的说法，正确的有：",
+      "points": 2,
+      "explanation": "Xist 是典型的非编码 lncRNA，不翻译蛋白质，通过自身脚手架作用招募染色质沉默复合物在顺式染色体扩散沉默。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "雌性哺乳动物一条 X 染色体随机失活形成巴氏小体（Barr body），由长链非编码 RNA Xist 顺式包被失活 X 染色体并招募 PRC2（催化 H3K27me3）及导致高度 DNA 甲基化"
+        },
+        {
+          "id": "B",
+          "text": "基因组印记体现亲本来源特异性单等位基因表达，如小鼠 Igf2/H19 位点借差异甲基化控制区（ICR）调节绝缘子蛋白 CTCF 的结合进而切换共享增强子的指向"
+        },
+        {
+          "id": "C",
+          "text": "Xist RNA 最终将被核糖体翻译成一个庞大的结构蛋白包膜"
+        },
+        {
+          "id": "D",
+          "text": "DNA 甲基化与组蛋白抑制修饰使这些表观遗传状态能够跨越有丝分裂稳定遗传"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "D"
+      ]
+    },
+    {
+      "id": "q019",
+      "type": "true-false",
+      "question": "由于原核操纵子启动子本身往往具备一定基础活性，多数原核生物基因组总体呈现出“默认开启（ground state ON）”并广泛通过阻遏蛋白加以关闭的特征；而真核生物核小体紧密包裹导致染色质默认呈“基态关闭（ground state OFF）”，必须依赖染色质重塑与激活因子主动打开。",
+      "points": 1,
+      "explanation": "正确。这是原核与真核转录调控组织架构的一条极其深刻的核心规律（Struhl 总结）。",
+      "difficulty": "easy",
+      "tags": [
+        "生物化学"
+      ],
+      "answer": true
+    },
+    {
+      "id": "q020",
+      "type": "true-false",
+      "question": "在乳糖操纵子中，O^c（操纵基因组成型突变）属于顺式作用元件（cis-acting element）突变，因此哪怕细胞内另一拷贝存在野生型 LacI⁺ 阻遏蛋白，仍只影响与该 O^c 位于同一条 DNA 分子上的下游基因表达。",
+      "points": 1,
+      "explanation": "正确。DNA 序列结合位点（启动子、操纵基因、增强子）不编码扩散蛋白，只能顺式调控同一条物理 DNA 上的基因，O^c 表现为顺式显性。",
+      "difficulty": "easy",
+      "tags": [
+        "生物化学"
+      ],
+      "answer": true
+    },
+    {
+      "id": "q021",
+      "type": "true-false",
+      "question": "所有组蛋白甲基化修饰都一致抑制基因转录，就像乙酰化永远激活基因一样。",
+      "points": 1,
+      "explanation": "错误。组蛋白甲基化的效应具有高度位点与价态依赖性：例如 H3K4me3、H3K36me3 常标记活跃启动子和延伸区（激活），而 H3K9me3、H3K27me3 才是典型的抑制性异染色质标记。",
+      "difficulty": "easy",
+      "tags": [
+        "生物化学"
+      ],
+      "answer": false
+    },
+    {
+      "id": "q022",
+      "type": "fill-in-the-blank",
+      "question": "由长约 22 nt 的双链 RNA 经过 Dicer 切割并装载入含 Argonaute（Ago）蛋白的核心效应复合物 ______ ，在转录后水平识别并沉默同源或互补的靶标 mRNA。",
+      "points": 2,
+      "explanation": "RISC（RNA-Induced Silencing Complex，RNA 诱导沉默复合体）负责以向导链碱基互补识别靶 mRNA 实施切割、去稳或翻译抑制。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "answer": "RISC",
+      "acceptableAnswers": [
+        "RISC",
+        "RNA诱导沉默复合体",
+        "RNA-induced silencing complex"
+      ]
+    }
+  ]
+}

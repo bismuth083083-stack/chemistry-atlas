@@ -3198,6 +3198,296 @@
       ],
       "path": "bioc-l34.json",
       "mode": "fixed"
+    },
+    {
+      "id": "BIOC-L35",
+      "title": "DNA 复制机制与调控",
+      "description": "对应第35章笔记的22题练习：Meselson-Stahl 密度离心、5′→3′ 校对逻辑、双 Mg²⁺ 催化、Pol I/III、长号环与冈崎片段、端粒酶、真核 ORC-MCM 许可及滚环/D-环变体。",
+      "subject": "biochemistry",
+      "type": "lesson",
+      "lessonNumber": 35,
+      "topicNumber": null,
+      "examNumber": null,
+      "chapter": "Chapter 35 · DNA Replication",
+      "lesson": "DNA 复制机制与调控",
+      "questionCount": 22,
+      "difficulty": "intermediate",
+      "tags": [
+        "Klenow片段",
+        "许可控制",
+        "滚环复制",
+        "保真与防U",
+        "极性热力学"
+      ],
+      "knowledgePoints": [
+        "DNA 复制机制与调控"
+      ],
+      "createdAt": "2026-12-06",
+      "updatedAt": "2026-12-06",
+      "relatedNotes": [
+        "/biochem/dist/chapter-35.html"
+      ],
+      "path": "bioc-l35.json",
+      "mode": "fixed"
+    },
+    {
+      "id": "BIOC-L36",
+      "title": "DNA 损伤、修复与突变",
+      "description": "对应第36章笔记的22题练习：脱氨基/脱嘌呤/UV 二聚体/ROS 损伤、光复活与自杀蛋白 MGMT、BER 翻碱基与 NER 着色性干皮病、半甲基化引导 MMR、NHEJ、RecA-LexA SOS 反应、互变异构与嵌合移码及 Ames 测试。",
+      "subject": "biochemistry",
+      "type": "lesson",
+      "lessonNumber": 36,
+      "topicNumber": null,
+      "examNumber": null,
+      "chapter": "Chapter 36 · DNA Damage, Repair & Mutation",
+      "lesson": "DNA 损伤、修复与突变",
+      "questionCount": 22,
+      "difficulty": "intermediate",
+      "tags": [
+        "修复哲学",
+        "MGMT自杀修复",
+        "人类p53哨兵",
+        "修复中间态",
+        "抑制突变辨析"
+      ],
+      "knowledgePoints": [
+        "DNA 损伤、修复与突变"
+      ],
+      "createdAt": "2026-12-06",
+      "updatedAt": "2026-12-06",
+      "relatedNotes": [
+        "/biochem/dist/chapter-36.html"
+      ],
+      "path": "bioc-l36.json",
+      "mode": "fixed"
+    },
+    {
+      "id": "BIOC-L37",
+      "title": "DNA 重组与转座机制",
+      "description": "对应第37章笔记的22题练习：同源/位点特异/转座三大分类、Holliday 与 DSB 模型（Patch vs Splice）、RecBCD 遇 Chi 切换、RecA 细丝与 RuvABC、λ 整合酶 Int/IHF/Xis、沙门氏菌倒位、IS/Tn 转座子“切-贴”与“拷-贴”。",
+      "subject": "biochemistry",
+      "type": "lesson",
+      "lessonNumber": 37,
+      "topicNumber": null,
+      "examNumber": null,
+      "chapter": "Chapter 37 · DNA Recombination",
+      "lesson": "DNA 重组与转座机制",
+      "questionCount": 22,
+      "difficulty": "intermediate",
+      "tags": [
+        "切贴后果",
+        "转座足印",
+        "位点重组拓扑",
+        "酶细节",
+        "RecA核心功能"
+      ],
+      "knowledgePoints": [
+        "DNA 重组与转座机制"
+      ],
+      "createdAt": "2026-12-06",
+      "updatedAt": "2026-12-06",
+      "relatedNotes": [
+        "/biochem/dist/chapter-37.html"
+      ],
+      "path": "bioc-l37.json",
+      "mode": "fixed"
+    },
+    {
+      "id": "BIOC-L38",
+      "title": "DNA 转录机制",
+      "description": "对应第38章笔记的22题练习：模板链/编码链极性与虫草素、细菌核心酶与 σ 因子分工、−35/−10 启动子间距、闭合/开放转录泡与搓揉、Rho 非依赖与依赖终止、真核 Pol I/II/III（α-鹅膏蕈碱与 CTD 长尾）、TFIIH PIC 装配及古菌演化桥。",
+      "subject": "biochemistry",
+      "type": "lesson",
+      "lessonNumber": 38,
+      "topicNumber": null,
+      "examNumber": null,
+      "chapter": "Chapter 38 · DNA Transcription",
+      "lesson": "DNA 转录机制",
+      "questionCount": 22,
+      "difficulty": "intermediate",
+      "tags": [
+        "启动子元件",
+        "DNAP vs RNAP",
+        "启动子间距",
+        "转录周期",
+        "抗生素靶点"
+      ],
+      "knowledgePoints": [
+        "DNA 转录机制"
+      ],
+      "createdAt": "2026-12-06",
+      "updatedAt": "2026-12-06",
+      "relatedNotes": [
+        "/biochem/dist/chapter-38.html"
+      ],
+      "path": "bioc-l38.json",
+      "mode": "fixed"
+    },
+    {
+      "id": "BIOC-L39",
+      "title": "转录后加工与核酶",
+      "description": "对应第39章笔记的22题练习：m⁷GpppN 5′-5′ 帽子、CPSF/PAP 加尾、R 环揭示内含子、U1–U6 剪接体两步酯交换与套索、可变剪接、RNA 编辑（ApoB/GluR）、I 组核酶自剪接与 RNase P。",
+      "subject": "biochemistry",
+      "type": "lesson",
+      "lessonNumber": 39,
+      "topicNumber": null,
+      "examNumber": null,
+      "chapter": "Chapter 39 · Post-Transcriptional Processing",
+      "lesson": "转录后加工与核酶",
+      "questionCount": 22,
+      "difficulty": "intermediate",
+      "tags": [
+        "外显子定义误区",
+        "A->I 编辑",
+        "tRNA剪接特例",
+        "剪接体机制",
+        "R-环发现"
+      ],
+      "knowledgePoints": [
+        "转录后加工与核酶"
+      ],
+      "createdAt": "2026-12-06",
+      "updatedAt": "2026-12-06",
+      "relatedNotes": [
+        "/biochem/dist/chapter-39.html"
+      ],
+      "path": "bioc-l39.json",
+      "mode": "fixed"
+    },
+    {
+      "id": "BIOC-L40",
+      "title": "RNA 复制与逆转录病毒",
+      "description": "对应第40章笔记的22题练习：+RNA/-RNA/dsRNA 病毒表达策略、Qβ 复制酶、逆转录病毒 tRNA 引物与两次跳跃、LTR 与整合、Tat/Rev、LINE-1 TPRT 及抗逆转录病毒药物。",
+      "subject": "biochemistry",
+      "type": "lesson",
+      "lessonNumber": 40,
+      "topicNumber": null,
+      "examNumber": null,
+      "chapter": "Chapter 40 · RNA Replication & Retroviruses",
+      "lesson": "RNA 复制与逆转录病毒",
+      "questionCount": 22,
+      "difficulty": "intermediate",
+      "tags": [
+        "生物化学"
+      ],
+      "knowledgePoints": [
+        "RNA 复制与逆转录病毒"
+      ],
+      "createdAt": "2026-12-06",
+      "updatedAt": "2026-12-06",
+      "relatedNotes": [
+        "/biochem/dist/chapter-40.html"
+      ],
+      "path": "bioc-l40.json",
+      "mode": "fixed"
+    },
+    {
+      "id": "BIOC-L41",
+      "title": "蛋白质生物合成（翻译）",
+      "description": "对应第41章笔记的22题练习：遗传密码与摆动假说、第二遗传密码与 aaRS 双筛校对、16S 卡尺与 23S PTC 核酶、原核/真核起始差异、四高能磷酸键计算、抗生素靶点与 tmRNA/SECIS 调控。",
+      "subject": "biochemistry",
+      "type": "lesson",
+      "lessonNumber": 41,
+      "topicNumber": null,
+      "examNumber": null,
+      "chapter": "Chapter 41 · Protein Biosynthesis (Translation)",
+      "lesson": "蛋白质生物合成（翻译）",
+      "questionCount": 22,
+      "difficulty": "intermediate",
+      "tags": [
+        "生物化学"
+      ],
+      "knowledgePoints": [
+        "蛋白质生物合成（翻译）"
+      ],
+      "createdAt": "2026-12-06",
+      "updatedAt": "2026-12-06",
+      "relatedNotes": [
+        "/biochem/dist/chapter-41.html"
+      ],
+      "path": "bioc-l41.json",
+      "mode": "fixed"
+    },
+    {
+      "id": "BIOC-L42",
+      "title": "翻译后加工与蛋白质分选",
+      "description": "对应第42章笔记的22题练习：PDI 二硫键重排、凝血酶原 Gla 羧化、N-糖基化 CNX/CRT/UGGT 质控、SRP-Sec61 共翻译、KDEL/M6P 囊泡分选、Ran-GTP 核输入与 26S 蛋白酶体/N-端法则。",
+      "subject": "biochemistry",
+      "type": "lesson",
+      "lessonNumber": 42,
+      "topicNumber": null,
+      "examNumber": null,
+      "chapter": "Chapter 42 · Post-translational Processing & Protein Sorting",
+      "lesson": "翻译后加工与蛋白质分选",
+      "questionCount": 22,
+      "difficulty": "intermediate",
+      "tags": [
+        "生物化学"
+      ],
+      "knowledgePoints": [
+        "翻译后加工与蛋白质分选"
+      ],
+      "createdAt": "2026-12-06",
+      "updatedAt": "2026-12-06",
+      "relatedNotes": [
+        "/biochem/dist/chapter-42.html"
+      ],
+      "path": "bioc-l42.json",
+      "mode": "fixed"
+    },
+    {
+      "id": "BIOC-L43",
+      "title": "基因表达调控",
+      "description": "对应第43章笔记的22题练习：lac/ara/trp 操纵子与衰减、λ 噬菌体 cI/Cro 开关与 SOS 解除阻遏、核糖开关、组蛋白乙酰/甲基化与 CpG 岛调控、增强子成环及 miRNA/siRNA/IRP-IRE 调控。",
+      "subject": "biochemistry",
+      "type": "lesson",
+      "lessonNumber": 43,
+      "topicNumber": null,
+      "examNumber": null,
+      "chapter": "Chapter 43 · Regulation of Gene Expression",
+      "lesson": "基因表达调控",
+      "questionCount": 22,
+      "difficulty": "intermediate",
+      "tags": [
+        "生物化学"
+      ],
+      "knowledgePoints": [
+        "基因表达调控"
+      ],
+      "createdAt": "2026-12-06",
+      "updatedAt": "2026-12-06",
+      "relatedNotes": [
+        "/biochem/dist/chapter-43.html"
+      ],
+      "path": "bioc-l43.json",
+      "mode": "fixed"
+    },
+    {
+      "id": "BIOC-L44",
+      "title": "分子生物学技术（全章收官）",
+      "description": "对应第44章笔记的22题练习：Ⅱ 型限制酶与蓝白斑 α-互补、PCR/qPCR(SYBR vs TaqMan)、Sanger/Illumina/scRNA-seq 测序、ChIP-seq/pET/Gibson 与 ZFN/TALEN/CRISPR-Cas9/BE/PE 基因编辑。",
+      "subject": "biochemistry",
+      "type": "lesson",
+      "lessonNumber": 44,
+      "topicNumber": null,
+      "examNumber": null,
+      "chapter": "Chapter 44 · Molecular Biology Techniques",
+      "lesson": "分子生物学技术（全章收官）",
+      "questionCount": 22,
+      "difficulty": "intermediate",
+      "tags": [
+        "生物化学"
+      ],
+      "knowledgePoints": [
+        "分子生物学技术（全章收官）"
+      ],
+      "createdAt": "2026-12-06",
+      "updatedAt": "2026-12-06",
+      "relatedNotes": [
+        "/biochem/dist/chapter-44.html"
+      ],
+      "path": "bioc-l44.json",
+      "mode": "fixed"
     }
   ]
 }

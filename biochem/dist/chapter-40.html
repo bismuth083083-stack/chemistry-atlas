@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第40章 RNA 复制与逆转录病毒 · 生物化学</title>
+<link rel="canonical" href="https://biochem.chemistryatlas.xyz/chapter-40.html">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="content.css">
+<link rel="stylesheet" href="biochem-labs.css">
+</head>
+<body>
+<header class="topbar">
+<a class="brand" href="index.html"><span class="mark">B</span><span>生物化学 · Memory Atlas</span></a>
+<label class="search">⌕ <input id="global-search" placeholder="搜索笔记、中文名或英文名…"><kbd>⌘ K</kbd></label>
+<button id="theme">◐</button>
+</header>
+<aside class="sidebar">
+<nav>
+<p class="nav-label">自学空间</p>
+<a href="index.html">◫　学习总览</a>
+<a href="lesson-01.html">01　章节学习</a>
+<a href="recall.html">↻　主动回忆</a>
+<a href="practice.html">✓　练习中心</a>
+<a href="terms.html">Aa　双语词条库</a>
+<p class="nav-label">当前章节</p>
+<a href="chapter-02.html">02　氨基酸</a>
+<a href="chapter-03.html">03　蛋白质的结构</a>
+<a href="chapter-04.html">04　蛋白质的功能</a>
+<a href="chapter-05.html">05　性质与研究方法</a>
+<a href="chapter-06.html">06　核苷酸</a>
+<a href="chapter-07.html">07　核酸的结构与功能</a>
+<a href="chapter-08.html">08　核酸的性质与研究方法</a>
+<a href="chapter-09.html">09　酶学概论</a>
+<a href="chapter-10.html">10　酶动力学</a>
+<a href="chapter-11.html">11　酶的催化机制</a>
+<a href="chapter-12.html">12　核酶</a>
+<a href="chapter-13.html">13　酶活性的调节机制</a>
+<a href="chapter-14.html">14　维生素与辅酶</a>
+<a href="chapter-15.html">15　酶的应用及研究方法</a>
+<a href="chapter-16.html">16　糖类</a>
+<a href="chapter-17.html">17　脂质与生物膜</a>
+<a href="chapter-18.html">18　激素与信号转导</a>
+<a href="chapter-19.html">19　代谢总论</a>
+<a href="chapter-20.html">20　生物能学</a>
+<a href="chapter-21.html">21　生物氧化与氧化磷酸化</a>
+<a href="chapter-22.html">22　消化与吸收</a>
+<a href="chapter-23.html">23　糖酵解</a>
+<a href="chapter-24.html">24　柠檬酸循环（TCA）</a>
+<a href="chapter-25.html">25　磷酸戊糖途径（PPP）</a>
+<a href="chapter-26.html">26　糖异生</a>
+<a href="chapter-27.html">27　光合作用</a>
+<a href="chapter-28.html">28　糖原代谢</a>
+<a href="chapter-29.html">29　脂肪、磷脂与糖脂代谢</a>
+<a href="chapter-30.html">30　脂肪酸代谢</a>
+<a href="chapter-31.html">31　胆固醇代谢</a>
+<a href="chapter-32.html">32　氨基酸代谢</a>
+<a href="chapter-33.html">33　核苷酸代谢</a>
+<a href="chapter-34.html">34　代谢整合与稳态调控</a>
+<a href="chapter-35.html">35　DNA 复制</a>
+<a href="chapter-36.html">36　DNA 损伤、修复与突变</a>
+<a href="chapter-37.html">37　DNA 重组与转座</a>
+<a href="chapter-38.html">38　DNA 转录</a>
+<a href="chapter-39.html">39　转录后加工</a>
+<a class="active" href="chapter-40.html">40　RNA 复制与逆转录病毒</a>
+<a href="chapter-41.html">41　蛋白质生物合成（翻译）</a>
+<a href="chapter-42.html">42　翻译后加工与分选</a>
+<a href="chapter-43.html">43　基因表达调控</a>
+<a href="chapter-44.html">44　分子生物学技术（全章收官）</a>
+</nav>
+<div class="privacy"><b>●　私人知识库</b><small>仅所有者可访问</small></div>
+</aside>
+<main class="workspace article">
+<a class="back" href="lesson-01.html">← 返回章节学习</a>
+<header class="article-head">
+<p class="eyebrow">CHAPTER 40 · RNA REPLICATION & RETROVIRUSES</p>
+<h1>RNA 复制与逆转录病毒：RdRP 机制、逆转录酶双跳步与 LTR 成对构建、HIV 基因调控（Tat/Rev）与鸡尾酒疗法</h1>
+<p>中心法则并非一条不可撼动的单行死胡同：在细胞之外，大量 RNA 病毒与逆转录病毒巧妙演化出了突破常规 DNA→RNA 路径的两大奇招——要么凭借自带的 RNA 依赖性 RNA 聚合酶（RdRP）在宿主的细胞质里直接用 RNA 模板抄出全套 RNA（既不进核也完全无视放线菌素 D）；要么借助逆转录病毒令人拍案叫绝的核心武器逆转录酶（Reverse Transcriptase），克服常规聚合酶根本抄不出启动子控制区的致命难题，经由两记“跳跃大挪移”硬生生拼出一模一样的两翼长末端重复（LTR），把病毒蓝本永远焊入人类细胞核染色体里变成“前病毒”。本章全面解析逆转录分子机理、HIV-1 用单一前病毒启动子靠 Tat/Rev 与核糖体移码变出 9 种蛋白的全盘策略，以及多靶点协同压制高突变率病毒的“鸡尾酒疗法”。</p>
+<div><span>RdRP RNA复制</span><span>逆转录酶 RT</span><span>LTR 两步跳跃</span><span>HIV-1 Tat 与 Rev</span><span>病毒蛋白酶与成熟</span><span>鸡尾酒抗逆转录疗法</span></div>
+</header>
+
+<section>
+<h2 id="rdrp-retrovirus-intro">1. 依赖 RNA 的 RNA 复制（RdRP）与逆转录病毒基因组解剖</h2>
+<p>除了绝大多数DNA生命体之外，病毒世界里庞大且极易诱发人类瘟疫的成员（脊髓灰质炎病毒、流感病毒、SARS-CoV-2 冠状病毒、埃博拉及呼肠孤病毒）根本不经过 DNA 中介，直接在宿主细胞质运行<strong>依赖 RNA 的 RNA 复制（RNA-dependent RNA replication）</strong>：</p>
+<ul>
+<li><strong>RdRP 的核心特性</strong>：全部 RNA 病毒必须自行在基因组编码<strong>依赖 RNA 的 RNA 聚合酶（RdRP，因哺乳动物细胞不具备长段以 RNA 拷贝 RNA 的机器）</strong>；同样严守 <strong>5′→3′ 聚合方向</strong>，通常无需引物（少数除外），极其关键的是——<strong>由于 RdRP 彻底缺乏校对外切活性，其每抄写 1 万碱基就错 1 处</strong>（正是流感与新冠高频突变漂移逃避免疫与疫苗追击的分子根源！），且对专阻 DNA 模板转录的<strong>放线菌素 D（Actinomycin D）</strong>彻底免疫，对 RNase 极度敏感。依据 Baltimore 病毒分类，双链 <strong>Class III（dsRNA，如轮状病毒）</strong>半保留抄正链做 mRNA 兼造负链；正链 <strong>Class IV（+ssRNA，如脊髓灰质炎/冠病毒）</strong>进胞即当 mRNA 并以之抄出反义负链做模版批量印制大量正链子代；负链 <strong>Class V（−ssRNA，如狂犬/流感/麻疹病毒）</strong>无法直接上核糖体翻译，病毒粒内部<strong>必须随身带好自带成品 RdRP 蛋白入胞</strong>，第一时间抄出正链 mRNA 方可存活。</li>
+<li><strong>颠覆性的发现——逆转录与致癌病毒（Class VI 逆转录病毒 Retrovirus）</strong>：1960 年代 Howard Temin 注意到拥有 RNA 基因组的肉瘤病毒其繁殖竟然奇异地<strong>会被专杀 DNA 转录的放线菌素 D 彻底封死</strong>，遂大胆预言必然先存在“RNA → DNA 逆流阶段”！1970 年 <strong>Howard Temin 与 David Baltimore（1975 诺贝尔奖）</strong>各自独立从劳氏肉瘤病毒（RSV）等分离证实了真正的 <strong>RNA 指导 DNA 聚合酶——逆转录酶（Reverse Transcriptase, RT）</strong>！此外所有天然 RNA 肿瘤病毒均属逆转录病毒（常常偷偷携带突变了的宿主原癌基因如 <em>v-src</em>）。</li>
+</ul>
+<div class="figure-card"><img src="assets/40-rna-virus-classes.webp" alt="Baltimore分类下III类双链RNA、IV类正单链RNA、V类负单链RNA与VI类逆转录病毒通过RdRP或逆转录流向mRNA的全通路比较"><p>Baltimore RNA 病毒四大流派速览：以正链 <strong>mRNA(+)</strong> 为枢纽，III/IV/V 类全靠 RdRP 在纯 RNA 圈层流转，唯独 VI 类逆转录病毒必先折回双链 DNA 中间体嵌进宿主染色体里依靠宿主 Pol II 翻印！</p></div>
+<p>以人类免疫缺陷病毒 <strong>HIV-1</strong> 为典型代表，逆转录病毒颗粒呈现精密绝伦的<strong>双倍体（Diploid）RNA</strong> 结构：囊膜镶嵌宿主膜外加双聚识别尖刺 <strong>gp120（结合辅助 T 细胞 CD4 及趋化因子受体 CCR5/CXCR4）</strong>与 <strong>gp41（露出疏水融合肽强力拉合病毒与人细胞膜！）</strong>，内部 p24 锥形衣壳紧紧包裹着<strong>两条完全相同、长达 ~9,749 nt、正链、带真核同款 5′-m⁷G 帽和 3′-Poly(A) 尾的基因组 RNA</strong>（每条均已提前绑定一枚偷自宿主细胞的 <strong>tRNA<sup>Lys</sup></strong> 当引物！），随囊同行三大核心机器——<strong>逆转录酶（RT）、整合酶（Integrase）与病毒蛋白酶（Protease）</strong>。在所有简单逆转录病毒内均共享三大核心基因：<strong><em>gag</em></strong>（编码核心壳蛋白 MA/CA/NC）、<strong><em>pol</em></strong>（靠核糖体移码合成为酶原产出蛋白酶、RT 与整合酶）以及 <strong><em>env</em></strong>（编码囊膜表面糖蛋白）。而在看似简单 RNA 链条的两端，竟藏着随后两跳铸就启动子的全部密码：<strong><code>5′-Cap—R—U5—PBS—[编码区]—PPT—U3—R—Poly(A)-3′</code></strong>！</p>
+<div class="figure-card"><img src="assets/40-hiv-structure.webp" alt="HIV-1病毒粒精细解剖：gp120/gp41膜刺蛋白、p17基质、p24锥形核心衣壳、两条结合tRNA(Lys)引物的单链RNA以及RT/蛋白酶/整合酶三大核心工具酶"><p>结构紧凑的 HIV-1 武装体：最外 gp120/gp41 负责精准开门，锥形核心内则预先把两拷贝正链基因组、偷来当起跑线的宿主体内 tRNA<sup>Lys</sup> 以及全套三大加工工具酶打包带齐。</p></div>
+<div class="figure-card"><img src="assets/40-hiv-lifecycle.webp" alt="HIV完整生命周期：CD4/共受体融合入胞 → 逆转录成ds cDNA → 整合酶入核嵌入染色体重建前病毒 → Pol II转录出mRNA兼基因组 → 胞膜出芽与蛋白酶剪切成熟"><p>HIV 九步入侵全循环：从 gp120 对接 CD4 膜融合启动，经历逆转录入核永久焊进 DNA 成“前病毒”，最终在细胞膜顶芽脱壳后还得在游离病毒体内靠病毒蛋白酶内部自我剪切成熟才获致病传染力！</p></div>
+</section>
+
+<section>
+<h2 id="rt-mechanism-ltr">2. 逆转录酶三大绝活、神奇两连“跳跃”构建双 LTR 与前病毒整合</h2>
+<p>为什么宿主 RNA 聚合酶 II 一旦直接抄写，必定把启动子扔在前面而令新抄出来的基因组缺头少尾越抄越短？逆转录病毒用一项绝顶聪明的拓扑魔术——把<strong>藏在基因组末尾的唯一一段强启动子控制区 <code>U3</code></strong> 与 <strong>首端的 <code>U5</code>、<code>R</code> 重复端</strong> 抄完顺手折返拼接，从而造出一模一样护卫整段 DNA 两翼的 <strong>长末端重复序列（LTR: U3–R–U5，在 HIV 中每端长达 634 bp）</strong>！</p>
+<div class="figure-card"><img src="assets/40-ltr-formation.webp" alt="解决RNA聚合酶II从启动子内部出发致末端序列越抄越短难题：逆转录把5'-R-U5与3'-U3-R重构为两端完全对称的U3-R-U5 LTR，确保前位U3永远在下游转录起止之外坐镇启动"><p>逆转录的终极几何救赎：由于 Pol II 只能从启动子下游起点 +1 开抄（R 首端），病毒干脆靠逆转录把位于 3′ 尾的启动子调控块 <code>U3</code> 抄到 DNA 最前面建出左翼 LTR，而右翼 LTR 的 <code>U3-R-U5</code> 则恰充当下游加尾终止指令！</p></div>
+<p>这一惊艳建构全部由异源二聚体<strong>逆转录酶（p66 / p51，其中 p51 由 p66 切下 C-端后产生起稳定保护脚手架作用）</strong>独担三大活性（① <strong>依赖 RNA 的 DNA 聚合酶</strong>；② <strong>依赖 DNA 的 DNA 聚合酶</strong>；③ <strong>RNase H，专一口口嚼碎正处于 RNA–DNA 杂合态里的旧 RNA 模板链却放过纯 RNA！</strong>）按照下面“两步跨链大跳跃”完成：</p>
+<ol>
+<li><strong>tRNA<sup>Lys</sup> 启跑与第一跳（负链跨越转场）</strong>：RT 抓起早已退火绑定在靠近 5′ 端 <strong>PBS（引物结合位点）</strong> 的宿主 tRNA<sup>Lys</sup> 3′-OH，往 5′ 端抄过 <code>U5</code> 与 <code>R</code> 区便一头撞到基因组尽头，产下短短的“负链强停 DNA”；紧接着 RT 身上的 <strong>RNase H 活性</strong>把这段刚刚用完压在下面的基因组 <code>R–U5</code> RNA 嚼碎暴露出游离新单链 DNA <code>R</code>！因正链基因组遥远的 <strong>3′-尾端也拥有一模一样的同源重复 <code>R</code> 区</strong>，这截刚露头的负链 DNA <code>R</code> 立刻完成<strong>第一次链转移大跳跃</strong>吻合配对到 RNA 3′-<code>R</code> 尾上（甚至还能跳去二倍体里另一条完整 RNA，缔造高频病毒基因重组！），继续顺势一鼓作气一路抄通全长直抵 5′ 末端 PBS！</li>
+<li><strong>PPT 抗消化做引物与第二跳（正链跨越转场）</strong>：一边抄一边用 RNase H 清除杂合链里的基因组 RNA 废纸，唯独故意留下靠近 3′ 尾端一段抗 RNase H 切碎的纯嘌呤富集短片 <strong>PPT（多聚嘌呤区，Polypurine tract）</strong> 当作新引物！RT 以它起头向右抄完末尾的 <code>U3–R–U5</code> 连带顺手抄完留在对面的那一小段旧 tRNA 末端 <strong><code>PBS</code> 互补序列</strong>；随后 RNase H 摘除所有残留 tRNA/PPT 碎片，令新产正链尾端露出的 DNA <strong>PBS</strong> 再来一次<strong>第二次分子内环状大跳跃</strong>稳稳配回负链尽头的互补 PBS 上——随后双向互相做模板延伸补齐，完美诞生左右双翼均携完整 <strong><code>U3–R–U5</code> LTR</strong> 的整条双链前病毒 cDNA！</li>
+</ol>
+<p>紧接着病毒自带<strong>整合酶（Integrase）</strong>入核，剪去两侧 LTR 最末端 2 个核苷酸露活 3′-OH 后，对宿主染色体随机发动对称交错双刀嵌入，交由宿主修复酶填平接口——从此这颗病毒如自家永久基因一般扎根进细胞所有后代永不脱落（称作<strong>前病毒 Provirus</strong>）！同时逆转录酶彻底<strong>缺乏任何 3′→5′ 校对能力</strong>，每复制一回满盘狂插错误，正是 HIV 能够瞬间进化逃避免疫追杀及单一抗病毒药产生抗药的罪魁祸首！（在现代实验室中，我们正大规模拿经过基因改造去掉致病性但高效保留逆转录能力的 RT 连同 <strong>Oligo(dT)</strong> 从任意大脑或肿瘤细胞的 poly(A) mRNA 一键反转造出双链 <strong>cDNA</strong> 供测序与表达克隆！）</p>
+<div class="figure-card"><img src="assets/40-rt-first-jump.webp" alt="HIV逆转录前半程：以tRNA(Lys)在PBS起步合成U5-R负链强停片段，经RNase H消化暴露R区完成首次跳跃接至3'-R延伸"><p>第一跳大挪移（5′ → 3′ 跨越）：依靠两头完全相同的 <code>R</code> 重复序列，RNase H 剥开杂合体释放“强停 DNA”跃回另一头 3′ 端接通全场负链。</p></div>
+<div class="figure-card"><img src="assets/40-rt-second-jump.webp" alt="HIV逆转录后半程：耐受RNase H切割的多聚嘌呤区PPT起头抄写3'-LTR及PBS序列，第二跳对接负链PBS完成双链全长LTR重构"><p>第二跳闭环造全双链（3′ → 5′ 跨越）：保留下来的 PPT 充当正链火种向右抄得完整 U3–R–U5 与 PBS，凭 PBS 互吻补全左右对称双 LTR。</p></div>
+</section>
+
+<section>
+<h2 id="hiv-regulation-cocktail">3. 一条前病毒转录本生出 9 蛋白：Tat-TAR、Rev-RRE、蛋白酶与鸡尾酒疗法</h2>
+<p>一旦整进宿主染色体，处于 <strong>5′-LTR 里 <code>U3</code> 区的唯一一个启动子</strong>便依靠活化的 T 细胞与巨噬细胞核内本来丰沛的转录因子（NF-κB, NFAT, Sp1, C/EBP）诱骗宿主 RNAP II 启动转录（所以反倒只有当免疫 T 细胞奋起抗炎激活之际，潜伏的 HIV 才顺势疯狂扩增！）。可只有这么<strong>唯一条单调启动子与同一条初级全长 mRNA</strong>，HIV 究竟怎样高效生出全部 <strong>9 个基因、15 种以上功能蛋白（含结构蛋白、三大工具酶及 Tat/Rev 等调节蛋白）</strong>？它精绝地动用四大武器：</p>
+<ul>
+<li><strong>武器一 · 多重剪接与反常核输出核心 <strong>Tat</strong> 与 <strong>Rev</strong>（HIV 唯二绝对必需调节基因！）</strong>：
+  <br>① <strong>早期未放行延伸难题 &amp; 反常转录激活子 Tat</strong>：刚转录起步时，宿主 RNAP II 极其懈怠，才抄下开头短短几十 nt 便纷纷脱轨早夭！当早期产生微量全长多剪接小 mRNA 译出 <strong>Tat 蛋白</strong>后，奇迹发生——Tat 根本<strong>不结合 DNA</strong>，而是直接死死咬住刚刚露出头的<strong>新生病毒 RNA 本身折叠出的 5′-发夹环 TAR</strong>，精准劫持拉来宿主超级延伸磷酸化激酶复合体 <strong>P-TEFb（CDK9 + Cyclin T）</strong>狂轰猛磷酸化 Pol II 的 <strong>CTD 尾巴（Ser2）</strong>——令原本萎靡不振的聚合酶瞬间全速冲锋一路抄完近万碱基全长！
+  <br>② <strong>未剪接长链偷渡出核难题 &amp; 穿梭搬运工 Rev</strong>：正常真核细胞严禁带着未剪掉内含子的初级长 mRNA 溜出核孔，可 HIV 却偏偏需要把<strong>完整未剪接全长 RNA 打包成下一代病毒基因组兼译出 Gag/Pol</strong>！等到后期蛋白 <strong>Rev</strong> 积累足量，Rev 专一成簇结合位于 <em>env</em> 内含子区域特殊的折叠茎环 <strong>RRE（Rev 应答元件）</strong>，随后靠自身那段 <strong>富亮氨酸核输出信号（NES）</strong> 紧抱细胞核孔转运体 <strong>CRM1 / Ran-GTP</strong>，堂而皇之地把未曾剪接或单次剪接的庞大长 RNA 偷运出细胞核直奔核糖体与细胞膜！</li>
+<li><strong>武器二 · −1 核糖体程序性移码</strong>：在抄向 <em>gag</em> 终止前一小步滑溜，约 5% 核糖体向后滑移 1 格读出融合大前体 <strong>Gag-Pol</strong> 多聚蛋白。</li>
+<li><strong>武器三 · 多聚前体蛋白（Polyprotein）出芽后内切成熟</strong>：Gag、Gag-Pol 以及高尔基体切下的 Env 全部先合成一整串未裁剪的大串蛋白，由 Gag 带着基因组一起冲向细胞膜<strong>出芽释放未成熟病毒颗粒</strong>；就在颗粒刚刚脱膜飞出或出芽瞬间，两条 Gag-Pol 互相二聚唤醒中间夹带的 <strong>HIV 天冬氨酸蛋白酶（Viral Protease）</strong> 一顿精准猛剪拆分成独立 p24 锥核、MA、RT 与整合酶，此刻病毒方才转变为拥有猛烈传染力之成熟体！</li>
+<li><strong>高突变耐药克星——“鸡尾酒疗法（HAART，何大一等推动的联合抗逆转录病毒疗法）”</strong>：单吃任何一颗 AZT 逆转录酶抑制剂或单用一种蛋白酶抑制剂，高错误率 RT 几周之内便会挑出耐药突变株卷土重来；唯有同时三四路跨靶点联合围剿——把<strong>核苷类 RT 抑制剂（NRTI，如 AZT/3TC 链终止）</strong> + <strong>非核苷类 RT 变构抑制剂（NNRTI）</strong> + <strong>HIV 蛋白酶抑制剂（阻断出芽后病毒颗粒成熟变死胎）</strong> + <strong>整合酶链转移抑制剂（INSTI）</strong> 并驾齐驱，让病毒在统计概率上根本不可能同一周期内连中三四处完全独立的救命突变，一举把原本绝症艾滋病控制为长期平稳慢性病！此外请注意<strong>非病毒领域的逆转录足迹</strong>：真核细胞靠自带 RNA 的<strong>端粒酶</strong>天天也在干逆转录；乙肝病毒（HBV）属于双链 DNA 病毒却同样拐弯经由前基因组 RNA <strong>逆转录变回 DNA</strong>；甚至连大肠杆菌及黏球菌染色体上也存有制造奇异嵌合 RNA–DNA 单链（msDNA）的原核逆转录操纵子（<em>msr–msd–RT</em>）！</li>
+</ul>
+<div class="figure-card"><img src="assets/40-tat-tar-elongation.webp" alt="HIV-1必需反式激活因子Tat结合新生RNA自身的TAR茎环招募宿主CDK9/Cyclin T复合体高度磷酸化Pol II CTD尾巴实现全长延伸"><p>打破陈规的“借 RNA 激转录”：绝大部分转录激活子靠绑在 DNA 启动子上干活，唯独 HIV Tat 专门抓住刚刚露头的新生 TAR 发夹 RNA，现场召来 P-TEFb 强力磷酸化推进 Pol II 冲过尽头。</p></div>
+<div class="figure-card"><img src="assets/40-rev-rre-export.webp" alt="HIV Rev蛋白识别未剪接或单剪接RNA内部的RRE茎环并利用NES结合CRM1/RanGTP核孔外排蛋白将完整病毒基因组偷渡出核"><p>核孔越狱通行证（Rev–RRE 轴）：Rev 像一位随身带着出境伪造证明（NES）的偷渡头目，绑上未剪接全长 RNA 的 RRE 密码后便借用细胞自己核输出列车 CRM1/RanGTP 扬长出关。</p></div>
+
+<div class="compare-table-wrap"><table class="compare-table">
+<thead><tr><th>核心分子环节或药物类别</th><th>作用底物与位置靶点</th><th>机制总结与临床/生物学要点</th></tr></thead>
+<tbody>
+<tr><td><b>RNA 病毒 RdRP 复制</b></td><td>胞质内 +RNA / −RNA / dsRNA</td><td>不经过 DNA（无惧放线菌素 D）；<strong>无校对活性极易变异</strong>；负链病毒须颗粒自带 RdRP 进胞</td></tr>
+<tr><td><b>逆转录酶 (RT: p66/p51)</b></td><td>RNA→DNA，DNA→DNA，<strong>RNase H</strong> 拆 RNA</td><td>经两跳步借 <strong>R、PBS、PPT</strong> 构造双端一模一样的 <code>U3-R-U5</code> LTR；缺校对诱发高频耐药</td></tr>
+<tr><td><b>HIV 核心开关 (Tat &amp; Rev)</b></td><td>Tat→<strong>TAR RNA</strong>；Rev→<strong>RRE 内含子茎环</strong></td><td>Tat 借 CDK9 磷酸化 CTD 防早夭；Rev 靠 CRM1/RanGTP 偷运全长未剪接子代 RNA 出核</td></tr>
+<tr><td><b>多靶点鸡尾酒 HAART 拦截点</b></td><td>融合(gp41) + RT(AZT/NNRTI) + 整合酶 + <strong>蛋白酶</strong></td><td>蛋白酶抑制剂虽不拦病毒出芽却使其永远不能切碎 Gag-Pol 形成锥芯而沦为彻底废弹</td></tr>
+</tbody></table></div>
+</section>
+
+<section class="next-step">
+<p class="eyebrow">CONTINUITY</p>
+<h2>知识衔接与巩固</h2>
+<p>梳理完本章分子机制、高清示意图与对照总表后，建议立刻完成章节测验核验掌握度。</p>
+<a class="primary" href="chapter-41.html">进入第41章 →</a>
+</section>
+<section id="chapter-quiz">
+<h2>章节测验</h2>
+<p><a href="https://quiz.chemistryatlas.xyz/index.html?quiz=BIOC-L40">第40章测验：RNA 复制与逆转录病毒（22题） →</a></p>
+<p>涵盖分子化学原理、复合物结构分工、遗传/生化实验证据分析及调控网络计算，交卷即附详尽逐题解析。</p>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

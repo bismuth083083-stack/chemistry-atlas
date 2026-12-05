@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第43章 基因表达调控 · 生物化学</title>
+<link rel="canonical" href="https://biochem.chemistryatlas.xyz/chapter-43.html">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="content.css">
+<link rel="stylesheet" href="biochem-labs.css">
+</head>
+<body>
+<header class="topbar">
+<a class="brand" href="index.html"><span class="mark">B</span><span>生物化学 · Memory Atlas</span></a>
+<label class="search">⌕ <input id="global-search" placeholder="搜索笔记、中文名或英文名…"><kbd>⌘ K</kbd></label>
+<button id="theme">◐</button>
+</header>
+<aside class="sidebar">
+<nav>
+<p class="nav-label">自学空间</p>
+<a href="index.html">◫　学习总览</a>
+<a href="lesson-01.html">01　章节学习</a>
+<a href="recall.html">↻　主动回忆</a>
+<a href="practice.html">✓　练习中心</a>
+<a href="terms.html">Aa　双语词条库</a>
+<p class="nav-label">当前章节</p>
+<a href="chapter-02.html">02　氨基酸</a>
+<a href="chapter-03.html">03　蛋白质的结构</a>
+<a href="chapter-04.html">04　蛋白质的功能</a>
+<a href="chapter-05.html">05　性质与研究方法</a>
+<a href="chapter-06.html">06　核苷酸</a>
+<a href="chapter-07.html">07　核酸的结构与功能</a>
+<a href="chapter-08.html">08　核酸的性质与研究方法</a>
+<a href="chapter-09.html">09　酶学概论</a>
+<a href="chapter-10.html">10　酶动力学</a>
+<a href="chapter-11.html">11　酶的催化机制</a>
+<a href="chapter-12.html">12　核酶</a>
+<a href="chapter-13.html">13　酶活性的调节机制</a>
+<a href="chapter-14.html">14　维生素与辅酶</a>
+<a href="chapter-15.html">15　酶的应用及研究方法</a>
+<a href="chapter-16.html">16　糖类</a>
+<a href="chapter-17.html">17　脂质与生物膜</a>
+<a href="chapter-18.html">18　激素与信号转导</a>
+<a href="chapter-19.html">19　代谢总论</a>
+<a href="chapter-20.html">20　生物能学</a>
+<a href="chapter-21.html">21　生物氧化与氧化磷酸化</a>
+<a href="chapter-22.html">22　消化与吸收</a>
+<a href="chapter-23.html">23　糖酵解</a>
+<a href="chapter-24.html">24　柠檬酸循环（TCA）</a>
+<a href="chapter-25.html">25　磷酸戊糖途径（PPP）</a>
+<a href="chapter-26.html">26　糖异生</a>
+<a href="chapter-27.html">27　光合作用</a>
+<a href="chapter-28.html">28　糖原代谢</a>
+<a href="chapter-29.html">29　脂肪、磷脂与糖脂代谢</a>
+<a href="chapter-30.html">30　脂肪酸代谢</a>
+<a href="chapter-31.html">31　胆固醇代谢</a>
+<a href="chapter-32.html">32　氨基酸代谢</a>
+<a href="chapter-33.html">33　核苷酸代谢</a>
+<a href="chapter-34.html">34　代谢整合与稳态调控</a>
+<a href="chapter-35.html">35　DNA 复制</a>
+<a href="chapter-36.html">36　DNA 损伤、修复与突变</a>
+<a href="chapter-37.html">37　DNA 重组与转座</a>
+<a href="chapter-38.html">38　DNA 转录</a>
+<a href="chapter-39.html">39　转录后加工</a>
+<a href="chapter-40.html">40　RNA 复制与逆转录病毒</a>
+<a href="chapter-41.html">41　蛋白质生物合成（翻译）</a>
+<a href="chapter-42.html">42　翻译后加工与分选</a>
+<a class="active" href="chapter-43.html">43　基因表达调控</a>
+<a href="chapter-44.html">44　分子生物学技术（全章收官）</a>
+</nav>
+<div class="privacy"><b>●　私人知识库</b><small>仅所有者可访问</small></div>
+</aside>
+<main class="workspace article">
+<a class="back" href="lesson-01.html">← 返回章节学习</a>
+<header class="article-head">
+<p class="eyebrow">CHAPTER 43 · REGULATION OF GENE EXPRESSION</p>
+<h1>基因表达调控：Lac/Ara/Trp 操纵子开关与衰减、细菌双组分/核糖开关/CRISPR 免疫、真核染色质表观修饰与多级 RNAi/开发图景</h1>
+<p>人类拥有完全一模一样的两万多个基因，为什么肝脏细胞只知合成尿素酶与白蛋白，大脑神经元却精通发射动作电位？大肠杆菌又如何在几分钟内嗅出培养基里的葡萄糖掉零并只剩乳糖或缺少色氨酸而极速改组全套蛋白库？答案就在于多层嵌套、环环相扣的“基因表达时空总调度”。本章以“负控 vs 正控”、“招募（Recruitment） vs 别构异构（Allostery）”两条总纲贯穿细菌与真核两大世界：在原核重点透彻推演 <em>lac</em>（1300倍正负双控）、<em>araBAD</em>（同一颗 AraC 凭绕环翻身兼任正反控）和 <em>trp</em>（700倍阻遏兼顾转录翻译实时耦联衰减器）经典铁三角，纵览细菌双组分信号、自我翻译抑制、代谢物直感应“核糖开关”与自适应免疫系统 CRISPR；继而跨入有核真核细胞彻底解锁受阻的核小体染色质（HAT/HDAC/HMT/Swi-Snf 与 CpG 甲基化）、DNA 识别三大基序（HTH/锌指/bZIP）、酵母 <em>GAL</em> 系统、激素受体与蛋白降解 N-端规则、Dicer/RISC 介导 RNAi、Ferritin 铁敏 IRE/IRP 调节，直至宏观掌控果蝇受精卵前后极性与分节的母体效应–分节–同源异型（Hox）发育级联。</p>
+<div><span>Lac / Ara / Trp 操纵子</span><span>衰减 Attenuation</span><span>核糖开关与 CRISPR</span><span>组蛋白 HAT/HDAC</span><span>bZIP 与锌指</span><span>RNAi 与 Hox 发育</span></div>
+</header>
+
+<section>
+<h2 id="prok-operons-lac-ara-trp">1. 细菌正负调控逻辑铁三角：<em>lac</em> 协同双控、<em>araBAD</em> 成环变身与 <em>trp</em> 衰减机制</h2>
+<p>调控蛋白质从 DNA 到功能的每一级环节都有可能，但因为最早介入就能一劳永逸省去后续全套转录与核糖体巨额能耗，“<strong>转录起始控制</strong>”永远是最普遍的主战场。调控蛋白分两阵营：<strong>负调控阻遏蛋白（Repressor）</strong>堵死启动子或阻挠转录（小分子诱使脱落称诱导，如异乳糖对 LacI；小分子助其夹紧上岗称辅阻遏物 Corepressor，如色氨酸对 TrpR）；<strong>正调控激活蛋白（Activator）</strong>则要么<strong>直接招募（Recruitment）</strong> RNAP 上锁启动子（如 CAP），要么先等闭合复合物站定再用<strong>别构效应（Allostery）</strong>推它翻进开放复合物（如 σ⁵⁴ 激活子）。大量原核调控子以对称同源二聚体依靠经典<strong>螺旋-转角-螺旋（HTH）</strong>的识别螺旋插进 DNA 大沟精准认读回文序列！</p>
+<ul>
+<li><strong>代谢分解典范——<em>lac</em> 操纵子（1,300 倍极精密协同双闸）</strong>：只有当外界<strong>“既有乳糖吃、同时没有更香的葡萄糖抢饭碗”</strong>时才准放行！该操纵子共录出三位成员：<em>lacZ</em>（β-半乳糖苷酶，劈乳糖兼产生真正天然小诱导物 <strong>异乳糖 Allolactose</strong>）、<em>lacY</em>（透性酶，泵乳糖入胞）和 <em>lacA</em>（乙酰转移酶）。调控上演精妙的双控合奏：① <strong>负控门 LacI 阻遏四聚体</strong>：没乳糖时 LacI <strong>以四聚体抓紧 O₁ 与附近辅助操纵位点形成 DNA 环</strong>物理盖住启动子彻底关闭；来了一点乳糖经基础漏表达变为<strong>异乳糖</strong>咬住 LacI 引发构象大变脱落让路；② <strong>正控油门 CAP·cAMP 激活子</strong>：只要葡萄糖耗尽，胞内飙升第二信使 <strong>cAMP</strong>，绑定 <strong>CAP（又称 CRP）二聚体</strong>后靠活化表面稳稳拉住 RNAP <strong>α 亚基的 C-端结构域（α-CTD）</strong>强行把聚合酶揽上本来很弱的 <em>lac</em> 启动子飙起 <strong>1,300 倍表达</strong>！（“既没开锁（缺乳糖）也不可能开，开了锁但有葡萄糖压死 cAMP 令 CAP 缺席也照样起不来高表达！”）</li>
+<li><strong>同一蛋白变脸双演——<em>araBAD</em> 操纵子（DNA 成环逆转开关）</strong>：阿拉伯糖分解基因群被神秘的 <strong>AraC</strong> 单手包办正反控！无阿拉伯糖时，AraC 二聚体像一只抓耳挠腮的跨步怪兽<strong>一只脚踩着远端 <code>araO₂</code>、另一只脚踩在 <code>araI₁</code> 把中间 DNA 折成紧绷的关闭环</strong>死死挡掉 RNAP；可一旦阿拉伯糖钻进 AraC 口袋变构，它瞬间甩开大环乖乖把双脚顺理并排站到相邻的 <strong><code>araI₁</code> 与 <code>araI₂</code></strong> 之上，反过来手挽着 CAP·cAMP 并肩狂推 <em>araBAD</em> 启动子大开（顺便在 <code>araO₁</code> 对自身浓度行负反馈<strong>自调控</strong>以免多产浪费！）。</li>
+<li><strong>氨基酸合成的极微调节艺术——<em>trp</em> 操纵子（阻遏 + 转录衰减共成 700 倍调控）</strong>：不同于分解能源的诱导型 <em>lac/ara</em>，合成昂贵色氨酸的 <em>trpEDCBA</em> 操纵子属于<strong>产物阻遏型</strong>。① <strong>粗控门（TrpR，~70 倍）</strong>：缺 Trp 时无活性的脱辅阻遏子离开操纵子放行转录；高 Trp 时 <strong>Trp 担任辅阻遏物</strong>贴合 TrpR 成完整二聚体压闭启动子；② <strong>精微细调第二关——衰减作用（Attenuation，再补 ~10 倍至合共 700 倍，专属于原核转录–翻译时空无膜直连之奇观！）</strong>：紧跟启动子后面有一小段 ~161 nt、编了一串 <strong>14 个氨基酸短前导肽（恰好串联着两个极为稀有关键的 <code>Trp</code> 密码子 <code>UGG-UGG</code>！）</strong> 的 <em>trpL</em> 前导区，整段 mRNA 拥有四块可交替配对的互补片区 1、2、3、4（<code>3–4</code> 加身后紧连的那一串 U 恰恰是标准不依赖 Rho 的终止子，而 <code>2–3</code> 配对则会抢先拆散 <code>3–4</code> 成为“<strong>抗终止子</strong>”！）。看结果：<strong>当细胞里色氨酸泛滥且带电 <code>Trp-tRNA^Trp</code> 充沛</strong>时，紧紧跟在 RNA 聚合酶屁股后面追着翻译的核糖体如履平地飞快碾过 1 区双 <code>UGG</code> 站定挡死 2 区——逼得刚露头的 3 区无伴可配只得跟 4 区猛扣成 <strong><code>3–4</code> 终止发夹</strong>直接提前撞断转录！（即使没有任何新翻译停下空出 1–2 也成终止）；相反，<strong>当细胞极度饥渴缺少 <code>Trp-tRNA^Trp</code></strong> 时，追兵核糖体一头栽进 1 区双 <code>UGG</code> 上干瞪眼卡停在原地！此刻 2 区得以完全自由露出抢先同刚抄出孔的 3 区稳稳配成 <strong><code>2–3</code> 抗终止环</strong>——从而令 4 区彻底落单无法构成终止发夹，RNA 聚合酶顺利跨过死关全速转录整条合成酶大军！</li>
+</ul>
+<div class="figure-card"><img src="assets/43-lac-operon-model.webp" alt="lac操纵子在缺乏或存在乳糖与葡萄糖四象限下由LacI四聚体负阻遏与CAP-cAMP正激活共同掌控1300倍表达开关"><p>原核双门电路图：只有满足“有乳糖解除 LacI”且“没葡萄糖飙出 cAMP 启动 CAP”的“与门”时刻，乳糖代谢军团才全速喷涌（平时绝不白造半粒无用酶）。</p></div>
+<div class="figure-card"><img src="assets/43-lac-cap-alpha-ctd.webp" alt="CAP·cAMP二聚体结合-61位点后通过精准接触RNA聚合酶α亚基CTD直接招募RNAP定位启动子"><p>正调控“招募（Recruitment）”典型图谱：CAP 无需复杂改变 DNA 结构，仅仅凭一小块激活表面亲手揽住聚合酶拖曳的 α-CTD 手臂就令结合亲和力激增百倍。</p></div>
+<div class="figure-card"><img src="assets/43-ara-operon-looping.webp" alt="AraC在缺少阿拉伯糖时横跨araO2与araI1折成DNA环封锁转录，结合阿拉伯糖后伸直改占araI1-araI2与CAP协同强力激活转录"><p>单分子扭环开关（AraC）：通过改变二聚体两手臂抓取距离，同一条蛋白彻底翻身从“DNA 成环锁死阻遏子”转职“并排座上激活子”。</p></div>
+<div class="figure-card"><img src="assets/43-trp-attenuation.webp" alt="色氨酸操纵子衰减机制：高色氨酸时核糖体顺畅过双UGG盖住2区逼出3-4终止子停止；低色氨酸时核糖体卡在1区解放2-3抗终止环放行RNAP"><p>原核独有的时空耦合绝学（<em>trp</em> 衰减器）：因为细菌根本没有核膜隔离，核糖体紧跟在聚合酶后面实时拿“自身走位停顿速度”给前方 RNA 折叠发夹投票——真核因跨核膜分隔绝不可能做到衰减！</p></div>
+</section>
+
+<section>
+<h2 id="prok-sensors-riboswitch-crispr">2. 细菌全局应激（双组分系统、核糖体自控）、核糖开关与 CRISPR 抗病毒记忆库</h2>
+<p>除了三大经典操纵子，原核与植物/真菌还广用极其精炼的极速适应回路：</p>
+<ul>
+<li><strong>双组分调节系统（Two-component system，大肠杆菌多达 30 余组）</strong>：跨膜（或胞内）<strong>组氨酸激酶传感器（HK）</strong>感受到环境渗透压、磷酸盐或氧气异动后消耗 ATP 给自身保守 <strong>His</strong> 打上磷酸基团，随即将该磷酸根专一递交给效应<strong>应答调节蛋白（RR）</strong>的一枚 <strong>Asp</strong> 残基改变其构象直奔 DNA 启动/关闭靶基因。</li>
+<li><strong>核糖体蛋白翻译级自我负控</strong>：编码多达 11 个核糖体蛋白的多顺反子操纵子中只要生产过剩、游离多余的蛋白找不到 rRNA 组装（比如 S8 原应绑在 16S rRNA 同样形状茎环），这枚多余蛋白立刻回头扑向<strong>自家那条 mRNA 起始序列形状酷似 rRNA 的伪装区段</strong>一屁股坐死拦住核糖体开译！</li>
+<li><strong>不借任何蛋白的纯 RNA 直感开关——核糖开关（Riboswitches）</strong>：在革兰氏阳性/阴性菌 5′-UTR 藏有一段高度折叠的<strong>适体区（Aptamer domain）</strong>能够直接以惊人高度亲和力抓取小分子代谢物（如维生素 B₁ 焦磷酸 <strong>TPP</strong>、核黄素 <strong>FMN</strong>、腺苷钴胺素 <strong>Vit B₁₂</strong> 或 <strong>SAM</strong>），瞬间触发下游表达平台折叠变形成“提前终止发夹”或“捂死 SD 核糖体结合位点”，无需动用任何蛋白质感应器即刻反馈断供！</li>
+<li><strong>原核适应性后天免疫记忆传奇——CRISPR–Cas 系统</strong>：约 90% 古菌与 70% 细菌基因组携带的 <strong>CRISPR（成簇规律间隔短回文重复序列）</strong>是一本活生生按时间顺序剪藏下来历代惨遭外敌噬菌体/质粒入侵留底“嫌疑犯通缉档案库”——把剥取自昔日入侵病毒的短片段（<strong>Spacer 间隔子</strong>）一一嵌在固定回文重复块之间，由一旁编码的 <strong>Cas 蛋白家族</strong>转录切成单独携带敌情档案的向导 <strong>crRNA</strong> 武装守卫。日后但凡同种或近缘病毒敢再度进犯，Cas–crRNA 巡逻队瞬间互补咬合靶基因一刀劈碎摧毁——人类此后正是将该系统简化改造成了举世震动的现代基因编辑魔剪！</li>
+</ul>
+<div class="figure-card"><img src="assets/43-two-component-hk-rr.webp" alt="细菌双组分传感信号模型：膜结合组氨酸传感器激酶HK在His位自磷酸化后将磷酸基团移交胞内应答调控蛋白RR的Asp位激活转录"><p>极简双步化学转播（His → Asp）：无需真核那般动辄七八层激酶瀑布，仅依靠组氨酸与天冬氨酸之间高能磷酰胺/酰基磷酸交接即完成跨膜基因应答。</p></div>
+<div class="figure-card"><img src="assets/43-riboswitch-tpp-fmn.webp" alt="芽孢杆菌核糖黄素合成操纵子中的FMN核糖开关：缺少FMN时形成抗终止环放行转录，高FMN直接结合RNA触发折叠成终止发夹关闭合成"><p>RNA 自给自足智能感应阀：小分子产物 FMN 亲手推倒 RNA 开关的构象骨牌（同样 TPP 核糖开关则选择一并折捂遮住下游 SD 序列阻断核糖体入场）。</p></div>
+<div class="figure-card"><img src="assets/43-crispr-defense.webp" alt="细菌与古菌CRISPR-Cas抗病毒免疫原理：获取外源病毒片段插入CRISPR阵列作记忆档案，转录切出成熟crRNA引导Cas切毁再度入侵病毒核酸"><p>原核的“遗传疫苗”系统：每次劫后余生就把敌人片段刻录进基因组 CRISPR 档案夹，后代子孙天然继承全套免疫识别库随时精准劈杀外敌。</p></div>
+</section>
+
+<section>
+<h2 id="euk-epigenetics-post-dev">3. 真核染色质表观撬锁、反式因子三大基序、<em>GAL</em>/类固醇/RNAi/铁稳态及胚胎发育轴</h2>
+<p>不同于原核细菌“裸露 DNA 在默认状态下本就可随时顺手转录，关键看堵还是拉”（基础态开，靠阻遏），包裹在带满满正电<strong>核小体组蛋白（H2A/H2B/H3/H4）</strong>上压成致密异染色质的真核基因处于“<strong>默认严密锁死关闭（Ground state OFF）</strong>”！真核极少见到成串操纵子（唯独秀丽隐杆线虫 <em>C. elegans</em> 竟保留约 15% 基因串联成类操纵子后再经反式剪接插上 SL-RNA 帽切单翻译！）。因此，任何真核强激活绝非仅仅请来几个通用转录因子即可，而必须率先完成宏大的<strong>“去阻遏解放染色质（Antirepression） + 真正激活”</strong>多层协同交响：</p>
+<ul>
+<li><strong>组蛋白表观“组蛋白密码（Histone code）”与 ATP 重塑机器 Swi/Snf</strong>：组蛋白向外伸出的 N-端尾巴富含带正电荷赖氨酸（Lys），像铁爪一样死死抱紧带负电 DNA 磷酸骨架抑制结合。当先驱激活蛋白招来 <strong>组蛋白乙酰转移酶（HAT，如 Gcn5）</strong> 消耗乙酰 CoA 给 Lys ε-氨基贴上中性乙酰基后，<strong>正电一举中和，核小体立即蓬松松绑</strong>并招出带着溴结构域（Bromodomain）的共激活子；同步由耗 ATP 的染色质重塑复合体（如酵母 <strong>Swi/Snf</strong> 或人类 <strong>hSwi/Snf / BAF</strong>）滑动乃至踢飞启动子上的核小体露出 TATA 与核心框！反之 <strong>组蛋白去乙酰化酶（HDAC，如 Rpd3）</strong> 联合 <strong>组蛋白甲基转移酶（HMT）</strong> 与去甲基化酶（如 LSD1）协同再把染色质打回死寂封闭态。此外约 3% 哺乳动物 DNA 胞嘧啶还会在对称 <strong><code>CpG</code> 岛</strong>被 <strong>DNA 甲基转移酶（DNMT）</strong> 打上永久性 5-mC 沉默锁（若 <em>FMR1</em> 基因起始区异常高甲基化彻底沉默即引发人类著名智障病因<strong>脆性 X 综合征</strong>！极少数发育期还用到<strong>基因扩增</strong>如爪蟾卵母细胞狂造 rRNA 小染色体以及<strong>免疫球蛋白 V(D)J 基因重排</strong>！）。</li>
+<li><strong>约 80% 真核/原核调控蛋白 DNA 识别三大经典基序与阻遏策略</strong>：除了普遍跨界存在的<strong>螺旋-转角-螺旋（HTH，含真核发育核心同源域 Homeodomain）</strong>外，唯独真核极度擅长演化出两大家族——依赖锌离子配位稳固识别指尖插入大沟的<strong>锌指（Zinc finger，经典 <code>C₂H₂</code> 型）</strong>，以及靠两条平行 α-螺旋每隔 7 位重复亮氨酸疏水扣死拉链配对伸出双碱性剪刀脚夹住 DNA 的<strong>碱性亮氨酸拉链（bZIP）</strong>。正激活蛋白搭着中介体（Mediator）在增强子筑成 <strong>“增强体（Enhancosome）”</strong> 放大转录百倍；相反真核反式阻遏蛋白除了直接与激活子在增强子上展开“<strong>竞争抢座（Competition）</strong>”，更常通过贴身结合激活子实行<strong>“淬灭（Quenching）”</strong>（I 型盖住其 DNA 结合域令其脱靶；II 型更阴险，任凭激活子稳坐 DNA 上却偏死捂住它的激活域使之喊不出话！）。</li>
+<li><strong>短效精确转录调节代表——酵母 <em>GAL</em> 双关控 与 哺乳动物类固醇受体</strong>：酵母 <em>GAL1/7/10</em> 分别编码半乳糖激酶、转移酶和表异构酶且双向共用中央启动子 <em>UAS<sub>G</sub></em>；无半乳糖时激活蛋白 <strong>Gal4p</strong> 虽然死站 <em>UAS<sub>G</sub></em> 上，其激活尾却被负调控子 <strong>Gal80p</strong> 捂严实而零转录；一旦半乳糖代谢物进场激变感测蛋白 <strong>Gal3p</strong> 扯开并解离或松动 <strong>Gal80p</strong>（同时缺葡萄糖除却 Mig1 压抑），Gal4p 即瞬间呼唤 <strong>SAGA + Mediator + Pol II</strong> 双向狂开产酶！类似地，糖皮质激素等类固醇激素穿膜进胞，把原本一直被 <strong>Hsp90 分子伴侣</strong>死守扣留于胞质的激素受体拽脱放飞，配对成二聚体直冲核内 <strong>HRE（激素应答元件）</strong> 开闸。</li>
+<li><strong>转录后与翻译级“终极精细调节层”（RNAi、微 RNA、铁代谢 IRE/IRP 与蛋白 N-端寿命律）</strong>：
+  <br>① <strong>RNA 干扰（RNAi / siRNA / miRNA）</strong>：由极微量的双链长发夹/外源 dsRNA 引发！核酸酶 <strong>Dicer</strong> 将 dsRNA 斩成约 21–23 nt 带 2 nt 3′ 悬头的 <strong>siRNA</strong>，拆出单链引导装进含 Argonaute 的 <strong>RISC 沉默复合体</strong>；凡与靶 mRNA 外显子完全配对的立即精准一刀剪碎（部分匹配如内源 miRNA 则压死阻断翻译或导去诱导异染色质甲基化沉默），是抵御病毒转座子及生命科学高效<strong>基因敲降（Knockdown）</strong>的绝技！
+  <br>② <strong>细胞内铁离子的瞬间自稳闭环——铁蛋白 mRNA（Ferritin vs 转铁蛋白受体 TfR）的 IRP/IRE 调控</strong>：游离铁极易产自由基毒杀细胞，铁蛋白负责安全收纳铁！当细胞<strong>缺铁</strong>时，<strong>铁调控蛋白（IRP）</strong>变成激活态紧咬 <em>ferritin</em> mRNA 5′-UTR 的 <strong>铁应答元件发夹（IRE）</strong>——当场死死堵门<strong>禁止核糖体翻译</strong>多余铁蛋白空罐（与此同时 IRP 也紧咬 <em>转铁蛋白受体 TfR</em> mRNA <strong>3′-UTR</strong> 里的 IRE 保护其免遭外切酶剪碎好狂收外源铁！）；相反一旦<strong>铁充沛富余</strong>，铁直接嵌合入 IRP 改造成有铁硫簇的顺乌头酸酶态并彻底松手从 IRE 脱落——5′ 门大开立刻狂造铁蛋白收好游离铁，而失去 3′ 保护的 TfR mRNA 随即被剪毁刹车进铁！完美一箭双雕！
+  <br>③ <strong>mRNA 稳定尾巴（受精卵去腺苷酸化“剪短尾巴”休眠 vs 受精后 AU 富集元件引导重新长出 150 nt 多聚 A 苏醒大译）</strong> 与 <strong>蛋白质泛素化 N-端法则（N-end rule）</strong>：暴露于细胞质的新生或经切断蛋白末端第一个氨基酸残基直裁其存活半衰期——若是 <strong>Arg、Lys、Phe、Leu、Trp</strong>，E3 泛素连接酶飞速挂上多聚泛素送蛋白酶体销毁（<strong>半衰期 &le; 3 分钟</strong>）；若是 <strong>Met、Gly、Ala、Ser、Thr、Val、Pro、Cys</strong>，几乎不动安稳高寿（<strong>半衰期 &ge; 20 小时</strong>）！</li>
+<li><strong>多细胞长期发育蓝图：果蝇三维胚胎发育三级基因级联</strong>：在果蝇、线虫、斑马鱼、拟南芥四大发育模型上最清澈地揭示了一颗单一受精卵如何在数小时内雕琢出头尾分节翅膀分明的复杂躯体——严密遵循<strong>“三大类发育基因接力等级”</strong>：① <strong>母体效应基因（Maternal effect genes，母亲卵子形成时预存蛋白/mRNA梯度定大方向）</strong>：前方聚 <strong><em>bicoid</em></strong> 定头胸（缺之两端都长屁股），后方聚 <strong><em>nanos</em></strong> 定腹（另有极区激活的 <em>torso</em> 定两端）；② <strong>分节基因（Segmentation genes，接过梯度画格划分躯体条纹）</strong>：依序包含管大块连续区域缺失的 <strong>间隙基因（Gap genes）</strong> → 专管隔一条欠一条的 <strong>配对规则基因（Pair-rule genes）</strong> → 定每节前后极性的 <strong>体节极性基因（Segment polarity genes）</strong>；③ <strong>同源异型基因（Homeotic genes / 含极其保守约 180 bp DNA 结合序列即同源异型盒 Homeobox 的 <em>Hox</em> 基因群）</strong>：最终号令第几体节的成虫盘究竟长触角还是长翅膀、长脚（与人类脊柱四肢发育轴高度同源，且沿着染色体从 3′ 到 5′ 的物理排列次序居然和动物身体从头到尾的激活空间坐标严格共线——“空间共线性 Colinearity”！）。</li>
+</ul>
+<div class="figure-card"><img src="assets/43-histone-hat-hdac.webp" alt="组蛋白乙酰转移酶HAT中和核小体赖氨酸正电荷使其蓬松暴露DNA结合面激活转录，与HDAC去乙酰化恢复紧密静电压缩压抑转录"><p>拨开染色质锁链的首发开关：HAT 抹平组蛋白赖氨酸正电荷让 DNA 稍微喘息松动，再由耗 ATP 的 Swi/Snf 推走整颗核小体腾出起始席位。</p></div>
+<div class="figure-card"><img src="assets/43-euk-transcription-ensemble.webp" alt="真核多层次协同转录大机器：远程激活子招募组蛋白修饰酶、ATP依赖染色质重塑器、多亚基Mediator共激活桥联同核心启动子上GTFs与Pol II"><p>真核多层立体总装工程：远在几万碱基之外的激活子一步步打通表观组蛋白关、核小体占位关、Mediator 桥接关，层层叠加方才释放出精确受控的转录波。</p></div>
+<div class="figure-card"><img src="assets/43-bzip-znfinger.webp" alt="真核经典bZIP（亮氨酸拉链二聚体配合碱性DNA接触脚）三维剪刀状对称识别特定DNA序列模型"><p>优雅的分子剪刀（bZIP 亮氨酸拉链）：两条多肽以每七残基一遇的疏水亮氨酸拉合缠绕成双卷曲螺旋底座，向上叉出两条富含精/赖氨酸的 α-螺旋直插进两侧 DNA 大沟。</p></div>
+<div class="figure-card"><img src="assets/43-yeast-gal-system.webp" alt="酵母GAL1/7/10基因簇激活模型：无半乳糖时Gal80p盖死Gal4p激活域；加半乳糖后Gal3p变构移开Gal80p暴露Gal4p召来SAGA、Mediator与Pol II"><p>酵母开关经典（<em>GAL</em> 体系）：不像细菌靠把阻遏子踢离 DNA，真核常见套路是让激活子 <strong>Gal4p</strong> 平时就早已稳站在 DNA 上待命，只是被保镖 <strong>Gal80p</strong> 捂住嘴巴——一朝来信号撤去保镖，百倍激活瞬间喷薄！</p></div>
+<div class="figure-card"><img src="assets/43-steroid-hre.webp" alt="糖皮质激素等类固醇小分子进胞驱离分子伴侣Hsp90释放激素受体，形成二聚体入核咬住目标HRE序列激起转录"><p>脱去 Hsp90 保镖直奔细胞核：脂溶性类固醇无需表面受体，直接穿膜给本来闲坐胞质的核受体“松绑”，瞬间使其亮出 DNA 锌指大摇大摆进核改写基因谱。</p></div>
+<div class="figure-card"><img src="assets/43-ferritin-ire-irp.webp" alt="细胞内铁浓度通过IRP蛋白是否结合铁蛋白mRNA 5'-UTR的IRE发夹精密调节翻译开启与关闭的双稳态回路"><p>不浪费一丝原料的铁平衡双向开关：铁少时 IRP 绑死 5′-IRE（关掉空铁蛋白制造，兼在 TfR 3′-IRE 护链增加进铁）；铁一多，IRP 脱扣解放核糖体速建铁蛋白锁死游离铁毒性。</p></div>
+
+<div class="biochem-lab" data-biochem-lab="operon-regulation-lab"></div>
+
+<div class="compare-table-wrap"><table class="compare-table">
+<thead><tr><th>调控层次 / 代表系统</th><th>主控分子元件与逻辑类型</th><th>生理响应机制与标志倍数/效应</th></tr></thead>
+<tbody>
+<tr><td><b><em>lac</em> 操纵子 (分解诱导)</b></td><td><strong>LacI</strong>（负阻遏四聚体）+ <strong>CAP·cAMP</strong>（正招募）</td><td>仅在“<strong>有乳糖且无葡萄糖</strong>”时爆发约 <strong>1,300 倍</strong>高效表达</td></tr>
+<tr><td><b><em>araBAD</em> 操纵子 (双面开关)</b></td><td><strong>AraC</strong>（随阿拉伯糖切换 O₂–I₁ 死环 vs I₁–I₂ 并立）</td><td>兼任负控 DNA 环阻遏与正控激活因子（与 CAP 协同+自我抑制）</td></tr>
+<tr><td><b><em>trp</em> 操纵子 (阻遏+衰减)</b></td><td><strong>TrpR</strong>（Trp 作辅阻遏）+ <strong>trpL 核糖体衰减器</strong></td><td>高 Trp 快译引出 3–4 终止子；低 Trp 卡死双 UGG 逼出 2–3 抗终止（<strong>700 倍</strong>）</td></tr>
+<tr><td><b>原核直感与免疫</b></td><td><strong>HK→RR 双组分</strong>、核糖体自控、<strong>核糖开关</strong>、<strong>CRISPR-Cas</strong></td><td>无蛋白参与的小分子配体调控 mRNA 折叠与基于记忆库精准清杀病毒</td></tr>
+<tr><td><b>真核表观与转录调控</b></td><td><strong>HAT/HDAC</strong>、<strong>Swi/Snf</strong>、CpG 甲基化、<strong>Gal4/80</strong>、HRE</td><td>先以抗阻遏松开核小体方准激活；bZIP / Zn-Finger / HTH 主导大沟识别</td></tr>
+<tr><td><b>真核转录后与发育级联</b></td><td><strong>RNAi (Dicer/RISC)</strong>、<strong>IRP/IRE</strong>、泛素 <strong>N-端法则</strong>；<strong>Hox 发育轴</strong></td><td>精准定靶沉默/切毁 mRNA；母体效应(<em>bicoid/nanos</em>) → 分节 → <em>Hox</em> 空间共线性蓝图</td></tr>
+</tbody></table></div>
+</section>
+
+<section class="next-step">
+<p class="eyebrow">CONTINUITY</p>
+<h2>知识衔接与巩固</h2>
+<p>梳理完本章分子机制、高清示意图与对照总表后，建议立刻完成章节测验核验掌握度。</p>
+<a class="primary" href="chapter-44.html">进入第44章 →</a>
+</section>
+<section id="chapter-quiz">
+<h2>章节测验</h2>
+<p><a href="https://quiz.chemistryatlas.xyz/index.html?quiz=BIOC-L43">第43章测验：基因表达调控全景（22题） →</a></p>
+<p>涵盖分子化学原理、复合物结构分工、遗传/生化实验证据分析及调控网络计算，交卷即附详尽逐题解析。</p>
+</section>
+</main>
+<script src="script.js"></script>
+<script src="biochem-labs.js"></script>
+</body>
+</html>

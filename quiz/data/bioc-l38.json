@@ -1,0 +1,632 @@
+{
+  "id": "BIOC-L38",
+  "title": "DNA 转录机制",
+  "description": "对应第38章笔记的22题练习：模板链/编码链极性与虫草素、细菌核心酶与 σ 因子分工、−35/−10 启动子间距、闭合/开放转录泡与搓揉、Rho 非依赖与依赖终止、真核 Pol I/II/III（α-鹅膏蕈碱与 CTD 长尾）、TFIIH PIC 装配及古菌演化桥。",
+  "subject": "biochemistry",
+  "chapter": "Chapter 38 · DNA 转录机制",
+  "version": "1.0.0",
+  "totalPoints": 30,
+  "selection": {
+    "mode": "fixed"
+  },
+  "sources": [
+    {
+      "title": "DNA 转录机制 · Chemistry Atlas 笔记",
+      "url": "https://biochem.chemistryatlas.xyz/chapter-38.html",
+      "role": "章节知识体系"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "type": "single-choice",
+      "question": "若已知某一特定基因双链 DNA 中“**有义编码链（Coding / sense / Crick strand）**”的碱基顺序为 `5′-ATGGCATGCA-3′`，则 RNA 聚合酶合成出的全新 mRNA 单链的精确序列及极性应该是？",
+      "points": 1,
+      "explanation": "RNA 聚合酶以反义模板链（`3′-TACCGTACGT-5′`）互补配对合成 `5′-AUGGCAUGCA-3′`，故恰好与未充当模板的有义编码链一致（仅 U 代 T）。",
+      "difficulty": "easy",
+      "tags": [
+        "链极性常识"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "`5′-UACCGUACGU-3′`"
+        },
+        {
+          "id": "B",
+          "text": "`5′-AUGGCAUGCA-3′`（与编码链同方向且同字母，唯独 T 换成 U）"
+        },
+        {
+          "id": "C",
+          "text": "`3′-AUGGCAUGCA-5′`"
+        },
+        {
+          "id": "D",
+          "text": "`5′-UGCAUGCCAU-3′`"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q002",
+      "type": "single-choice",
+      "question": "与复制用 DNA 聚合酶（DNAP）相比，以下哪一项**不是**细胞型 DNA 依赖性 RNA 聚合酶（RNAP）的典型独特属性？",
+      "points": 1,
+      "explanation": "RNAP 缺乏高速精确的 3′→5′ 外切校对域，整体错误率约 10⁻⁴–10⁻⁵（靠每条基因抄许多短命副本且遇停顿靠 GreA/B 抢救）。",
+      "difficulty": "easy",
+      "tags": [
+        "DNAP vs RNAP"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "能够独自认识启动子并主动把双链融化形成开放转录泡"
+        },
+        {
+          "id": "B",
+          "text": "绝对不需要预先存在游离 3′-OH 引物，直接靠一颗纯正的 ATP 或 GTP 单核三磷酸起笔开抄"
+        },
+        {
+          "id": "C",
+          "text": "带有极其高效严密的 3′→5′ 校对外切酶，把差错率压低在 10⁻¹⁰"
+        },
+        {
+          "id": "D",
+          "text": "使用 NTP（且含 U）作底物并严守 5′→3′ 延伸（可被 3′-脱氧腺苷虫草素终止）"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "q003",
+      "type": "single-choice",
+      "question": "大肠杆菌细菌 RNA 聚合酶核心酶的精确亚基组成是 `α₂ββ′ω`，当换装上一枚专一导游亚基 **σ 因子（如 σ⁷⁰）** 组成全酶之后，σ 因子带来的决定性双重结合变化是？",
+      "points": 1,
+      "explanation": "正是靠着一边抑制胡乱结合非编码 DNA、一边精准扣紧 −35 与 −10 盒，σ⁷⁰ 方能在百万 bp 海洋里迅速锁定真正起点。",
+      "difficulty": "medium",
+      "tags": [
+        "σ 因子角色"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "提升全酶对随机任意普通 DNA 的亲和力，降低对启动子结合"
+        },
+        {
+          "id": "B",
+          "text": "**大幅压低核心酶对全基因组普通非特异 DNA 乱粘的亲和力，同时将对真启动子的亲和力骤增上千倍**"
+        },
+        {
+          "id": "C",
+          "text": "赋予核心酶高强度的 3′→5′ 校对能力"
+        },
+        {
+          "id": "D",
+          "text": "将转录方向改回 3′→5′"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q004",
+      "type": "single-choice",
+      "question": "突变分析证明细菌经典 σ⁷⁰ 启动子的 **−35 区（TTGACA）** 与 **−10 Pribnow 盒（TATAAT）** 中间一段约 16–19 bp 的间隔序列，“具体碱基内容几乎毫不重要，可**绝对碱基数量（最佳 17 bp）**一旦多加或删少 3 bp 却瞬间毁掉启动子活性”——其核心三维立体解释是？",
+      "points": 2,
+      "explanation": "螺旋相位（Helical phasing）决定了两端蛋白接触界面的空间夹角是否正对着双臂伸展方向。",
+      "difficulty": "hard",
+      "tags": [
+        "启动子间距"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "间隔区直接充当 RNA 合成起跑引物"
+        },
+        {
+          "id": "B",
+          "text": "B-型 DNA 螺旋每圈 10.5 bp，恰有 16–19 bp 间距才能把 −35 与 −10 两张结合面**摆在双螺旋的同一侧朝向**好让 σ 因子双手同时抓牢；偏离几 bp 则两面旋转扭到背面根本无法同抓！"
+        },
+        {
+          "id": "C",
+          "text": "小于 17 bp 无法容纳两个核糖体进入"
+        },
+        {
+          "id": "D",
+          "text": "−35 与 −10 直接通过内部配对成环"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q005",
+      "type": "single-choice",
+      "question": "紧随核心酶离开启动子进入高效延伸前，常先观察到聚合酶死抱住启动子不放并反复合成吐出一堆仅仅 **2–9 个核苷酸便夭折短碎片（流产式起始 Abortive initiation）** 的奇妙机制物理称为？",
+      "points": 1,
+      "explanation": "在成功挣脱 σ70 完成“启动子逃逸（Promoter clearance）”前，弹性张力常把刚拼了几个碱基的短 RNA 震飞重新开抄。",
+      "difficulty": "medium",
+      "tags": [
+        "转录周期"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "基因洗牌"
+        },
+        {
+          "id": "B",
+          "text": "**DNA 搓揉（DNA scrunching）**：聚合酶牢牢钉在启动子上靠内部张力强行把下游双螺旋一点点抽塞进催化中心容纳 ~8 bp 气泡直到积蓄足能量挣脱 σ 放飞"
+        },
+        {
+          "id": "C",
+          "text": "逆转录跨跳"
+        },
+        {
+          "id": "D",
+          "text": "R-环自剪接"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q006",
+      "type": "single-choice",
+      "question": "大肠杆菌使用哪两种截然不同的机制在正确基因尾部干净利落“刹车放飞”新生 RNA 链？",
+      "points": 1,
+      "explanation": "千万牢记：**终止密码子（UAA/UAG/UGA）是核糖体翻译停机信号，与 RNA 聚合酶转录终止绝无任何关系**！转录终止要么靠 GC 发夹+poly-U，要么靠 Rho 蛋白（真核则靠 Rat1/Xrn2 鱼雷或 poly-U 信号）。",
+      "difficulty": "easy",
+      "tags": [
+        "原核双终止"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "仅仅依靠限制酶将模板直接剁断"
+        },
+        {
+          "id": "B",
+          "text": "① **内在/不依赖 Rho 终止**：RNA 折出富 GC 稳固发夹顶滞酶体，并踩中极其脆弱易脱扣的 **4–8 连串 rU:dA 杂合短梯**自行脱落；② **Rho 依赖终止**：ATP 驱动六聚体解旋酶 Rho 攀附 `rut` 序列追进暂停的气泡硬撕拆散杂合链"
+        },
+        {
+          "id": "C",
+          "text": "全由真核 CPSF 剪掉并加 Poly(A) 尾"
+        },
+        {
+          "id": "D",
+          "text": "遇到终止密码子 UAA 就由核糖体自动拆掉 RNAP"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q007",
+      "type": "single-choice",
+      "question": "抗结核病的一线经典特效抗生素**利福平（Rifampicin）**之所以能快速高效封死细菌所有基因表达而几乎完全不碰人类线粒体/核转录，因为其分子精确楔入？",
+      "points": 1,
+      "explanation": "利福平仅卡在细菌 β 亚基刚启步位置（既对已跑起来的延伸链无用，也丝毫不认人类 RPB2）。",
+      "difficulty": "medium",
+      "tags": [
+        "抗生素靶点"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "人类 RNAP II 活性槽"
+        },
+        {
+          "id": "B",
+          "text": "细菌核心酶 **β 亚基 RNA 出口附近通道**，直接用空间位阻把刚连出 2–3 个核苷酸的流产短链顶死卡住无法启动延伸"
+        },
+        {
+          "id": "C",
+          "text": "真核核仁 RNAP I 活性口袋"
+        },
+        {
+          "id": "D",
+          "text": "细菌 σ 因子外部表面"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q008",
+      "type": "single-choice",
+      "question": "误食死神菇（*Amanita phalloides*）分泌的剧毒环状八肽 **α-鹅膏蕈碱（α-Amanitin）** 为什么在极微弱纳克低浓度下便会在 4–5 天内摧毁全部肝细胞导致致命肝衰竭？",
+      "points": 1,
+      "explanation": "真核三大 RNAP 对 α-鹅膏蕈碱敏感度天差地别：**Pol II 极高敏感** > Pol III 中等（需 ~20 μg/mL） >> Pol I 完全耐受免疫！",
+      "difficulty": "easy",
+      "tags": [
+        "真核RNAP毒理"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "它极其专一且极度高亲和（~0.02 μg/mL 即半抑）卡死人类 **RNAP II** 桥螺旋，瞬间彻底断绝所有人体细胞全部 **pre-mRNA（及多数 snRNA）** 合成"
+        },
+        {
+          "id": "B",
+          "text": "专一摧毁 RNAP I 致使核糖体停止制造"
+        },
+        {
+          "id": "C",
+          "text": "强烈抑制线粒体呼吸链复合体 I"
+        },
+        {
+          "id": "D",
+          "text": "破坏 DNA 螺旋糖苷键"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "q009",
+      "type": "single-choice",
+      "question": "三类真核核 RNA 聚合酶中，**唯独 RNAP II 的最大亚基 RPB1** 在羧基末端多出了一条长达数十个七肽重复（`YSPTSPS` × 52 遍 in 人类）的神秘尾巴——**CTD（C-末端结构域）**。关于这条 CTD 尾巴的状态切换黄金规则，完全准确的是？",
+      "points": 2,
+      "explanation": "未磷酸化 CTD = 进场坐镇装配；Ser5/Ser2 磷酸化 CTD = 鸣笛发车且挂载全套转录后精装加工车队！",
+      "difficulty": "hard",
+      "tags": [
+        "CTD磷酸化密码"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "只有高度磷酸化的 CTD 才能进入启动子建立 PIC 起始复合体"
+        },
+        {
+          "id": "B",
+          "text": "**唯有 CTD 完全去磷酸化（未磷酸化）的 RNAP II 才被准许组装进前起始复合物（PIC）**；随后必须受 **TFIIH 激酶**打上磷酸标签完成启动子清除起飞，并在延伸全程借磷酸化 CTD 顺道招募加帽/剪接/加尾大队！"
+        },
+        {
+          "id": "C",
+          "text": "Pol I 和 Pol III 也各有一条完全相同的 YSPTSPS 尾巴"
+        },
+        {
+          "id": "D",
+          "text": "CTD 专门用来催化形成肽键"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q010",
+      "type": "single-choice",
+      "question": "在真核 RNAP II 核心启动子装配线（PIC：TFIID → TFIIA/B → Pol II/TFIIF → TFIIE → **TFIIH**）的收尾步中，全装最后登场的超级明星复合体 **TFIIH** 身上兼具哪两大不可或缺的核心催化活性？",
+      "points": 1,
+      "explanation": "TFIIH 既是开启转录泡和发射 RNAP II 的双响引擎，又是修复紫外线损伤 NER 的必须解旋核心！",
+      "difficulty": "medium",
+      "tags": [
+        "TFIIH双能"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "3′→5′ 校对外切酶与 DNA 连接酶活性"
+        },
+        {
+          "id": "B",
+          "text": "**ATP 依赖的 DNA 解旋酶活性（XPB/XPD 撬开启动子双链，兼修 NER 晒伤！）** 与 **CTD 蛋白激酶活性（CDK7 磷酸化 CTD 放行启动子清除）**"
+        },
+        {
+          "id": "C",
+          "text": "甲基转移酶与端粒逆转录酶活性"
+        },
+        {
+          "id": "D",
+          "text": "乙酰转移酶与泛素连接酶活性"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q011",
+      "type": "single-choice",
+      "question": "在三大真核 RNA 聚合酶里，负责转录 **5S rRNA 与全部 tRNA** 基因、且令人诧异地竟然将核心识别元件（如 Box A / B / C）整套直接埋在**被转录区内部的基因腹地**的是？",
+      "points": 1,
+      "explanation": "Pol III 的内部控制区机制让下游结构基序直接指导上游起始位置并在末尾 U 串干净释放。",
+      "difficulty": "medium",
+      "tags": [
+        "Pol III 内启动子"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "RNAP I（核仁内专造大 rRNA）"
+        },
+        {
+          "id": "B",
+          "text": "RNAP II（核心 TATA/Inr 都在上游）"
+        },
+        {
+          "id": "C",
+          "text": "**RNAP III**（靠 TFIIIA/TFIIIC 跨入内部抓牢 Box 再请回含 TBP 的 TFIIIB 定位于上游启动）"
+        },
+        {
+          "id": "D",
+          "text": "线粒体单亚基 RNAP"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "q012",
+      "type": "single-choice",
+      "question": "人类基因的远端调控序列——**增强子（Enhancer）** 可以安然躺在离转录起点上游、下游数万碱基对甚至内含子内部照样暴拉转录速率上百倍，其跨距克服物理隔离的主要三维机制是？",
+      "points": 1,
+      "explanation": "成环效应（Looping）不受正反方向与长距离限制，是真核组合调控极度灵活的几何基础。",
+      "difficulty": "easy",
+      "tags": [
+        "增强子成环"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "在增强子现场抄出一张小纸片漂游去启动子"
+        },
+        {
+          "id": "B",
+          "text": "结合其上的特异反式激活蛋白促使中间柔性长链 **DNA 弯曲成环（DNA looping）**，跨越空间直接挨蹭上启动子区的中介体与基础转录复合物"
+        },
+        {
+          "id": "C",
+          "text": "使增强子发生重排剪切直接贴近到 −10 位点"
+        },
+        {
+          "id": "D",
+          "text": "让整个核膜溶解消失"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q013",
+      "type": "single-choice",
+      "question": "细菌如果遇到某一基因刚好偏偏缺少足够某些互补 NTP 导致 RNA 聚合酶途中**卡停后退（Backtracking）**，此时需要依靠哪对救援蛋白钻进次级孔激发聚合酶自己一刀剪齐错位露头的 3′ 尾端恢复延伸？",
+      "points": 2,
+      "explanation": "GreA/GreB 与真核 TFIIS 通过刺激聚合酶本身活性中心发生逆向水解放回整齐的 3′-OH 解决卡死危机。",
+      "difficulty": "hard",
+      "tags": [
+        "卡顿救援"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "RecA 与 LexA"
+        },
+        {
+          "id": "B",
+          "text": "**GreA 与 GreB**（真核对应同源物为延伸刺激因子 **TFIIS**）"
+        },
+        {
+          "id": "C",
+          "text": "UvrD 与 MutH"
+        },
+        {
+          "id": "D",
+          "text": "IF1 与 IF3"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q014",
+      "type": "single-choice",
+      "question": "研究发现**古菌（Archaea）**虽然像普通细菌一样在全细胞仅维持唯一一台通用型 RNA 聚合酶且 mRNA 常为多顺反子，但它的启动子（BRE + TATA 盒）及起始因子却惊人地全套配备了酷似真核 RNAP II 的 **TBP 与 TFB**！这一发现证明？",
+      "points": 1,
+      "explanation": "古菌既是原核微生物，却在复制、转录和翻译的核心酶系架构上早已搭建起直通真核生物的先祖模板。",
+      "difficulty": "medium",
+      "tags": [
+        "古菌演化"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "古菌实际上是从真核线粒体退化来的"
+        },
+        {
+          "id": "B",
+          "text": "古菌处于衔接原核简单体与真核复杂基因机器的核心演化分支点，真核庞大的多因子转录体系正是脱胎自古菌先祖雏形"
+        },
+        {
+          "id": "C",
+          "text": "细菌其实也有 TBP 和 CTD"
+        },
+        {
+          "id": "D",
+          "text": "古菌绝对没有内含子"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q015",
+      "type": "single-choice",
+      "question": "利用**DNase I 足迹法（DNase I footprinting）**精准测定 RNA 聚合酶到底死死咬住 DNA 上哪几个区段的实验原理精髓在于？",
+      "points": 1,
+      "explanation": "有保护就有空白“脚印”！这直接拍下了当年 −35 与 −10 被 σ 捂死不遭核酸酶降解的铁证。",
+      "difficulty": "easy",
+      "tags": [
+        "足迹法技术"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "DNase I 专门只切被蛋白紧紧捂住的那几段"
+        },
+        {
+          "id": "B",
+          "text": "预先在单端做放射性标记的 DNA 一旦绑上聚合酶，蛋白覆盖区便**充当盾牌严防微量 DNase I 下刀**，电泳展开凝胶条带时恰在结合位点呈现出一大片干干净净的**“空白保护缺口（Footprint 足迹）”**！"
+        },
+        {
+          "id": "C",
+          "text": "把结合蛋白在高速离心机震碎称重"
+        },
+        {
+          "id": "D",
+          "text": "仅仅通过紫外吸收测定"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q016",
+      "type": "multiple-choice",
+      "question": "下列关于大肠杆菌 RNA 聚合酶核心酶各亚基核心功能与特性的准确叙述有？",
+      "points": 2,
+      "explanation": "全酶六个部分各个角色与真核 RPB1/2/3/11/6 一一形成清晰对应同源谱！",
+      "difficulty": "medium",
+      "tags": [
+        "细菌RNAP亚基"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "**β′ 与 β** 两枚最大亚基彼此相对共同搭出催化钳中心（β′ 主握 DNA 模板，β 主握进场 NTP 与结合利福平）"
+        },
+        {
+          "id": "B",
+          "text": "**α 二聚体**负责率先搭底座、并通过其柔性末端 **α-CTD** 抓牢上游 AT 富集的 UP 元件及激活蛋白（如 CAP）"
+        },
+        {
+          "id": "C",
+          "text": "**ω 亚基**作为装配伴侣辅助稳定大复合体并参与部分应急信号激活"
+        },
+        {
+          "id": "D",
+          "text": "核心酶单靠自己毫无序列分辨能力，必须配齐 **σ 因子**方能识别启动子"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "q017",
+      "type": "multiple-choice",
+      "question": "支持并验证“DNA 转录严格如同 DNA 复制一样只能单向沿 **5′→3′** 方向合成 RNA 链”的经典生物化学实证包含？",
+      "points": 2,
+      "explanation": "因为新链 5′-第一位保留完好三磷酸基，直接指明 5′ 端就是起笔老起点、3′ 端是不断生长前线！",
+      "difficulty": "medium",
+      "tags": [
+        "转录极性实证"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "在延伸的反应里投入缺乏 3′-OH 的链终止腺苷类似物——**虫草素（Cordycepin，3′-脱氧腺苷三磷酸）**后立即锁死 RNA 延伸不再延长"
+        },
+        {
+          "id": "B",
+          "text": "每接进一个 NTP 总伴随着 α-磷上发生 3′-OH 亲核进攻并从远方 3′ 末端源源释放出无机焦磷酸 PPᵢ"
+        },
+        {
+          "id": "C",
+          "text": "在反应末尾加多聚 A 尾只能往 3′ 端接"
+        },
+        {
+          "id": "D",
+          "text": "用碱水解 RNA 测定首位起点总是保留完整带有 5′-三磷酸（pppN-）的起始嘌呤核糖核苷"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "D"
+      ]
+    },
+    {
+      "id": "q018",
+      "type": "multiple-choice",
+      "question": "以下各类细胞/生物中主要转录调节元件配对完全正确的有？",
+      "points": 2,
+      "explanation": "尤其值得牢记 **TBP** 是几乎贯通真核三大 RNAP 与古菌系统的极保守普适大底座！",
+      "difficulty": "hard",
+      "tags": [
+        "元件全汇"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "**细菌热休克应激** — 换装替代 **σ³²** 将聚合酶调往伴侣热休克基因群"
+        },
+        {
+          "id": "B",
+          "text": "**真核 RNAP I** — 依靠 **UBF 与 SL1（含 TBP）**识别核仁核心启动子与 UCE 狂造 18S/5.8S/28S rRNA"
+        },
+        {
+          "id": "C",
+          "text": "**真核 TBP** — 作为马鞍形通用适配器竟然通吃 **RNAP I (SL1)、RNAP II (TFIID) 与 RNAP III (TFIIIB)** 全套三驾马车（唯一例外不用它的是细菌！）"
+        },
+        {
+          "id": "D",
+          "text": "**真核上游应答元件** — 含雌激素 **ERE**、热休克 **HSE**、金属 **MRE** 及糖皮质激素 **GRE**"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "q019",
+      "type": "true-false",
+      "question": "由于真核细胞核的 RNAP II 最大亚基 RPB1 上带有长达 52 遍七肽重复序列的 CTD 长尾巴，而真核 RNAP II 启动转录前必须依靠蛋白激酶将 CTD 彻底去磷酸化变回裸尾状态后方可开启组装。",
+      "points": 1,
+      "explanation": "恰恰说反了：必须首先让**未磷酸化 CTD** 进入启动子筑成 PIC，而后由 TFIIH **磷酸化 CTD** 方可放飞启动延伸！",
+      "difficulty": "medium",
+      "tags": [
+        "CTD逻辑反转陷阱"
+      ],
+      "answer": false
+    },
+    {
+      "id": "q020",
+      "type": "true-false",
+      "question": "在细菌体内，“转录与翻译发生在同一空间没有任何核膜阻挡”，因此当核糖体正在翻译前面露出头的 5′ 端 mRNA 时，后方的细菌 RNA 聚合酶依然同时继续在前方抄写 3′ 端尚未完成的尾段。",
+      "points": 1,
+      "explanation": "正是这种无缝时空偶联使得第 43 章 *trp* 衰减机制及极速应急调控成为细菌独绝。",
+      "difficulty": "easy",
+      "tags": [
+        "原核时空偶联"
+      ],
+      "answer": true
+    },
+    {
+      "id": "q021",
+      "type": "fill-in-the-blank",
+      "question": "在大肠杆菌常见的强启动子结构里，处于转录起始点上游约 −10 bp 位置、由富含 AT 的六碱基一致序列 `5′-TATAAT-3′` 组成便于酶轻松掰开双链融化气泡的区域传统上被称为____盒（Pribnow box）。",
+      "points": 2,
+      "explanation": "−10 区 `TATAAT` 对应真核位于 −25~−30 bp 的 `TATAAA`（TATA 盒）。",
+      "difficulty": "easy",
+      "tags": [
+        "启动子元件"
+      ],
+      "answer": "Pribnow",
+      "acceptableAnswers": [
+        "Pribnow",
+        "Pribnow盒",
+        "-10区"
+      ]
+    },
+    {
+      "id": "q022",
+      "type": "fill-in-the-blank",
+      "question": "作为真核 RNAP II 通用转录因子装配线上不可或缺的起点基石，不仅负责认出 TATA 盒并弯折双螺旋近 80°，还与十余个 TAF 联合构成巨型 TFIID 的关键小亚基是____（缩写）。",
+      "points": 2,
+      "explanation": "TBP 甚至同样潜伏在 Pol I 的 SL1 与 Pol III 的 TFIIIB 复合物内部支撑起整片真核转录网。",
+      "difficulty": "easy",
+      "tags": [
+        "通用转录因子"
+      ],
+      "answer": "TBP",
+      "acceptableAnswers": [
+        "TBP",
+        "TATA结合蛋白"
+      ]
+    }
+  ]
+}

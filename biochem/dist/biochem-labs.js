@@ -617,6 +617,107 @@
     render();
   }
 
+  // 12. Chapter 36/41: Codon-Anticodon Wobble & Mutation Impact Simulator
+  function mountCodonMutation(host) {
+    const TABLE = {
+      UUU:'Phe',UUC:'Phe',UUA:'Leu',UUG:'Leu',CUU:'Leu',CUC:'Leu',CUA:'Leu',CUG:'Leu',
+      AUU:'Ile',AUC:'Ile',AUA:'Ile',AUG:'Met(起始)',GUU:'Val',GUC:'Val',GUA:'Val',GUG:'Val',
+      UCU:'Ser',UCC:'Ser',UCA:'Ser',UCG:'Ser',CCU:'Pro',CCC:'Pro',CCA:'Pro',CCG:'Pro',
+      ACU:'Thr',ACC:'Thr',ACA:'Thr',ACG:'Thr',GCU:'Ala',GCC:'Ala',GCA:'Ala',GCG:'Ala',
+      UAU:'Tyr',UAC:'Tyr',UAA:'STOP',UAG:'STOP',CAU:'His',CAC:'His',CAA:'Gln',CAG:'Gln',
+      AAU:'Asn',AAC:'Asn',AAA:'Lys',AAG:'Lys',GAU:'Asp',GAC:'Asp',GAA:'Glu',GAG:'Glu',
+      UGU:'Cys',UGC:'Cys',UGA:'STOP',UGG:'Trp',CGU:'Arg',CGC:'Arg',CGA:'Arg',CGG:'Arg',
+      AGU:'Ser',AGC:'Ser',AGA:'Arg',AGG:'Arg',GGU:'Gly',GGC:'Gly',GGA:'Gly',GGG:'Gly'
+    };
+    const PRESETS = [
+      { label: '同义兼摇摆配对 (GAA → GAG)', wt: 'GAA', mut: 'GAG', info: '密码子第 3 位发生转换（A→G），编码氨基酸均为 <strong>Glu</strong>（同义突变 Silent mutation）；按 Crick 摇摆假说，反密码子第 1 位 U 可同时识别 A 与 G。' },
+      { label: '镰刀型错义突变 (GAG → GUG)', wt: 'GAG', mut: 'GUG', info: '极性带负电的 <strong>Glu</strong> 被替换为极度疏水的 <strong>Val</strong>（错义突变 Missense），致使血红蛋白 β 链在脱氧态聚合成僵硬纤维导致镰刀型贫血。' },
+      { label: '无义终止与阻遏拯救 (UAC → UAG)', wt: 'UAC', mut: 'UAG', info: '编码 <strong>Tyr</strong> 的 UAC 突变为琥珀终止密码子 <strong>UAG（无义突变 Nonsense）</strong>；在带有基因间阻遏 tRNA（反密码子突变为 5′-CUA-3′ 却仍被 TyrRS 氨酰化）的菌株中可恢复全长表达！' },
+      { label: '脱氨基常见突变 (CGA → UGA)', wt: 'CGA', mut: 'UGA', info: '胞嘧啶自发或 5-甲基胞嘧啶氧化脱氨诱发 <strong>Arg → 终止密码 UGA</strong> 截断；注意特殊上下游 SECIS 茎环配合 SelB 时可把 UGA 重编码为第 21 种氨基酸 <strong>硒代半胱氨酸 (Sec)</strong>！' },
+      { label: '单碱基移码与插入诱变 (GCU → +A AGC)', wt: 'GCU', mut: 'AGC', info: '吖啶类/溴化乙锭等平面嵌合剂插入碱基造成后续所有三联体阅读框彻底错位（<strong>Frameshift 移码突变</strong>），迅速碰到终止密码子或产生完全无意义的多肽链。' }
+    ];
+    host.innerHTML = `<div class="lab-head"><h3>交互遗传密码、摇摆配对与点突变/抑制突变模拟器</h3><span>CODON &amp; MUTATION LAB</span></div>
+      <div class="lab-tabs" data-tabs>${PRESETS.map((p, i) => `<button class="lab-btn ${i === 0 ? 'active' : ''}" data-i="${i}">${p.label}</button>`).join('')}</div>
+      <div class="lab-readout" data-out></div>
+      <div class="lab-note" data-note></div>`;
+    let idx = 0;
+    function revCompRna(c) {
+      const m = { A:'U', U:'A', G:'C', C:'G' };
+      return c.split('').reverse().map(b => m[b]).join('');
+    }
+    function render() {
+      host.querySelectorAll('[data-i]').forEach(b => b.classList.toggle('active', Number(b.dataset.i) === idx));
+      const P = PRESETS[idx];
+      const aaWt = TABLE[P.wt] || '?';
+      const aaMut = TABLE[P.mut] || '?';
+      host.querySelector('[data-out]').innerHTML = `
+        <div class="lab-stat"><small>野生型密码子 → 产物</small><strong>5′-${P.wt}-3′ → ${aaWt}</strong></div>
+        <div class="lab-stat"><small>突变后密码子 → 产物</small><strong style="color:var(--rust)">5′-${P.mut}-3′ → ${aaMut}</strong></div>
+        <div class="lab-stat"><small>互补标准反密码子</small><strong>3′-${revCompRna(P.mut).split('').reverse().join('')}-5′ (5′-${revCompRna(P.mut)}-3′)</strong></div>
+        <div class="lab-stat"><small>编码DNA (有义链)</small><strong>5′-${P.wt.replace(/U/g,'T')}-3′ → ${P.mut.replace(/U/g,'T')}</strong></div>`;
+      host.querySelector('[data-note]').innerHTML = P.info;
+    }
+    host.querySelectorAll('[data-i]').forEach(b => b.addEventListener('click', () => { idx = Number(b.dataset.i); render(); }));
+    render();
+  }
+
+  // 13. Chapter 43: Operon (Lac + Trp Attenuation) & Epigenetic Gene Switch Simulator
+  function mountOperonSwitch(host) {
+    const CASES = {
+      lac_glc_only: { tab: 'Lac: +葡 −乳糖', fold: '基础极低 (~1×)', lacI: '四聚体死死压在双操纵基因形成 DNA 环', cap: 'cAMP 极低，CAP 不结合', out: '无转录：首选优质葡萄糖已关闭腺苷酸环化酶，且无异乳糖解除 LacI 阻遏。' },
+      lac_both: { tab: 'Lac: +葡 +乳糖', fold: '微弱漏表达 (~2–5×)', lacI: '异乳糖变构脱落 LacI（阻遏撤除）', cap: '葡萄糖高→cAMP 仍低，CAP 缺席无法招募 RNAP', out: '仍不高效表达！证明必须“有乳糖解除负控”**且**“无葡萄糖激活 CAP 正控”双信号同时满足才肯放行。' },
+      lac_lac_only: { tab: 'Lac: −葡 +乳糖', fold: '全速激活 (~1300×)', lacI: '异乳糖使 LacI 彻底解离退出启动子区', cap: '低糖飙高 cAMP → CAP 二聚体拉住 RNAP α-CTD 强招募', out: '最高约 1300 倍表达 <i>lacZ/Y/A</i> 狂吃乳糖！由协同正负双重控制精密达成。' },
+      trp_high: { tab: 'Trp: 高色氨酸', fold: '双关刹停 (1×)', lacI: 'Trp 充当辅阻遏物激活 TrpR 二聚体盖住启动子', cap: '核糖体快速闯过前导肽双 UGG → 3–4 区配成 GC 终止发夹 (衰减)', out: '即使逃过 TrpR 的少许 mRNA 也立刻被前导序列 <i>trpL</i> 3–4 衰减子提前撞停，双层压制达 700 倍调控跨度。' },
+      trp_low: { tab: 'Trp: 低色氨酸饥饿', fold: '全开产酶 (~700×)', lacI: 'TrpR 呈游离脱辅酶无活性态离开操纵子', cap: '缺 Trp-tRNA 令核糖体卡死在 1 区串联 UGG 密码子 → 逼出 2–3 抗终止环', out: 'RNA 聚合酶一路畅通越过衰减子全长转录 <i>trpE–A</i> 五连合成酶基因拯救色氨酸匮乏！' }
+    };
+    host.innerHTML = `<div class="lab-head"><h3>交互原核操纵子开关与衰减器逻辑台：Lac 双控 vs Trp 衰减</h3><span>GENE REGULATION LAB</span></div>
+      <div class="lab-tabs" data-tabs>${Object.entries(CASES).map(([k, v], i) => `<button class="lab-btn ${i === 0 ? 'active' : ''}" data-c="${k}">${v.tab}</button>`).join('')}</div>
+      <div class="lab-readout" data-out></div>
+      <div class="lab-note" data-note></div>`;
+    let cur = 'lac_lac_only';
+    function render() {
+      host.querySelectorAll('[data-c]').forEach(b => b.classList.toggle('active', b.dataset.c === cur));
+      const C = CASES[cur];
+      host.querySelector('[data-out]').innerHTML = `
+        <div class="lab-stat"><small>转录表达倍率</small><strong style="color:var(--moss)">${C.fold}</strong></div>
+        <div class="lab-stat"><small>阻遏蛋白状态 (LacI / TrpR)</small><strong>${C.lacI}</strong></div>
+        <div class="lab-stat"><small>激活子 / 核糖体衰减位</small><strong>${C.cap}</strong></div>`;
+      host.querySelector('[data-note]').innerHTML = `<strong>分子决策解读：</strong>${C.out}`;
+    }
+    host.querySelectorAll('[data-c]').forEach(b => b.addEventListener('click', () => { cur = b.dataset.c; render(); }));
+    render();
+  }
+
+  // 14. Chapter 44: Genomic Library Size N = ln(1-P)/ln(1-f), PCR & Vector Selector
+  function mountMolBioTech(host) {
+    const VECTORS = {
+      plasmid: { name: '质粒 Plasmid (pUC19/pBR322)', insKb: 8, copy: '高拷贝 (菌落)', host: '细菌转化 · 蓝白斑', note: '插入容量最小（&le;10 kb），适合单基因亚克隆与高效蛋白表达；破坏 <i>lacZ′</i> 多克隆位点使 X-gal 平板显**白色菌落**（完整空载体为蓝色）。' },
+      lambda: { name: 'λ 噬菌体替换载体 (Genomic)', insKb: 17, copy: '噬菌斑 (~8.2×10⁵)', host: '体外包装侵染大肠杆菌', note: '切除中间“填充片段 (stuffer)”后恰收 15–20 kb 基因组片段；经由公式 <i>N</i> = ln(1−0.99)/ln(1−17/3.2×10⁶) 算得覆盖 99% 人类基因组约需 8.22×10⁵ 个噬菌斑。' },
+      cosmid: { name: '黏粒 Cosmid (含 cos 位点)', insKb: 45, copy: '大型质粒环状复制', host: 'λ 噬菌体头部严选包装', note: '仅含质粒复制子、抗性与 <i>cos</i> 包装序列的 5 kb 小载体，逼迫必须连接 37–52 kb 超长外源 DNA 才塞得进噬菌体衣壳。' },
+      bac: { name: '细菌人工染色体 BAC (F因子)', insKb: 200, copy: '1–2 拷贝/细胞防重排', host: '电穿孔 (parA/parB稳配)', note: '可稳定携带高达 300 kb 超大片段而不易缺失重排，是人类基因组计划（HGP）分层图谱测序（Hierarchical shotgun）的绝对主力骨干载体！' },
+      yac: { name: '酵母人工染色体 YAC', insKb: 1000, copy: '线状真核染色体', host: '含 ARS、着丝粒与端粒', note: '容量突破 &gt;1 Mb，配备酵母 ARS 复制起点、着丝粒、左右臂 TRP1/URA3 筛选标记及四膜虫端粒保护末端。' }
+    };
+    host.innerHTML = `<div class="lab-head"><h3>交互分子克隆载体选型、人类基因组文库克隆数计算与 PCR 指数扩增</h3><span>MOLECULAR BIOTECH LAB</span></div>
+      <div class="lab-tabs" data-tabs>${Object.entries(VECTORS).map(([k, v], i) => `<button class="lab-btn ${i === 0 ? 'active' : ''}" data-v="${k}">${v.name.split(' ')[0]}</button>`).join('')}</div>
+      <div class="lab-readout" data-out></div>
+      <div class="lab-note" data-note></div>`;
+    let cur = 'lambda';
+    function render() {
+      host.querySelectorAll('[data-v]').forEach(b => b.classList.toggle('active', b.dataset.v === cur));
+      const V = VECTORS[cur];
+      const f = (V.insKb * 1000) / 3.2e9;
+      const n99 = Math.ceil(Math.log(1 - 0.99) / Math.log(1 - f));
+      host.querySelector('[data-out]').innerHTML = `
+        <div class="lab-stat"><small>典型外源插入容量</small><strong>${V.insKb} kb</strong></div>
+        <div class="lab-stat"><small>99% 人类基因组(3.2 Gb)所需最少克隆 N</small><strong style="color:var(--moss)">${n99.toLocaleString()} 个</strong></div>
+        <div class="lab-stat"><small>导入与存在形态</small><strong>${V.copy}</strong></div>
+        <div class="lab-stat"><small>宿主与经典筛选逻辑</small><strong>${V.host}</strong></div>`;
+      host.querySelector('[data-note]').innerHTML = `<strong>${V.name}：</strong>${V.note} <span style="opacity:.8">（若走 PCR 30 轮退火扩增，理论模板片段数量将呈 2³⁰ ≈ 1.07×10⁹ 倍指数放大；精准基因编辑时 Cas9 识别 5′-NGG-3′ PAM 后引发双链断裂，走 NHEJ 生随机微缺失敲除，提供模板走 HDR 实现定点替换。）</span>`;
+    }
+    host.querySelectorAll('[data-v]').forEach(b => b.addEventListener('click', () => { cur = b.dataset.v; render(); }));
+    render();
+  }
+
   document.querySelectorAll('[data-biochem-lab]').forEach(host => {
     const kind = host.getAttribute('data-biochem-lab');
     if (kind === 'aa-titration') mountAATitration(host);
@@ -630,5 +731,8 @@
     else if (kind === 'glycolysis-tca-atp') mountGlucoseATP(host);
     else if (kind === 'fa-metabolism-lab') mountFAMetabolism(host);
     else if (kind === 'nitrogen-nucleotide-lab') mountNitrogenNucleotide(host);
+    else if (kind === 'codon-mutation-lab') mountCodonMutation(host);
+    else if (kind === 'operon-regulation-lab') mountOperonSwitch(host);
+    else if (kind === 'molbio-tech-lab') mountMolBioTech(host);
   });
 })();

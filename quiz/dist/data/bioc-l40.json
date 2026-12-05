@@ -1,0 +1,627 @@
+{
+  "id": "BIOC-L40",
+  "title": "RNA 复制与逆转录病毒",
+  "description": "对应第40章笔记的22题练习：+RNA/-RNA/dsRNA 病毒表达策略、Qβ 复制酶、逆转录病毒 tRNA 引物与两次跳跃、LTR 与整合、Tat/Rev、LINE-1 TPRT 及抗逆转录病毒药物。",
+  "subject": "biochemistry",
+  "chapter": "Chapter 40 · RNA 复制与逆转录病毒",
+  "version": "1.0.0",
+  "totalPoints": 26,
+  "selection": {
+    "mode": "fixed"
+  },
+  "sources": [
+    {
+      "title": "RNA 复制与逆转录病毒 · Chemistry Atlas 笔记",
+      "url": "https://biochem.chemistryatlas.xyz/chapter-40.html",
+      "role": "章节知识体系"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "type": "single-choice",
+      "question": "下列关于正链 RNA（+RNA）病毒与负链 RNA（-RNA）病毒基因表达策略的叙述，错误的是：",
+      "points": 1,
+      "explanation": "-RNA 病毒基因组是 mRNA 的互补链，无法被宿主核糖体直接翻译，宿主细胞又缺乏 RdRp，因此裸露 -RNA 没有感染性，必须连同病毒颗粒内的 RdRp 蛋白一起进入细胞。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "+RNA 病毒的基因组可直接作为 mRNA 在宿主核糖体上翻译"
+        },
+        {
+          "id": "B",
+          "text": "-RNA 病毒必须自身携带 RdRp（依赖 RNA 的 RNA 聚合酶）进入宿主细胞"
+        },
+        {
+          "id": "C",
+          "text": "双链 RNA（dsRNA）病毒同样必须由病毒颗粒携带 RdRp 启动 mRNA 合成"
+        },
+        {
+          "id": "D",
+          "text": "-RNA 病毒的裸露基因组 RNA 单独转染宿主细胞即可直接产生子代病毒"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "q002",
+      "type": "single-choice",
+      "question": "Qβ 噬菌体复制酶（Qβ replicase）的亚基组成中，唯独由噬菌体自身基因组编码的是：",
+      "points": 1,
+      "explanation": "Qβ 复制酶为四聚体 αβγδ，其中 α(S1)、γ(EF-Tu) 与 δ(EF-Ts) 均从大肠杆菌宿主翻译机器借用，仅 β 亚基（RdRp 催化核心）由 Qβ 基因组编码。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "核糖体蛋白 S1（α 亚基）"
+        },
+        {
+          "id": "B",
+          "text": "RdRp 催化亚基（β 亚基）"
+        },
+        {
+          "id": "C",
+          "text": "翻译延伸因子 EF-Tu（γ 亚基）"
+        },
+        {
+          "id": "D",
+          "text": "翻译延伸因子 EF-Ts（δ 亚基）"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q003",
+      "type": "single-choice",
+      "question": "Qβ 复制酶体外仅以全长正链/负链及特定小 RNA 为模板高效复制，其分子识别的关键顺式信号最主要是：",
+      "points": 1,
+      "explanation": "Qβ 复制酶具有高度模板特异性，需同时识别模板内部的特定茎环结构（如 M-site/S-site）及 3'-端非配对 CCC 末端。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "5'-端三磷酸基团"
+        },
+        {
+          "id": "B",
+          "text": "内部 S-site 与 M-site（β 亚基与 S1 亚基结合的二级结构环）及 3'-CCC_OH 末端"
+        },
+        {
+          "id": "C",
+          "text": "Poly(A) 尾巴长度"
+        },
+        {
+          "id": "D",
+          "text": "5'-m7GpppN 帽子结构"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q004",
+      "type": "single-choice",
+      "question": "狂犬病病毒、水泡性口炎病毒（VSV）等弹状病毒属于负单链不分段 RNA 病毒，其转录产物的比例遵循：",
+      "points": 1,
+      "explanation": "VSV 等单股负链病毒使用单个 3'-端启动子，聚合酶沿 3'→5' 模板按 N-P-M-G-L 顺序止步-重起始（stop-start/stuttering），在基因连接处部分解离，导致上游基因转录本丰度最高、L 最低。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "等摩尔比产生所有蛋白的 mRNA"
+        },
+        {
+          "id": "B",
+          "text": "从 3'-端向 5'-端按基因顺序极性递减（N > P > M > G > L）"
+        },
+        {
+          "id": "C",
+          "text": "从 5'-端向 3'-端递增"
+        },
+        {
+          "id": "D",
+          "text": "先剪接多聚蛋白后再翻译"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q005",
+      "type": "single-choice",
+      "question": "逆转录病毒（Retrovirus）颗粒中通常包装了几个拷贝的基因组 RNA，以及什么关键酶？",
+      "points": 1,
+      "explanation": "逆转录病毒为假二倍体病毒，核心内含两分子 +ssRNA、特异性宿主 tRNA 引物（如 tRNA^Lys3 或 tRNA^Trp）、RT 与 IN 等酶。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "1 个拷贝的环状 RNA 与宿主 RNA Pol II"
+        },
+        {
+          "id": "B",
+          "text": "2 个相同的单股正链 RNA 拷贝，以及病毒编码的逆转录酶（RT）和整合酶（IN）"
+        },
+        {
+          "id": "C",
+          "text": "1 个拷贝的负链 RNA 与拓扑异构酶 I"
+        },
+        {
+          "id": "D",
+          "text": "2 个双链 DNA 拷贝与端粒酶"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q006",
+      "type": "single-choice",
+      "question": "HIV-1 等慢病毒利用哪一种宿主 tRNA 作为逆转录负链强停顿 DNA（-sssDNA）合成的引物？",
+      "points": 1,
+      "explanation": "HIV-1 PBS 序列（18 nt）与宿主 tRNA^Lys3 3'-末端互补配对作为第一链引物；禽白血病病毒（ASLV/RSV）则常用 tRNA^Trp。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "tRNA^Met_i"
+        },
+        {
+          "id": "B",
+          "text": "tRNA^Lys3（赖氨酸 tRNA）"
+        },
+        {
+          "id": "C",
+          "text": "tRNA^Phe"
+        },
+        {
+          "id": "D",
+          "text": "tRNA^Sec"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q007",
+      "type": "single-choice",
+      "question": "下列关于逆转录酶（RT）催化活性与结构域的叙述，最准确的是：",
+      "points": 1,
+      "explanation": "逆转录酶同时拥有依赖 RNA 与依赖 DNA 的 DNA 聚合酶活性以及 RNase H（水解 DNA-RNA 杂合链中的 RNA 链）活性，但缺乏 3'→5' 校对功能，因此高突变率是 HIV 抗药性与免疫逃逸的重要原因。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "RT 具有 RNA 指导的 DNA 聚合酶、DNA 指导的 DNA 聚合酶与 RNase H 三种活性，但不具备 3'→5' 外切酶校对活性"
+        },
+        {
+          "id": "B",
+          "text": "RT 具备高度保真的 3'→5' 外切校对酶"
+        },
+        {
+          "id": "C",
+          "text": "RNase H 结构域负责将单链 DNA 转化为双链 RNA"
+        },
+        {
+          "id": "D",
+          "text": "RT 在细胞核内用宿主端粒作为模板完成第一链合成"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "q008",
+      "type": "single-choice",
+      "question": "逆转录病毒从病毒 RNA（vRNA）合成整合前双链线状前病毒 DNA（proviral DNA）后，在两端形成完整的 LTR（长末端重复序列），每个 LTR 按 5'→3' 的组成顺序为：",
+      "points": 1,
+      "explanation": "病毒 RNA 的 5' 端为 R-U5、3' 端为 U3-R；通过两次链转移（跳跃），两端均被补全为 U3-R-U5 结构的 LTR。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "R-U5-U3"
+        },
+        {
+          "id": "B",
+          "text": "U3-R-U5"
+        },
+        {
+          "id": "C",
+          "text": "U5-U3-R"
+        },
+        {
+          "id": "D",
+          "text": "PBS-PPT-R"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q009",
+      "type": "single-choice",
+      "question": "逆转录过程中，正链 DNA 合成的引物来源于：",
+      "points": 1,
+      "explanation": "RNase H 降解 DNA-RNA 杂合体中的大多数病毒 RNA，但耐受富含嘌呤的 PPT 区（HIV 中还包含中段 cPPT），PPT 保留作为引物起始正链 DNA 合成。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "病毒基因组 5' 帽子端"
+        },
+        {
+          "id": "B",
+          "text": "抗 RNase H 降解的多聚嘌呤区（PPT, polypurine tract）RNA 片段"
+        },
+        {
+          "id": "C",
+          "text": "第二个宿主 tRNA^Pro"
+        },
+        {
+          "id": "D",
+          "text": "宿主核仁 snoRNA"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q010",
+      "type": "single-choice",
+      "question": "整合酶（Integrase, IN）将线状前病毒 DNA 嵌入宿主染色体时，典型反应依次包括哪两步？",
+      "points": 1,
+      "explanation": "整合酶先在两端 3' 端保守 CA 二核苷酸后切除 2 nt（3'-end processing），随后两个 3'-OH 交错（如相隔 5 bp）亲核攻击宿主靶 DNA 两条链完成链转移，宿主修复酶随后填补缺口形成靶位点重复（TSD）。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "5'-加帽与 3'-多聚腺苷酸化"
+        },
+        {
+          "id": "B",
+          "text": "3'-端加工（切去两端各 2 个核苷酸暴露 3'-OH）与链转移（协同亲核攻击宿主 DNA 磷酸二酯键）"
+        },
+        {
+          "id": "C",
+          "text": "R-loop 形成与 Holliday 交叉解离"
+        },
+        {
+          "id": "D",
+          "text": "双向滚环复制与连接酶封口"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q011",
+      "type": "single-choice",
+      "question": "HIV-1 中 Tat 蛋白显著提高病毒全长转录产物的机制主要是：",
+      "points": 1,
+      "explanation": "Tat 是少见的结合新生 RNA 而非 DNA 的转录激活因子，它结合 TAR 环并招募 P-TEFb 磷酸化 Pol II CTD 与 NELF/DSIF，把启动子近端停顿转化成高效延伸。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "结合病毒基因组 LTR 中的 DNA 增强子框"
+        },
+        {
+          "id": "B",
+          "text": "结合新生 RNA 5'-端发夹结构 TAR（trans-activation response element）并招募宿主 P-TEFb（CDK9/Cyclin T1），磷酸化 RNA Pol II CTD Ser2 以解除转录停顿"
+        },
+        {
+          "id": "C",
+          "text": "直接剪切宿主 mRNA 促进病毒翻译"
+        },
+        {
+          "id": "D",
+          "text": "抑制 RNase H 降解"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q012",
+      "type": "single-choice",
+      "question": "HIV-1 中 Rev 蛋白的核心功能是：",
+      "points": 1,
+      "explanation": "宿主的核输出质控通常禁止含完整内含子的未剪接 RNA 出核；晚期高表达的 Rev 在 RRE 上多聚化，通过亮氨酸富集 NES 结合 CRM1/Ran-GTP，把未剪接（Gag/Pol 和基因组 RNA）及单剪接（Env）RNA 运出细胞核。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "抑制整合酶活性以维持潜伏状态"
+        },
+        {
+          "id": "B",
+          "text": "结合病毒内含子内的 RRE（Rev response element），经由 CRM1（Exportin 1）途径将未剪接或单剪接的病毒结构蛋白 mRNA 与基因组 RNA 输出细胞核"
+        },
+        {
+          "id": "C",
+          "text": "在细胞质中指导 Gag-Pol 核糖体移码"
+        },
+        {
+          "id": "D",
+          "text": "切割前体 Env 糖蛋白"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q013",
+      "type": "single-choice",
+      "question": "某些动物基因组中存在结构与逆转录病毒高度相似但通常缺乏包膜蛋白基因（env）、不能形成感染性病毒颗粒的转座元件，称为：",
+      "points": 1,
+      "explanation": "LTR 逆转录转座子拥有 Gag/Pol（RT, IN 等）编码区与两侧 LTR，通过“复制-粘贴”的 RNA 中间体扩增，但无功能性 env 蛋白而局限于胞内生命周期。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "I 型内含子"
+        },
+        {
+          "id": "B",
+          "text": "LTR 逆转录转座子（如酵母 Ty1、果蝇 copia）"
+        },
+        {
+          "id": "C",
+          "text": "IS1 插入序列"
+        },
+        {
+          "id": "D",
+          "text": "卫星 DNA"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q014",
+      "type": "single-choice",
+      "question": "人类基因组中占比约 17% 的非 LTR 逆转录转座子 LINE-1（L1）采用什么独特机制完成反转录与整合？",
+      "points": 1,
+      "explanation": "LINE-1 无 LTR，其 ORF2p 集成了 APE 样内切酶与逆转录酶活性，在宿主 AT 富集区切开单链缺口，直接用靶染色体 DNA 游离 3'-OH 引物逆转录 L1 mRNA。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "依赖 PPT 与两次链转移的病毒样整合"
+        },
+        {
+          "id": "B",
+          "text": "靶标引物逆转录（TPRT, target-primed reverse transcription）：其 ORF2p 内切酶在宿主靶 DNA 切口暴露 3'-OH，直接作为逆转录引物从 L1 RNA 的 poly(A) 尾逆转录"
+        },
+        {
+          "id": "C",
+          "text": "借助端粒酶逆转录"
+        },
+        {
+          "id": "D",
+          "text": "依赖 RecA 介导的同源重组"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q015",
+      "type": "single-choice",
+      "question": "劳斯肉瘤病毒（RSV）是研究致癌基因的历史里程碑，其携带的病毒癌基因 v-Src 与宿主原癌基因 c-Src 相比，关键变化是：",
+      "points": 1,
+      "explanation": "RSV 通过转导宿主 c-Src 并丢失 C 端负调控磷酸化位点 Tyr527，使 v-Src 处于组成型激活状态导致细胞转化。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "v-Src 获得了抑制蛋白激酶的抑制域"
+        },
+        {
+          "id": "B",
+          "text": "v-Src 缺失了 C 端受抑制性磷酸化调控的 Tyr527（或等效关键抑制尾段），成为持续激活的酪氨酸激酶"
+        },
+        {
+          "id": "C",
+          "text": "v-Src 是 RNA 聚合酶"
+        },
+        {
+          "id": "D",
+          "text": "c-Src 只在细菌中存在"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q016",
+      "type": "multiple-choice",
+      "question": "下列关于逆转录过程中两次“链转移”（两次跳跃）的描述，正确的有：",
+      "points": 2,
+      "explanation": "第一次跳跃靠 R 区同源配对（模板 5' R 到 3' R），第二次跳跃靠 PBS 序列同源配对将 +sssDNA（在拷贝完结合着的 tRNA 3' 端 18 nt PBS 后因修饰碱基阻滞而停止）转移至负链 DNA 的 3' 端，整个逆转录主要在胞质逆转录复合物（RTC）中进行。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "第一次链转移将负链强停顿 DNA（-sssDNA，含 R-U5 互补序列）转移到同源或另一拷贝病毒 RNA 3'-端的 R 区"
+        },
+        {
+          "id": "B",
+          "text": "第二次链转移将包含 PBS 互补序列的正链强停顿 DNA（+sssDNA）与负链 DNA 3'-端的 PBS 退火配对"
+        },
+        {
+          "id": "C",
+          "text": "tRNA 3'-末端的 m1A58 等修饰或逆转录过程中的位点特性有助于精准在 PBS 边界终止正链强停顿 DNA 合成"
+        },
+        {
+          "id": "D",
+          "text": "两次链转移完全发生在宿主核糖体表面"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q017",
+      "type": "multiple-choice",
+      "question": "靶向 HIV-1 生命周期的抗逆转录病毒药物（ART）与其对应分子靶点匹配正确的有：",
+      "points": 2,
+      "explanation": "以上四类均为临床一线抗 HIV 鸡尾酒疗法的核心机制代表（NRTI、NNRTI、INSTI 与 PI）。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "齐多夫定（AZT / 叠氮胸苷）：核苷类逆转录酶抑制剂（NRTI），缺乏 3'-OH 导致链终止"
+        },
+        {
+          "id": "B",
+          "text": "奈韦拉平 / 依法韦仑：非核苷类逆转录酶抑制剂（NNRTI），别构结合 RT 口袋改变构象"
+        },
+        {
+          "id": "C",
+          "text": "雷特格韦（Raltegravir）/ 多替拉韦：整合酶链转移抑制剂（INSTI），螯合活性中心 Mg²⁺"
+        },
+        {
+          "id": "D",
+          "text": "利托那韦 / 洛匹那韦：HIV 蛋白酶抑制剂（PI），阻断 Gag/Gag-Pol 多聚前体成熟切割"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "q018",
+      "type": "multiple-choice",
+      "question": "下列 RNA 病毒与人类/真核细胞自身“使用 RNA 为模板合成 DNA”的过程，属于广义逆转录酶家族的是：",
+      "points": 2,
+      "explanation": "端粒酶催化亚基 TERT、HBV 聚合酶以及非 LTR 逆转录转座子 ORF2p 均含有典型的逆转录酶折叠基序，以 RNA 为模板合成 DNA；Pol I 属于 DNA 依赖的 DNA 聚合酶。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "端粒酶（Telomerase，TERT + TERC）：以自身内在 RNA 模板延长染色体末端"
+        },
+        {
+          "id": "B",
+          "text": "乙型肝炎病毒（HBV，嗜肝 DNA 病毒）：经由前基因组 RNA（pgRNA）逆转录恢复为部分双链环状 DNA"
+        },
+        {
+          "id": "C",
+          "text": "LINE-1 与 Alu（借助 L1 ORF2p）非 LTR 逆转录转座子扩增"
+        },
+        {
+          "id": "D",
+          "text": "大肠杆菌 DNA 聚合酶 I 切口平移"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q019",
+      "type": "true-false",
+      "question": "对于正链 ssRNA 病毒（如脊髓灰质炎病毒），提取其纯化的裸露基因组 RNA 转染敏感细胞后仍可直接产生子代病毒粒子。",
+      "points": 1,
+      "explanation": "正确。+RNA 本身即为有功能的 mRNA，可直接由宿主核糖体翻译出病毒 RdRp 等全部蛋白从而启动复制周期。",
+      "difficulty": "easy",
+      "tags": [
+        "生物化学"
+      ],
+      "answer": true
+    },
+    {
+      "id": "q020",
+      "type": "true-false",
+      "question": "正链 RNA 病毒的 RdRp 复制基因组时，必须先合成互补的负链 RNA（-RNA），再以 -RNA 为模板大量扩增子代正链 RNA。",
+      "points": 1,
+      "explanation": "正确。无论 +RNA 还是 -RNA 病毒，都需通过互补链中间体（复制中间体/复制型 dsRNA）完成子代基因组与 mRNA 的极性转换和大量扩增。",
+      "difficulty": "easy",
+      "tags": [
+        "生物化学"
+      ],
+      "answer": true
+    },
+    {
+      "id": "q021",
+      "type": "true-false",
+      "question": "在逆转录病毒粒子尚未出芽成熟前，Gag-Pol 融合前体就必须全部被 HIV 蛋白酶切开，否则无法包装进入病毒粒子。",
+      "points": 1,
+      "explanation": "错误。Gag 和 Gag-Pol 以未切割的多聚前体形式参与装配并锚定在质膜内侧；HIV 蛋白酶是在病毒出芽过程中或刚释放后在颗粒内自我激活并切割 Gag/Gag-Pol，触发核衣壳锥形核心成熟。",
+      "difficulty": "easy",
+      "tags": [
+        "生物化学"
+      ],
+      "answer": false
+    },
+    {
+      "id": "q022",
+      "type": "fill-in-the-blank",
+      "question": "在逆转录病毒基因组中，位于基因组两端、在逆转录后复制成双份且按 5'→3' 由 U3、R、U5 依次排列的调控序列缩写为 ______ 。",
+      "points": 2,
+      "explanation": "LTR（Long Terminal Repeat，长末端重复序列）含启动子/增强子（U3）、转录起始与 poly(A) 信号核心（R）及加尾下游信号（U5）。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "answer": "LTR",
+      "acceptableAnswers": [
+        "LTR",
+        "长末端重复序列",
+        "long terminal repeat"
+      ]
+    }
+  ]
+}

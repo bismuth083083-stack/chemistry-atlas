@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第38章 DNA 转录 · 生物化学</title>
+<link rel="canonical" href="https://biochem.chemistryatlas.xyz/chapter-38.html">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="content.css">
+<link rel="stylesheet" href="biochem-labs.css">
+</head>
+<body>
+<header class="topbar">
+<a class="brand" href="index.html"><span class="mark">B</span><span>生物化学 · Memory Atlas</span></a>
+<label class="search">⌕ <input id="global-search" placeholder="搜索笔记、中文名或英文名…"><kbd>⌘ K</kbd></label>
+<button id="theme">◐</button>
+</header>
+<aside class="sidebar">
+<nav>
+<p class="nav-label">自学空间</p>
+<a href="index.html">◫　学习总览</a>
+<a href="lesson-01.html">01　章节学习</a>
+<a href="recall.html">↻　主动回忆</a>
+<a href="practice.html">✓　练习中心</a>
+<a href="terms.html">Aa　双语词条库</a>
+<p class="nav-label">当前章节</p>
+<a href="chapter-02.html">02　氨基酸</a>
+<a href="chapter-03.html">03　蛋白质的结构</a>
+<a href="chapter-04.html">04　蛋白质的功能</a>
+<a href="chapter-05.html">05　性质与研究方法</a>
+<a href="chapter-06.html">06　核苷酸</a>
+<a href="chapter-07.html">07　核酸的结构与功能</a>
+<a href="chapter-08.html">08　核酸的性质与研究方法</a>
+<a href="chapter-09.html">09　酶学概论</a>
+<a href="chapter-10.html">10　酶动力学</a>
+<a href="chapter-11.html">11　酶的催化机制</a>
+<a href="chapter-12.html">12　核酶</a>
+<a href="chapter-13.html">13　酶活性的调节机制</a>
+<a href="chapter-14.html">14　维生素与辅酶</a>
+<a href="chapter-15.html">15　酶的应用及研究方法</a>
+<a href="chapter-16.html">16　糖类</a>
+<a href="chapter-17.html">17　脂质与生物膜</a>
+<a href="chapter-18.html">18　激素与信号转导</a>
+<a href="chapter-19.html">19　代谢总论</a>
+<a href="chapter-20.html">20　生物能学</a>
+<a href="chapter-21.html">21　生物氧化与氧化磷酸化</a>
+<a href="chapter-22.html">22　消化与吸收</a>
+<a href="chapter-23.html">23　糖酵解</a>
+<a href="chapter-24.html">24　柠檬酸循环（TCA）</a>
+<a href="chapter-25.html">25　磷酸戊糖途径（PPP）</a>
+<a href="chapter-26.html">26　糖异生</a>
+<a href="chapter-27.html">27　光合作用</a>
+<a href="chapter-28.html">28　糖原代谢</a>
+<a href="chapter-29.html">29　脂肪、磷脂与糖脂代谢</a>
+<a href="chapter-30.html">30　脂肪酸代谢</a>
+<a href="chapter-31.html">31　胆固醇代谢</a>
+<a href="chapter-32.html">32　氨基酸代谢</a>
+<a href="chapter-33.html">33　核苷酸代谢</a>
+<a href="chapter-34.html">34　代谢整合与稳态调控</a>
+<a href="chapter-35.html">35　DNA 复制</a>
+<a href="chapter-36.html">36　DNA 损伤、修复与突变</a>
+<a href="chapter-37.html">37　DNA 重组与转座</a>
+<a class="active" href="chapter-38.html">38　DNA 转录</a>
+<a href="chapter-39.html">39　转录后加工</a>
+<a href="chapter-40.html">40　RNA 复制与逆转录病毒</a>
+<a href="chapter-41.html">41　蛋白质生物合成（翻译）</a>
+<a href="chapter-42.html">42　翻译后加工与分选</a>
+<a href="chapter-43.html">43　基因表达调控</a>
+<a href="chapter-44.html">44　分子生物学技术（全章收官）</a>
+</nav>
+<div class="privacy"><b>●　私人知识库</b><small>仅所有者可访问</small></div>
+</aside>
+<main class="workspace article">
+<a class="back" href="lesson-01.html">← 返回章节学习</a>
+<header class="article-head">
+<p class="eyebrow">CHAPTER 38 · DNA TRANSCRIPTION</p>
+<h1>DNA 转录：RNAP 全酶装配与 σ 因子、原核启动子与双向终止、真核三类聚合酶与 PIC–CTD 磷酸化</h1>
+<p>如果把整套细胞染色体比作总装车间里严格锁死的工程蓝图库，转录（Transcription）就是按需精准影印单份工作蓝图发往生产线的核心步骤。不同于 DNA 复制全盘拷贝两股链、且非得依赖引物和严酷校对不可，RNA 聚合酶（RNAP）能够直接扑上特定基因启动子、不用引物就凭一颗纯净 ATP/GTP 从零起笔，并巧妙借助真核 RPB1 长长的可磷酸化 CTD 尾巴“边抄写边召唤加工队”。本章全景解析大肠杆菌 α₂ββ′ωσ 全酶装配、DNase I 足迹法揭示的 −35/Pribnow 启动子规则、发夹 vs Rho 解旋终止，进而攀升到真核 Pol I/II/III 分工（含致命毒鹅膏毒素 α-鹅膏蕈碱靶向差异）、增强子 DNA 成环以及酷似真核 TBP 的古菌转录桥梁。</p>
+<div><span>RNA 聚合酶全酶</span><span>σ 因子与启动子</span><span>转录泡与搓揉</span><span>Rho 因子终止</span><span>RNAP II CTD 尾</span><span>TFIIH 与 PIC 装配</span></div>
+</header>
+
+<section>
+<h2 id="rnap-prok-structure">1. 转录基本特性与细菌全酶（α₂ββ′ω + σ）结构分工</h2>
+<p>依据中心法则（Central dogma），信息自 DNA 经由 RNA 聚合酶抄写为 RNA，且对于同一基因通常仅择取其中一条作为<strong>模板链（Template / 反义链 antisense / Watson 链）</strong>，另一条序列几乎与合成出的 RNA（仅 T 变 U）完全一致的链则称为<strong>编码链（Coding / 有义链 sense / Crick 链）</strong>。转录同样依赖模板、Mg²⁺（ Steitz 双金属离子机理）、严格仅在 <strong>5′→3′ 方向</strong>延伸（用缺 3′-OH 的 <strong>虫草素 Cordycepin，3′-脱氧腺苷</strong>一加即刻断链停工可漂亮验证！），但它与 DNA 复制有着十项关键的本质分歧：① <strong>无需任何预先引物</strong>，第一个进来的纯三磷酸核苷（多为嘌呤 pppA 或 pppG）直接保留 5′-三磷酸基团起头！② 使用 NTP 与 UTP（而非 dNTP 与 dTTP）；③ <strong>缺乏 3′→5′ 校对外切酶活性</strong>（错误率约 10⁻⁴–10⁻⁵，因同基因狂出成百上千短寿副本而无需耗重金做到 10⁻¹⁰！）；④ 具备主动找寻启动子并<strong>独自掰开双链 DNA 融成转录泡</strong>的本事；⑤ 转录过程中不断在原地“搓揉（DNA scrunching）”吸入模板并引发流产式反复吐出 2–9 nt 短碎片的循环，终将新生 RNA 从约 8 bp 杂合双链顺畅剥离出来。</p>
+<div class="figure-card"><img src="assets/38-transcription-terminology.webp" alt="DNA转录中有义编码链（Crick链）与反义模板链（Watson链）极性对应关系及mRNA顺向翻译图"><p>绝对不可绕晕的链极性规则：RNA 聚合酶沿模板链 3′→5′ 爬行以在 5′→3′ 合成 RNA；因此成品 mRNA 序列正与另一条不参与配对的<strong>编码链（有义链）</strong>一模一样（仅 T 换作 U）。</p></div>
+<p>有趣的是，1955 年 Grunberg-Manago 与 Ochoa 率先分出的竟是以 NDP 自发随机聚合不需要模板的“多核苷酸磷酸化酶 PNP”（恰成后来破解密码子制造 Poly-U 的功臣！），直到 1960 年四路团队才各自真正抓出依赖 DNA 模板与四种 NTP 的真细菌 <strong>RNA 聚合酶（RNAP）</strong>。</p>
+<p>在细菌（以大肠杆菌为例），同一台高达 465 kDa 的<strong>细菌 RNAP（形状酷似一把张开口的“蟹爪 Crab claw”）</strong>包揽细胞全部 mRNA、rRNA 与 tRNA 转录，由六条链按严谨顺序搭成：先形成 α₂ 二聚体 → 接上 β 成 α₂β → 再入 β′ 和起辅助组装兼激活效力的 ω，最终构成具有完整催化合成力却见 DNA 就胡乱随机乱坐的<strong>核心酶（Core enzyme: α₂ββ′ω）</strong>。唯有套上一枚可互换的导游亚基 <strong>σ 因子（Sigma factor）</strong>组成<strong>全酶（Holoenzyme: α₂ββ′ωσ）</strong>后，酶才能一石二鸟：<strong>既把全酶对非特异普通 DNA 的瞎黏亲和力骤降万倍，又将对真启动子的亲和力暴涨千倍！</strong>（经典抗结核一线抗生素<strong>利福平 Rifampicin</strong> 精准楔入 β 亚基出口通道，将刚刚拼到 2–3 nt 的新生短链狠狠顶死卡死在起步期；<strong>链溶菌素 Streptolydigin</strong> 则封锁链延伸。）此外，细菌拥有多位应急替补 σ 因子调动全基因组级反应：看家主力 <strong>σ⁷⁰</strong>（正常基因）、热休克急救 <strong>σ³²</strong>、缺氮救援 <strong>σ⁵⁴</strong>、稳定期泛压力 <strong>σˢ (σ³⁸)</strong> 以及鞭毛 <strong>σ²⁸</strong>。</p>
+<div class="figure-card"><img src="assets/38-rnap-assembly-sigma.webp" alt="细菌RNA聚合酶先二聚α2再拼合β与β'和ω形成无序列特异性核心酶，换装σ70/σ32/σ60/σ54导游亚基变为精专全酶"><p>核心施工队加模块化“磁头导游”：核心酶 α₂ββ′ω 掌握核心催化钳，而随时可换装的不同 σ 因子如同插拔不同导航芯片，一键将整套酶调度到热休克或氮饥饿基因簇！</p></div>
+<div class="figure-card"><img src="assets/38-rnap-prok-euk-struct.webp" alt="细菌T. aquaticus核心RNAP与真核酵母RNAP II在蟹爪三维构象和α/β/β'对应RPB同源核心亚基上的高度结构保守性"><p>跨越三十亿年的同源蟹爪：细菌的 β 与 β′ 分别精确对应人类/酵母 Pol II 的 RPB2 与 RPB1，甚至细菌 α₂ 也化身为真核 RPB3 与 RPB11 同构核心底座。</p></div>
+</section>
+
+<section>
+<h2 id="prok-cycle-termination">2. 细菌启动子几何学与转录起始、延伸及双轨终止机制</h2>
+<p>利用<strong>DNase I 足迹法（Footprinting）</strong>与突变比对，科学家清晰描绘了典型原核强启动子的黄金构造：坐落于转录起点（+1，通常偏好嘌呤 A/G）上游 −35 bp 处的 <strong>−35 区（一致序列 <code>5′-TTGACA-3′</code>）</strong>，与仅隔一段固定长度为 <strong>16–19 bp（最佳 17 bp）</strong> 的随机序列间隔区、坐落于 −10 bp 处的 <strong>Pribnow 盒（−10 区，一致序列 <code>5′-TATAAT-3′</code>）</strong>！请注意两条经典原理：① 为什么间隔区的具体字母几乎毫无影响、而<strong>绝对碱基数（17±1 bp）却生死攸关</strong>？因为 B-型 DNA 每 10.5 bp 转完一整圈 360°，约 17 bp 恰恰把 −35 与 −10 两张结合面稳稳摆在同一侧朝向供 σ 因子两大结构域双手同时抓稳！一经偏离哪怕 2–3 bp，两者螺旋相角立刻扭歪到背面，令 σ 抓空彻底沦为极弱启动子！② 为什么 −10 区清一色挑富含仅靠 2 条氢键相连的 AT 序列 <code>TATAAT</code>？因为此处正是随后撬开约 12 bp 形成<strong>开放启动子复合物（Open promoter complex）</strong>最省力易融的切入口（核糖体 RNA 操作子 <em>rrn</em> 上游 −40~−60 还加装了一段富 AT 的 <strong>UP 元件</strong>供 α-CTD 死咬从而狂飙全细胞最猛转录速率！）。</p>
+<div class="figure-card"><img src="assets/38-ecoli-promoter-spacing.webp" alt="细菌启动子-35区与-10区之间必须保持严格约17 bp间隔距离才能使两个结合基序朝向DNA螺旋同一侧面让RNAP双手同步抓牢"><p>螺旋相位与几何间距法则：−35 与 −10 两把锁的精确序列决定结合亲和力，中间 17 bp 隔板决定两把锁是否朝同一方向——距离拉长或缩短一截，全酶即在空间上无法同时双握！</p></div>
+<p>启动阶段全酶先跟双链闭合形成松散的<strong>闭合复合物</strong>（K<sub>d</sub> ~ 10⁻⁶–10⁻⁹ M），随后借助 σ 协助融开 12 bp 转变为极紧的<strong>开放复合物</strong>（K<sub>d</sub> ~ 10⁻¹⁴ M）。在最初吐出 2–9 nt 短碎片并反复撞退重新来的几十至上百轮<strong>流产式起始（Abortive initiation）</strong>后，新生链终于够长突破出口通道——伴随 σ 亚基甩开脱落（<strong>启动子逃逸 Promoter clearance</strong>），只留光杆核心酶载着仅 <strong>~8 bp 的短 RNA–DNA 杂合双链</strong>嵌入气泡中按 <strong>20–50 nt/s</strong> 稳健前行（前后由拓扑异构酶化解正负超螺旋；若遭遇碱基紧缺卡停后退，须靠 <strong>GreA / GreB</strong> 诱导聚合酶当场切齐突出 3′ 尾重整再出发！）。</p>
+<div class="figure-card"><img src="assets/38-closed-open-initiation.webp" alt="细菌RNAPholoenzyme识别启动子形成闭合复合物、局部融链转为开放复合物及越过流产期甩下σ因子进入延伸的过程"><p>从抓锁到脱钩起跑：由闭合进开放融链形成气泡，一旦前 ~8–10 nt 足够稳定后，尽职的导航员 σ 亚基立刻撤退留核心酶独自冲锋。</p></div>
+<div class="figure-card"><img src="assets/38-transcription-bubble.webp" alt="转录延伸泡三维示意图：前侧不断解链、后侧复原螺旋、内部仅保持约8 bp短RNA-DNA杂合带并将成品RNA由侧孔剥离而出"><p>高度紧凑的 8-bp 移动气泡：不像复制将双链彻底劈分到底，RNAP 就像拉链上的小滑块——前方开一格、内部短暂配对 8 格把 RNA 推入退出口，后方随手重新封紧双螺旋。</p></div>
+<p>到达基因尽头时，细菌必须精确停机免得白抄隔壁基因——为此演进出双轨完美刹车机制：</p>
+<ul>
+<li><strong>非依赖 Rho 的内在发夹终止（Intrinsic / Rho-independent termination）</strong>：全靠模板 DNA 自编码两段特殊基序——先来一段 <strong>富含 G≡C 的反向回文重复序列</strong>，刚一出孔立刻自己啪地折成一个稳固紧凑的 <strong>G:C 茎环发夹（Hairpin）</strong> 把转录泡内部撑开卡停聚合酶；紧随其后的是一段 <strong>4–8 个极其脆弱、全世最弱的 rU:dA 碱基对</strong>！当聚合酶被上游发夹堵住喘气瞬间，下方摇摇欲坠仅靠两根氢键维系的 U–A 杂合链再也兜不住新生 RNA，一键脱手散落！</li>
+<li><strong>依赖 Rho 因子的主动追捕终止（Rho-dependent termination）</strong>：当末端缺少足够尿嘧啶滑链时，由一个耗费 ATP 的<strong>环状六聚体解旋酶 Rho（ρ）蛋白</strong>亲自上阵：它抓紧新生裸露 RNA 上一段缺少二级结构、富含 C 的特殊信号区 <strong><em>rut</em>（Rho utilization site）</strong>顺着 RNA 链 5′→3′ 高速“狂追”；当远方转录泡遇到小发夹稍事停顿之际，追兵 Rho 蛋白一头撞进气泡内部暴力耗 ATP 强行剥离拆碎 RNA–DNA 杂合链放飞 RNA！</li>
+</ul>
+<div class="figure-card"><img src="assets/38-rho-indep-termination.webp" alt="不依赖Rho蛋白的内在终止机制：新生RNA折出富GC发夹顶住聚合酶使其停滞在极其脆弱的串联rU:dA杂合区自发脱落"><p>精巧纯热力学自拆装置：强力的 GC 发夹物理顶住 RNAP 后退/停滞，而脚下极度脆弱的 rU:dA 绳索瞬间断裂让整条链弹射脱离。</p></div>
+<div class="figure-card"><img src="assets/38-rho-dep-termination.webp" alt="ATP依赖六聚体解旋酶Rho因子识别结合RNA上的rut序列后沿链前冲追上停顿的RNAP暴力撕开转录泡"><p>分子追捕猎手 Rho：套在新鲜 RNA 上的六聚马达一路飙追，趁 RNAP 遇到前路减速发夹之机冲入活口暴力拆散杂合体。</p></div>
+</section>
+
+<section>
+<h2 id="euk-archaea-transcription">3. 真核三大聚合酶分工、RPB1 CTD“神奇长尾”与 PIC 装配以及古菌桥梁</h2>
+<p>进入细胞核与线粒体彻底隔离开的真核细胞，转录体系复杂度呈数量级跃升：染色体死死缠在核小体组蛋白上；不仅绝无细菌那种自由开关的“多顺反子操纵子”，而是高度专精出<strong>三大分工井然的巨型 RNA 聚合酶（500–700 kDa）</strong>：</p>
+<div class="figure-card"><img src="assets/38-euk-rnap-table.webp" alt="真核细胞RNAP I（核仁rRNA抗鹅膏蕈碱）、RNAP II（核质pre-mRNA/snRNA对0.02 ug/mL α-鹅膏蕈碱极度敏感）和RNAP III（tRNA/5S rRNA中度敏感）全比较表"><p>真核三巨头精确分账表：正是死神菇（<em>Amanita</em>）分泌的环状八肽<strong>α-鹅膏蕈碱（α-Amanitin）</strong>以极低纳克浓度瞬间死锁 <strong>RNAP II</strong>（阻止其桥螺旋翻步延伸），才致使误食者数日内肝脏彻底枯竭致死！RNAP I 完全免疫该毒素。</p></div>
+<ul>
+<li><strong>RNAP I</strong> 蛰伏于<strong>核仁</strong>专注狂造除 5S 以外的一切主力 rRNA（靠核心启动子、−180~−107 上游控制元件 UCE 配合 UBF 与含 TBP 的 SL1 因子）；</li>
+<li><strong>RNAP III</strong> 专责产短小 RNA（tRNA、5S rRNA、部分 snRNA），其惊艳特性在于多数基因（tRNA 的 A/B 盒、5S rRNA 的 A/C 盒）竟然把<strong>启动子整个塞进了被转录区内部（Internal promoter）</strong>！依靠 TFIIIA/C 搭桥稳招含 TBP 的 TFIIIB 落地后于连续 U 序列干净终止；</li>
+<li><strong>RNAP II（最核心的主帅，12 个亚基 RPB1–RPB12）</strong>负责合成所有编码蛋白质的 pre-mRNA 以及大量功能 lncRNA/snRNA/miRNA。它最大的演化傲骨便是其最大亚基 <strong>RPB1 尾端伸出的一条长达 50 nm、细菌与 Pol I/III 均完全缺失的神秘柔性长尾巴——C-末端结构域（CTD）</strong>！CTD 由七肽经典序列 <strong><code>Tyr¹-Ser²-Pro³-Thr⁴-Ser⁵-Pro⁶-Ser⁷</code>（YSPTSPS）</strong> 在酵母串联 26 遍、人类长达 <strong>52 遍</strong>！正由于 7 个残基里多达 5 个带着极性 –OH 供激酶任意打上磷酸化密电码，CTD 既当成是否允许起步的开关（<strong>唯有 CTD 完全处于未磷酸化状态时 Pol II 才被准许入伙启动子</strong>），一旦起飞又瞬间化为挂满 5′-加帽酶、剪接体、加尾因子接力穿梭的全自动化总控制台！</li>
+</ul>
+<p>没有自带 σ 因子的 RNAP II 根本认不出自己单薄的<strong>核心启动子（含约 −30 bp 的 TATA 盒 [并非全有]、BRE、起始子 Inr 与下游 DPE 等）</strong>，也远距仰赖上万 bp 外自由安坐上游/下游甚至内含子内部并通过 <strong>DNA 成环（Looping）</strong>折回来递交激活力的<strong>增强子（Enhancer）</strong>。RNAP II 必须仰仗庞大通用转录因子团队按严丝合缝的接龙顺序装配起<strong>前起始复合物（Pre-initiation complex, PIC）</strong>：<br>
+首先 <strong>TFIID</strong> 中马鞍状的 <strong>TBP（TATA 结合蛋白）</strong>咬入 TATA 盒<strong>小沟</strong>把 DNA 暴力弯折出高达 ~80° 的剧烈倾角（搭配多枚 TAF 认 Inr/DPE） → <strong>TFIIA 与 TFIIB</strong> 左右夹紧稳住脚跟（TFIIB 精确丈量并敲定 +1 起止坐标） → <strong>TFIIF</strong> 护送未磷酸化的 <strong>RNAP II</strong> 霸气入驻核心位 → <strong>TFIIE</strong> 进场迎招整条装配最豪华的总引擎 <strong>TFIIH</strong>（兼具两大绝活：① 依赖 ATP 解开启动子熔化转录泡的 <strong>XPB/XPD 双解旋酶活性</strong>——恰也是上一章 NER 修理紫外线晒伤的同一位双栖功臣！② 用激酶亚基 CDK7 在 CTD 的 <strong>Ser5</strong> 位置暴打磷酸化磷酸根！）。伴随 CTD 被猛打上磷酸化标签，RNAP II 瞬间挣脱 TFIID/TFIIB 后拽锚链完成<strong>启动子清除（Promoter clearance）</strong>全速冲进延伸期（期间还得靠 <strong>TFIIS</strong> 协助消除卡顿停滞并在尽头去磷酸化 CTD 循环重入下一回 PIC！）。</p>
+<div class="figure-card"><img src="assets/38-enhancer-looping.webp" alt="远端增强子结合转录激活因子通过柔性DNA成环弯曲直接同起始区基础转录机器和Mediator相拥加速转录"><p>跨距万碱基的遥距握手：无论增强子落于基因上游、下游还是内含子腹地，只需柔性双螺旋中间成环弯曲，即可将远方激活蛋白与基础装配机器紧紧拥簇到一块！</p></div>
+<div class="figure-card"><img src="assets/38-pol2-pic-assembly.webp" alt="RNAP II前起始复合物PIC步进组装路径：TFIID(TBP)弯折TATA盒、TFIIA/B定位、TFIIF护送Pol II、TFIIE+TFIIH解旋兼磷酸化CTD发车"><p>真核 Pol II PIC 全编队集结图：经过 TFIID(TBP)→TFIIA/B→Pol II/TFIIF→TFIIE/TFIIH 严密层层铺轨后，TFIIH 耗尽 ATP 熔链并磷酸化 CTD 尾巴“鸣笛发车”！</p></div>
+<p>末了回眸演化图谱上的奇迹拼图——<strong>古菌（Archaea）转录</strong>：每一个古菌尽管和普通细菌一样仅仅保留<strong>唯一一台总包全部转录的 RNA 聚合酶</strong>且其 mRNA 常常排列成类似细菌的多顺反子，可是剖析酶蛋白内部结构却惊人发现：古菌聚合成酶足有十多个亚基酷似真核 RNAP II，启动子也带着 BRE 与 TATA 盒并依靠同源的 <strong>TBP 与 TFB（像极了 TFIIB）</strong>认门开局——又一次雄辩实证真核生物的基因信息中枢恰恰正是直接继承并进化自古老古菌分支！</p>
+<div class="figure-card"><img src="assets/38-archaea-tbp-tfb.webp" alt="古菌转录展示独特演化嵌合特质：单台RNAP却像真核Pol II般由BRE/TATA启动子配对TBP与TFB（TFIIB同源物）发起转录"><p>生命的活化石路标：古菌以单台聚合酶与多顺反子保留原核体制，却早已装备了正统的 TATA/TBP/TFB 真核信息核心元件。</p></div>
+
+<div class="compare-table-wrap"><table class="compare-table">
+<thead><tr><th>转录维度与机器</th><th>原核细菌（<em>E. coli</em> 等）</th><th>真核生物（细胞核）</th></tr></thead>
+<tbody>
+<tr><td><b>RNA 聚合酶架构</b></td><td>唯一核心酶 <strong>α₂ββ′ω</strong> + 可换导游 <strong>σ 因子</strong>（σ⁷⁰ 等）</td><td>三大专精酶：<strong>Pol I</strong>(rRNA)、<strong>Pol II</strong>(mRNA/含特有<strong>CTD尾</strong>)、<strong>Pol III</strong>(tRNA/5S)</td></tr>
+<tr><td><b>对 α-鹅膏蕈碱敏感度</b></td><td>完全不敏感（细菌另惧利福平与链溶菌素）</td><td>Pol I 抗拒；<strong>Pol II 极度敏感</strong>（0.02 μg/mL）；Pol III 中度敏感</td></tr>
+<tr><td><b>启动子与起始识别</b></td><td>σ 识别 <strong>−35 (TTGACA)</strong> 与 <strong>−10 (TATAAT)</strong>（严格隔 16–19 bp）</td><td>无 σ；靠 <strong>TFIID(TBP)</strong> 弯折 TATA 小沟联同 TFIIA–H 集结 PIC（Pol III 含内启动子）</td></tr>
+<tr><td><b>解旋起始能量需求</b></td><td>σ 协助即自发从闭合转为开放泡（无需额外 ATP 解链）</td><td><strong>TFIIH 解旋酶消耗 ATP</strong> 解链 + 激酶磷酸化 CTD 发车逃逸</td></tr>
+<tr><td><b>转录产物与耦联度</b></td><td>多为<strong>多顺反子</strong>，边转录核糖体边扑上来<strong>时空耦合翻译</strong></td><td>绝大多数<strong>单顺反子</strong>，与细胞质翻译严密核膜隔绝，顺着 CTD 同步加帽剪接加尾</td></tr>
+</tbody></table></div>
+</section>
+
+<section class="next-step">
+<p class="eyebrow">CONTINUITY</p>
+<h2>知识衔接与巩固</h2>
+<p>梳理完本章分子机制、高清示意图与对照总表后，建议立刻完成章节测验核验掌握度。</p>
+<a class="primary" href="chapter-39.html">进入第39章 →</a>
+</section>
+<section id="chapter-quiz">
+<h2>章节测验</h2>
+<p><a href="https://quiz.chemistryatlas.xyz/index.html?quiz=BIOC-L38">第38章测验：DNA 转录机制（22题） →</a></p>
+<p>涵盖分子化学原理、复合物结构分工、遗传/生化实验证据分析及调控网络计算，交卷即附详尽逐题解析。</p>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

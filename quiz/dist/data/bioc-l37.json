@@ -1,0 +1,631 @@
+{
+  "id": "BIOC-L37",
+  "title": "DNA 重组与转座机制",
+  "description": "对应第37章笔记的22题练习：同源/位点特异/转座三大分类、Holliday 与 DSB 模型（Patch vs Splice）、RecBCD 遇 Chi 切换、RecA 细丝与 RuvABC、λ 整合酶 Int/IHF/Xis、沙门氏菌倒位、IS/Tn 转座子“切-贴”与“拷-贴”。",
+  "subject": "biochemistry",
+  "chapter": "Chapter 37 · DNA 重组与转座机制",
+  "version": "1.0.0",
+  "totalPoints": 29,
+  "selection": {
+    "mode": "fixed"
+  },
+  "sources": [
+    {
+      "title": "DNA 重组与转座机制 · Chemistry Atlas 笔记",
+      "url": "https://biochem.chemistryatlas.xyz/chapter-37.html",
+      "role": "章节知识体系"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "type": "single-choice",
+      "question": "在经典 Holliday 同源重组模型形成四链交叉连接体（Holliday junction）之后，当连接体空间展开成平面十字并分别按“水平切开”与“垂直切开”解析后，哪一种解析方向能够让原本居于交叉位点两侧翼的基因标记实现真正的跨染色体大互换？",
+      "points": 1,
+      "explanation": "一轴切下只互换中间一小截杂合短带（Patch）；转 90° 的另一轴切开才一举把两侧上下游基因彻底大搬家（Splice）。",
+      "difficulty": "medium",
+      "tags": [
+        "Holliday解析"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "仅仅在原地制造不交换两翼标记的补丁产物（Patch / Non-crossover）"
+        },
+        {
+          "id": "B",
+          "text": "按造成两端侧翼序列交换重组的方向切开即**拼接产物（Splice / Crossover）**"
+        },
+        {
+          "id": "C",
+          "text": "两种切法永远产出一模一样不互换的分子"
+        },
+        {
+          "id": "D",
+          "text": "必须依靠转座酶切除整个区段"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q002",
+      "type": "single-choice",
+      "question": "大肠杆菌主要同源重组机器 **RecBCD 复合体** 从断裂双链游离端出发疯狂啃碎推进的途中，一旦撞见基因组上特定的哪一个 8 碱基序列就会发生神奇切换——停止毁灭 3′ 链而专切 5′ 链，从而拉出长长一段 3′-ssDNA 恭迎 RecA 上阵？",
+      "points": 1,
+      "explanation": "遇到 *Chi* 序列相当于给 RecBCD 下了“别再当核酸外切破坏狂，立刻切留 3′ 尾巴救命重组！”的转换令。",
+      "difficulty": "easy",
+      "tags": [
+        "RecBCD与Chi"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "`5′-TATAAT-3′` Pribnow 盒"
+        },
+        {
+          "id": "B",
+          "text": "8 bp 的 ***Chi* 热点序列（5′-GCTGGTGG-3′）**"
+        },
+        {
+          "id": "C",
+          "text": "17 bp 的 *lac* 操纵子核心"
+        },
+        {
+          "id": "D",
+          "text": "`5′-AAUAAA-3′` 加尾信号"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q003",
+      "type": "single-choice",
+      "question": "在 *E. coli* 执行单链入侵同源配对交换的核心多功能小蛋白是（同时也是遭遇大量 ssDNA 损伤激活 LexA 自切割发起 SOS 反应的关键功臣）？",
+      "points": 1,
+      "explanation": "RecA 沿着 3′-ssDNA 以 5′→3′ 极性组装螺旋核蛋白丝，搜寻 &ge;50 bp 同源序列形成三链过渡体并借 ATP 水解换链。",
+      "difficulty": "easy",
+      "tags": [
+        "RecA核心功能"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "RuvC"
+        },
+        {
+          "id": "B",
+          "text": "RecA（真核对应为 RAD51）"
+        },
+        {
+          "id": "C",
+          "text": "DnaG"
+        },
+        {
+          "id": "D",
+          "text": "DNA Gyrase"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q004",
+      "type": "single-choice",
+      "question": "大肠杆菌的 **RuvA、RuvB 与 RuvC** 三位神兽搭档协作在 Holliday 连接体上各自负责的精确分子力学使命是？",
+      "points": 1,
+      "explanation": "RuvA 铺广场、RuvB 当推土机推迁移、RuvC 在合适热区位点最后咔嚓剪分两条完整双螺旋！",
+      "difficulty": "easy",
+      "tags": [
+        "RuvABC流水线"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "RuvA 切碎双链；RuvB 合成 RNA；RuvC 结合核小体"
+        },
+        {
+          "id": "B",
+          "text": "**RuvA** 四聚体紧抱摊平十字接头，两个六聚环马达 **RuvB** 耗 ATP 驱动**分支迁移**，二聚体核酸内切酶 **RuvC** 遇 `(A/T)TT(G/C)` 剪断十字完成**解析**"
+        },
+        {
+          "id": "C",
+          "text": "RuvC 催化 3′-加尾，RuvAB 形成泡沫细胞"
+        },
+        {
+          "id": "D",
+          "text": "三者共同组装为核糖体小亚基"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q005",
+      "type": "single-choice",
+      "question": "在同一条闭合或线性 DNA 分子内发生**位点特异重组**时，如果两个供专一识别酶作用的短靶序列呈**“同向重复（Direct repeats）”**排列 vs 呈**“反向倒置重复（Inverted repeats）”**排列，重组之后的最终几何拓扑后果分别是？",
+      "points": 1,
+      "explanation": "这一几何拓扑铁律正是沙门氏菌靠 Hin 翻转鞭毛启动子，以及现代实验室用 Cre-loxP 定向删掉条件性敲除基因外显子的基础。",
+      "difficulty": "medium",
+      "tags": [
+        "位点重组拓扑"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "同向→倒位翻转；反向→缺失删除"
+        },
+        {
+          "id": "B",
+          "text": "同向重复→**环切删除（Deletion）**中间区段；反向倒置重复→使中间区段原地发生**180° 倒位（Inversion）**"
+        },
+        {
+          "id": "C",
+          "text": "两种情况全都引起整个染色体复制倍增"
+        },
+        {
+          "id": "D",
+          "text": "两段分子瞬间断开永不重连"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q006",
+      "type": "single-choice",
+      "question": "温和噬菌体 λ 将自身环形 DNA 稳稳嵌入大肠杆菌染色体 *attB*（BOB′）形成溶原态、并在危急逃生时将其精准完整切出脱离，分别必须哪些蛋白质联手操作？",
+      "points": 1,
+      "explanation": "如果缺少了方向指示开关 **Xis**，单纯的 Int + IHF 绝不胡乱反切把辛苦插好的前噬菌体轻易退出来！",
+      "difficulty": "medium",
+      "tags": [
+        "λ 噬菌体整合"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "全程仅仅需要宿主 RecA 即可"
+        },
+        {
+          "id": "B",
+          "text": "插入（*attP × attB*）仅需噬菌体 **Int（整合酶）+ 宿主 IHF**（无需 ATP！靠酪氨酸共价存能）；欲逆向完美切离（*attL × attR*）则**必须额外加进切除酶 Xis** 协助"
+        },
+        {
+          "id": "C",
+          "text": "切出需要端粒酶，插入需要 DNA Pol III"
+        },
+        {
+          "id": "D",
+          "text": "插入和切出全由 β-半乳糖苷酶催化"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q007",
+      "type": "single-choice",
+      "question": "为什么把一段转座子（无论 IS 元件还是复合耐药转座子）插进新的基因组任意地址后，紧挨着转座子左右两侧总是如影随形出现一对 4–12 bp 一模一样的**正向靶位点重复序列（TSD）**？",
+      "points": 2,
+      "explanation": "左右对称的短正向靶位点重复（TSD）堪称转座子落脚的分子“犯罪鞋印”，注意其不同于转座子内部两端自身的反向末端重复（TIR）！",
+      "difficulty": "hard",
+      "tags": [
+        "转座足印"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "那是转座子自身携带进去的两条多肽尾巴"
+        },
+        {
+          "id": "B",
+          "text": "转座酶在靶 DNA 上切出的并不是平滑对齐的齐切口，而是一记**交错阶梯切口（Staggered cut）**，连好转座子两端后再靠宿主聚合酶填补两头缺口，天然把那几 bp 靶序列克隆复印了两份留作足印！"
+        },
+        {
+          "id": "C",
+          "text": "由 RNA 引物留下永不移除的印迹"
+        },
+        {
+          "id": "D",
+          "text": "这是热力学错配修复导致的错误"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q008",
+      "type": "single-choice",
+      "question": "20 世纪 40 年代遗传学家 Barbara McClintock 在玉米斑粒实验中发掘出极具颠覆性的移动因子——*Ac / Ds* 系统。为何某些只有 *Ds*（Dissociation）元件的玉米籽粒完全稳固不掉色，一旦与自带 *Ac*（Activator）的株系杂交便立即恢复跳跃产生五彩斑点？",
+      "points": 1,
+      "explanation": "自主型（Autonomous, *Ac*）带引擎兼车厢；非自主型（Non-autonomous, *Ds*）只剩带车钩 TIR 的车厢，借了别人 *Ac* 产的转座酶立刻一起到处乱撞。",
+      "difficulty": "medium",
+      "tags": [
+        "Ac/Ds 原理"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "*Ac* 提供逆转录酶把玉米糖变成色素"
+        },
+        {
+          "id": "B",
+          "text": "*Ds* 其实就是丢失了内部一段序列的残缺版 *Ac*，本身丧失合成**转座酶（Transposase）**能力；唯独同胞里的 *Ac* 能“跨染色体反式借出”足量转座酶去推着两端依然完好 TIR 的 *Ds* 一起跳跃插断色素基因！"
+        },
+        {
+          "id": "C",
+          "text": "*Ds* 只在低温冬季才复制"
+        },
+        {
+          "id": "D",
+          "text": "*Ac* 直接替换所有同源染色体"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q009",
+      "type": "single-choice",
+      "question": "人类基因组中竟然占据惊人约 40%–45% 庞大疆域、类似酵母 Ty 及人类著名 LINE-1 / *Alu* 的可移动家族，它们在染色体内部疯狂自我增殖扩版的分子机理属于？",
+      "points": 1,
+      "explanation": "逆转录转座子“只复印不搬走”，百万年来不断在动物基因内狂贴副本催生出海量非编码序列兼驱动新调节元件进化。",
+      "difficulty": "easy",
+      "tags": [
+        "逆转录转座"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "仅仅依靠“切-贴”搬家不增总量"
+        },
+        {
+          "id": "B",
+          "text": "先靠宿主聚合酶转录为 **RNA 中间体**、再逆转录为 **cDNA** 插入远方新地址的**“复制–粘贴（Copy-and-paste）”逆转录转座（Retrotransposition）**（原老拷贝纹丝不动留守！）"
+        },
+        {
+          "id": "C",
+          "text": "仅靠噬菌体颗粒天天外源感染人细胞"
+        },
+        {
+          "id": "D",
+          "text": "只发生在红细胞内"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q010",
+      "type": "single-choice",
+      "question": "比较细菌最精简的“插入序列（IS 元件）”与在临床菌群爆发多重耐药危机的“复合转座子（Composite transposon，如携带四环素抗性的 Tn10）”，后者结构上的显著跃升特征是？",
+      "points": 1,
+      "explanation": "只需要左右各留至少一个正常功能的 IS 元件提供的转座酶识别外侧反向重复，就能拎起中间大把耐药基因跨越质粒和染色体到处游走。",
+      "difficulty": "easy",
+      "tags": [
+        "耐药转座子"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "IS 元件不带有任何编码基因"
+        },
+        {
+          "id": "B",
+          "text": "复合转座子把携带有抗生素抗性或毒素基因的大片段夹心在**左右两枚独立的 IS 元件之间**，令两头 IS 并肩协同把中间耐药货箱一整包搬走！"
+        },
+        {
+          "id": "C",
+          "text": "复合转座子用组蛋白包裹"
+        },
+        {
+          "id": "D",
+          "text": "复合转座子不需任何转座酶"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q011",
+      "type": "single-choice",
+      "question": "Szostak 等人提出的“双链断裂修复模型（DSB repair）”与最早经典“Holliday 单链缺口模型”最为本质的区别在于？",
+      "points": 2,
+      "explanation": "由于先将损伤处吃出 3′ 尾巴、再依完好拷贝抄录补平，该过程能实现 100% 零损伤修复双链断头（正是人类 BRCA1/2 抑癌机制的核心！）。",
+      "difficulty": "hard",
+      "tags": [
+        "DSB模型精解"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "DSB 模型不需要形成任何四向 Holliday 接头"
+        },
+        {
+          "id": "B",
+          "text": "DSB 模型由双链彻底炸断启动，并将受损断端削出两道 **3′-悬空尾巴先后侵入完好同源姐妹链，在原位借用完整同源模板直接重新合成补全双链并铸就“两道双 Holliday 连接体”**"
+        },
+        {
+          "id": "C",
+          "text": "DSB 模型仅限于大肠杆菌且消耗 200 ATP"
+        },
+        {
+          "id": "D",
+          "text": "DSB 模型总是导致大段碱基被吃空"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q012",
+      "type": "single-choice",
+      "question": "鼠伤寒沙门氏菌之所以能够高频率地交替切换表面展示完全迥异的 H1 与 H2 两款鞭毛蛋白以成功逃避宿主的抗体追击，背后操纵该翻转开关的精密分子机制是？",
+      "points": 1,
+      "explanation": "位点特异可逆倒位犹如电路双控跷跷板开关，让同一菌株随时在两套外装抗原间无缝摇摆切换。",
+      "difficulty": "medium",
+      "tags": [
+        "鞭毛相变"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "两套基因天天发生高错误率随机点突变"
+        },
+        {
+          "id": "B",
+          "text": "由特异重组酶 Hin 围绕反向重复位点 *hix* 催化中间那段携带 H2 启动子的序列**反复发生 180° 倒位（Inversion）**，同步连带开闭 H1 阻遏基因开关"
+        },
+        {
+          "id": "C",
+          "text": "选择性可变剪接"
+        },
+        {
+          "id": "D",
+          "text": "仅仅通过甲基化沉默"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q013",
+      "type": "single-choice",
+      "question": "细菌除了主力依赖双链断口启动的 **RecBCD** 同源重组通路外，针对质粒之间重组或者滞后链复制遗留下来**单链缺口（ssDNA gaps）**的修复重组，专一启用的是哪一套不含 RecBCD 的通路？",
+      "points": 1,
+      "explanation": "RecBCD 专打裸露双链齐断端；遇到没断掉的双链中间露出个单链窟窿时，则全靠 RecF（以及 RecE）协同 RecA 抢修。",
+      "difficulty": "medium",
+      "tags": [
+        "RecF通道"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "NHEJ 非同源末端连接"
+        },
+        {
+          "id": "B",
+          "text": "**RecF 途径**（同样倚赖 RecA，但改用 RecJ 外切酶、RecQ 解旋酶及 RecFOR 等蛋白上阵装配 RecA）"
+        },
+        {
+          "id": "C",
+          "text": "UvrABC 路径"
+        },
+        {
+          "id": "D",
+          "text": "逆转录路径"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q014",
+      "type": "single-choice",
+      "question": "以下生物界诸多令人惊叹的生命现象中，直接依赖各种 DNA 重组核心引擎而非普通点突变完成的包括？",
+      "points": 1,
+      "explanation": "无论是减数分裂洗牌、免疫多样性打造、还是抗药基因飞渡与 CRISPR-HDR 修复，皆建基于重组原理。",
+      "difficulty": "easy",
+      "tags": [
+        "生物学意义"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "B 淋巴细胞把有限基因片断拼出亿万级差异抗体的 **V(D)J 重排**"
+        },
+        {
+          "id": "B",
+          "text": "真核减数分裂前期非姐妹染色单体交叉交换造出丰富遗传重组子"
+        },
+        {
+          "id": "C",
+          "text": "转座子插入宿主调控区改变表达谱并携带抗生素耐药穿梭扩散"
+        },
+        {
+          "id": "D",
+          "text": "以上三项全数依赖 DNA 重组机理"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "q015",
+      "type": "single-choice",
+      "question": "对比细菌和植物中经典的 **剪切–粘贴（Cut-and-paste）直接转座** 与 **复制–粘贴（Copy-and-paste / 含 Tn3 或逆转录转座子）复制性转座**，前者在转座子刚刚拔腿跳走之后，原本旧地址的染色体上会面临？",
+      "points": 1,
+      "explanation": "剪贴跳走后旧址留下的正是货真价实 DSB！若走同源姐妹模板补全竟反过来也会再“填回”老副本！",
+      "difficulty": "medium",
+      "tags": [
+        "切贴后果"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "多出一个额外完全一模一样的新副本"
+        },
+        {
+          "id": "B",
+          "text": "留下一道必须依赖宿主双链断裂修复机器（如 NHEJ 或同源重组恢复或销毁）紧急封口的**双链断裂（DSB）**"
+        },
+        {
+          "id": "C",
+          "text": "立刻变为环状质粒"
+        },
+        {
+          "id": "D",
+          "text": "自发变成 RNA 降解"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q016",
+      "type": "multiple-choice",
+      "question": "有关细菌多功能核心重组引擎 **RecBCD** 与 **RecA** 的蛋白生化学属性，完全正确的叙述有？",
+      "points": 2,
+      "explanation": "最初同源扫描对齐可不耗 ATP，但在随后大规模三链单向推进链交换及驱逐解离旧链时**必须持续水解 ATP**。",
+      "difficulty": "hard",
+      "tags": [
+        "酶细节"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "RecBCD 由 *recB, recC, recD* 编码，兼具双链/单链外切、内切、ATPase 及解旋五重神技"
+        },
+        {
+          "id": "B",
+          "text": "在未撞见 *Chi* 序列之前，RecBCD 疯狂碾碎一切外来无蛋白护卫的双链噬菌体 DNA 行使胞内防御职能"
+        },
+        {
+          "id": "C",
+          "text": "RecA 组装形成核蛋白丝要求目标双链与单链共享不少于约 50 bp 的高同源序列且带有自由端启动"
+        },
+        {
+          "id": "D",
+          "text": "RecA 在聚合组装核蛋白丝后完全不用水解任何 ATP 即可完成链置换"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q017",
+      "type": "multiple-choice",
+      "question": "下列属于逆转录类可移动遗传元件（即均具备用自身/宿主酶经由 **RNA 中间体逆转产 DNA 再插入**共性）的有？",
+      "points": 2,
+      "explanation": "IS 元件是纯正“DNA-only”直切不走半点 RNA 中间体！",
+      "difficulty": "medium",
+      "tags": [
+        "元件区分"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "酵母 *Ty* 与果蝇 *copia* 等携有类似病毒 *gag/pol* 及长末端重复 **LTR** 的逆转录转座子（缺 *env* 衣壳故一般锁在细胞内不出门）"
+        },
+        {
+          "id": "B",
+          "text": "缺乏 LTR、末端带有多聚 A 尾巴的非 LTR 逆转录转座子（如人类 LINE-1 与 *Alu* SINE）"
+        },
+        {
+          "id": "C",
+          "text": "完全靠细菌转座酶直接切走 DNA 片段的 IS 元件"
+        },
+        {
+          "id": "D",
+          "text": "具有 *gag/pol/env* 全部基因并能出芽感染的完整逆转录病毒（如 HIV）"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "D"
+      ]
+    },
+    {
+      "id": "q018",
+      "type": "multiple-choice",
+      "question": "关于 **位点特异重组（Site-specific recombination）** 不同于 **一般同源重组（General/Homologous）** 的决定性特征包括？",
+      "points": 2,
+      "explanation": "位点特异重组高度死盯预设短位点序列（如 *loxP* 或 *att*），绝不随机落脚。",
+      "difficulty": "easy",
+      "tags": [
+        "机制辨析"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "无需数十上百碱基大段相似性，只要求极其简短特定的几到几十 bp 识别核心序列"
+        },
+        {
+          "id": "B",
+          "text": "彻底不仰赖细菌通用重组引擎 RecA（在 *recA⁻* 突变株照样高效率发生！）"
+        },
+        {
+          "id": "C",
+          "text": "总是由高度专一的重组酶（如 λ Int、Cre、Flp、Hin）认位并亲手以活性酪氨酸/丝氨酸共价接力切接"
+        },
+        {
+          "id": "D",
+          "text": "任意细胞随时可在全染色体随机任何角落不择序列发动"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q019",
+      "type": "true-false",
+      "question": "λ 噬菌体整合酶（Int）与宿主蛋白 IHF 协同执行切开并连接 *attP* 和 *attB* 双链磷酸骨架的过程中，通过活性中心酪氨酸直接形成共价磷酸–酪氨酸键保留能量，因此不需要消耗 ATP。",
+      "points": 1,
+      "explanation": "整合酶、Cre/Flp 及 I 型拓扑酶都巧用“蛋白共价磷酸酯中间体”实现免 ATP 耗能可逆切封！",
+      "difficulty": "medium",
+      "tags": [
+        "共价存能"
+      ],
+      "answer": true
+    },
+    {
+      "id": "q020",
+      "type": "true-false",
+      "question": "在人类及其他脊椎动物体细胞中，由于缺乏光解酶与细菌 RecBCD，如果 S/G2 期发生高致命性的双链断裂（DSB），依靠姐妹染色单体模板走同源重组（HR，仰赖 BRCA1/2 与 RAD51）能够做到真正无错修补。",
+      "points": 1,
+      "explanation": "同源重组修复（HR）是避免基因组产生大量致癌微缺失的关键高保真机制（BRCA1/2 突变致乳腺卵巢癌风险骤增正源于此！）。",
+      "difficulty": "easy",
+      "tags": [
+        "人类HR防癌"
+      ],
+      "answer": true
+    },
+    {
+      "id": "q021",
+      "type": "fill-in-the-blank",
+      "question": "大肠杆菌在 Holliday 同源连接体最终拆分落幕时，需要由同源二聚体解结酶____识别高发 4 bp 基序 `(A/T)TT(G/C)` 并同时从对角切断两链完成解析释放。",
+      "points": 2,
+      "explanation": "RuvA 固定展开连接体、RuvB 拉拽分支迁移找到序列后由 RuvC 最后剪断落幕。",
+      "difficulty": "medium",
+      "tags": [
+        "解析酶"
+      ],
+      "answer": "RuvC",
+      "acceptableAnswers": [
+        "RuvC",
+        "解结酶RuvC"
+      ]
+    },
+    {
+      "id": "q022",
+      "type": "fill-in-the-blank",
+      "question": "玉米遗传学研究发掘的 *Ac/Ds* 元件及动物体内的 P 元件不需要历经 RNA 逆转录过程，而是由转座酶以____的保守直接搬移方式在染色体间移动（填常用模型名称）。",
+      "points": 2,
+      "explanation": "原位切走离开只遗留双链缺口，不会单步复制成两套。",
+      "difficulty": "easy",
+      "tags": [
+        "转座模式"
+      ],
+      "answer": "剪切-粘贴",
+      "acceptableAnswers": [
+        "剪切-粘贴",
+        "剪切与粘贴",
+        "Cut & Paste",
+        "Cut-and-paste"
+      ]
+    }
+  ]
+}

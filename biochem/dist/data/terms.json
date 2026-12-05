@@ -3873,5 +3873,360 @@
    "ketone-bodies"
   ],
   "source": "第34章 · 代谢整合与稳态调控"
+ },
+ {
+  "slug": "dna-pol-double-metal",
+  "zh": "双金属离子催化与 5′→3′ 校对保真",
+  "en": "Two-metal-ion catalysis & 3′→5′ proofreading",
+  "category": "遗传信息复制",
+  "definition": "所有 DNA/RNA 聚合酶利用活性中心一对相隔 ~4 Å 的保守 Mg²⁺ 稳定五配位磷过渡态，且 DNA 聚合酶借 5′→3′ 方向将高能三磷酸置于新入 dNTP 端以保证 3′→5′ 校对删错后仍留可继续延伸的 3′-OH。",
+  "expanded": "错误配对触发手指关闭迟滞并将引物末端摆入外切校对活性口袋，使总复制错误率跨过 10⁻⁷–10⁻¹¹ 门槛。",
+  "properties": [
+   "金属 A 激活 3′-OH；金属 B 辅助 PPi 离去",
+   "细菌 Pol III 全酶兼顾长号环同步复制双链"
+  ],
+  "confusions": "若假设 3′→5′ 延伸，校对切掉错碱基后留下的 5′-单磷酸无法供能而成为死链。",
+  "related": [
+   "okazaki-trombone",
+   "telomerase-end-replication"
+  ],
+  "source": "第35章 · DNA 复制"
+ },
+ {
+  "slug": "okazaki-trombone",
+  "zh": "长号环模型与冈崎片段成熟",
+  "en": "Trombone loop & Okazaki fragment maturation",
+  "category": "遗传信息复制",
+  "definition": "大肠杆菌 DNA Pol III 二聚体利用 τ 亚基联结将滞后链模板反向折回成循环吐放的“长号环”，配合周期由 γ/RFC 加载的 β₂/PCNA 滑动钳让两支 5′→3′ 核心同向并进。",
+  "expanded": "滞后链 RNA 引物在细菌由 Pol I 靠 5′→3′ 缺口平移移除填平；在真核交由 RNase H1 + FEN1 切除 5′-瓣，最后由消耗 NAD⁺(细菌) 或 ATP(真核) 的连接酶焊死切口。",
+  "properties": [
+   "前导链仅需单个引物连续合成",
+   "真核冈崎片段约 150–200 nt 适配核小体间距"
+  ],
+  "confusions": "Klenow 片段保留聚合与 3′→5′ 校对活性，却切除了负责移除引物的 5′→3′ 外切域。",
+  "related": [
+   "dna-pol-double-metal",
+   "orc-mcm-licensing"
+  ],
+  "source": "第35章 · DNA 复制"
+ },
+ {
+  "slug": "orc-mcm-licensing",
+  "zh": "真核复制许可与时间隔离控制",
+  "en": "ORC–MCM replication licensing",
+  "category": "遗传信息复制",
+  "definition": "保证真核每条染色体在单一细胞周期“有且仅有一次”复制的严密时间锁机制：仅可在低 CDK 的 G1 期借助 Cdc6/Cdt1 将双六聚体 MCM2–7 装上 ORC 起点，迈入高 S-CDK/DDK 的 S 期即激活解旋并销毁阻遏 Cdt1/Cdc6 严防二次发牌。",
+  "expanded": "结合 Geminin 囚禁 Cdt1，彻底把起点许可（G1）与开火延伸（S）隔绝在互不兼容的两个时期。",
+  "properties": [
+   "G1 组装前复制复合物 pre-RC",
+   "S 期触发后旧起点直到下次有丝分裂末期前不可重贴牌"
+  ],
+  "confusions": "不要将细菌单一 oriC 受 SeqA/Dam 半甲基化调控与真核多起点 ORC-MCM 时间门控混淆。",
+  "related": [
+   "okazaki-trombone",
+   "telomerase-end-replication"
+  ],
+  "source": "第35章 · DNA 复制"
+ },
+ {
+  "slug": "telomerase-end-replication",
+  "zh": "端粒与端粒酶（TERT/TERC）末端补全",
+  "en": "Telomere & Telomerase",
+  "category": "遗传信息复制",
+  "definition": "解决线性染色体滞后链末端移除最后一段 RNA 引物后出现物理逐代缩水危机的核糖核蛋白逆转录酶复合体，利用自身 RNA 模板 TERC 多次平移延伸 3′-富 G 重复（人类 TTAGGG）。",
+  "expanded": "G 富集单链随后反折并由 Shelterin（TRF1/TRF2/POT1）包裹成 T-环，屏蔽染色体真端不被误认作双链断裂而引来灾难性 NHEJ 融合。",
+  "properties": [
+   "生殖细胞、造血干细胞及多数肿瘤高表达端粒酶",
+   "体细胞随分裂产生复制性衰老 Hayflick 极限"
+  ],
+  "confusions": "端粒酶的催化亚基 TERT 属于真正的 RNA 依赖性 DNA 聚合酶（逆转录酶家族）。",
+  "related": [
+   "reverse-transcriptase-ltr"
+  ],
+  "source": "第35章 · DNA 复制"
+ },
+ {
+  "slug": "ber-vs-ner",
+  "zh": "碱基切除修复（BER）与核苷酸切除修复（NER）",
+  "en": "Base Excision Repair vs Nucleotide Excision Repair",
+  "category": "基因组稳定性",
+  "definition": "针对互不重叠两类单链损伤的两大剪切支柱：BER 由专一糖苷酶摘除单个微小脱氨基/氧化碱基并经 AP 内切酶、Pol β(单核苷酸或长补丁)填平；NER 由 UvrABC（原核）或 XPC/TFIIH/XPF/XPG（真核）整片剪下含扭曲双螺旋大加合物（如 UV CPD/6-4 光产物、顺铂交联）的 12–13 或 24–32 nt 寡核苷酸碎片。",
+  "expanded": "真核着色性干皮病（XP）患者因 NER 通路基因突变无法清除紫外二聚体，导致极度光敏与早发皮肤癌。",
+  "properties": [
+   "BER 识别单碱基化学变质；NER 识别双螺旋三维大畸变",
+   "真核 NER 还分全基因组 GG-NER 与 RNA Pol II 停滞触发的 TC-NER"
+  ],
+  "confusions": "除光复活酶（人类胎盘哺乳动物已丢失）直接裂解二聚体外，人类主要靠 NER 清除 UV 环丁烷嘧啶二聚体。",
+  "related": [
+   "mmr-mutshl",
+   "hr-holliday-recbcd"
+  ],
+  "source": "第36章 · DNA 损伤、修复与突变"
+ },
+ {
+  "slug": "mmr-mutshl",
+  "zh": "DNA 错配修复（MMR）与新生链识别",
+  "en": "Mismatch Repair (MutS–MutL–MutH)",
+  "category": "基因组稳定性",
+  "definition": "专职清理复制叉逃逸的碱基错配及滑移微卫星小环的修复系统，在细菌中由 MutS（探错）与 MutL 激活 MutH 内切酶专剪刚刚合成、尚未被 Dam 甲基化酶饰上的 GATC 新链以防“照抄错链修对链”。",
+  "expanded": "真核缺少 Dam/MutH 而改借滞后链断口及与 PCNA 方向定向耦联，由 MSH2/MSH6(MutSα) 与 MLH1/PMS2(MutLα) 协调 Exo1 完成新生链切除；人类 MMR 缺陷即引发 Lynch 综合征（HNPCC）。",
+  "properties": [
+   "把复制错配率额外降两个数量级",
+   "微卫星不稳定性（MSI-H）是临床关键伴随标记"
+  ],
+  "confusions": "记住细菌靠 Dam 甲基化半甲基状态分新旧老链，真核则是靠单链缺口与 PCNA 不对称手性定向。",
+  "related": [
+   "ber-vs-ner"
+  ],
+  "source": "第36章 · DNA 损伤、修复与突变"
+ },
+ {
+  "slug": "hr-holliday-recbcd",
+  "zh": "同源重组（HR）、RecBCD 与 Holliday 交叉解离",
+  "en": "Homologous Recombination & Holliday Junction",
+  "category": "遗传重排",
+  "definition": "精确修复高危双链断裂（DSB）并推动减数分裂交叉互换的无损路径：在细菌由 RecBCD 沿双链狂飙直到撞见 8 bp Chi 位点切换为 5′ 切尾暴露 3′ 单链，再由 RecA 包成核蛋白丝入侵同源模板构建 D-环与双 Holliday 交叉，最后经 RuvAB 迁移、RuvC 双向选切决定产出非交叉或交叉重组产物。",
+  "expanded": "真核同源重组依靠 MRN–CtIP–EXO1 切尾及 RAD51（BRCA1/BRCA2 助装），与易留疤痕的 NHEJ 在不同细胞周期阶段构成竞争。",
+  "properties": [
+   "S/G2 期因存在完整姐妹染色单体而首选高保真 HR",
+   "BRCA1/2 缺陷肿瘤因失去 HR 而对 PARP 抑制剂产生合成致死"
+  ],
+  "confusions": "Holliday 交叉平面切与垂直切决定侧翼基因是否发生物理交换（Crossover vs Non-crossover）。",
+  "related": [
+   "crispr-cas9-genome-editing",
+   "ber-vs-ner"
+  ],
+  "source": "第37章 · DNA 重组与转座"
+ },
+ {
+  "slug": "bacterial-transcription-sigma",
+  "zh": "细菌 RNA 聚合酶核心酶、σ 因子与转录中止双途",
+  "en": "Bacterial RNAP (α₂ββ′ωσ) & Termination",
+  "category": "基因转录",
+  "definition": "大肠杆菌 RNA 聚合酶由催化核心（α₂ββ′ω）协同赋予启动子识别特异性的 σ 因子（常规 σ⁷⁰ 认 -10 TATAAT 与 -35 TTGACA，外加 UP 元件结合 α-CTD）形成全酶，完成“闭合→开放解旋→流产起始→脱 σ 延伸”。",
+  "expanded": "转录到达终点有两路归宿：内源不依赖因子式（GC 富集发夹 + 紧随一串极不稳定 rU:dA 配对引发脱落），以及消耗 ATP 的六聚体解旋环 ρ（Rho）蛋白追上停滞聚合酶抽走 RNA。",
+  "properties": [
+   "RNA Pol 自身可从头起链而无需额外引物",
+   "利福平卡死新链 RNA 出口通道阻塞启动子逃逸"
+  ],
+  "confusions": "替换不同备用 σ 因子（如热休克 σ³²、氮饿 σ⁵⁴）即可一键切换细菌成百上千基因的转录节目单。",
+  "related": [
+   "pol2-ctd-code"
+  ],
+  "source": "第38章 · DNA 转录"
+ },
+ {
+  "slug": "pol2-ctd-code",
+  "zh": "真核 RNA Pol II、CTD 磷酸化密码与共转录偶联",
+  "en": "RNA Pol II CTD Code & Co-transcriptional Coupling",
+  "category": "基因转录",
+  "definition": "负责转录所有编码蛋白 mRNA 及多数非编码 RNA 的真核核心酶，最大亚基 Rpb1 尾部拥有 52 个（哺乳动物）Y₁S₂P₃T₄S₅P₆S₇ 七肽重复（CTD），随着“Ser5 磷酸化→Ser2 磷酸化”交接充当协调全套加帽、剪接与加尾因子的移动工作台。",
+  "expanded": "由 TBP(TFIID) 辨识启动子、TFIIH（含 XPB 解旋+CDK7 Ser5 激酶）开链放行，P-TEFb(CDK9) 磷酸化 Ser2 解除近端停顿。",
+  "properties": [
+   "三大真核 RNA Pol 分工：Pol I (45S rRNA)、Pol II (mRNA/snRNA/miRNA)、Pol III (tRNA/5S rRNA)",
+   "鹅膏蕈碱 α-Amanitin 极低浓度即专一卡死 Pol II"
+  ],
+  "confusions": "正是 CTD 这条移动脚手架令真核 mRNA 在尚且从聚合酶吐出的同时边转录边加帽、剪接与切尾。",
+  "related": [
+   "spliceosome-catalysis",
+   "tat-tar-p-tefb"
+  ],
+  "source": "第38章 · DNA 转录"
+ },
+ {
+  "slug": "spliceosome-catalysis",
+  "zh": "剪接体两步酯交换催化与外显子定义",
+  "en": "Spliceosome & Alternative Splicing",
+  "category": "RNA 加工",
+  "definition": "五大 snRNP（U1, U2, U4/U6, U5）以高度动态 ATP 依赖的 RNA-RNA 重排搭建催化核心（实质也是 U2/U6 主导的金属离子核酶），驱动前体 mRNA 经历两次几乎净耗能为零的酯交换：分支点 A 2′-OH 攻 5′GU 形成套索内含子，随后游离外显子 1 3′-OH 攻 3′AG 焊合外显子。",
+  "expanded": "同基因借助外显子跳过、互斥外显子、可变 5′/3′ 位点等可变剪接以及 A→I（ADAR）与 C→U（APOBEC1）RNA 编辑从有限基因库铸就天文数字蛋白质组。",
+  "properties": [
+   "U1 辨 5′ 供体；U2 挤出分支点 A；U6 与 U2 配出催化活性中心",
+   "EJC 外显子连接复合体紧邻上游标记以供后续 NMD 质检"
+  ],
+  "confusions": "自我剪接Ⅰ型内含子使用外源游离鸟苷（G-3′-OH）发起第一步攻击而不成套索，Ⅱ型与剪接体才生成 2′→5′ 套索！",
+  "related": [
+   "pol2-ctd-code",
+   "ribosome-peptidyl-transferase"
+  ],
+  "source": "第39章 · 转录后加工"
+ },
+ {
+  "slug": "reverse-transcriptase-ltr",
+  "zh": "逆转录酶、两次跳跃与 LTR 前病毒形成",
+  "en": "Reverse Transcriptase & Two Strand Transfers",
+  "category": "病毒与分子遗传",
+  "definition": "逆转录病毒将两拷贝正链 vRNA 转化为完整两侧带 U3-R-U5 LTR 双链 DNA 的精巧流水线：以宿主特异 tRNA（HIV 为 tRNA^Lys3）贴合 PBS 启动 -sssDNA 并通过 R 区首次跳跃，再借 RNase H 护留的 PPT 引物合成正链借助 PBS 完成二次跳跃。",
+  "expanded": "RT 拥有依赖于 RNA、依赖于 DNA 的聚合活性及 RNase H 活性但缺 3′→5′ 校对，铸就高变异逃逸根源；整合酶 IN 切出两端 CA 后缀羟基协同攻击宿主 DNA。",
+  "properties": [
+   "端粒酶 TERT、HBV pgRNA 与 LINE-1 TPRT 皆属广泛逆转录反应",
+   "LINE-1 无 LTR 直接利用靶 DNA 缺口 3′-OH 为引物逆转录"
+  ],
+  "confusions": "注意 vRNA 自身只有一份单端 U5（5′）和一份单端 U3（3′），直到经历两次链转移才把两端全部补齐成相同双面 LTR。",
+  "related": [
+   "tat-tar-p-tefb",
+   "telomerase-end-replication"
+  ],
+  "source": "第40章 · RNA 复制与逆转录病毒"
+ },
+ {
+  "slug": "tat-tar-p-tefb",
+  "zh": "HIV Tat–TAR RNA 激活与 Rev–RRE 出核控制",
+  "en": "HIV Tat-TAR & Rev-RRE Regulation",
+  "category": "病毒与分子遗传",
+  "definition": "HIV-1 在感染周期巧夺宿主机器的两套 RNA 识别调节器：早期微量 Tat 蛋白稀罕地直接结合新生 RNA 5′-端 TAR 发夹并招来宿主 P-TEFb（CDK9）磷酸化 Pol II CTD Ser2 冲破转录停顿；随后积累的 Rev 结合内含子内 RRE 借 CRM1 护送未剪接/单剪接全长 RNA 与结构蛋白模板安全逃离核留滞。",
+  "expanded": "完美解释 HIV 为何分阶段把早期的全剪接调控基因（Tat/Rev/Nef）切换至晚期大批量生产外壳与子代完整基因包（Gag/Pol/Env）。",
+  "properties": [
+   "Tat 靶向延伸释放而非最初 RNA Pol 结合",
+   "ART 鸡尾酒联手 NRTI、NNRTI、INSTI 与蛋白酶抑制剂"
+  ],
+  "confusions": "Tat 是少数不结合 DNA 启动子增强子而是直接与新生 mRNA 二级茎环结合的经典转录反式激活因子。",
+  "related": [
+   "reverse-transcriptase-ltr",
+   "pol2-ctd-code"
+  ],
+  "source": "第40章 · RNA 复制与逆转录病毒"
+ },
+ {
+  "slug": "second-genetic-code-aars",
+  "zh": "第二套遗传密码与 aaRS 双筛编辑",
+  "en": "Second Genetic Code & aaRS Double-Sieve",
+  "category": "蛋白质合成",
+  "definition": "氨酰-tRNA 合成酶（aaRS）对各异 tRNA 分子身份元件（如 AlaRS 辨认接纳茎单摆 G3:U70 碱基对及 N73 辨别碱基）的精准配对逻辑被称为“第二套遗传密码”，其催化耗时等价 2 个高能磷酸键把羧基活化并接至 tRNA 3′-CCA。",
+  "expanded": "如 IleRS 依靠“双筛”防 Val 混淆：合成口袋（粗筛）拒斥大尺寸 Leu，另置水解编辑口袋（细筛）专吞更小的误产 Val-AMP/Val-tRNA^Ile 而水解放行却把略大的正确 Ile 挡在门外。",
+  "properties": [
+   "I 类 aaRS 接 2′-OH、多数含 Rossmann 折叠；II 类接 3′-OH",
+   "错配率稳定压低至 <10⁻⁴ 保障翻译底层地基"
+  ],
+  "confusions": "没有正确的氨酰化预先筑牢“第二密码”，核糖体解码中心对密码子-反密码子的核对再精准也无能为力！",
+  "related": [
+   "ribosome-peptidyl-transferase"
+  ],
+  "source": "第41章 · 蛋白质生物合成（翻译）"
+ },
+ {
+  "slug": "ribosome-peptidyl-transferase",
+  "zh": "核糖体解码中心、肽酰转移酶核酶与耗能律",
+  "en": "Ribosome Decoding & PTC Ribozyme",
+  "category": "蛋白质合成",
+  "definition": "由小亚基（16S/18S rRNA 保守 A1492/A1493/G530 小沟几何卡尺核对第 1、2 位 Watson-Crick 配对、摆动容忍第 3 位）与大亚基纯粹由 23S/28S rRNA 铺就（方圆 ~18 Å 无蛋白参与催化）的肽酰转移酶中心（PTC）共同组成的超级分子核酶。",
+  "expanded": "每向伸长肽链净加 1 个普通氨基酸，总共消耗相当于 4 个高能磷酸键（aaRS 活化 2 + EF-Tu 递送 1 GTP + EF-G 转位 1 GTP），并借释放因子保守 GGQ 基序协调水分子切下完工肽链。",
+  "properties": [
+   "起始原核走 SD 序列 + fMet；真核走 5′-帽扫描 Kozak + Met_i",
+   "应激磷酸化 eIF2α(Ser51) 卡死 eIF2B；mTORC1 磷酸化 4E-BP1 释放 eIF4E"
+  ],
+  "confusions": "GTP 水解不直接推促肽键缩合（缩合能来自预先存好的氨酰酯键！），GTP 只负责动力学校对开关与构象棘轮移位。",
+  "related": [
+   "second-genetic-code-aars",
+   "srp-sec61-sorting"
+  ],
+  "source": "第41章 · 蛋白质生物合成（翻译）"
+ },
+ {
+  "slug": "srp-sec61-sorting",
+  "zh": "SRP 共翻译内质网易位与囊泡/核转运分选网络",
+  "en": "SRP–Sec61, Vesicular & Nuclear Sorting",
+  "category": "蛋白质加工与转运",
+  "definition": "信号肽识别颗粒（SRP）以富含可塑 Met 的 M 结构域认出刚出核糖体的疏水信号肽并按下暂停键，互助 GTP 水解移交 Sec61 通道共翻译穿入 ER 腔（或遵循正电荷内侧法则横向嵌入双层成为跨膜蛋白）。",
+  "expanded": "随后路径井然有序：COPII(Sar1) 顺出高尔基、COPI(Arf1) 抓 KDEL 逆回收回 ER、M6P 标签导入溶酶体、v/t-SNARE 锁链融膜；入核则靠 Importin/Exportin 乘借核内高 Ran-GTP（RCC1）梯度，线粒体则依外膜 TOM/内膜 TIM23 顺 ΔΨ 电势及基质 mtHsp70 拉入。",
+  "properties": [
+   "N-糖基化由 OST 从焦磷酸多萜醇整块（14 糖）上链兼供 CNX/CRT+UGGT 质控",
+   "尾部锚定蛋白走 GET/TRC40 翻译后途径；过氧化物酶体允许折叠寡聚体入内"
+  ],
+  "confusions": "不要误认 KDEL 属于高尔基定居信号——KDEL 是专门贴给不小心漂走的可溶性 ER 腔蛋白将其从顺面高尔基抓回老家内质网的回收票！",
+  "related": [
+   "ups-proteasome-n-degron",
+   "ribosome-peptidyl-transferase"
+  ],
+  "source": "第42章 · 翻译后加工与蛋白质分选"
+ },
+ {
+  "slug": "ups-proteasome-n-degron",
+  "zh": "泛素-蛋白酶体（UPS）与 N-端降解法则",
+  "en": "Ubiquitin–Proteasome System & N-end Rule",
+  "category": "蛋白质质量控制",
+  "definition": "由 E1（耗 ATP 激活泛素）、E2（结合递交）与赋予精确靶向识别特异性的 E3（连接酶）共同为废旧/短命蛋白砌起 K48 多聚泛素链，送进 26S 蛋白酶体由 19S 颗粒拆链解折叠喂给 20S 柱芯 β1/β2/β5 Thr1 活性灶彻底切碎。",
+  "expanded": "N-端法则发现蛋白质游离首个残基直接决定半衰期（Arg/Lys/Phe 等促毫秒级销毁，Met/Gly/Ala 等则极为稳固）；聚集大块和整座受损细胞器则交双层膜巨自噬–溶酶体清扫。",
+  "properties": [
+   "K48 链主打蛋白酶体降解；K63 链主司信号或修复支架",
+   "凝血酶原 Gla γ-羧化受维 K 支持、华法林拮抗 VKOR"
+  ],
+  "confusions": "注意许多短命激素、蛋白激酶原不仅靠销毁下线，最初激活时亦靠不可逆的限制性蛋白水解（如胰蛋白酶原、胰岛素原切去 C 肽）完成开关开启。",
+  "related": [
+   "srp-sec61-sorting"
+  ],
+  "source": "第42章 · 翻译后加工与蛋白质分选"
+ },
+ {
+  "slug": "lac-ara-trp-operons",
+  "zh": "细菌操纵子逻辑矩阵：lac 双重开关、ara 环与 trp 衰减",
+  "en": "Operon Logic (lac, ara & trp attenuation)",
+  "category": "基因表达调控",
+  "definition": "原核适应剧变养分的精微分子线路图：lac 操纵子（lacZ-Y-A）靠异乳糖拔除 LacI 负刹车与低糖飙高 cAMP-CAP 正油门实现精确 AND 门；araC 在无糖时拉出 210 bp DNA 阻遏环而得阿拉伯糖后折臂改扣 I1-I2 转身当正激活子；trp 操纵子则靠 TrpR 控起始加上利用细菌转录翻译偶联的前导肽停滞感知开关（2:3 抗终止 vs 3:4 终止环）把调控动态范围拉高十倍。",
+  "expanded": "再与 λ 噬菌体 cI vs Cro 双稳态拨动开关及直接感知代谢物的核糖开关共同构成高效省材的“默认开启 + 阻遏关闭”原核基因网络。",
+  "properties": [
+   "O^c 属顺式作用序列；lacI⁺ 与 lacI^s 属可扩散反式调控因子",
+   "严谨反应由 RelA 产 (p)ppGpp 瞬间关闭核糖体 rRNA 合成"
+  ],
+  "confusions": "真正掀开 LacI 阻遏蛋白的是由本底 LacZ 微量催化生成的异乳糖（Allolactose），并非普通 1,4-乳糖分子！",
+  "related": [
+   "epigenetics-histone-methylation",
+   "rnai-mirna-sirna"
+  ],
+  "source": "第43章 · 基因表达调控"
+ },
+ {
+  "slug": "epigenetics-histone-methylation",
+  "zh": "染色质重塑、组蛋白密码与表观遗传记忆",
+  "en": "Chromatin Remodeling, Histone Code & DNA Methylation",
+  "category": "基因表达调控",
+  "definition": "由于真核 DNA 严实绕缠在核小体八聚体上呈现“默认基态关闭”，必须先靠 SWI/SNF 等 ATP 依赖重塑复合物撬松，由 HAT 中和组蛋白尾 Lys 正电荷并招来含 Bromodomain 复合物协助增强子–中介体–Cohesin 成环远程点火 Pol II。",
+  "expanded": "共价标记各司其职：H3K4me3/H3K27ac 标示活跃，H3K9me3/H3K27me3（PRC2 催化）及启动子 CpG 岛 DNMT1/3 维持的 5-mC 甲基化引导 MeCP2/HDAC 巩固长期异染色质沉默（典型如长链非编码 Xist 驱动 X 失活与亲本基因组印记）。",
+  "properties": [
+   "真核基因远距离增强子无方向性且受 CTCF TAD 绝缘子约束",
+   "主动去甲基化借 TET 家族逐级氧化 5-mC 完成"
+  ],
+  "confusions": "千万勿把“组蛋白甲基化”一概视为抑制：具体增抑全看被甲基化的是第几个位点及读码蛋白结构域。",
+  "related": [
+   "lac-ara-trp-operons",
+   "rnai-mirna-sirna"
+  ],
+  "source": "第43章 · 基因表达调控"
+ },
+ {
+  "slug": "rnai-mirna-sirna",
+  "zh": "RNAi（miRNA 与 siRNA）及转录后 IRP-IRE 稳态控制",
+  "en": "RNAi (miRNA/siRNA) & IRP–IRE Post-transcriptional Control",
+  "category": "基因表达调控",
+  "definition": "真核细胞高度灵活的转录后微调与防御武库：双链前体经 Drosha/Dicer 裁剪并装载进含 Argonaute 的 RISC 复合物，典型动物 miRNA 凭 2–8 nt 种子区不完全配对抑制靶 mRNA 翻译兼加速去腺苷酸化，而全互补 siRNA 驱动 Ago2 直接定点切断靶链。",
+  "expanded": "同为转录后绝妙实例的还有铁调控蛋白 IRP：低铁时结合铁蛋白 5′-UTR IRE 阻遏储铁合成，却同时紧贴转铁蛋白受体 TfR1 3′-UTR 的多份 IRE 挡住切口降解（实现一蛋白双重正反方向调控）。",
+  "properties": [
+   "m6A 修饰、胞质加尾及 3′-UTR 调控元显著左右 mRNA 寿命",
+   "Xist 等 lncRNA 担任染色质修饰复合物导向脚手架"
+  ],
+  "confusions": "区分 miRNA（内源发夹发端，典型多靶点局部不完全互补微调）与 siRNA（常全互补高效切割销毁单一靶标）。",
+  "related": [
+   "lac-ara-trp-operons",
+   "crispr-cas9-genome-editing"
+  ],
+  "source": "第43章 · 基因表达调控"
+ },
+ {
+  "slug": "crispr-cas9-genome-editing",
+  "zh": "PCR、Sanger/NGS 测序与 CRISPR-Cas 精准编辑工具箱",
+  "en": "PCR, Sequencing & CRISPR-Cas9/BE/PE Tools",
+  "category": "分子生物学技术",
+  "definition": "现代分子生物学的核心工程利器全景：从 Ⅱ 型限制性内切酶切割+蓝白斑 α-互补与 Gibson 等温无缝拼接，到 PCR 变性-退火-延伸指数扩增与 qPCR（SYBR 熔解曲线 vs TaqMan 水解探针），再到 Sanger ddNTP(缺 3′-OH) 与 Illumina 可逆链终止边合成边测序、单细胞 barcode+UMI。",
+  "expanded": "基因编辑已从耗蛋白定制二聚切割的 ZFN/TALEN 飞跃至仅换 ~20 nt sgRNA 并核验 5′-NGG PAM 即可在 HNH/RuvC 协同产生平端 DSB 继而走 NHEJ（敲除）或 HDR（精确敲入）的 CRISPR-Cas9，乃至不切断双链的 CBE/ABE 碱基编辑、逆转录主导的引导编辑（PE）与 dCas9 CRISPRa/i 转录调控。",
+  "properties": [
+   "ChIP-seq/CUT&Tag 精准测绘体内染色质占据；Y2H 与 Co-IP 捉对蛋白互作",
+   "6×His/GST/MBP 亲和标签与 pET T7 高效纯化重组蛋白"
+  ],
+  "confusions": "Cas9 切不出脱靶序列或完全不启动切割的底线前提是靶链旁必需紧挨着合法的 PAM 序列（SpCas9 为 5′-NGG-3′）。",
+  "related": [
+   "hr-holliday-recbcd",
+   "rnai-mirna-sirna"
+  ],
+  "source": "第44章 · 分子生物学技术"
  }
 ]

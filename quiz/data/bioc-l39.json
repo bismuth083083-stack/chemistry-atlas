@@ -1,0 +1,629 @@
+{
+  "id": "BIOC-L39",
+  "title": "转录后加工与核酶",
+  "description": "对应第39章笔记的22题练习：m⁷GpppN 5′-5′ 帽子、CPSF/PAP 加尾、R 环揭示内含子、U1–U6 剪接体两步酯交换与套索、可变剪接、RNA 编辑（ApoB/GluR）、I 组核酶自剪接与 RNase P。",
+  "subject": "biochemistry",
+  "chapter": "Chapter 39 · 转录后加工与核酶",
+  "version": "1.0.0",
+  "totalPoints": 30,
+  "selection": {
+    "mode": "fixed"
+  },
+  "sources": [
+    {
+      "title": "转录后加工与核酶 · Chemistry Atlas 笔记",
+      "url": "https://biochem.chemistryatlas.xyz/chapter-39.html",
+      "role": "章节知识体系"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "type": "single-choice",
+      "question": "真核成熟 mRNA 5′-端戴上的保护性“帽子”具有极其罕见的立体化学连接方式，以下准确描述其桥梁化学键及唯一只敢给 mRNA 加帽原因的是？",
+      "points": 1,
+      "explanation": "CTD 像磁铁吊臂一样把加帽酶、剪接因子、CPSF 聚拢在 RNAP II 出口处，一举保证唯有 mRNA 配享帽-剪-尾三连套餐。",
+      "difficulty": "easy",
+      "tags": [
+        "5′加帽"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "常规 3′–5′ 磷酸二酯键连接，全靠 Pol I 添加"
+        },
+        {
+          "id": "B",
+          "text": "罕见的 **5′–5′ 反向三磷酸桥（m⁷GpppN）**；因为加帽酶系专一拴在唯独 **RNAP II 才具备的磷酸化 CTD 长尾**上工作"
+        },
+        {
+          "id": "C",
+          "text": "直接 2′–5′ 套索连接"
+        },
+        {
+          "id": "D",
+          "text": "由游离 PAP 不需模板顺便加上"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q002",
+      "type": "single-choice",
+      "question": "从真核 mRNA 帽子甲基化演变层级来看，仅在倒装 7-位鸟嘌呤 N7 贴上甲基称为 **Cap 0**，那顺便将紧挨着第 1 个与第 2 个自身核糖的哪一个碳位进行 2′-O 甲基化升级成高等生物常见 **Cap 1 与 Cap 2**？",
+      "points": 1,
+      "explanation": "2′-O-甲基化有效防堵胞质天然免疫蛋白对自身正常 mRNA 误判攻击。",
+      "difficulty": "medium",
+      "tags": [
+        "帽分级"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "碱基 C5 位"
+        },
+        {
+          "id": "B",
+          "text": "核糖 **2′-O-羟基（2′-OH）**"
+        },
+        {
+          "id": "C",
+          "text": "3′-末端"
+        },
+        {
+          "id": "D",
+          "text": "磷酸氧原子"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q003",
+      "type": "single-choice",
+      "question": "真核 pre-mRNA 3′-端多聚腺苷酸化（Polyadenylation）过程并不抄写 DNA 模板上的串联 A，而是靠复合体 **CPSF** 识别保守序列 **`5′-AAUAAA-3′`**，随即由 CFI/CFII 在何处下剪暴露游离 3′-OH 交由 PAP 自由砸上 100–250 颗 A？",
+      "points": 1,
+      "explanation": "Poly(A) 尾同时联同 PABP 反手抓住 5′-帽端 eIF4G 组成“防碎促译闭环”提升效率数倍。",
+      "difficulty": "medium",
+      "tags": [
+        "加尾机理"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "在 `AAUAAA` 正上游 50 nt 处"
+        },
+        {
+          "id": "B",
+          "text": "精确地在 `AAUAAA` 序列**下游 10–30 个核苷酸**处切断露出 3′-OH，再由无模板依赖的 PAP 加长 Poly(A) 尾"
+        },
+        {
+          "id": "C",
+          "text": "非得等聚合酶撞上 GC 发夹停止后才直接在末端接上"
+        },
+        {
+          "id": "D",
+          "text": "只从内含子内部随机切下"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q004",
+      "type": "single-choice",
+      "question": "1977 年 Roberts 与 Sharp 利用鸡卵清蛋白基因双链 DNA 变性后与胞质成熟 mRNA 退火杂交，通过电镜拍下的著名 **R-环（R-loop）实验**一举证实真核基因的什么惊天秘密？",
+      "points": 1,
+      "explanation": "鸡卵清蛋白 DNA 上爆出的 7 个巨大未配对单链大环成为“断裂基因与 RNA 剪接”荣获 1993 诺贝尔奖的世纪图像实证。",
+      "difficulty": "easy",
+      "tags": [
+        "R-环发现"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "真核基因像细菌一样完全连续无间隔"
+        },
+        {
+          "id": "B",
+          "text": "被 mRNA 彻底配对排挤开的无配对单链环证明：**真核真编码序列被一大堆随后被切除丢掉的非编码内含子（Introns）撕扯成了断裂基因**"
+        },
+        {
+          "id": "C",
+          "text": "mRNA 根本没有 Poly(A) 尾"
+        },
+        {
+          "id": "D",
+          "text": "卵清蛋白基因在细胞外自由扩增"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q005",
+      "type": "single-choice",
+      "question": "在经典真核核前体 mRNA 剪接体内，每剪除一条长达数万核苷酸的巨型内含子并完美缝合外显子时，两步共价剪切成键所依靠的核心化学反应本质与分支点发起者分别是？",
+      "points": 1,
+      "explanation": "断几根磷酸酯键就补建同样几根磷酸酯键，两步转酯绝不借额外能量直接成键；消耗 ATP 仅用在推动 U1–U6 装配体步进校验纠错！",
+      "difficulty": "easy",
+      "tags": [
+        "剪接体机制"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "依靠大量耗费高能 ATP 强行逆水缩合成键"
+        },
+        {
+          "id": "B",
+          "text": "全靠净自由能零消耗的**两次连续转酯反应（Transesterification）**；第一记攻击手是内含子近 3′ 端凸出**分支点腺苷酸 A 的 2′-OH**，进攻 5′ 切点折成 **2′–5′ 套索（Lariat）**"
+        },
+        {
+          "id": "C",
+          "text": "依靠水分子先彻底水解切断两断口再靠连接酶焊死"
+        },
+        {
+          "id": "D",
+          "text": "游离胞外鸟苷酸 3′-OH 首攻"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q006",
+      "type": "single-choice",
+      "question": "纵观剪接体五位核糖核蛋白主角（U1, U2, U4, U5, U6）在剪接周期中分工精确无误的配对交接，其中哪一关键操作彻底解放出 **真正的 RNA 核酶催化心脏** 并护住了切断待连的前外显子 1？",
+      "points": 2,
+      "explanation": "U4 本质上正是 U6 的“防走火安全保险栓”——剥掉 U4 解锁 U6-U2 即形成剪接体活跃核酶中心！",
+      "difficulty": "hard",
+      "tags": [
+        "snRNP分工"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "U1 咬死分支点 A 绝不松手直至结束"
+        },
+        {
+          "id": "B",
+          "text": "进场的 **U6 snRNA 踢走早期 U1** 接管 5′ 位点并与 **U2 配对协同催化**，同时靠 **U5 snRNP** 紧紧揪住刚断下的 5′ 外显子游离 3′-OH 不准扩散飞逃！"
+        },
+        {
+          "id": "C",
+          "text": "U4 在全场负责最后剪断外显子"
+        },
+        {
+          "id": "D",
+          "text": "由蛋白外切酶替代全部 snRNA 剪接"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q007",
+      "type": "single-choice",
+      "question": "下列关于人类内含子边界信号特征与 **次要剪接通路（Minor pathway）** 的描述最准确的是？",
+      "points": 1,
+      "explanation": "即使主流和次要通路之间也会跨兼容切少数混合边界，而 U11 对应 U1、U12 对应 U2。",
+      "difficulty": "medium",
+      "tags": [
+        "次要剪接体"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "全部任何真核内含子毫无例外全都以 GT 开头且以 AG 收尾"
+        },
+        {
+          "id": "B",
+          "text": "主流 U1/U2 剪接体偏爱 `GU-AG`（偶见 `GC-AG` 等）；而罕见的少数内含子依赖 **U11 / U12 snRNP** 组成的次要剪接体识别切除如 **`AT-AC`** 等特殊边界"
+        },
+        {
+          "id": "C",
+          "text": "U11/U12 仅存在细菌中"
+        },
+        {
+          "id": "D",
+          "text": "次要剪接不形成套索"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q008",
+      "type": "single-choice",
+      "question": "人类小肠细胞和肝细胞明明共用**完全一模一样的一条 *apoB* 基因**，为何肝细胞译出 4536 aa 的重磅 ApoB-100（造 VLDL/LDL），而小肠上皮却正好精准腰斩出 2152 aa 的半截 ApoB-48（造乳糜微粒）？",
+      "points": 1,
+      "explanation": "定点单一字母的脱氨基编辑便令一条基因在两张消化/血液物流网中按需分饰两角！",
+      "difficulty": "easy",
+      "tags": [
+        "ApoB编辑"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "小肠把后面一半基因在 DNA 水平直接切丢了"
+        },
+        {
+          "id": "B",
+          "text": "组织专一性 **RNA 编辑（RNA editing）** 脱氨酶将小肠 mRNA 第 6666 位编码谷氨酰胺的 `CAA` 中的 C 定点脱氨基改为 **`UAA` 提前终止密码子**！"
+        },
+        {
+          "id": "C",
+          "text": "小肠核糖体只允许翻译前一半 mRNA"
+        },
+        {
+          "id": "D",
+          "text": "小肠用不同的 5′-帽结构拦截翻译"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q009",
+      "type": "single-choice",
+      "question": "人类脑神经细胞膜上某些调节钙离子通透性的 **谷氨酸受体通道（AMPA 受体）**之所以由原本放行 `Na⁺` 兼 `Ca²⁺` 变成**严严实实堵死 `Ca²⁺` 仅放 `Na⁺` 通行**，源于大脑的 ADAR 酶对 pre-mRNA 施行了何种惊艳编辑？",
+      "points": 2,
+      "explanation": "脑内广泛的 `A→I` 腺苷脱氨编辑对预防神经元过度钙内流兴奋性中毒起关键性生死门控作用！",
+      "difficulty": "hard",
+      "tags": [
+        "A->I 编辑"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "删掉了全套第三外显子"
+        },
+        {
+          "id": "B",
+          "text": "把孔道壁上编码谷氨酰胺的 **`CAG` 中的 A 脱氨基变为次黄苷 I**（核糖体读 **`CIG` 成正电荷精氨酸 Arg**），带正电的 Arg 侧链直接静电排斥拦死二价阳离子 `Ca²⁺`！"
+        },
+        {
+          "id": "C",
+          "text": "将全部尿苷转化为假尿苷"
+        },
+        {
+          "id": "D",
+          "text": "直接在 DNA 上替换了碱基"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q010",
+      "type": "single-choice",
+      "question": "1981 年 **Thomas Cech（1989 诺贝尔奖）** 在四膜虫（*Tetrahymena*）26S rRNA 前体中震惊学术界的重大发现——**I 组内含子自剪接（Self-splicing）**与剪接体最为决定性的机制区别在于？",
+      "points": 1,
+      "explanation": "I 组内含子用“溶液里游离 G 核苷”的 3′-OH 代替了剪接体里的内部分支 A 的 2′-OH，一举坐实了核酶（Ribozyme）能独立催化共价键破立的传奇！",
+      "difficulty": "medium",
+      "tags": [
+        "I组自剪接"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "I 组内含子必须依赖 20 多种 U 蛋白与消耗 10 ATP"
+        },
+        {
+          "id": "B",
+          "text": "**丝毫不需要任何蛋白酶甚至不耗 ATP**：仅仅凭借 RNA 内含子自身折叠三维结构口袋抓进一颗溶液中**游离的外源鸟苷核苷（GTP/GDP/GMP 或游离 G-OH，只借其 3′-OH！）** 当第一攻击手即刻自行切离！"
+        },
+        {
+          "id": "C",
+          "text": "I 组内含子同样折成典型的 2′–5′ 套索"
+        },
+        {
+          "id": "D",
+          "text": "发生位置只在动物肝脏胞质里"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q011",
+      "type": "single-choice",
+      "question": "与 Thomas Cech 同年同享 1989 诺贝尔化学奖的 **Sidney Altman**，在研究哪一把负责切去前体 pre-tRNA 多余 5′ 端序列的“纯正核酶”时证明：只要稍微提高体外 Mg²⁺ 浓度哪怕彻底洗光它那唯一的 14 kDa 小蛋白，377 nt 的 M1 RNA 照样独立完成准确内切催化？",
+      "points": 1,
+      "explanation": "不同于许多只是结构辅材的 RNA，RNase P 的 M1 RNA 自己就是唯一真催化剂（蛋白 C5 仅起中性罩屏蔽负电提高生理 Mg²⁺ 效率作用）。",
+      "difficulty": "easy",
+      "tags": [
+        "RNase P核酶"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "RNase H"
+        },
+        {
+          "id": "B",
+          "text": "**RNase P（核糖核酸酶 P）**"
+        },
+        {
+          "id": "C",
+          "text": "RNase A"
+        },
+        {
+          "id": "D",
+          "text": "端粒酶"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q012",
+      "type": "single-choice",
+      "question": "关于罕见存在于部分真核细胞核**前体 tRNA（pre-tRNA）内含子**的剪切缝合机制，极其特别与众不同之处是？",
+      "points": 2,
+      "explanation": "生物界竟一口气保留了三大截然迥异的内含子剪接流派：mRNA 套索剪接体（snRNA 主导）、I 组核酶自剪（纯 RNA + 游离 G），以及 tRNA 纯蛋白酶环磷酸接法！",
+      "difficulty": "hard",
+      "tags": [
+        "tRNA剪接特例"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "全程与 mRNA 一样召唤 U1–U6 剪接体形成套索"
+        },
+        {
+          "id": "B",
+          "text": "竟然是彻底不依赖核酶、全套依赖**纯蛋白质内切酶**切出独特的 **2′,3′-环磷酸（2′,3′-cyclic phosphate）末端**，随后耗 ATP/GTP 由激酶和经典蛋白连接酶缝合再剔去多余磷酸"
+        },
+        {
+          "id": "C",
+          "text": "使用鸟苷自剪接"
+        },
+        {
+          "id": "D",
+          "text": "直接利用溶酶体降解替代"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q013",
+      "type": "single-choice",
+      "question": "以下哪一类关键非编码核仁/小核 RNA 分子专门承担着给真核 45S pre-rRNA 上百个核糖精准导航涂抹 **2′-O-甲基化** 与转换生成 **假尿苷（Ψ）** 的分子罗盘？",
+      "points": 1,
+      "explanation": "snoRNA（常寄生在蛋白基因的内含子里被顺便切出！）充当“反义向导”，精准锁定核糖体核心功能区的每一个化学微调坐标。",
+      "difficulty": "medium",
+      "tags": [
+        "snoRNA修剪"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "siRNA"
+        },
+        {
+          "id": "B",
+          "text": "**snoRNA（小核仁 RNA，Small nucleolar RNAs）**"
+        },
+        {
+          "id": "C",
+          "text": "tmRNA"
+        },
+        {
+          "id": "D",
+          "text": "snRNA"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q014",
+      "type": "single-choice",
+      "question": "除细菌仅少见发生 mRNA 加工外，细菌与真核的成熟 **tRNA 生命末端全部共有**且用于统一绑定所有氨基酸（由氨酰-tRNA 合成酶贴附）的三碱基插座序列是？",
+      "points": 1,
+      "explanation": "无论真核需要靠 CCA 添加酶后天补加、还是有些细菌直接DNA编码自带，`3′-CCA` 永远是所有 tRNA 挂接氨基酸的标准插头。",
+      "difficulty": "easy",
+      "tags": [
+        "tRNA CCA尾"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "`5′-AUG-3′`"
+        },
+        {
+          "id": "B",
+          "text": "**`3′-CCA`（`5′…CCA-3′`）**"
+        },
+        {
+          "id": "C",
+          "text": "`5′-GUA-3′`"
+        },
+        {
+          "id": "D",
+          "text": "`3′-AAUAAA-5′`"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q015",
+      "type": "single-choice",
+      "question": "利用**可变多聚腺苷酸化位点（Alternative polyadenylation）**联合可变剪接，人类同一个降钙素（*CALC*）基因得以在**甲状腺 C 细胞**与**中枢神经神经元**各自生成毫无重叠生理功能的两种多肽，这生动体现了？",
+      "points": 1,
+      "explanation": "甲状腺切除第 4 外显子后早止造出降钙素；神经元跳过第 4 接通第 5/6 外显子造出调节血管神经的降钙素基因相关肽 CGRP。",
+      "difficulty": "medium",
+      "tags": [
+        "可变加工"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "真核基因绝对“一基因一多肽”已不再严谨"
+        },
+        {
+          "id": "B",
+          "text": "一条初生转录本可按组织特异调控剪裁成多条 mRNA、从而大幅拓展有限人类基因组编码蛋白质多样性的惊人潜力"
+        },
+        {
+          "id": "C",
+          "text": "甲状腺细胞丢掉了神经元的那半段 DNA"
+        },
+        {
+          "id": "D",
+          "text": "RNA 聚合酶会在不同器官反向倒读"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q016",
+      "type": "multiple-choice",
+      "question": "下列关于真核生物 5′ 端加帽（Capping）与 3′ 端加 Poly(A) 尾共同发挥的重要生理协同功能，表述精准的有？",
+      "points": 2,
+      "explanation": "加帽、剪接和加尾三大加工全都发生在细胞核内（协同挂在 Pol II 的 CTD 上完成）方才准许出核。",
+      "difficulty": "easy",
+      "tags": [
+        "帽尾协同功能"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "保护 mRNA 两端免受细胞质内疯狂吞噬单链的 5′→3′ 与 3′→5′ 核酸外切酶快速撕碎，成倍延长半衰期"
+        },
+        {
+          "id": "B",
+          "text": "借助 5′-m⁷G 帽结合蛋白 **eIF4E/G** 与结合在 3′ 尾的 **PABP** 牵手构成闭环大幅提升核糖体招募翻译效率"
+        },
+        {
+          "id": "C",
+          "text": "5′-帽也是促进剪接第一外显子与助推成熟 mRNA 穿出核孔的重要标识"
+        },
+        {
+          "id": "D",
+          "text": "加帽和加尾都在胞质游离核糖体内部由 28S rRNA 顺手完成"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q017",
+      "type": "multiple-choice",
+      "question": "下列几种真核/原生生物中“改变一级核苷酸字母序列”的著名 **RNA 编辑（RNA editing）** 真实分子类型涵盖？",
+      "points": 2,
+      "explanation": "D 项属于翻译水平的“核糖体飞跃（Jump translation）”，mRNA 本身的核苷酸字母序列一丁点没被修改编辑。",
+      "difficulty": "medium",
+      "tags": [
+        "RNA编辑全型"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "锥虫（如 *Leishmania*）线粒体借助大量短向导 RNA（**gRNA**）模板在编码区大片插入或删去 **尿苷 U**（甚至凭此拼出本来缺失的 AUG 起始密码子！）"
+        },
+        {
+          "id": "B",
+          "text": "哺乳动物小肠脱氨基酶在 *apoB* 基因特异催化单个 **C → U** 转换截半蛋白"
+        },
+        {
+          "id": "C",
+          "text": "脑内 ADAR 酶催化神经谷氨酸受体通道的 **A → I** 转换调控 Ca²⁺ 闸门"
+        },
+        {
+          "id": "D",
+          "text": "大肠杆菌核糖体随机跳过整个 50 nt 启动基因"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q018",
+      "type": "multiple-choice",
+      "question": "比较下列有关真核 pre-mRNA 剪接机制关键细节的叙述，准确无误的有？",
+      "points": 2,
+      "explanation": "冷冻电镜与生化突变铁证表明催化中心完全由 **U2 与 U6 snRNA** 携手镁离子组成核酶核心！",
+      "difficulty": "hard",
+      "tags": [
+        "剪接综合"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "一个完整的活跃剪接体（Spliceosome）组装体积媲美一座核糖体，含上百种辅助蛋白（如 SR 蛋白与 hnRNP）且组装过程耗费大量 **ATP**"
+        },
+        {
+          "id": "B",
+          "text": "如果一段内含子在 `5′-GU` 或 `分支点 A` 发生点突变，常常引起原本该被切掉的内含子滞留或紧邻外显子“整块跳越丢失”，是人类重大遗传病（如 β-地中海贫血）的常见元凶"
+        },
+        {
+          "id": "C",
+          "text": "在线虫 *C. elegans* 与锥虫中常利用短引导 **SL-RNA** 进行“反式剪接（Trans-splicing）”把同一条长转录本拆成多条带帽单顺反子 mRNA"
+        },
+        {
+          "id": "D",
+          "text": "主要剪接体里负责最终执行酯交换反应实质上完全依赖蛋白质而非 snRNA"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q019",
+      "type": "true-false",
+      "question": "在真核基因里，“外显子（Exon）”在演化上的绝对定义仅对应最后被真正翻译成氨基酸的编码区——至于 5′-UTR 和 3′-UTR 因为不编码蛋白全部属于内含子。",
+      "points": 1,
+      "explanation": "大错特错！**外显子（Exon）是指经过剪接被保留下来、最终出现在成熟 mRNA 中的所有片段**（因此 5′-UTR 与 3′-UTR 绝大部分都在首末外显子内部！）；被切掉丢弃的才叫内含子（Intron）。",
+      "difficulty": "medium",
+      "tags": [
+        "外显子定义误区"
+      ],
+      "answer": false
+    },
+    {
+      "id": "q020",
+      "type": "true-false",
+      "question": "正因为核糖体蛋白本身也能由细菌的 RNA 聚合酶无帽无尾边抄边译，所以果蝇的 *Sxl* 性别决定通路也是靠直接在细菌质粒里表达并依赖可变剪接来决定的。",
+      "points": 1,
+      "explanation": "细菌极少有内含子和剪接体，果蝇是典型真核多细胞动物，在细胞核利用核内可变剪接控制是否剪走带终止密码的外显子 3。",
+      "difficulty": "easy",
+      "tags": [
+        "原真核辨析"
+      ],
+      "answer": false
+    },
+    {
+      "id": "q021",
+      "type": "fill-in-the-blank",
+      "question": "在高等动物（尤其果蝇与人类）进化过程中，由同一基因转录出单一前体 pre-mRNA 却通过选择性地保留或跳过某些外显子组合生产出多种不同蛋白异构体的核心扩增机理称为____剪接（Alternative splicing）。",
+      "points": 2,
+      "explanation": "人类超过 90% 的多外显子基因都普遍上演可变剪接以一当十扩展蛋白组。",
+      "difficulty": "easy",
+      "tags": [
+        "可变剪接"
+      ],
+      "answer": "可变",
+      "acceptableAnswers": [
+        "可变",
+        "选择性"
+      ]
+    },
+    {
+      "id": "q022",
+      "type": "fill-in-the-blank",
+      "question": "作为 3′-端多聚腺苷酸化复合物的关键核心“传感器蛋白因子”，在 pre-mRNA 3′-UTR 上专门识别并紧咬六碱基保守信号 `5′-AAUAAA-3′` 以招来切割酶及 PAP 的复合体缩写为____。",
+      "points": 2,
+      "explanation": "CPSF 提前跟随在 RNAP II 磷酸化 CTD 尾巴上，随基因出尾瞬间到位识别剪断加长尾巴。",
+      "difficulty": "medium",
+      "tags": [
+        "加尾识别因子"
+      ],
+      "answer": "CPSF",
+      "acceptableAnswers": [
+        "CPSF",
+        "切割和多聚腺苷酸化特异性因子"
+      ]
+    }
+  ]
+}

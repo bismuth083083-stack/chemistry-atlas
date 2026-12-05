@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第36章 DNA 损伤、修复与突变 · 生物化学</title>
+<link rel="canonical" href="https://biochem.chemistryatlas.xyz/chapter-36.html">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="content.css">
+<link rel="stylesheet" href="biochem-labs.css">
+</head>
+<body>
+<header class="topbar">
+<a class="brand" href="index.html"><span class="mark">B</span><span>生物化学 · Memory Atlas</span></a>
+<label class="search">⌕ <input id="global-search" placeholder="搜索笔记、中文名或英文名…"><kbd>⌘ K</kbd></label>
+<button id="theme">◐</button>
+</header>
+<aside class="sidebar">
+<nav>
+<p class="nav-label">自学空间</p>
+<a href="index.html">◫　学习总览</a>
+<a href="lesson-01.html">01　章节学习</a>
+<a href="recall.html">↻　主动回忆</a>
+<a href="practice.html">✓　练习中心</a>
+<a href="terms.html">Aa　双语词条库</a>
+<p class="nav-label">当前章节</p>
+<a href="chapter-02.html">02　氨基酸</a>
+<a href="chapter-03.html">03　蛋白质的结构</a>
+<a href="chapter-04.html">04　蛋白质的功能</a>
+<a href="chapter-05.html">05　性质与研究方法</a>
+<a href="chapter-06.html">06　核苷酸</a>
+<a href="chapter-07.html">07　核酸的结构与功能</a>
+<a href="chapter-08.html">08　核酸的性质与研究方法</a>
+<a href="chapter-09.html">09　酶学概论</a>
+<a href="chapter-10.html">10　酶动力学</a>
+<a href="chapter-11.html">11　酶的催化机制</a>
+<a href="chapter-12.html">12　核酶</a>
+<a href="chapter-13.html">13　酶活性的调节机制</a>
+<a href="chapter-14.html">14　维生素与辅酶</a>
+<a href="chapter-15.html">15　酶的应用及研究方法</a>
+<a href="chapter-16.html">16　糖类</a>
+<a href="chapter-17.html">17　脂质与生物膜</a>
+<a href="chapter-18.html">18　激素与信号转导</a>
+<a href="chapter-19.html">19　代谢总论</a>
+<a href="chapter-20.html">20　生物能学</a>
+<a href="chapter-21.html">21　生物氧化与氧化磷酸化</a>
+<a href="chapter-22.html">22　消化与吸收</a>
+<a href="chapter-23.html">23　糖酵解</a>
+<a href="chapter-24.html">24　柠檬酸循环（TCA）</a>
+<a href="chapter-25.html">25　磷酸戊糖途径（PPP）</a>
+<a href="chapter-26.html">26　糖异生</a>
+<a href="chapter-27.html">27　光合作用</a>
+<a href="chapter-28.html">28　糖原代谢</a>
+<a href="chapter-29.html">29　脂肪、磷脂与糖脂代谢</a>
+<a href="chapter-30.html">30　脂肪酸代谢</a>
+<a href="chapter-31.html">31　胆固醇代谢</a>
+<a href="chapter-32.html">32　氨基酸代谢</a>
+<a href="chapter-33.html">33　核苷酸代谢</a>
+<a href="chapter-34.html">34　代谢整合与稳态调控</a>
+<a href="chapter-35.html">35　DNA 复制</a>
+<a class="active" href="chapter-36.html">36　DNA 损伤、修复与突变</a>
+<a href="chapter-37.html">37　DNA 重组与转座</a>
+<a href="chapter-38.html">38　DNA 转录</a>
+<a href="chapter-39.html">39　转录后加工</a>
+<a href="chapter-40.html">40　RNA 复制与逆转录病毒</a>
+<a href="chapter-41.html">41　蛋白质生物合成（翻译）</a>
+<a href="chapter-42.html">42　翻译后加工与分选</a>
+<a href="chapter-43.html">43　基因表达调控</a>
+<a href="chapter-44.html">44　分子生物学技术（全章收官）</a>
+</nav>
+<div class="privacy"><b>●　私人知识库</b><small>仅所有者可访问</small></div>
+</aside>
+<main class="workspace article">
+<a class="back" href="lesson-01.html">← 返回章节学习</a>
+<header class="article-head">
+<p class="eyebrow">CHAPTER 36 · DNA DAMAGE, REPAIR & MUTATION</p>
+<h1>DNA 损伤、修复与突变：五道基因组防线、SOS 易错越过、突变编码图谱与 Ames 致癌筛选</h1>
+<p>如果细胞蛋白质或 RNA 坏了，只需送入溶酶体拆碎重新合成一份便完事；唯独基因蓝本 DNA 是细胞绝对不可轻易替换的唯一孤本，是生命界唯一配备专职流水线予以“精密现场修理”的生物大分子！哺乳动物单个细胞每天就要承受上万次自发脱嘌呤、自发脱氨基、线粒体活性氧轰击与紫外线二聚交联冲击。本章全面梳理五大损伤源流、四大精密防线（直接逆转、碱基切除 BER、核苷酸切除 NER 及着色性干皮病、甲基化导航错配修复 MMR、双链断裂 NHEJ 与 HR），揭示细胞面临死局时孤注一掷启用跨损伤低保真合成（SOS 反应）的生存博弈，并对各类 DNA 点突变/移码、阻遏突变与致癌物快速筛选 Ames 测试给出详尽化学机制。</p>
+<div><span>碱基切除 BER</span><span>核苷酸切除 NER</span><span>错配修复 MMR</span><span>NHEJ 双链修复</span><span>SOS 反应与越过合成</span><span>突变分类与 Ames 实验</span></div>
+</header>
+
+<section>
+<h2 id="dna-damage-sources">1. 为何 DNA “虽稳却脆弱”：内源化学衰变与外源理化损伤图谱</h2>
+<p>基因组的化学脆弱性首先源于<strong>水溶液生理体温下的热力学自发衰变</strong>，叠加代谢副产物与外界辐射化学攻势：</p>
+<ul>
+<li><strong>自发脱氨基（Deamination）</strong>：胞嘧啶（C）水解除氨基变成尿嘧啶（U，这恰是 DNA 坚决放弃用 U 而重金制造 T 的根本进化理由——任何混进来的 U 一眼就被抓出绝非原装！）；更防不胜防的是，哺乳动物基因组表观甲基化位点上的 <strong>5-甲基胞嘧啶（5mC）</strong> 一旦脱氨基就直接摇身变为合法的天然碱基 <strong>胸腺嘧啶（T）</strong>！导致 G:5mC 对瞬间化成难以辨识的 G:T 错配从而成为人类基因突变致病最频发的热点（CpG 热点突变）！此外腺嘌呤（A）脱氨基变成次黄嘌呤（配对 C）、鸟嘌呤（G）变黄嘌呤。</li>
+<li><strong>自发糖苷键水解脱嘌呤（Depurination）</strong>：嘌呤与脱氧核糖之间相对脆弱的 β-N-糖苷键比嘧啶极易断裂；一个普通哺乳动物细胞每天要惨遭高达约 <strong>10,000 次脱嘌呤事件</strong>，留下缺少碱基仅余光秃脱氧核糖磷酸的致命断档——<strong>AP 位点（Apurinic/apyrimidinic site，无碱基位点）</strong>。</li>
+<li><strong>线粒体呼吸副产活性氧（ROS）与互变异构</strong>：细胞耗用逾 85% 氧气的线粒体时常漏出超氧自由基 O₂•⁻、过氧化氢 H₂O₂ 及杀伤极强的羟自由基 HO•，强行氧化鸟嘌呤为极其危险的 <strong>8-氧代鸟嘌呤（8-oxo-G / GO）</strong>（极易错配腺嘌呤引发 G:C→T:A 颠换）及胸腺嘧啶乙二醇；同时极微概率的碱基<strong>酮–烯醇 / 氨基–亚氨基稀少互变异构体（Tautomerism）</strong> 会造成复制瞬间伪装互补导致错配。</li>
+<li><strong>外源紫外线（UV）与化学诱变/抗癌剂</strong>：波长 ~260 nm 太阳紫外线激发相邻两个嘧啶（最主要是 TT）发生 [2+2] 光环加成生成刚性极强令双螺旋急剧弯折卡死复制的<strong>环丁烷嘧啶二聚体（CPD）</strong>与 <strong>(6-4) 光产物</strong>；强诱变物黄曲霉毒素（Aflatoxin）、香烟苯并芘（Benzopyrene）等大分子共价粘附形成<strong>大块加合物（Bulky adducts）</strong>；化疗药<strong>顺铂（Cisplatin）</strong>制造链内/链间交联；电离辐射（X/γ 射线）则直接劈裂糖-磷酸骨干制造最致命的<strong>双链断裂（DSB）</strong>。</li>
+</ul>
+<div class="figure-card"><img src="assets/36-base-deamination.webp" alt="胞嘧啶脱氨基变尿嘧啶、腺嘌呤变次黄嘌呤、鸟嘌呤变黄嘌呤和5-甲基胞嘧啶直接变为胸腺嘧啶的化学反应式"><p>水溶液中的慢性叛变：C→U 可靠 UDG 一目了然剔除；唯有表观修饰的 5-甲基胞嘧啶脱氨直变合法字母 T，极易趁修复不及格溜进子代变成永久 C→T 转换！</p></div>
+<div class="figure-card"><img src="assets/36-uv-dimers-64.webp" alt="紫外线在相邻两个胸腺嘧啶之间诱发的环丁烷二聚体CPD与6-4光产物及其引发的双螺旋扭曲变形"><p>紫外线的几何扼杀：同一链相邻两个 T 在紫外光下直接共价焊死变成环丁烷二聚体或 6-4 光产物，导致整个双螺旋如撞歪的轨道，聚合成酶一头撞上彻底熄火。</p></div>
+</section>
+
+<section>
+<h2 id="repair-systems">2. 基因组五大精准修复矩阵：直逆、BER、NER、MMR 与 DSB 急救</h2>
+<p>针对不同体量与不同阶段的损伤类型，细胞筑起了五重由简入繁、层层接力的立体防御体系：</p>
+<ul>
+<li><strong>第一防线 · 直接逆转修复（Direct reversal，无须切开骨架，一步复原零差错但代价高）</strong>：
+  <br>① <strong>DNA 光解酶（Photolyase）光复活</strong>：细菌、真菌、植物与多种鱼爬行类利用近紫外/蓝光激发酶自带辅因子吸光，直接打向电子劈开胸腺嘧啶二聚体共价环一秒恢复（<strong>遗憾的是，人类及其他胎盘哺乳动物全系丢失了光解酶基因，故我们极度惧怕晒伤皮肤癌！</strong>）。
+  <br>② <strong>O⁶-甲基鸟嘌呤-DNA 甲基转移酶（MGMT）</strong>：专治剧毒烷化剂（如 MMS/MNNG）挂在 G 的 O⁶ 位招惹 T 错配的甲基。该酶动用自己活性口袋一个<strong>半胱氨酸残基（Cys-SH）亲手把那颗甲基夺过来共价粘死在自身蛋白身上</strong>——代价是这枚酶分子一旦救完这一次便<strong>永久性自杀失活（一换一自杀酶 Suicide enzyme）</strong>，再也不能催化第二次！</li>
+<li><strong>第二防线 · 碱基切除修复（BER — 专清单一变质小碱基：U、8-oxo-G、次黄嘌呤与小烷化碱基）</strong>：
+  <br>核心诀窍是<strong>“先把这颗坏碱基独自翻出螺旋踢走（Base flipping）”</strong>！由高度特异性的<strong>DNA N-糖苷酶（如尿嘧啶糖苷酶 UNG）</strong>把坏碱基沿 β-糖苷键直接揪出来留下裸露 <strong>AP 位点</strong> → <strong>AP 核酸内切酶（APE1）</strong>立即在 AP 位点 5′ 侧切开磷酸二酯键创造游离 3′-OH → <strong>Pol β</strong>（短补丁修复主帅，顺便用自身 dRP 裂解酶拔光残余无碱基核糖磷酸并填入正确单碱基，由 <strong>DNA 连接酶 III/XRCC1</strong> 封口；若氧化损坏阻挠裂解则改走 <strong>Pol δ/ε</strong> 顶开 2–10 nt 由 <strong>FEN1</strong> 切瓣的长补丁路径）。</li>
+<li><strong>第三防线 · 核苷酸切除修复（NER — 专拔严重扭曲双螺旋的巨型块状加合物与 UV 二聚体）</strong>：
+  <br>NER 并不认识具体哪一种化学结构错了，它敏锐搜寻<strong>双螺旋发生异常凹凸、扭曲与物理僵硬</strong>！无论是在细菌（<strong>UvrA₂B</strong> 四处巡逻找到弯曲丢下 UvrA → <strong>UvrB</strong> 稳扎受损点并招来 <strong>UvrC</strong> 双切酶精准于损伤 3′ 侧第 4 碱基与 5′ 侧第 7 碱基处<strong>双刀剪下整段 12–13 碱基寡核苷酸</strong> → <strong>UvrD 解旋酶</strong>扒开扯走碎条 → Pol I 填坑、连接酶焊死），还是人类（动用 20–30 种蛋白分成<strong>全基因组巡查 GG-NER [XPC 寻弯]</strong>与由停顿 RNAP II 引爆急救基因转录链的<strong>转录偶联 TC-NER</strong>两条分支，核心汇入 <strong>XPA、TFIIH 含有的 XPB/XPD 解旋酶、XPF/XPG 内切酶切下约 24–32 nt 长段</strong>，最后交由 Pol δ/ε 精准补齐）。<strong>由于胎盘哺乳动物失去光解酶，NER 是人类修复晒伤 UV 二聚体的唯一防线！</strong> 任何 NER 基因（XPA–XPG）遗传失活即爆发惨烈的<strong>着色性干皮病（Xeroderma pigmentosum, XP）</strong>：患儿 2 岁见光溃烂，8 岁之前患皮肤癌风险剧飙超过 <strong>1,000 倍</strong>！</li>
+<li><strong>第四防线 · 错配修复（MMR — 专清复制校对滑过的漏网错配与微小的 INDEL 插入缺失）</strong>：
+  <br>把全基因组复制忠实度再额外拔高 10²–10³ 倍。面对已经双双看似天然正常碱基的一对错配（如 G 误配 T），修复系统最关键的灵魂命题是——<strong>到底哪一条是原生模板正确老链、哪一条是抄错的新合成坏链？</strong> 在大肠杆菌依靠“<strong>半甲基化时间窗口标记法（Hemimethylation）</strong>”：Dam 甲基化酶滞后几分钟才去把新生子链上 <code>GATC</code> 序列的 A 贴上甲基！在此黄金时间差内，<strong>MutS</strong> 识别扭曲错配并挽来 <strong>MutL</strong> 激活内切酶 <strong>MutH</strong>——MutH 精准定位邻近 <code>GATC</code> 里<strong>没有甲基的那条刚出炉新生链</strong>咔嚓切开缺口，随后 UvrD 解旋兼外切酶把带着错误的那截子链从切口一直刮掉到错配后方，Pol III 完整重写！（人类对应同源物为 <strong>MutSα [MSH2/MSH6]</strong> 认单错配及 1 nt INDEL、<strong>MutSβ [MSH2/MSH3]</strong> 认 2–4 nt 大 INDEL，人类改靠真核滞后链天然留存的短切口/PCNA 方向辨认新生链，任一突变诱发极高风险家族遗传性非息肉结直肠癌——<strong>Lynch 综合征</strong>！）</li>
+<li><strong>第五防线 · 双链断裂修复（DSB：NHEJ 非同源末端直接缝合 vs 同源重组 HR）</strong>：
+  <br>两条糖磷酸骨架一起炸断是最危险的染色体断裂灾难。在人类大多数未复制的 G1 体细胞缺少姐妹染色单体当备用模版时，主流急救采用迅捷粗糙的<strong>非同源末端连接（NHEJ）</strong>：由 <strong>Ku70/Ku80 异二聚体</strong>一把箍住游离断端招来蛋白激酶 <strong>DNA-PKcs</strong> 与 <strong>MRN</strong> 复合物、Artemis 等修磨并借助微同源对齐由 <strong>XRCC4/DNA 连接酶 IV</strong> 硬焊接合——代价是往往啃丢几个碱基（致易错微小 Indel 缺失，却强过全条染色体丢失死掉！）。进入 S/G2 拥有完美同卵姐妹染色单体作模板时，细胞便高调启动高保真零差错的<strong>同源重组（HR，仰赖 BRCA1/BRCA2 与 RAD51，将在第37章深讲）</strong>！</li>
+</ul>
+<div class="figure-card"><img src="assets/36-mgmt-direct-repair.webp" alt="O6-甲基鸟嘌呤甲基转移酶直接将DNA上的致命甲基共价搬到自己半胱氨酸上而自身永久自杀失活"><p>用酶分子一条性命换基因一次清白的 MGMT：没有切断任何糖磷酸主链，酶活性口袋中的 Cys-SH 亲自掠过 O⁶-甲基成为无功能废蛋白送去降解。</p></div>
+<div class="figure-card"><img src="assets/36-ber-pathway.webp" alt="碱基切除修复BER由糖苷酶翻出踢除坏碱基、AP内切酶切口、分化走Pol β短补丁与Pol δ/ε+FEN1长补丁闭合"><p>精密微创“换砖”手术 BER：先摘坏碱基（糖苷酶），再断主链引缺口（APE1），能一砖补好走 Pol β 短补丁；遇顽固修饰则拉动 Pol δ/ε 与 FEN1 长补丁换 2–10 砖。</p></div>
+<div class="figure-card"><img src="assets/36-ner-ecoli.webp" alt="细菌UvrABC核酸外切酶系统：UvrA2B找歪变留UvrB招UvrC在损伤3'第4nt和5'第7nt处做双切口摘除12-13碱基带"><p>大肠杆菌大块刮除器（NER）：UvrB 锁定弯曲后召来 UvrC，亲自下第一刀在 3′ 侧 4 nt 处切开，再激励 UvrC 于 5′ 侧 7 nt 下第二刀整段挖走损伤带。</p></div>
+<div class="figure-card"><img src="assets/36-ner-human-xp.webp" alt="人类NER修复体系协调XP-C、XP-A识别，XPB/XPD双解旋酶与XPF/XPG内切酶切除含二聚体大段后再用Pol δ/ε填平"><p>人类唯独保命的晒伤修复通道（缺之即患着色性干皮病 XP）：从 XPC-XPA 寻疵、XPB/D 开拉链到 XPF/G 剪下 ~28 nt 全段。</p></div>
+<div class="figure-card"><img src="assets/36-mmr-mutshl.webp" alt="大肠杆菌错配修复MutS-MutL-MutH识别错配后靠辨识母链GATC甲基化切开新生未甲基链并由UvrD刮除重写"><p>靠时间差甲基标记指认“真凶”的 MMR：Dam 甲基化滞后让 MutH 一眼锁定没贴甲基标签的那条刚抄好的新链下刀重抄。</p></div>
+<div class="figure-card"><img src="assets/36-nhej-dsb.webp" alt="哺乳动物非同源末端连接NHEJ机制：Ku70/80箍住断端联手DNA-PKcs与XRCC4/DNA连接酶IV迅速粗放拼回断裂双链"><p>双链断裂的战地急救缝合 NHEJ：不去找模板直接由 Ku 环箍紧断头再拉 XRCC4/Ligase IV 强粘，牺牲少数边缘碱基保全染色体不至破碎遗失。</p></div>
+</section>
+
+<section>
+<h2 id="bypass-sos-mutations">3. 损伤耐受与 SOS 易错跨栏、突变分类编码谱、抑制突变与 Ames 测试</h2>
+<p>倘若一颗紫外二聚体或苯并芘加合物漏网直到 S 期大军压境，正在狂飙的主力高保真聚合酶（Pol III 或 Pol δ/ε）一头撞上就会当场死机甚至撞碎复制叉！此时细胞被迫启动<strong>损伤耐受（Damage tolerance）机制</strong>绝处逢生：要么趁后方尚有完好新拷贝实施零差错<strong>重组模板切换绕行（Recombinational bypass）</strong>，要么直接换上一群“豁出命来盲猜填过去”的<strong>跨损伤合成聚合酶（TLS 旁路聚合酶，如细菌 Pol V [UmuD′₂C] / 真核 Pol η, ι, κ, ζ, Rev1）</strong>！</p>
+<ul>
+<li><strong>大肠杆菌 SOS 应急警报网络</strong>：平素无恙时，二聚体阻遏蛋白 <strong>LexA</strong> 紧紧捂住逾 20 个修复兼应急基因（包含 <em>recA、uvrAB、umuCD</em>）的启动子；一旦发生暴烈损伤露出大段单链 DNA，<strong>RecA</strong> 立即缠上去化身<strong>辅助蛋白酶（Coprotease）</strong>刺激 LexA 发生<strong>自切割解体</strong>（同时协助切活 UmuD → UmuD′），彻底放出包括 <strong>Pol V (UmuD′₂C)</strong> 在内的全套应急工具（依赖 β 钳、γ 钳载器辅助越过二聚体继续保命复制，哪怕狂产随机突变也在所不惜！）。而在人类，同样逻辑由基因组守护神 <strong>p53</strong> 激活 <strong>p21</strong> 踩刹细胞周期停留在 <strong>G1 期</strong>抢修——若损伤惨烈不可收拾，p53 则果断下令启动<strong>细胞凋亡（Apoptosis）</strong>自杀以绝癌变后患！注意人类特化的 <strong>Pol η（XPV 基因产物）</strong> 竟能近乎<strong>无差错</strong>地在 TT 二聚体对面稳稳填入两个 A，缺之即导致虽 NER 完好却依然极度晒后生癌的变异性着色性干皮病（XP-V）！</li>
+<li><strong>遗传突变四大理化诱因与分类总谱</strong>：按碱基性质，同型互换（嘌呤换嘌呤 A↔G，嘧啶换嘧啶 C↔T）称<strong>转换（Transition）</strong>；异型交叉互换（嘌呤↔嘧啶）称<strong>颠换（Transversion）</strong>。化学诱变剂精确攻击策略分三派：① <strong>碱基类似物（如 5-溴尿嘧啶 5-BU 与 2-氨基嘌呤 2-AP）</strong>靠极高比例发生<strong>酮↔烯醇互变异构</strong>（5-BU 正常酮式配 A，烯醇态伪装成 C 错配 G，制造 A:T↔G:C 转换！）；② <strong>碱基修饰剂</strong>（亚硝酸 HNO₂ 将 C/A 氧化脱氨基变 U/次黄嘌呤；羟胺 NH₂OH 专一羟基化 C 使 C:G→T:A；烷化剂 MMS/EMS 往 G-O⁶ 贴甲基使之配 T）；③ <strong>平面嵌合剂（原黄素 Proflavin、吖啶橙、溴化乙锭 EB）</strong>像一张硬卡插入碱基堆积层撑大 0.68 nm 间距，诱发聚合酶滑步生出 <strong>+1/−1 碱基插入或缺失造成整条链移码突变（Frameshift）</strong>。</li>
+<li><strong>表型效应、回复/抑制突变与 Ames 致癌初筛法则</strong>：按编码翻译影响，单碱基替换划分为<strong>同义突变（Silent）</strong>、换掉氨基酸的<strong>错义突变（Missense，若化学性质不改功能叫中性突变 Neutral）</strong>，以及过早化为 UAA/UAG/UGA 的<strong>无义突变（Nonsense）</strong>。另外千万区分<strong>真正回复突变（原位点改回野生型）</strong>与<strong>抑制突变（Suppressor mutation）</strong>——后者原地坏错一点没改，而是在<strong>第二处完全不同的新位点</strong>生出新突变把危害抵消（分为<strong>基因内抑制</strong>，如前面 +1 移码后再在下游 −1 移码救回阅读框或另处代偿稳住蛋白折叠；以及极其巧妙的<strong>基因间抑制 tRNA</strong>——某只 Tyr-tRNA 的反密码子突变为认得 UAG 终止密码子的 <code>5′-CUA-3′</code> 却依然骗过 TyrRS 装上酪氨酸，于是读到无义断点时强行接上 Tyr 继续畅通合成全长蛋白！）。最终，Bruce Ames 发明了极快廉价筛查环境毒物致癌潜力的 <strong>Ames 测试</strong>：拿缺组氨酸合成能力的鼠伤寒沙门氏菌（<em>his⁻</em>）加入大鼠肝脏 <strong>S9 酶提取物</strong>（极其关键！因很多如黄曲霉毒素或苯并芘本无直接诱变力，必须经过哺乳动物肝脏细胞色素 P450 代谢活化后才化为强诱变物！），统计平皿上恢复 <em>his⁺</em> 回复突变菌落数即知该化学品强致诱变（通常约 80%–90% 强烈致突变剂即是潜在致癌物）！</li>
+</ul>
+<div class="figure-card"><img src="assets/36-sos-lexa-reca.webp" alt="细菌受损暴露单链后由RecA辅助激活诱发LexA蛋白酶自裂解脱去阻遏从而大量表达Pol V进行SOS跨损伤合成"><p>大肠杆菌死境求生“SOS 机制”：ssDNA 激活 RecA 兼职辅蛋白酶逼死阻遏子 LexA，全线放行 20 多种应急蛋白含低保真 Pol V 强行跨过路障。</p></div>
+<div class="figure-card"><img src="assets/36-base-analogs-mutagens.webp" alt="5-溴尿嘧啶（5-BU）通过酮式与烯醇式异构分别配对A和G以及2-氨基嘌呤配T和C诱发A:T↔G:C双向转换突变"><p>互变异构特洛伊木马：正常似 T 配 A 的 5-BU 一旦转为烯醇态即活像 C 去配对 G，连走两轮复制就把原本干净的 A:T 永久换成 G:C！</p></div>
+<div class="figure-card"><img src="assets/36-intercalating-frameshift.webp" alt="原黄素/溴化乙锭等平面杂环分子插入碱基堆积间隙引起新合成链多加或模板链鼓包缺去1个碱基引发移码突变"><p>撑宽层间距的移码黑手：平面多环分子塞进相邻碱基间诱骗复制酶“多塞或漏看”一颗碱基，令往后整段遗传密码完全乱套！</p></div>
+<div class="figure-card"><img src="assets/36-intergenic-suppressor.webp" alt="基因间阻遏突变案例：携带正常酪氨酸却将反密码子改写成匹配UAG的阻遏tRNA越过无义突变拯救蛋白全长合成"><p>另辟蹊径的基因间抑制：第一处无义断点 UAG 未改动分毫，可另有一枚反密码子突变了的 tRNA 依然扛着正确酪氨酸前来填窟窿救活全蛋白。</p></div>
+<div class="figure-card"><img src="assets/36-ames-test.webp" alt="Ames实验：待测化学品混入含大鼠肝S9代谢激活酶系与his-营养缺陷沙门氏菌，在无组氨酸平皿统计回复突变菌落判定诱变致癌风险"><p>工业毒理筛查黄金准则（Ames 实验）：不可或缺的肝脏 S9 提取物负责在培养皿里重现哺乳动物体内 CYP450 把无害前体变成终极强诱变癌原的过程！</p></div>
+
+<div class="biochem-lab" data-biochem-lab="codon-mutation-lab"></div>
+
+<div class="compare-table-wrap"><table class="compare-table">
+<thead><tr><th>修复/耐受系统</th><th>专职处理损伤类型</th><th>关键核心蛋白与独有机制亮点</th></tr></thead>
+<tbody>
+<tr><td><b>直接逆转修复</b></td><td>UV 二聚体（非胎盘动物）&amp; O⁶-甲基鸟嘌呤</td><td>光解酶（蓝光电子拆环）；<strong>MGMT</strong>（Cys 夺走甲基自我献祭“自杀酶”）</td></tr>
+<tr><td><b>碱基切除修复 (BER)</b></td><td>单碱基化学小变质（U, 8-oxo-G, Hx, 小烷化）</td><td>特异糖苷酶<strong>翻出碱基</strong>造 AP 位点 → APE1 切开 → Pol β/XRCC1 补 1 nt</td></tr>
+<tr><td><b>核苷酸切除修复 (NER)</b></td><td>大幅扭曲双螺旋的加合物、UV 二聚体</td><td>细菌 <strong>UvrABC/D</strong> 剪 12–13 nt；人类 <strong>XPA–XPG/TFIIH</strong> 剪 24–32 nt（缺患 XP）</td></tr>
+<tr><td><b>错配修复 (MMR)</b></td><td>复制逃逸错配 &amp; 微小 INDEL 插入/缺失</td><td><strong>MutS/MutL/MutH</strong> 靠识别<strong>母链未及时甲基化的新链 GATC</strong> 定向挖除错链</td></tr>
+<tr><td><b>双链断裂修复 (DSB)</b></td><td>电离辐射/断裂致 DNA 彻底双断</td><td><strong>NHEJ</strong> (Ku70/80 + DNA-PKcs + Lig IV, 快捷微缺) vs <strong>HR</strong> (姐妹染色单体无错模板)</td></tr>
+<tr><td><b>损伤耐受与 SOS</b></td><td>尚未及修完便撞进 S 期复制叉的路障</td><td>模板切换绕行；或 RecA 破 LexA 释放易错 <strong>Pol V</strong>（人用 Pol η/ζ/Rev1 跨栏）</td></tr>
+</tbody></table></div>
+</section>
+
+<section class="next-step">
+<p class="eyebrow">CONTINUITY</p>
+<h2>知识衔接与巩固</h2>
+<p>梳理完本章分子机制、高清示意图与对照总表后，建议立刻完成章节测验核验掌握度。</p>
+<a class="primary" href="chapter-37.html">进入第37章 →</a>
+</section>
+<section id="chapter-quiz">
+<h2>章节测验</h2>
+<p><a href="https://quiz.chemistryatlas.xyz/index.html?quiz=BIOC-L36">第36章测验：DNA 损伤、修复与突变（22题） →</a></p>
+<p>涵盖分子化学原理、复合物结构分工、遗传/生化实验证据分析及调控网络计算，交卷即附详尽逐题解析。</p>
+</section>
+</main>
+<script src="script.js"></script>
+<script src="biochem-labs.js"></script>
+</body>
+</html>

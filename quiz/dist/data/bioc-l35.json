@@ -1,0 +1,631 @@
+{
+  "id": "BIOC-L35",
+  "title": "DNA 复制机制与调控",
+  "description": "对应第35章笔记的22题练习：Meselson-Stahl 密度离心、5′→3′ 校对逻辑、双 Mg²⁺ 催化、Pol I/III、长号环与冈崎片段、端粒酶、真核 ORC-MCM 许可及滚环/D-环变体。",
+  "subject": "biochemistry",
+  "chapter": "Chapter 35 · DNA 复制机制与调控",
+  "version": "1.0.0",
+  "totalPoints": 29,
+  "selection": {
+    "mode": "fixed"
+  },
+  "sources": [
+    {
+      "title": "DNA 复制机制与调控 · Chemistry Atlas 笔记",
+      "url": "https://biochem.chemistryatlas.xyz/chapter-35.html",
+      "role": "章节知识体系"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "type": "single-choice",
+      "question": "Meselson 与 Stahl 将持续生长在重氮 ¹⁵N 培养基中的大肠杆菌骤然转入普通轻氮 ¹⁴N 培养基，经历**第二代**完整分裂后通过 CsCl 平衡密度梯度离心观察到的 DNA 条带分布格局是？",
+      "points": 1,
+      "explanation": "第 1 代全部为一条 HL 杂合带（击倒全保留），第 2 代呈现 1:1 的 HL 与 LL 双带（击倒分散模型，完美验证半保留复制）。",
+      "difficulty": "easy",
+      "tags": [
+        "经典实验"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "全重带与全轻带各半"
+        },
+        {
+          "id": "B",
+          "text": "一条中间密度杂合带（HL）与一条纯轻带（LL）呈 1:1 比例"
+        },
+        {
+          "id": "C",
+          "text": "唯一一条中间杂合带"
+        },
+        {
+          "id": "D",
+          "text": "从重到轻连续弥散成四分之一密度区"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q002",
+      "type": "single-choice",
+      "question": "从进化热力学和校对保真度角度思考，为什么细胞内所有 DNA 聚合酶都坚决仅沿 5′→3′ 方向延伸新链，而绝不使用 3′→5′ 合成方向？",
+      "points": 2,
+      "explanation": "若假想按 3′→5′ 延伸，三磷酸能源必须挂在生长链自己的 5′-端；一旦校对删错，留下的 5′-单磷酸立即失去活性变成彻底“死链”！",
+      "difficulty": "hard",
+      "tags": [
+        "极性热力学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "3′→5′ 合成需要双倍 ATP 消耗"
+        },
+        {
+          "id": "B",
+          "text": "在 5′→3′ 方向，激活的高能三磷酸携带在**即将新入的 dNTP** 身上；当 3′→5′ 校对酶删去错配末碱基后，链端依然留存活性 3′-OH 随时可接新 dNTP 重连"
+        },
+        {
+          "id": "C",
+          "text": "只有 5′-端能形成磷酸二酯键"
+        },
+        {
+          "id": "D",
+          "text": "模板 DNA 不能以 3′→5′ 阅读"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q003",
+      "type": "single-choice",
+      "question": "Thomas Steitz 阐明的包括所有 DNA/RNA 聚合酶通用的“双金属离子催化机制”中，保守的天冬氨酸残基夹住的两个 Mg²⁺（A 与 B）分别扮演什么精确化学角色？",
+      "points": 1,
+      "explanation": "两个间隔约 4 Å 的 Mg²⁺ 同时精准定位底物并激活亲核攻击与推动离去基。",
+      "difficulty": "medium",
+      "tags": [
+        "催化机理"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "金属 A 仅做架构支撑；金属 B 剪断氢键"
+        },
+        {
+          "id": "B",
+          "text": "金属 A 降低生长链末端 3′-OH 的 pKₐ 促进亲核氧负离子攻击 α-磷；金属 B 中和新入 dNTP β/γ-磷酸电荷辅助 PPᵢ 离去，两者共稳五配位磷过渡态"
+        },
+        {
+          "id": "C",
+          "text": "分别氧化和还原核糖"
+        },
+        {
+          "id": "D",
+          "text": "仅仅屏蔽 DNA 骨架负电荷"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q004",
+      "type": "single-choice",
+      "question": "在大肠杆菌中，Arthur Kornberg 纯化的 DNA 聚合酶 I（Pol I）虽然身怀三项催化绝活，但 Cairns 与 deLucia 1969 年分离的 *polA*（仅余 1% 活性的突变株）照样正常分裂生长，唯独极易被紫外线杀死。由此确立 Pol I 在体内的真正主力分工是？",
+      "points": 1,
+      "explanation": "Pol I 速度仅 600 nt/min 且持续性有限，真正扛起主染色体复制大旗的是每秒千碱基、持续超 50 万 nt 的 Pol III 全酶。",
+      "difficulty": "medium",
+      "tags": [
+        "Pol I 分工"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "专职高速主复制全长染色体"
+        },
+        {
+          "id": "B",
+          "text": "承担复制后清理去除 RNA 引物填平冈崎缺口（靠 5′→3′ 缺口平移）以及主力参与 DNA 损伤修复"
+        },
+        {
+          "id": "C",
+          "text": "专门合成端粒末端"
+        },
+        {
+          "id": "D",
+          "text": "充当细胞唯一解旋酶"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q005",
+      "type": "single-choice",
+      "question": "用枯草杆菌蛋白酶或胰蛋白酶轻轻切下大肠杆菌 DNA Pol I 的氨基端小结构域（残基 1–323）后，所保留下来的大片段（Klenow 片段）完全丧失了哪一项催化活性？",
+      "points": 1,
+      "explanation": "Klenow 片段丢掉了 N-端的 5′→3′ 外切酶结构域，只保留聚合活性与 3′→5′ 校对酶活，至今是分子生物学常用填平粘性末端的利器。",
+      "difficulty": "medium",
+      "tags": [
+        "Klenow片段"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "5′→3′ DNA 聚合活性"
+        },
+        {
+          "id": "B",
+          "text": "3′→5′ 校对核酸外切酶活性"
+        },
+        {
+          "id": "C",
+          "text": "5′→3′ 核酸外切酶活性（移除引物/缺口平移域）"
+        },
+        {
+          "id": "D",
+          "text": "与 dNTP 结合能力"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "q006",
+      "type": "single-choice",
+      "question": "DNA Pol III 全酶之所以能凭借同一套二聚体核心同步推进互为反平行的前导链与滞后链合成，关键依赖？",
+      "points": 1,
+      "explanation": "τ 亚基拉拢双核心加上周期由 γ 钳加载体在环上反复装卸 β₂ 钳成就了绝美的长号机械协奏。",
+      "difficulty": "easy",
+      "tags": [
+        "长号模型"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "前导链按 5′→3′ 而滞后链核心换用 3′→5′ 反向聚合酶"
+        },
+        {
+          "id": "B",
+          "text": "滞后链模板被向后折成一个循环吐放的“长号环（Trombone loop）”，使两支 5′→3′ 催化核心面向相同物理方向协同前进"
+        },
+        {
+          "id": "C",
+          "text": "两支核心彼此断开毫无连接"
+        },
+        {
+          "id": "D",
+          "text": "滞后链不需任何引物"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q007",
+      "type": "single-choice",
+      "question": "抗感染喹诺酮类经典药物（如环丙沙星 Ciprofloxacin）专门杀灭细菌而相对安全放过人类细胞，其精准打击细菌复制叉前方化解超螺旋扭力的酶是？",
+      "points": 1,
+      "explanation": "解旋叉高速打开每秒几十圈，前方全靠 DNA Gyrase（耗 ATP 双链切穿重焊）消解超螺旋憋死危机。",
+      "difficulty": "easy",
+      "tags": [
+        "拓扑异构酶"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "DnaG 引物酶"
+        },
+        {
+          "id": "B",
+          "text": "II 型拓扑异构酶——细菌 DNA 促旋酶（DNA Gyrase，引入负超螺旋消除正超螺旋阻力）"
+        },
+        {
+          "id": "C",
+          "text": "DNA 连接酶"
+        },
+        {
+          "id": "D",
+          "text": "SSB 单链结合蛋白"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q008",
+      "type": "single-choice",
+      "question": "大肠杆菌复制终点区域（*Ter* 序列群）阻止过快一侧的复制叉冲过半圆撞翻另一侧复合物的门锁蛋白是？",
+      "points": 1,
+      "explanation": "Tus 死咬 22 bp Ter 位点形成只进不退的单向阻挡盾牌，逼迫两叉在终点会合后交由 Topo IV 解环分开。",
+      "difficulty": "medium",
+      "tags": [
+        "复制终止"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "DnaA"
+        },
+        {
+          "id": "B",
+          "text": "Tus（终止利用物质，充当方向选择性防逆向门栓拦停 DnaB）"
+        },
+        {
+          "id": "C",
+          "text": "RecA"
+        },
+        {
+          "id": "D",
+          "text": "Cdc6"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q009",
+      "type": "single-choice",
+      "question": "细菌细胞内的 DNA 连接酶与真核细胞质及 T4 噬菌体的 DNA 连接酶各自消耗何种高能辅助因子先把自身赖氨酸腺苷酰化，来封堵单链磷酸切口？",
+      "points": 1,
+      "explanation": "不论是拿 NAD⁺ 还是 ATP 作 AMP 供体，两类连接酶都先产生 Lys-AMP、再交 5′-磷酸成焦磷酸中间体，最后让 3′-OH 踢飞 AMP 焊死。",
+      "difficulty": "medium",
+      "tags": [
+        "连接酶机制"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "全都一视同仁消耗 GTP"
+        },
+        {
+          "id": "B",
+          "text": "细菌用 **NAD⁺**，而真核生物及 T4 噬菌体消耗 **ATP**"
+        },
+        {
+          "id": "C",
+          "text": "细菌用 ATP，真核用 UTP"
+        },
+        {
+          "id": "D",
+          "text": "两者皆直接加水完全不耗能"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q010",
+      "type": "single-choice",
+      "question": "真核线性染色体的滞后链每复制一轮就会在尽头遗留一小段失去 3′-OH 着陆引物而无法补齐的“末端缩水危机”，端粒酶（Telomerase）靠什么独门结构逆转这一缩短？",
+      "points": 1,
+      "explanation": "端粒酶是“自带墨纸底本的逆转录核糖核蛋白”，把 3′ 尾拉得足够长好让普通 Pol α-引物酶从容折回填平对链。",
+      "difficulty": "easy",
+      "tags": [
+        "端粒酶机制"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "纯蛋白切开末端再粘贴另一条染色体"
+        },
+        {
+          "id": "B",
+          "text": "以蛋白 **TERT** 的逆转录酶活性**抄写自身体内随行携带的 RNA 模板（TERC）**不断平移加长富 G 3′ 单链悬臂（人类为 `5′-TTAGGG-3′`）"
+        },
+        {
+          "id": "C",
+          "text": "用核糖体直接把蛋白焊在 DNA 末尾"
+        },
+        {
+          "id": "D",
+          "text": "利用 DNA Gyrase 引入正超螺旋解决"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q011",
+      "type": "single-choice",
+      "question": "为严格捍卫真核生物基因组在每个细胞周期“有且仅有一次（Once and only once）”复制，确保 G1 期贴了许可牌的起点到 S 期一旦发射便绝不允许再贴第二张牌的核心调控逻辑是？",
+      "points": 2,
+      "explanation": "时间上彻底割裂“发牌许可 (G1)”与“点火开跑 (S)”使得 MCM 只能用一次不可原地重装。",
+      "difficulty": "hard",
+      "tags": [
+        "许可控制"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "在 S 期永久销毁全部 ORC 复合体"
+        },
+        {
+          "id": "B",
+          "text": "只能在低 CDK 的 G1 期靠 **Cdc6 与 Cdt1** 把 **MCM2–7 解旋酶**装上 ORC；一旦迈进高 S-CDK 与 DDK 的 S 期激活 MCM 解旋，便同时**立刻摧毁/驱离 Cdc6 与 Cdt1** 严防二度发牌"
+        },
+        {
+          "id": "C",
+          "text": "依靠每轮把染色体切短一半来限次"
+        },
+        {
+          "id": "D",
+          "text": "禁止核糖体进入细胞核"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q012",
+      "type": "single-choice",
+      "question": "真核细胞染色体复制叉上，负责执行“引发起头”和“主力连续合成前导链 vs 滞后链”的三位 DNA 聚合酶精确分工是？",
+      "points": 1,
+      "explanation": "从 Pol α 向 PCNA 加载的 Pol δ/ε 切换称为聚合酶开关（Polymerase switch）；Pol γ 则专属定居线粒体复制。",
+      "difficulty": "medium",
+      "tags": [
+        "真核聚合酶分工"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Pol γ、Pol β 与 Pol ζ"
+        },
+        {
+          "id": "B",
+          "text": "Pol α（自带引物酶起头约 30 nt 短引物），再由 **Pol ε（主力前导链）**与 **Pol δ（主力滞后链）**完成高速持续延伸"
+        },
+        {
+          "id": "C",
+          "text": "完全全部靠 Pol α 一人跑到黑"
+        },
+        {
+          "id": "D",
+          "text": "Pol β 专门包揽全部前导链"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q013",
+      "type": "single-choice",
+      "question": "动物细胞线粒体环状双链 mtDNA 采用哪一种既不需要长号环也不产生大量冈崎片段的异步复制模式？",
+      "points": 1,
+      "explanation": "mtDNA 两股链各拥独自专用单向起点，全部连续抄写一遍完事。",
+      "difficulty": "medium",
+      "tags": [
+        "D-环复制"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "随机断裂分散复制"
+        },
+        {
+          "id": "B",
+          "text": "D-环复制（D-loop，先从重链 O_H 起点连续推开老链形成置换 D-环，等叉路过轻链 O_L 起点才反向启动第二链连续复制）"
+        },
+        {
+          "id": "C",
+          "text": "完全靠 RNA 逆转录病毒代替"
+        },
+        {
+          "id": "D",
+          "text": "依赖端粒酶无限拉长"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q014",
+      "type": "single-choice",
+      "question": "大肠杆菌复制完成后两条相互紧密套在一起如同连环手铐的子代环状双螺旋，必须依靠哪一把酶剪断双链解脱分开？",
+      "points": 1,
+      "explanation": "DNA Gyrase 解复制叉前方超螺旋；Topo IV 专门解决复制彻底完毕后两子代环互相套接连环之死结！",
+      "difficulty": "medium",
+      "tags": [
+        "解环分离"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "DNA Pol I"
+        },
+        {
+          "id": "B",
+          "text": "细菌拓扑异构酶 IV（Topo IV，同属 II 型拓扑酶主攻解连环 Decatenation）"
+        },
+        {
+          "id": "C",
+          "text": "DnaG 引物酶"
+        },
+        {
+          "id": "D",
+          "text": "SSB"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q015",
+      "type": "single-choice",
+      "question": "人类基因组高达 3.2×10⁹ bp 却平均每次分裂细胞仅漏下区区约 ~3 个碱基复制错误（最终错误率 10⁻¹⁰~10⁻¹¹），这惊人保真度依仗的“三级级联精度跃升”正确阶梯是？",
+      "points": 1,
+      "explanation": "三道防线乘积效应：氢键空间初选（10⁻⁵） × 外切校对（10⁻²~10⁻³） × 错配修复（10⁻²~10⁻³）铸就生命稳定传承基石。",
+      "difficulty": "easy",
+      "tags": [
+        "高保真三重关"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "初始配对 10⁻⁵ → 3′→5′ 校对跃升至 10⁻⁷–10⁻⁸ → 错配修复再提百千倍至 10⁻¹⁰–10⁻¹¹"
+        },
+        {
+          "id": "B",
+          "text": "仅靠初始配对就天然高达 10⁻¹¹"
+        },
+        {
+          "id": "C",
+          "text": "靠端粒酶最后统一重抄一遍"
+        },
+        {
+          "id": "D",
+          "text": "全凭糖苷酶每分钟乱猜"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "q016",
+      "type": "multiple-choice",
+      "question": "下列关于细菌起始区域 *oriC* 组装并展开双向复制前引物复合物的核心蛋白作用匹配正确的有？",
+      "points": 2,
+      "explanation": "DnaA 开门、DnaC 装机、DnaB 撕链、SSB 护链、DnaG 打火共同组成精密开机序列。",
+      "difficulty": "medium",
+      "tags": [
+        "原核起始机器"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "**DnaA·ATP**：多个聚合并耗能撬开富含 AT 的 13-mer 易融双链（HU 辅助）"
+        },
+        {
+          "id": "B",
+          "text": "**DnaC + DnaT**：解旋酶装卸工，耗 ATP 把两个六聚体 **DnaB** 解旋酶安放上两条单链模板"
+        },
+        {
+          "id": "C",
+          "text": "**SSB 四聚体**：以高度正协同紧密包裹解开的 ssDNA 防其复性或发夹阻挡"
+        },
+        {
+          "id": "D",
+          "text": "**DnaG 引物酶**：附着于 DnaB 上在两链周期性打下 RNA 引物形成引物体（Primosome）"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "q017",
+      "type": "multiple-choice",
+      "question": "支持“古菌（Archaea）在演化亲缘关系上远比细菌更贴近真核生物（Eukarya）”的 DNA 复制分子生物学铁证包括？",
+      "points": 2,
+      "explanation": "古菌在信息传递核心系统（复制/转录/翻译因子）几乎一路直接导向了真核祖先。",
+      "difficulty": "medium",
+      "tags": [
+        "演化桥梁"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "像真核一样拥有多起点特征并可见类似 **ORC / MCM** 同源起始与解旋蛋白（如 *Sulfolobus*）"
+        },
+        {
+          "id": "B",
+          "text": "大多数核心复制因子序列和真核同源极高而彻底不同于细菌的 DnaA/Pol III"
+        },
+        {
+          "id": "C",
+          "text": "真核拥有彻底与细菌同款的单一 oriC 和 DnaA"
+        },
+        {
+          "id": "D",
+          "text": "部分古菌基因组为环状却装备着类真核核心机械"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "D"
+      ]
+    },
+    {
+      "id": "q018",
+      "type": "multiple-choice",
+      "question": "大肠杆菌的滞后链冈崎片段（1000–2000 nt）与真核核染色体的冈崎片段（仅 ~150–200 nt）之间存在巨大长度悬殊及引物清理差异，叙述准确的有？",
+      "points": 2,
+      "explanation": "真核需要拆装重重核小体障碍并改由 RNase H1/FEN1+Pol δ 清平引物。",
+      "difficulty": "hard",
+      "tags": [
+        "原真核差异"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "真核较短的 ~150–200 nt 冈崎片段尺寸恰巧与**单个核小体缠绕长度（~146 bp+连接区）**高度契合"
+        },
+        {
+          "id": "B",
+          "text": "真核 Pol δ 甚至没有细菌 Pol I 那样的 5′→3′ 核酸外切域，需要通过**顶开形成 5′ 瓣状结构交由 FEN1 核酸内切酶与 RNase H1** 联合剥除 RNA 引物"
+        },
+        {
+          "id": "C",
+          "text": "真核复制叉行进速度由于核小体密集阻挠显著慢于裸露的细菌染色体"
+        },
+        {
+          "id": "D",
+          "text": "真核生物从不使用任何 DNA 连接酶"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q019",
+      "type": "true-false",
+      "question": "在噬菌体 ΦX174 等环状单链病毒中常见的滚环复制（σ-型）由 gpA 切开正链制造 3′-OH 引物端，并一边绕着完整负链内环模板连续延伸一边连续滚吐出长单链。",
+      "points": 1,
+      "explanation": "滚环复制在制造大量单拷贝病毒单链或高通量复制质粒中极其高效。",
+      "difficulty": "easy",
+      "tags": [
+        "滚环复制"
+      ],
+      "answer": true
+    },
+    {
+      "id": "q020",
+      "type": "true-false",
+      "question": "核糖体蛋白质与 RNA 复制中都可见到的尿嘧啶碱基绝不可出现在细胞正常新合成的 DNA 中；若偶然误掺了 dUTP，细胞立即依靠尿嘧啶-DNA N-糖苷酶（UDG）将其剥离。",
+      "points": 1,
+      "explanation": "保持基因组不含 U（专以甲基化版 T 取代）是保障随时捉拿胞嘧啶自发脱氨基变异的关键。",
+      "difficulty": "easy",
+      "tags": [
+        "保真与防U"
+      ],
+      "answer": true
+    },
+    {
+      "id": "q021",
+      "type": "fill-in-the-blank",
+      "question": "在真核复制体中，充当高持续性滑动圆环扣紧 DNA 防止聚合酶 δ 与 ε 半途脱落的三聚体“滑动钳”蛋白缩写为____（细菌对应为 β 亚基二聚体）。",
+      "points": 2,
+      "explanation": "PCNA（增殖细胞核抗原）靠 RFC 耗 ATP 装上 DNA 并招引诸多修复与引物剥离因子协同作业。",
+      "difficulty": "medium",
+      "tags": [
+        "真核组件"
+      ],
+      "answer": "PCNA",
+      "acceptableAnswers": [
+        "PCNA",
+        "增殖细胞核抗原"
+      ]
+    },
+    {
+      "id": "q022",
+      "type": "fill-in-the-blank",
+      "question": "细菌主复制酶 DNA 聚合酶 III 内部担任高保真 3′→5′ 错配校对（Proofreading）外切活性的核心催化亚基名为____亚基（α 亚基负责 5′→3′ 聚合）。",
+      "points": 2,
+      "explanation": "Pol III 核心为 α-ε-θ 三聚体，其中 ε 专职砍除错配 3′-末端碱基。",
+      "difficulty": "hard",
+      "tags": [
+        "Pol III 亚基"
+      ],
+      "answer": "ε",
+      "acceptableAnswers": [
+        "ε",
+        "epsilon",
+        "DnaQ"
+      ]
+    }
+  ]
+}

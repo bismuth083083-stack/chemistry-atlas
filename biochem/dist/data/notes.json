@@ -898,5 +898,145 @@
   "title": "3. 激素双极（胰岛素/胰高血糖素/肾上腺素）与下丘脑中枢摄食稳态轴",
   "href": "chapter-34.html#endocrine-cns-integration",
   "keywords": "3. 激素双极（胰岛素/胰高血糖素/肾上腺素）与下丘脑中枢摄食稳态轴 id=\"endocrine-cns-integration\">3. 激素双极（胰岛素/胰高血糖素/肾上腺素）与下丘脑中枢摄食稳态轴 在多细胞高等哺乳动物体内，神经电信号脉冲与内分泌血液激素构成了跨越全身组织的立体统帅网： 胰岛素（饱食储蓄之王，借受体酪氨酸激酶启动糖原合酶、PFK-2、ACC1 并关闭激素敏感性脂肪酶 "
+ },
+ {
+  "title": "1. 半保留复制实证、5′→3′ 单向合成铁律与通用“双金属离子”机制",
+  "href": "chapter-35.html#semiconservative-polarity",
+  "keywords": "1. 半保留复制实证、5′→3′ 单向合成铁律与通用“双金属离子”机制 id=\"semiconservative-polarity\">1. 半保留复制实证、5′→3′ 单向合成铁律与通用“双金属离子”机制 针对双链 DNA 如何一分为二，1950 年代末曾出现全保留、半保留与分散复制三种假说。1958 年 Matthew Meselson 与 Franklin Stahl 运用稳定重同位素"
+ },
+ {
+  "title": "2. DNA 聚合酶家族对比（Pol I / Klenow vs Pol III 全酶）及复制叉辅助蛋白军团",
+  "href": "chapter-35.html#polymerases-enzymes",
+  "keywords": "2. DNA 聚合酶家族对比（Pol I / Klenow vs Pol III 全酶）及复制叉辅助蛋白军团 id=\"polymerases-enzymes\">2. DNA 聚合酶家族对比（Pol I / Klenow vs Pol III 全酶）及复制叉辅助蛋白军团 1957 年 Arthur Kornberg 率先在体外纯化出大肠杆菌首枚聚合酶 DNA Pol I （单条 928 氨基酸多肽却身兼三绝技：5′→3′ 聚合酶"
+ },
+ {
+  "title": "3. 原核/真核复制周期全景、末端缩短危机与端粒酶/滚环/D-环变体",
+  "href": "chapter-35.html#replisome-telomerase-variants",
+  "keywords": "3. 原核/真核复制周期全景、末端缩短危机与端粒酶/滚环/D-环变体 id=\"replisome-telomerase-variants\">3. 原核/真核复制周期全景、末端缩短危机与端粒酶/滚环/D-环变体 在大肠杆菌，整场 oriC （约 245 bp，含 3 组 AT-rich 13-mer 易融区与 9-mer DnaA-box）启始按部就班推进：四聚体以上 DnaA·ATP 结"
+ },
+ {
+  "title": "1. 为何 DNA “虽稳却脆弱”：内源化学衰变与外源理化损伤图谱",
+  "href": "chapter-36.html#dna-damage-sources",
+  "keywords": "1. 为何 DNA “虽稳却脆弱”：内源化学衰变与外源理化损伤图谱 id=\"dna-damage-sources\">1. 为何 DNA “虽稳却脆弱”：内源化学衰变与外源理化损伤图谱 基因组的化学脆弱性首先源于 水溶液生理体温下的热力学自发衰变 ，叠加代谢副产物与外界辐射化学攻势： 自发脱氨基（Deamination） ：胞嘧啶（C）水解除氨基变成尿嘧啶（U，这恰是 DNA 坚决放弃用"
+ },
+ {
+  "title": "2. 基因组五大精准修复矩阵：直逆、BER、NER、MMR 与 DSB 急救",
+  "href": "chapter-36.html#repair-systems",
+  "keywords": "2. 基因组五大精准修复矩阵：直逆、BER、NER、MMR 与 DSB 急救 id=\"repair-systems\">2. 基因组五大精准修复矩阵：直逆、BER、NER、MMR 与 DSB 急救 针对不同体量与不同阶段的损伤类型，细胞筑起了五重由简入繁、层层接力的立体防御体系： 第一防线 · 直接逆转修复（Direct reversal，无须切开骨架，一步复原零差错但代价高） ： ① DNA 光"
+ },
+ {
+  "title": "3. 损伤耐受与 SOS 易错跨栏、突变分类编码谱、抑制突变与 Ames 测试",
+  "href": "chapter-36.html#bypass-sos-mutations",
+  "keywords": "3. 损伤耐受与 SOS 易错跨栏、突变分类编码谱、抑制突变与 Ames 测试 id=\"bypass-sos-mutations\">3. 损伤耐受与 SOS 易错跨栏、突变分类编码谱、抑制突变与 Ames 测试 倘若一颗紫外二聚体或苯并芘加合物漏网直到 S 期大军压境，正在狂飙的主力高保真聚合酶（Pol III 或 Pol δ/ε）一头撞上就会当场死机甚至撞碎复制叉！此时细胞被迫启动 损伤耐受（D"
+ },
+ {
+  "title": "1. 同源重组的三大意义、Holliday vs DSB 修复模型与大肠杆菌核心引擎",
+  "href": "chapter-37.html#homologous-recombination",
+  "keywords": "1. 同源重组的三大意义、Holliday vs DSB 修复模型与大肠杆菌核心引擎 id=\"homologous-recombination\">1. 同源重组的三大意义、Holliday vs DSB 修复模型与大肠杆菌核心引擎 DNA 重组依据两段分子所需序列同源程度严分三大门派：① 同源重组（Homologous / General recombination） 要求至少数十至数百 bp 高度相同"
+ },
+ {
+  "title": "2. 位点特异重组（λ 整合酶与鞭毛翻转）及“切-贴 / 拷-贴”跳跃转座子",
+  "href": "chapter-37.html#site-specific-transposition",
+  "keywords": "2. 位点特异重组（λ 整合酶与鞭毛翻转）及“切-贴 / 拷-贴”跳跃转座子 id=\"site-specific-transposition\">2. 位点特异重组（λ 整合酶与鞭毛翻转）及“切-贴 / 拷-贴”跳跃转座子 不同于依赖百 bp 相似碱基随时随机寻找匹配的同源重组， 位点特异重组 只发生在携带特定短同源核心（仅十几 bp）的两枚专属地址之间，且严禁动用 RecA，全靠高度专一的整合酶"
+ },
+ {
+  "title": "1. 转录基本特性与细菌全酶（α₂ββ′ω + σ）结构分工",
+  "href": "chapter-38.html#rnap-prok-structure",
+  "keywords": "1. 转录基本特性与细菌全酶（α₂ββ′ω + σ）结构分工 id=\"rnap-prok-structure\">1. 转录基本特性与细菌全酶（α₂ββ′ω + σ）结构分工 依据中心法则（Central dogma），信息自 DNA 经由 RNA 聚合酶抄写为 RNA，且对于同一基因通常仅择取其中一条作为 模板链（Template / 反义链 antisense / Watson"
+ },
+ {
+  "title": "2. 细菌启动子几何学与转录起始、延伸及双轨终止机制",
+  "href": "chapter-38.html#prok-cycle-termination",
+  "keywords": "2. 细菌启动子几何学与转录起始、延伸及双轨终止机制 id=\"prok-cycle-termination\">2. 细菌启动子几何学与转录起始、延伸及双轨终止机制 利用 DNase I 足迹法（Footprinting） 与突变比对，科学家清晰描绘了典型原核强启动子的黄金构造：坐落于转录起点（+1，通常偏好嘌呤 A/G）上游 −35 bp 处的 −35 区（一致序列 5′"
+ },
+ {
+  "title": "3. 真核三大聚合酶分工、RPB1 CTD“神奇长尾”与 PIC 装配以及古菌桥梁",
+  "href": "chapter-38.html#euk-archaea-transcription",
+  "keywords": "3. 真核三大聚合酶分工、RPB1 CTD“神奇长尾”与 PIC 装配以及古菌桥梁 id=\"euk-archaea-transcription\">3. 真核三大聚合酶分工、RPB1 CTD“神奇长尾”与 PIC 装配以及古菌桥梁 进入细胞核与线粒体彻底隔离开的真核细胞，转录体系复杂度呈数量级跃升：染色体死死缠在核小体组蛋白上；不仅绝无细菌那种自由开关的“多顺反子操纵子”，而是高度专精出 三大分工井然的"
+ },
+ {
+  "title": "1. 与 CTD 耦合的 5′-m⁷G 加帽工程及 3′-Poly(A) 无需模板加尾",
+  "href": "chapter-39.html#capping-tailing-ctd",
+  "keywords": "1. 与 CTD 耦合的 5′-m⁷G 加帽工程及 3′-Poly(A) 无需模板加尾 id=\"capping-tailing-ctd\">1. 与 CTD 耦合的 5′-m⁷G 加帽工程及 3′-Poly(A) 无需模板加尾 在细菌，绝大多数 mRNA 几乎完全不加额外修饰便边转录边上核糖体直接开译（仅 rRNA 与 tRNA 需大量剪切修饰）。而在真核细胞，仅仅由 RNAP II 转录出来的 pre-m"
+ },
+ {
+  "title": "2. 断裂基因的发现、剪接体（snRNP）两步转酯套索、可变剪接与 RNA 编辑",
+  "href": "chapter-39.html#splicing-spliceosome-alternative",
+  "keywords": "2. 断裂基因的发现、剪接体（snRNP）两步转酯套索、可变剪接与 RNA 编辑 id=\"splicing-spliceosome-alternative\">2. 断裂基因的发现、剪接体（snRNP）两步转酯套索、可变剪接与 RNA 编辑 1977 年 Richard Roberts 与 Phillip Sharp（1993 诺贝尔奖）利用 R-环电镜杂交实验（R-loop） 把鸡卵清蛋白基因 DN"
+ },
+ {
+  "title": "3. pre-rRNA/tRNA 加工修饰及划时代的自剪接核酶（Cech I 组与 Altman RNase P）",
+  "href": "chapter-39.html#rrna-trna-ribozymes",
+  "keywords": "3. pre-rRNA/tRNA 加工修饰及划时代的自剪接核酶（Cech I 组与 Altman RNase P） id=\"rrna-trna-ribozymes\">3. pre-rRNA/tRNA 加工修饰及划时代的自剪接核酶（Cech I 组与 Altman RNase P） 除了 mRNA，细胞核和核仁内占据全细胞 RNA 总重逾 90% 的 rRNA 与 tRNA 前体（pre-rRNA / pre-tRNA） 同样得历经极"
+ },
+ {
+  "title": "1. 依赖 RNA 的 RNA 复制（RdRP）与逆转录病毒基因组解剖",
+  "href": "chapter-40.html#rdrp-retrovirus-intro",
+  "keywords": "1. 依赖 RNA 的 RNA 复制（RdRP）与逆转录病毒基因组解剖 id=\"rdrp-retrovirus-intro\">1. 依赖 RNA 的 RNA 复制（RdRP）与逆转录病毒基因组解剖 除了绝大多数DNA生命体之外，病毒世界里庞大且极易诱发人类瘟疫的成员（脊髓灰质炎病毒、流感病毒、SARS-CoV-2 冠状病毒、埃博拉及呼肠孤病毒）根本不经过 DNA 中介，直接在宿主细胞质运行"
+ },
+ {
+  "title": "2. 逆转录酶三大绝活、神奇两连“跳跃”构建双 LTR 与前病毒整合",
+  "href": "chapter-40.html#rt-mechanism-ltr",
+  "keywords": "2. 逆转录酶三大绝活、神奇两连“跳跃”构建双 LTR 与前病毒整合 id=\"rt-mechanism-ltr\">2. 逆转录酶三大绝活、神奇两连“跳跃”构建双 LTR 与前病毒整合 为什么宿主 RNA 聚合酶 II 一旦直接抄写，必定把启动子扔在前面而令新抄出来的基因组缺头少尾越抄越短？逆转录病毒用一项绝顶聪明的拓扑魔术——把 藏在基因组末尾的唯一一段强启动子控制区 U3 与 首端的 "
+ },
+ {
+  "title": "3. 一条前病毒转录本生出 9 蛋白：Tat-TAR、Rev-RRE、蛋白酶与鸡尾酒疗法",
+  "href": "chapter-40.html#hiv-regulation-cocktail",
+  "keywords": "3. 一条前病毒转录本生出 9 蛋白：Tat-TAR、Rev-RRE、蛋白酶与鸡尾酒疗法 id=\"hiv-regulation-cocktail\">3. 一条前病毒转录本生出 9 蛋白：Tat-TAR、Rev-RRE、蛋白酶与鸡尾酒疗法 一旦整进宿主染色体，处于 5′-LTR 里 U3 区的唯一一个启动子 便依靠活化的 T 细胞与巨噬细胞核内本来丰沛的转录因子（NF-κB, NFAT, Sp1, C/EBP"
+ },
+ {
+  "title": "1. 核糖体“巨型核酶”架构、第二遗传密码与 aaRS 双筛校对机制",
+  "href": "chapter-41.html#ribosome-trna-aars",
+  "keywords": "1. 核糖体“巨型核酶”架构、第二遗传密码与 aaRS 双筛校对机制 id=\"ribosome-trna-aars\">1. 核糖体“巨型核酶”架构、第二遗传密码与 aaRS 双筛校对机制 蛋白质生物合成是细胞耗能最为惊人的巨型投资工程（占细菌快速生长消耗总能量的约 80%！）。核心装配机床 核糖体（Ribosome） 在细菌为 70S （30S 小亚基含 16S rRNA + 21 蛋白"
+ },
+ {
+  "title": "2. 极性实证、64 密码子全面破译及 Crick 摇摆（Wobble）配对节约律",
+  "href": "chapter-41.html#genetic-code-wobble",
+  "keywords": "2. 极性实证、64 密码子全面破译及 Crick 摇摆（Wobble）配对节约律 id=\"genetic-code-wobble\">2. 极性实证、64 密码子全面破译及 Crick 摇摆（Wobble）配对节约律 核糖体读本与出链严守双重固定极性：靠兔网织红细胞加放射性 [³H]-Leu 脉冲标记肽段胰蛋白酶切分析证明蛋白从 N-端向 C-端逐个延长 ，而读取 mRNA 则循 5′→3′ 方向 以"
+ },
+ {
+  "title": "3. 原真核翻译三阶段、重编程非典型解码、mRNA 质控与抑制毒素大全",
+  "href": "chapter-41.html#translation-cycle-reprogramming",
+  "keywords": "3. 原真核翻译三阶段、重编程非典型解码、mRNA 质控与抑制毒素大全 id=\"translation-cycle-reprogramming\">3. 原真核翻译三阶段、重编程非典型解码、mRNA 质控与抑制毒素大全 完整蛋白质装配跨越三大精心控速与校对关卡： 起始期（细菌 SD–fMet vs 真核 Cap–Kozak 扫描） ：在原核大肠杆菌，同一个甲硫氨酰合成酶既给延伸用 tRNA_"
+ },
+ {
+  "title": "1. 多肽剪切、折叠助手（HSP70 / PDI / PPI）、化学修饰与自催化蛋白剪接（Intein）",
+  "href": "chapter-42.html#folding-modifications-intein",
+  "keywords": "1. 多肽剪切、折叠助手（HSP70 / PDI / PPI）、化学修饰与自催化蛋白剪接（Intein） id=\"folding-modifications-intein\">1. 多肽剪切、折叠助手（HSP70 / PDI / PPI）、化学修饰与自催化蛋白剪接（Intein） 当刚刚脱离核糖体的全新多肽链游离露面时，它面临五大任务升级改造（分别赋予新功能、精准地址导航、活门调节、加固抗拉力学以及改写免疫/识别界面）： N"
+ },
+ {
+  "title": "2. Blobel 信号肽假说与共翻译 / 翻译后分选高速路（ER、线粒体、核与细菌 Sec）",
+  "href": "chapter-42.html#signal-hypothesis-targeting",
+  "keywords": "2. Blobel 信号肽假说与共翻译 / 翻译后分选高速路（ER、线粒体、核与细菌 Sec） id=\"signal-hypothesis-targeting\">2. Blobel 信号肽假说与共翻译 / 翻译后分选高速路（ER、线粒体、核与细菌 Sec） 一个人体真核细胞内部同时合成着上万种蛋白，它们是如何分毫不差地投递到细胞质、内质网/高尔基体/溶酶体/胞外、线粒体基质、细胞核还是过氧化物酶体？1999 年诺"
+ },
+ {
+  "title": "1. 细菌正负调控逻辑铁三角：lac 协同双控、araBAD 成环变身与 trp 衰减机制",
+  "href": "chapter-43.html#prok-operons-lac-ara-trp",
+  "keywords": "1. 细菌正负调控逻辑铁三角：lac 协同双控、araBAD 成环变身与 trp 衰减机制 id=\"prok-operons-lac-ara-trp\">1. 细菌正负调控逻辑铁三角： lac 协同双控、 araBAD 成环变身与 trp 衰减机制 调控蛋白质从 DNA 到功能的每一级环节都有可能，但因为最早介入就能一劳永逸省去后续全套转录与核糖体巨额能耗，“ 转录起始控制 ”永远是最普遍的主战场。调控蛋白分两"
+ },
+ {
+  "title": "2. 细菌全局应激（双组分系统、核糖体自控）、核糖开关与 CRISPR 抗病毒记忆库",
+  "href": "chapter-43.html#prok-sensors-riboswitch-crispr",
+  "keywords": "2. 细菌全局应激（双组分系统、核糖体自控）、核糖开关与 CRISPR 抗病毒记忆库 id=\"prok-sensors-riboswitch-crispr\">2. 细菌全局应激（双组分系统、核糖体自控）、核糖开关与 CRISPR 抗病毒记忆库 除了三大经典操纵子，原核与植物/真菌还广用极其精炼的极速适应回路： 双组分调节系统（Two-component system，大肠杆菌多达 30 余组） ：跨膜（"
+ },
+ {
+  "title": "3. 真核染色质表观撬锁、反式因子三大基序、GAL/类固醇/RNAi/铁稳态及胚胎发育轴",
+  "href": "chapter-43.html#euk-epigenetics-post-dev",
+  "keywords": "3. 真核染色质表观撬锁、反式因子三大基序、GAL/类固醇/RNAi/铁稳态及胚胎发育轴 id=\"euk-epigenetics-post-dev\">3. 真核染色质表观撬锁、反式因子三大基序、 GAL /类固醇/RNAi/铁稳态及胚胎发育轴 不同于原核细菌“裸露 DNA 在默认状态下本就可随时顺手转录，关键看堵还是拉”（基础态开，靠阻遏），包裹在带满满正电 核小体组蛋白（H2A/H2B/H3/H4） 上压"
+ },
+ {
+  "title": "1. 重组 DNA 克隆五大核心酶、全尺度载体谱系与基因组/cDNA 文库逻辑",
+  "href": "chapter-44.html#cloning-vectors-libraries",
+  "keywords": "1. 重组 DNA 克隆五大核心酶、全尺度载体谱系与基因组/cDNA 文库逻辑 id=\"cloning-vectors-libraries\">1. 重组 DNA 克隆五大核心酶、全尺度载体谱系与基因组/cDNA 文库逻辑 把一段本来不相干的外源 DNA 无缝嫁接进宿主细胞大量扩增复制的 重组 DNA 技术（Recombinant DNA technology） ，有赖细菌自卫机制馈赠给人类最趁手的"
+ },
+ {
+  "title": "2. PCR 热循环风暴、体外定向进化与 DNA/蛋白互作及基因功能敲除敲降",
+  "href": "chapter-44.html#pcr-mutagenesis-interactions",
+  "keywords": "2. PCR 热循环风暴、体外定向进化与 DNA/蛋白互作及基因功能敲除敲降 id=\"pcr-mutagenesis-interactions\">2. PCR 热循环风暴、体外定向进化与 DNA/蛋白互作及基因功能敲除敲降 1983 年 Kary Mullis 凭着热泉细菌耐高温 Taq DNA 聚合酶 发明引爆生命科学工业革命的 聚合酶链式反应（PCR） ：仅靠模板 DNA、一对上下游特异引物"
+ },
+ {
+  "title": "3. 重组工业表达（人胰岛素）、基因组/芯片/蛋白组学、SELEX 与三代基因编辑（CRISPR-Cas9）",
+  "href": "chapter-44.html#expression-omics-selex-crispr",
+  "keywords": "3. 重组工业表达（人胰岛素）、基因组/芯片/蛋白组学、SELEX 与三代基因编辑（CRISPR-Cas9） id=\"expression-omics-selex-crispr\">3. 重组工业表达（人胰岛素）、基因组/芯片/蛋白组学、SELEX 与三代基因编辑（CRISPR-Cas9） 依靠基因工程高效生产救命蛋白（构建囊括强启动子、原核 SD/真核 Kozak、终止密码兼带 His/GST 纯化标签的表达载体，利用 染色体"
  }
 ]

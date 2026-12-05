@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第37章 DNA 重组与转座 · 生物化学</title>
+<link rel="canonical" href="https://biochem.chemistryatlas.xyz/chapter-37.html">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="content.css">
+<link rel="stylesheet" href="biochem-labs.css">
+</head>
+<body>
+<header class="topbar">
+<a class="brand" href="index.html"><span class="mark">B</span><span>生物化学 · Memory Atlas</span></a>
+<label class="search">⌕ <input id="global-search" placeholder="搜索笔记、中文名或英文名…"><kbd>⌘ K</kbd></label>
+<button id="theme">◐</button>
+</header>
+<aside class="sidebar">
+<nav>
+<p class="nav-label">自学空间</p>
+<a href="index.html">◫　学习总览</a>
+<a href="lesson-01.html">01　章节学习</a>
+<a href="recall.html">↻　主动回忆</a>
+<a href="practice.html">✓　练习中心</a>
+<a href="terms.html">Aa　双语词条库</a>
+<p class="nav-label">当前章节</p>
+<a href="chapter-02.html">02　氨基酸</a>
+<a href="chapter-03.html">03　蛋白质的结构</a>
+<a href="chapter-04.html">04　蛋白质的功能</a>
+<a href="chapter-05.html">05　性质与研究方法</a>
+<a href="chapter-06.html">06　核苷酸</a>
+<a href="chapter-07.html">07　核酸的结构与功能</a>
+<a href="chapter-08.html">08　核酸的性质与研究方法</a>
+<a href="chapter-09.html">09　酶学概论</a>
+<a href="chapter-10.html">10　酶动力学</a>
+<a href="chapter-11.html">11　酶的催化机制</a>
+<a href="chapter-12.html">12　核酶</a>
+<a href="chapter-13.html">13　酶活性的调节机制</a>
+<a href="chapter-14.html">14　维生素与辅酶</a>
+<a href="chapter-15.html">15　酶的应用及研究方法</a>
+<a href="chapter-16.html">16　糖类</a>
+<a href="chapter-17.html">17　脂质与生物膜</a>
+<a href="chapter-18.html">18　激素与信号转导</a>
+<a href="chapter-19.html">19　代谢总论</a>
+<a href="chapter-20.html">20　生物能学</a>
+<a href="chapter-21.html">21　生物氧化与氧化磷酸化</a>
+<a href="chapter-22.html">22　消化与吸收</a>
+<a href="chapter-23.html">23　糖酵解</a>
+<a href="chapter-24.html">24　柠檬酸循环（TCA）</a>
+<a href="chapter-25.html">25　磷酸戊糖途径（PPP）</a>
+<a href="chapter-26.html">26　糖异生</a>
+<a href="chapter-27.html">27　光合作用</a>
+<a href="chapter-28.html">28　糖原代谢</a>
+<a href="chapter-29.html">29　脂肪、磷脂与糖脂代谢</a>
+<a href="chapter-30.html">30　脂肪酸代谢</a>
+<a href="chapter-31.html">31　胆固醇代谢</a>
+<a href="chapter-32.html">32　氨基酸代谢</a>
+<a href="chapter-33.html">33　核苷酸代谢</a>
+<a href="chapter-34.html">34　代谢整合与稳态调控</a>
+<a href="chapter-35.html">35　DNA 复制</a>
+<a href="chapter-36.html">36　DNA 损伤、修复与突变</a>
+<a class="active" href="chapter-37.html">37　DNA 重组与转座</a>
+<a href="chapter-38.html">38　DNA 转录</a>
+<a href="chapter-39.html">39　转录后加工</a>
+<a href="chapter-40.html">40　RNA 复制与逆转录病毒</a>
+<a href="chapter-41.html">41　蛋白质生物合成（翻译）</a>
+<a href="chapter-42.html">42　翻译后加工与分选</a>
+<a href="chapter-43.html">43　基因表达调控</a>
+<a href="chapter-44.html">44　分子生物学技术（全章收官）</a>
+</nav>
+<div class="privacy"><b>●　私人知识库</b><small>仅所有者可访问</small></div>
+</aside>
+<main class="workspace article">
+<a class="back" href="lesson-01.html">← 返回章节学习</a>
+<header class="article-head">
+<p class="eyebrow">CHAPTER 37 · DNA RECOMBINATION</p>
+<h1>DNA 重组：Holliday 模型与 DSB 修复、RecBCD/RecA/RuvABC 分子机器、λ 整合与跳跃转座子</h1>
+<p>如果只有忠实复制与严密修补，基因组就会永远冻僵在绝对保守之中而丧失演化与急救双链断裂的高阶潜能。生命借助 DNA 重组在看似稳固的双螺旋之间架起受控的互换立交桥——它既能在减数分裂精准搓出全新等位基因组合、拼合人类数百万种免疫球蛋白抗体库，更能利用同源姐妹模板完美无损地修补双链断裂，亦驱动了 Barbara McClintock 早年凭玉米斑粒预言、震惊遗传学界的跳跃转座子。本章深入剖开细菌同源重组的完整蛋白流水线（RecBCD、RecA、RuvAB、RuvC）、λ 噬菌体特异位点整合与反转，以及从 IS 元件到逆转录转座子的“切-贴”与“拷-贴”两大移动化学。</p>
+<div><span>Holliday 连接体</span><span>RecBCD 与 Chi 序列</span><span>RecA 链入侵</span><span>RuvAB / RuvC</span><span>λ 整合酶</span><span>转座子 Cut/Copy-Paste</span></div>
+</header>
+
+<section>
+<h2 id="homologous-recombination">1. 同源重组的三大意义、Holliday vs DSB 修复模型与大肠杆菌核心引擎</h2>
+<p>DNA 重组依据两段分子所需序列同源程度严分三大门派：① <strong>同源重组（Homologous / General recombination）</strong>要求至少数十至数百 bp 高度相同序列（几乎全序列一致），主导减数分裂交叉互换、拯救卡死复制叉和修补致命双链断裂；② <strong>位点特异重组（Site-specific recombination）</strong>仅依赖十几个碱基的特定短识别位点，完全靠专用蛋白穿针引线（如 λ 噬菌体整合、沙门氏菌鞭毛相变、脊椎动物免疫球蛋白 V(D)J 重排）；③ <strong>转座重组（Transposition）</strong>几乎完全不需要靶序列任何同源性，在转座酶操刀下从染色体一处“跳”往全基因组任意随机角落。</p>
+<p>1964 年 Robin Holliday 提出标志性交叉四链中间体——<strong>Holliday 连接体（Holliday junction，HJ，已被电镜和三维晶体彻底拍证）</strong>：两条同源双螺旋各裂一条同极性单链交叉配对形成四向叉（包含异源双链杂合区 <strong>Heteroduplex</strong>），随后交叉点可双向滑动扩张即<strong>分支迁移（Branch migration）</strong>；若旋转展开成平面十字后分别按水平轴（产出不互换两翼基因的 <strong>Patch 补丁产物</strong>）或垂直轴（产出两侧翼标记真正大跨度交换的 <strong>Splice 经典重组产物</strong>）一刀剪开，精准决定基因重排格局！随后针对绝大多数自然事件（尤其细胞双链断裂）实际由双断发端，Szostak 等建立了更贴近真实生理的<strong>双链断裂修复模型（DSB repair model）</strong>：受损断裂分子两头先切削出 3′-悬空单链，强行“入侵”完好同源兄弟双链并顺便抄录补全缺口，建起两道先后排布的<strong>双 Holliday 连接体（Double HJ）</strong>并在解析后完成无损修复。</p>
+<div class="figure-card"><img src="assets/37-holliday-model.webp" alt="Holliday同源重组经典模型展示四链交叉体形成、异构翻转以及横切补丁和竖切互换拼接两类完全不同遗传产物"><p>Holliday 模型分水岭：四向交叉构象经过空间异构展开后，选择横劈只改小段局部异源（Patch）而不动两翼基因；唯有竖劈才能带来经典减数分裂互换两翼等位基因（Splice）。</p></div>
+<div class="figure-card"><img src="assets/37-dsb-repair-model.webp" alt="Szostak双链断裂（DSB）修复模型：切削露出3'单链侵入完好姐妹染色体形成D环、修复合成再产生双Holliday接头的全过程"><p>现代标准 DSB 修复模板：一旦染色体断成两截，就主动修短 5′ 端露出 3′ 突刺插入完好拷贝借用模版抄补，稳建双 Holliday 连接体彻底复原而不丢一个碱基。</p></div>
+<p>大肠杆菌已把同源重组主力 <strong>RecBCD 途径</strong>的每一个齿轮拆解得毫厘毕现：</p>
+<ol>
+<li><strong>预处理造 3′-单链抓手——多功能马达 RecBCD 与 Chi 热点切换</strong>：RecBCD 复合体坐拥高达五种绝活（外切酶 V、解旋酶、内切酶、ATP 酶、ssDNA 外切酶）。当它遇上裸露断端双链时，凭借强大的 ATP 依赖解旋酶疯狂冲刺兼顺手把两条链全嚼碎；奇迹在于一旦在 DNA 上撞见特定 8 碱基序列——<strong><em>Chi</em> 位点（5′-GCTGGTGG-3′，大肠杆菌基因组约每 5,000 bp 即设一个路标）</strong>，RecBCD 瞬间变性卸掉（或灭活）RecD 亚基并大幅切换酶谱：停止拆毁 3′ 链而专一加强切碎 5′ 链！于是立即在 <em>Chi</em> 之后拉出一条长长光洁、蓄势待发的 <strong>3′-单链尾巴</strong>，直接交接招募下游核心蛋白！</li>
+<li><strong>三链搜寻与侵入引擎——RecA 核蛋白细丝</strong>：仅 38 kDa（352 残基）的奇才蛋白 <strong>RecA</strong>（真核对应为 <strong>RAD51</strong>）以每分子盖住 4–6 nt、沿 <strong>5′→3′ 方向极性协同聚集</strong>裹紧那条 3′-ssDNA 筑成螺旋状激活丝状体（不仅执行链入侵还是前章引发 LexA 自切的 SOS 辅蛋白酶！）。只要周围双链内有 <strong>&ge;50 bp 高度同源序列</strong>且备有游离端，RecA 细丝即把靶双链一把抱进深沟形成<strong>三链 DNA 中间体</strong>快速滑动扫描对标，一旦完全匹配便水解 ATP 驱出原本旧配对链，完成<strong>同源链交换（Strand exchange）</strong>！（若是质粒单链缺口重组而非 DSB，细菌还配备了由 RecJ、RecQ 解旋酶和 RecFOR 搭档替代 RecBCD 喂给 RecA 的 <strong>RecF/RecE 辅助通道</strong>。）</li>
+<li><strong>分支推进马达 RuvAB 与终结剪切酶 RuvC</strong>：单链互换筑成 Holliday 连接体后，一个 <strong>RuvA 四聚体</strong>紧锁十字交叉中央将四臂扁平撑开，两侧挂上两个六聚体环状 ATPase 推进马达 <strong>RuvB</strong> 向同一方向狂拉单链，高速推进<strong>分支迁移</strong>！滑行中一旦遇上常见四碱基对称热区 <strong>5′-(A/T)TT↓(G/C)-3′</strong>，二聚体解结酶 <strong>RuvC</strong> 立刻从左右对角同时剪断两股配对链，再由 DNA 连接酶轻巧缝合收官！</li>
+</ol>
+<div class="figure-card"><img src="assets/37-recbcd-chi.webp" alt="RecBCD复合体从双链断端出发狂切推进，遭遇Chi序列5'-GCTGGTGG-3'后抛弃/转换亚基切换为专一暴露3'端单链并装配RecA"><p>遇路牌瞬间变身的 RecBCD：碰到 5′-GCTGGTGG-3′ (Chi) 前疯狂毁灭两链兼作免疫扫清外敌；撞见自家基因路标 Chi 立即止切 3′ 链，专门铺平单链通道恭迎 RecA 入驻。</p></div>
+<div class="figure-card"><img src="assets/37-reca-strand-exchange.webp" alt="RecA蛋白协同裹覆ssDNA形成螺旋细丝并与同源双链组成三链体消耗ATP推进单链置换"><p>RecA 三链对标交换机：把外来单链拉进螺旋骨架，强迫双链临时掰开进行三链测序配对，成功匹配后由 ATP 水解单向推动把老伙伴挤出去。</p></div>
+<div class="figure-card"><img src="assets/37-ruvab-hj.webp" alt="RuvA四聚体中心锚定Holliday十字接头配合左右两台RuvB六聚环马达协同高速拉动分支迁移"><p>专业分支拖拉机 RuvAB：RuvA 把紧皱的四岔路口摊平呈标准直角广场，左右两圈强力 ATP 马达 RuvB 同向咬合拉拽使交换杂合区向目标推进。</p></div>
+<div class="figure-card"><img src="assets/37-ruvc-resolvase.webp" alt="二聚体解结酶RuvC识别特定四碱基对称基序同步剪断十字连接体相对两条链完成同源重组释放"><p>完美落幕的剪刀手 RuvC：随 RuvAB 迁移滑至高发基序 5′-(A/T)TT(G/C)-3′ 时即刻精准下剪，将双十字彻底分拆回两条独立健全的双螺旋。</p></div>
+</section>
+
+<section>
+<h2 id="site-specific-transposition">2. 位点特异重组（λ 整合酶与鞭毛翻转）及“切-贴 / 拷-贴”跳跃转座子</h2>
+<p>不同于依赖百 bp 相似碱基随时随机寻找匹配的同源重组，<strong>位点特异重组</strong>只发生在携带特定短同源核心（仅十几 bp）的两枚专属地址之间，且严禁动用 RecA，全靠高度专一的整合酶/重组酶一肩挑起认位点、共价切接、微量分支滑动和闭环解脱：</p>
+<ul>
+<li><strong>双向序列排布的几何必然结果</strong>：当同一条 DNA 分子上的两个特异重排位点排列呈<strong>同向重复（Direct repeats）</strong>，重组一刀必然<strong>整段环切删除（Deletion）</strong>夹在中间的 DNA（如现代基因编辑黄金工具 <strong>Cre-loxP</strong> 在同向 loxP 间直接精准敲除靶外显子！）；反之当两个位点呈<strong>反向倒置重复（Inverted repeats）</strong>，重组则将中间整条 DNA 原地<strong>180° 颠倒翻转（Inversion）</strong>——经典案例如<strong>鼠伤寒沙门氏菌鞭毛相变（Flagellar phase variation）</strong>：由 Hin 重组酶翻转夹在反向重复 <em>hix</em> 间的启动子开关，一边打开 H2 鞭毛顺带产阻遏蛋白锁死 H1 基因，翻过去则只让另一侧 H1 鞭毛表达从而巧妙躲避宿主免疫追杀！</li>
+<li><strong>λ 噬菌体融入宿主基因组与共价机制</strong>：当 λ 噬菌体选择温和溶原潜伏时，携带 <em>attP</em>（POP′ 约 240 bp）的噬菌体圆环在噬菌体编码的<strong>整合酶（Int，类 Topo I 通过活性位点酪氨酸 Tyr-OH 暂时共价抓紧切口 3′-P 零能量损耗保存磷酸二酯键！）</strong>与宿主<strong>整合宿主因子（IHF，强弯折 DNA）</strong>帮助下，精准插入大肠杆菌染色体上同样含 15 bp 核心 “O” 的 <em>attB</em>（BOB′）位点无缝合并为 <em>attL</em>（BOP′）和 <em>attR</em>（POB′）原噬菌体；一旦宿主岌岌可危（如引发 SOS 警报），噬菌体加表达小辅助蛋白 <strong>Xis（切除酶）</strong>联手 Int + IHF 精准走完完美逆路切出自由环裂解宿主逃生！</li>
+</ul>
+<div class="figure-card"><img src="assets/37-lambda-integration.webp" alt="λ噬菌体attP与细菌attB在Int与宿主因子IHF协作下位点特异合并成原噬菌体；需要离开时必须再加Xis共同切割逆转退出"><p>精准无漏的穿梭阀门：唯有噬菌体 Int 配合宿主 IHF 方能单向插进染色体（Int 借酪氨酸共价保存能量无需任何 ATP！）；欲想反方向精准切出则必须另行动员关键开关蛋白 Xis。</p></div>
+<p>最后，诺贝尔奖得主 Barbara McClintock 早在上世纪 40 年代通过对玉米果皮斑点遗传的深邃洞察便断定：基因并非死死钉在染色体一动不动的珠子，基因组内部充斥着能自主拔根迁移的<strong>转座遗传元件（Transposable elements，转座子）</strong>。从结构与搬迁机理，自然界活跃转座子清晰划出两大营垒：</p>
+<ul>
+<li><strong>细菌四大 DNA 转座阶梯</strong>：① 最简单的<strong>插入序列（IS 元件，700–1500 bp）</strong>两端夹着 10–40 bp 反向末端重复（TIR），内部只编码唯一一位负责拔根跳槽的<strong>转座酶（Transposase）</strong>；② <strong>简单转座子（如 Tn3）</strong>额外捎带上耐药基因及辅助蛋白解离酶（Resolvase）；③ <strong>复合转座子（Composite transposon，如 Tn5/Tn10）</strong>干脆用左右各一个 IS 元件把中间带有猛烈抗生素抗性基因（四环素/卡那霉素抗性）的独立大区段夹起来并肩整体大迁徙；④ 甚至把整个病毒变成跳跃分子的 <strong>Mu 噬菌体</strong>。注意转座酶几乎总是往靶位点劈出一段<strong>错位交错双链切口（Staggered cut）</strong>再填平缝隙，因此几乎所有转座子落地左右必然伴随一对 4–12 bp 的<strong>正向靶位点重复（TSD 脚印）</strong>！</li>
+<li><strong>机械模式分家：“剪切–粘贴（Cut-and-paste / 简单保守型）” vs “复制–粘贴（Copy-and-paste / 复制型）”</strong>：简单保守转座（如细菌 IS10、玉米经典 <strong><em>Ac/Ds</em> 系统</strong>——其中 <em>Ac</em> 自带完整转座酶能自己动，内部缺失损坏的 <em>Ds</em> 必须依赖同细胞另一条染色体上 <em>Ac</em> 借出转座酶才跳得动导致斑斓彩色斑点玉米！以及果蝇 P 元件）把原位基因整块切走插去新家，原地只留下空缺断裂等待修复；而复制型转座（如 Tn3）及真核占比极其惊人的<strong>逆转录转座子（Retrotransposons）</strong>（无论带长末端重复 <strong>LTR</strong> 如酵母 Ty/果蝇 copia——似缺包膜蛋白 <em>env</em> 的内源逆转录病毒；还是无 LTR 的人类大宗 <strong>LINE/SINE-Alu</strong> 占了人类 DNA 总长逾 40%！）先把自己转录成 <strong>RNA 中间体</strong>，再用<strong>逆转录酶</strong>逆回新 cDNA 拷进新地址——原老家拷贝安然无恙、全基因组拷贝数则步步倍增！</li>
+</ul>
+<div class="figure-card"><img src="assets/37-bacterial-transposons.webp" alt="细菌四大类可移动DNA家族对比：仅编码转座酶的极简IS元件、附抗药和解离酶的简单Tn、两IS夹心抗药基因的复合转座子以及Mu噬菌体"><p>原核移动基因武器库：由最瘦小的纯自私“剪贴工具包” IS 元件不断串联拼装，演进为专门在细菌群落疯狂跨物种播撒多重耐药基因的 Tn 复合重装车！</p></div>
+<div class="figure-card"><img src="assets/37-cut-and-paste.webp" alt="剪切粘贴直接转座机制：切离转座元件并对靶DNA做交错缺口连接，靠DNA聚合酶补平缺口在左右留下标志性靶位点正向重复"><p>剪切–粘贴直跳流程：转座酶制造交错切口插进新位点后由宿主聚合酶填补两翼空缺——这步补齐不仅封稳接缝，顺便给每个落脚点打上一对一模一样的正向重复“足印”。</p></div>
+<div class="figure-card"><img src="assets/37-euk-transposons.webp" alt="真核两类移动元件机理对决：(a) DNA转座子直接拔切迁移；(b) 逆转录转座子先转录成RNA再逆转录为cDNA复制插进新位置使拷贝翻倍"><p>原件搬家 vs 印章复印：左侧 DNA 转座子只搬家不加量；右侧逆转录转座子（含人类基因里百万份拷贝的 Alu 与 LINE-1）先抄成 RNA 再逆变回 DNA 插入别处，推动基因组剧烈膨胀与创新。</p></div>
+
+<div class="compare-table-wrap"><table class="compare-table">
+<thead><tr><th>重组大类与关键体系</th><th>序列同源要求与标志中间体</th><th>核心催化引擎与生物学代表意义</th></tr></thead>
+<tbody>
+<tr><td><b>同源重组 (HR)</b></td><td>&ge;50 bp 高度同源；形成 <strong>Holliday 接头 (HJ)</strong></td><td>细菌 <strong>RecBCD</strong>（遇 <em>Chi</em> 露 3′-ssDNA）、<strong>RecA</strong>（真核 RAD51）、<strong>RuvAB/RuvC</strong>；用于减数分裂互换与无错 DSB 修复</td></tr>
+<tr><td><b>位点特异重组</b></td><td>10–30 bp 专属识别短序列；无链大量错配</td><td><strong>λ 整合酶 Int + IHF</strong>（整合）加 <strong>Xis</strong>（切离）；沙门氏菌 Hin（倒位）；免疫 V(D)J 与工具 Cre-loxP</td></tr>
+<tr><td><b>DNA 转座 (切-贴)</b></td><td>无需靶序列同源；左右必然留存 <strong>TSD 正向重复足印</strong></td><td><strong>转座酶（Transposase）</strong>对 TIR 操作；含 IS 元件、复合耐药转座子、玉米 <em>Ac/Ds</em> 与果蝇 P 元件</td></tr>
+<tr><td><b>逆转录转座 (拷-贴)</b></td><td>无需同源；先变 <strong>RNA 中间体</strong> 留原拷再倍增新拷</td><td>自携逆转录酶及整合酶（LTR 类 Ty/Copia 与非 LTR 类 LINE/SINE 占据人类近半 DNA 总量）</td></tr>
+</tbody></table></div>
+</section>
+
+<section class="next-step">
+<p class="eyebrow">CONTINUITY</p>
+<h2>知识衔接与巩固</h2>
+<p>梳理完本章分子机制、高清示意图与对照总表后，建议立刻完成章节测验核验掌握度。</p>
+<a class="primary" href="chapter-38.html">进入第38章 →</a>
+</section>
+<section id="chapter-quiz">
+<h2>章节测验</h2>
+<p><a href="https://quiz.chemistryatlas.xyz/index.html?quiz=BIOC-L37">第37章测验：DNA 重组与转座机制（22题） →</a></p>
+<p>涵盖分子化学原理、复合物结构分工、遗传/生化实验证据分析及调控网络计算，交卷即附详尽逐题解析。</p>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,631 @@
+{
+  "id": "BIOC-L36",
+  "title": "DNA 损伤、修复与突变",
+  "description": "对应第36章笔记的22题练习：脱氨基/脱嘌呤/UV 二聚体/ROS 损伤、光复活与自杀蛋白 MGMT、BER 翻碱基与 NER 着色性干皮病、半甲基化引导 MMR、NHEJ、RecA-LexA SOS 反应、互变异构与嵌合移码及 Ames 测试。",
+  "subject": "biochemistry",
+  "chapter": "Chapter 36 · DNA 损伤、修复与突变",
+  "version": "1.0.0",
+  "totalPoints": 28,
+  "selection": {
+    "mode": "fixed"
+  },
+  "sources": [
+    {
+      "title": "DNA 损伤、修复与突变 · Chemistry Atlas 笔记",
+      "url": "https://biochem.chemistryatlas.xyz/chapter-36.html",
+      "role": "章节知识体系"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "type": "single-choice",
+      "question": "正常体温水溶液中极易发生碱基自发水解脱氨基，以下哪种碱基脱氨基后会直接化身为 DNA 天生合法成员而彻底躲过 UDG 等尿嘧啶识别系统、成为人类基因组突变热点？",
+      "points": 1,
+      "explanation": "C→U 可轻松被 UDG 揪出；唯有 5mC 脱氨变成合法胸腺嘧啶 T，导致 CpG 岛经常发生 G:5mC 演变为永久 G:C→A:T 热点突变。",
+      "difficulty": "medium",
+      "tags": [
+        "自发化学损伤"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "胞嘧啶（C → U）"
+        },
+        {
+          "id": "B",
+          "text": "腺嘌呤（A → 次黄嘌呤）"
+        },
+        {
+          "id": "C",
+          "text": "表观修饰后的 **5-甲基胞嘧啶（5mC → 直接变胸腺嘧啶 T）**"
+        },
+        {
+          "id": "D",
+          "text": "鸟嘌呤（G → 黄嘌呤）"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "q002",
+      "type": "single-choice",
+      "question": "胎盘哺乳动物（包括人类）演化过程中意外彻底丢失了哪一种能在蓝光/近紫外照射下无需切割主链即可“直接一步拆开紫外线胸腺嘧啶二聚体”的修复酶，导致我们只能全凭多步复杂 NER 防晒伤致癌？",
+      "points": 1,
+      "explanation": "鱼类、植物、两栖类与真菌普遍自带光解酶一照日光即刻光复活二聚体；唯有胎盘哺乳动物丢失，因此人类极怕紫外晒伤。",
+      "difficulty": "easy",
+      "tags": [
+        "直接修复"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "MGMT（O⁶-甲基鸟嘌呤甲基转移酶）"
+        },
+        {
+          "id": "B",
+          "text": "DNA 光解酶（Photolyase）"
+        },
+        {
+          "id": "C",
+          "text": "尿嘧啶糖苷酶（UDG）"
+        },
+        {
+          "id": "D",
+          "text": "DNA 连接酶 IV"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q003",
+      "type": "single-choice",
+      "question": "专责修理强诱变烷化剂造成的 O⁶-甲基鸟嘌呤的转移酶（MGMT）常被称为“自杀酶（Suicide enzyme）”，其原因在于？",
+      "points": 1,
+      "explanation": "无需断链兼绝对零差错，但每一个甲基抢夺就得牺牲掉整整一个全新的蛋白分子（高消耗换高速度）。",
+      "difficulty": "medium",
+      "tags": [
+        "MGMT自杀修复"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "每次修复必定把整段双链 DNA 一并切碎"
+        },
+        {
+          "id": "B",
+          "text": "它只能亲自用自身活性口袋的半胱氨酸（Cys）把那个有毒甲基共价夺过来贴死在自己身上，换取 DNA 一步干净复原的同时该酶分子永久报废失活"
+        },
+        {
+          "id": "C",
+          "text": "它会诱导细胞马上凋亡"
+        },
+        {
+          "id": "D",
+          "text": "它在强酸里瞬间沉淀"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q004",
+      "type": "single-choice",
+      "question": "碱基切除修复（BER）在遇到单个变质小碱基（例如 C 脱氨生成的 U、或氧化损伤的 8-oxo-G）时，第一步由特异 DNA N-糖苷酶施展的标志性结构动作是？",
+      "points": 1,
+      "explanation": "UDG 弯折 DNA 把错误 U 甩出来剪除糖苷键造出 AP 位点，随手交 APE1 断主链配 Pol β/连接酶 III 精准打补丁。",
+      "difficulty": "medium",
+      "tags": [
+        "BER机理"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "在损伤左右同时切下约 28 个核苷酸大片"
+        },
+        {
+          "id": "B",
+          "text": "把那颗单一受损碱基从紧密的双螺旋内部整颗向“外侧翻转（Base flipping）”180° 揪入酶口袋剪下，留下裸露 AP 位点"
+        },
+        {
+          "id": "C",
+          "text": "强行激活 RecA 发动 SOS"
+        },
+        {
+          "id": "D",
+          "text": "召唤 Ku70/Ku80 直接焊合"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q005",
+      "type": "single-choice",
+      "question": "遗传性极度怕晒且童年即爆发千倍以上皮肤癌风险的常染色体隐性绝症——着色性干皮病（Xeroderma pigmentosum, XP），其分子致病根源在于哪一套核心修复通路中的蛋白（如 XPA–XPG）发生失活？",
+      "points": 1,
+      "explanation": "XP 患者全靠 NER 补救晒伤却因 XPC/XPA/XPB/XPD/XPF/XPG 等失灵，大块 TT 二聚体无法剥除狂诱突变成癌。",
+      "difficulty": "easy",
+      "tags": [
+        "NER与临床"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "错配修复（MMR）"
+        },
+        {
+          "id": "B",
+          "text": "核苷酸切除修复（NER，人类唯一消除 UV 二聚体与苯并芘等大块双螺旋扭曲加合物的主力防线）"
+        },
+        {
+          "id": "C",
+          "text": "碱基切除修复（BER）"
+        },
+        {
+          "id": "D",
+          "text": "非同源末端连接（NHEJ）"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q006",
+      "type": "single-choice",
+      "question": "在细菌的大肠杆菌核苷酸切除修复（NER）中，负责把含有紫外线二聚体或大加合物的整条损伤短带从 3′ 侧第 4 nt 与 5′ 侧第 7 nt 精确双刀剪下来的复合体是？",
+      "points": 1,
+      "explanation": "记住 UvrA 定位、UvrB 留守兼剪 3′ 端、UvrC 剪 5′ 端、UvrD 解旋清场、Pol I 补齐的标准顺序。",
+      "difficulty": "medium",
+      "tags": [
+        "细菌NER"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "MutS–MutL–MutH"
+        },
+        {
+          "id": "B",
+          "text": "UvrB–UvrC（由 UvrA₂B 探路发现扭曲留下 UvrB 召唤 UvrC 双刀切下 ~12–13 nt 片段由 UvrD 扯走）"
+        },
+        {
+          "id": "C",
+          "text": "Pol β 与 XRCC1"
+        },
+        {
+          "id": "D",
+          "text": "RecBCD 复合体"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q007",
+      "type": "single-choice",
+      "question": "错配修复（MMR）面临的根本难题是“双螺旋两条都是纯正天然碱基，到底哪一条才是抄错的新合成坏链？”。大肠杆菌依靠 MutH 精准锁定的绝对可靠时间差路标是？",
+      "points": 1,
+      "explanation": "MutS 辨错 → 挽 MutL → 激活 MutH 定位邻近未甲基化的 `GATC` 子链切开 → UvrD 与外切酶一路剥过错配再由 Pol III 重写！",
+      "difficulty": "easy",
+      "tags": [
+        "MMR母子鉴别"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "新链总是比母链缺少 5′-磷酸"
+        },
+        {
+          "id": "B",
+          "text": "刚合成出炉的新生子链尚未被 Dam 甲基化酶及时在 `GATC` 序列贴上甲基标签（处于**半甲基化窗口**，MutH 专为剪开未甲基的新链！）"
+        },
+        {
+          "id": "C",
+          "text": "母链含有较多 U 碱基"
+        },
+        {
+          "id": "D",
+          "text": "新链全部处于 Z-DNA 构象"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q008",
+      "type": "single-choice",
+      "question": "面对细胞质和核内最为凶险的染色体**双链断裂（DSB）**，未进入 S 期缺乏姐妹染色单体的哺乳动物体细胞主要启动的快捷（哪怕易掉几颗边缘碱基产生小缺失也在所不惜）急救拼合途径是？",
+      "points": 1,
+      "explanation": "虽然 NHEJ 会丢一两个碱基易错，但它能在分钟级迅速粘回断臂防止整个染色体大碎块在分裂期丢失致死！",
+      "difficulty": "easy",
+      "tags": [
+        "DSB NHEJ"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "光复活直接逆转"
+        },
+        {
+          "id": "B",
+          "text": "非同源末端连接（NHEJ：由 Ku70/80 环套断端联同 DNA-PKcs 与 XRCC4/连接酶 IV 迅速缝合）"
+        },
+        {
+          "id": "C",
+          "text": "碱基切除修复 BER"
+        },
+        {
+          "id": "D",
+          "text": "跨损伤 Pol V"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q009",
+      "type": "single-choice",
+      "question": "大肠杆菌一旦遭遇重创停下复制叉并露出一大片单链 DNA 时，将触发著名的“以高突变率换取一线活路”的 **SOS 应急反应**。该反应解除所有 20 多种救急基因封闭开关的核心分子机理是？",
+      "points": 1,
+      "explanation": "平时 LexA 死堵全线 SOS 基因；危机时 RecA+ssDNA 激发 LexA 自尽解体，全线放出 UvrAB 与低保真跨损伤 Pol V 拼命过关！",
+      "difficulty": "medium",
+      "tags": [
+        "SOS响应机制"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "LexA 主动磷酸化开启转录"
+        },
+        {
+          "id": "B",
+          "text": "单链 DNA 激活 **RecA 蛋白化身为辅助蛋白酶（Coprotease）**，诱使阻遏蛋白 **LexA 发生自身切割解体**并切活 UmuD′ 组成易错 **Pol V (UmuD′₂C)** 越障"
+        },
+        {
+          "id": "C",
+          "text": "DnaA 强行重启第二个原点"
+        },
+        {
+          "id": "D",
+          "text": "RNAP 放弃所有启动子直接合成蛋白"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q010",
+      "type": "single-choice",
+      "question": "5-溴尿嘧啶（5-BU）等经典化学诱变剂虽然外观长得极为近似天然胸腺嘧啶，却频繁造成 A:T 与 G:C 互相发生转换突变的化学分子根源在于？",
+      "points": 1,
+      "explanation": "溴原子强烈的拉电子诱导效应极大拉高了烯醇互变异构比率，使 5-BU 成为极具杀伤力的碱基置换诱变剂。",
+      "difficulty": "medium",
+      "tags": [
+        "互变异构诱变"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "5-BU 可以直接暴力切断磷酸二酯键"
+        },
+        {
+          "id": "B",
+          "text": "极高频率地从常规酮式（配 A）互变异构跳变为稀有的**烯醇式（像 C 般稳健与 G 形成三氢键）**，诱导下一轮复制错插换对"
+        },
+        {
+          "id": "C",
+          "text": "5-BU 只能专一攻击线粒体"
+        },
+        {
+          "id": "D",
+          "text": "5-BU 使连接酶彻底失效"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q011",
+      "type": "single-choice",
+      "question": "原黄素（Proflavin）、吖啶橙及溴化乙锭等带平面多环结构的化学分子主要诱发的特异性遗传突变类型，及其背后的空间物理机理是？",
+      "points": 1,
+      "explanation": "扁平芳环卡进堆叠阶梯撑大双倍距离令聚合酶阅读出错从而产生 +1 / −1 插入缺失。",
+      "difficulty": "easy",
+      "tags": [
+        "嵌合剂移码"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "只产生无害的同义转换"
+        },
+        {
+          "id": "B",
+          "text": "垂直**嵌插（Intercalation）**于相邻碱基对疏水堆积间隙撑大 0.68 nm，诱骗聚合酶滑步塞入或漏掉单个碱基，导致毁灭性的**移码突变（Frameshift）**"
+        },
+        {
+          "id": "C",
+          "text": "仅仅引发单碱基 C→U 脱氨"
+        },
+        {
+          "id": "D",
+          "text": "破坏组蛋白乙酰化"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q012",
+      "type": "single-choice",
+      "question": "某突变体本身某基因第 50 位编码酪氨酸的 `UAC` 已突变为终止密码子 `UAG` 而提前截短；但随后在**另一条全然不同的 tRNA 基因**发生反密码子突变（`5′-CUA-3′` 却仍能照常加载酪氨酸），从而让原本断掉的蛋白神奇地重新合成出完整活性蛋白！这种现象严谨地称为？",
+      "points": 1,
+      "explanation": "原错误 DNA 点位毫发未动、却被另一位点的第二个突变抵消拯救回野生表型称“抑制突变”；跨到不同基因上的阻遏 tRNA 即基因间抑制。",
+      "difficulty": "medium",
+      "tags": [
+        "抑制突变辨析"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "回复突变（Reverse mutation）"
+        },
+        {
+          "id": "B",
+          "text": "基因间抑制突变（Intergenic suppressor mutation）"
+        },
+        {
+          "id": "C",
+          "text": "基因内抑制突变"
+        },
+        {
+          "id": "D",
+          "text": "中性沉默突变"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q013",
+      "type": "single-choice",
+      "question": "在经典的致癌物快筛方法 **Ames 实验**中，为什么待测化学品必须连同**大鼠肝脏 S9 微粒体提取液**一起涂到缺少组氨酸的营养缺陷沙门氏菌（*his⁻*）平皿上？",
+      "points": 1,
+      "explanation": "若漏加动物肝 S9 代谢活化酶系，纯细菌培养皿根本查不出需要人体肝脏转化的潜伏型化学致癌物！",
+      "difficulty": "easy",
+      "tags": [
+        "Ames实验精髓"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "S9 提取液本身就自带大量组氨酸供细菌吃"
+        },
+        {
+          "id": "B",
+          "text": "很多强致癌物质原本在化学上是惰性的“前致癌物（如黄曲霉毒素/苯并芘）”，必须先经历哺乳动物肝脏 CYP450 氧化代谢激活才会变为真正疯狂咬合 DNA 的终极强诱变剂！"
+        },
+        {
+          "id": "C",
+          "text": "没有肝提取液细菌根本死于渗透压"
+        },
+        {
+          "id": "D",
+          "text": "S9 提取液负责杀灭杂菌"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q014",
+      "type": "single-choice",
+      "question": "以下各类点突变按照编码与功能结果划分中，属于**绝对没有改变任何氨基酸顺序**、以及**虽然换了氨基酸但恰好物理性质几乎不损蛋白原本核心活性**的正确匹配分别是？",
+      "points": 1,
+      "explanation": "简并密码子第 3 位常生同义突变（蛋白质字母全相同）；保守同性质替换（如 Ile ↔ Leu）多为不明显改变表型的中性错义突变。",
+      "difficulty": "easy",
+      "tags": [
+        "突变分类"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "错义突变 与 无义突变"
+        },
+        {
+          "id": "B",
+          "text": "同义突变（Silent） 与 中性突变（Neutral）"
+        },
+        {
+          "id": "C",
+          "text": "移码突变 与 转换"
+        },
+        {
+          "id": "D",
+          "text": "回复突变 与 显性突变"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q015",
+      "type": "single-choice",
+      "question": "人类遗传性跨损伤合成聚合物酶 **Pol η（由 *XPV* 基因编码）** 具有一项惊人的本领——哪怕普通 NER 全线完好却偏缺 Pol η 的变异性 XP 患者照样猛生皮肤癌，只因 Pol η 唯独擅长？",
+      "points": 2,
+      "explanation": "Pol η 宽大开放的活性口袋恰可把歪扭的 TT 二聚体当正常双 T 模版准确配对 AA，缺之逼出狂报错的替代聚合酶致癌。",
+      "difficulty": "hard",
+      "tags": [
+        "跨损伤聚合酶"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "在夜间替人类进行蓝光光复活"
+        },
+        {
+          "id": "B",
+          "text": "能够绕过最顽固漏网的紫外 TT 二聚体精准在其对面稳稳填入两个正确腺嘌呤 **AA** 做到跨损伤零错！一旦缺之，只能交由其他极容易塞错碱基的 TLS 聚合酶（如 Rev1/Pol ζ）乱猜狂造癌变！"
+        },
+        {
+          "id": "C",
+          "text": "直接水解去除 8-oxo-G"
+        },
+        {
+          "id": "D",
+          "text": "参与所有线粒体复制"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q016",
+      "type": "multiple-choice",
+      "question": "下列细胞内日常“自然内源性”化学变化及代谢物时刻不停威胁染色体完整性的有？",
+      "points": 2,
+      "explanation": "即使没有任何外部放射线和香烟毒素，活细胞每天也得凭借上百个修复基因狂修几万处自发伤痕。",
+      "difficulty": "easy",
+      "tags": [
+        "内源损伤源"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "高概率自发**脱嘌呤**产生每天约 10,000 处的 **AP 无碱基位点**"
+        },
+        {
+          "id": "B",
+          "text": "C/A/5mC 碱基在水环境中自发水解**脱氨基**"
+        },
+        {
+          "id": "C",
+          "text": "线粒体呼吸泄漏的 **活性氧（ROS：O₂•⁻、HO•、H₂O₂）** 把鸟嘌呤氧化成极易错配 A 的 8-oxo-G"
+        },
+        {
+          "id": "D",
+          "text": "核小体中自然聚合酶偶尔滑入稀有互变异构态错配"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "q017",
+      "type": "multiple-choice",
+      "question": "针对碱基替代突变的化学性质及表型遗传模式划分，下列表述正确的有？",
+      "points": 2,
+      "explanation": "四者完全涵盖点突变方向学与孟德尔遗传显隐性分子解释。",
+      "difficulty": "medium",
+      "tags": [
+        "突变规律"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "嘌呤换另一个嘌呤（A↔G）或嘧啶换另一个嘧啶（C↔T）叫**转换（Transition）**"
+        },
+        {
+          "id": "B",
+          "text": "嘌呤与嘧啶彼此交叉置换（共 8 种方向）叫**颠换（Transversion）**"
+        },
+        {
+          "id": "C",
+          "text": "使某个蛋白质彻底丧失正常酶活性（功能丧失）的突变在二倍体生物通常呈**隐性**遗传（靠另一份好拷贝够用）"
+        },
+        {
+          "id": "D",
+          "text": "使突变蛋白变成有毒聚集体干扰破坏正常拷贝或过度持续激活的突变通常呈**显性**遗传"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "q018",
+      "type": "multiple-choice",
+      "question": "相比细菌遭遇严重损伤时的 SOS 反应，人体哺乳动物细胞面临难以迅速修净的 DNA 损伤时依托的全局总卫士 **p53** 会相继果断执行哪些战略决定？",
+      "points": 2,
+      "explanation": "p53 被誉为“基因组守护神”，要么刹住周期给时间抢修，要么惨烈死局时拉响凋亡大义灭亲！",
+      "difficulty": "easy",
+      "tags": [
+        "人类p53哨兵"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "转录激活细胞周期刹车手 **p21**，把分裂停锁死在 **G1 期**腾出充裕时间抢修"
+        },
+        {
+          "id": "B",
+          "text": "直接取代 Pol δ 进入复制叉高速狂写"
+        },
+        {
+          "id": "C",
+          "text": "若损伤毁灭过重已无法挽救，果断触发 **细胞凋亡（Apoptosis）** 自毁以防携带着海量突变的细胞癌变扩散"
+        },
+        {
+          "id": "D",
+          "text": "彻底清除体内全部线粒体"
+        }
+      ],
+      "answers": [
+        "A",
+        "C"
+      ]
+    },
+    {
+      "id": "q019",
+      "type": "true-false",
+      "question": "在所有生物大分子中，受损的 RNA 或蛋白一般直接送往降解并从新合成替换，唯有携带唯一全套指令档案的 DNA 配备有高度专职耗能的现场原位修复流水线。",
+      "points": 1,
+      "explanation": "DNA 的不可替代孤本属性迫使生物动用上百个看护修复基因时刻维护其忠实序列。",
+      "difficulty": "easy",
+      "tags": [
+        "修复哲学"
+      ],
+      "answer": true
+    },
+    {
+      "id": "q020",
+      "type": "true-false",
+      "question": "人类细胞核的 MSH2/MSH6 蛋白二聚体（MutSα）和 MSH2/MSH3（MutSβ）协同认错开启错配修复；遗传性欠缺这套系统导致高频微卫星不稳定性及极高发家族性遗传性非息肉结直肠癌（Lynch 综合征）。",
+      "points": 1,
+      "explanation": "真核 MSH 同源物（MutS homologs）与 MLH/PMS 直接延续了细菌 MutS/L 系统守护复制精度。",
+      "difficulty": "medium",
+      "tags": [
+        "人类MMR疾病"
+      ],
+      "answer": true
+    },
+    {
+      "id": "q021",
+      "type": "fill-in-the-blank",
+      "question": "自发水解或碱基切除糖苷酶揪掉一条脱氧核苷酸上受损碱基后，主链上遗留下来那个缺失含氮碱基仅剩糖-磷酸骨架的空位点通常简称为____位点（Apurinic/apyrimidinic site）。",
+      "points": 2,
+      "explanation": "后续立即依赖 AP 核酸内切酶（APE1）在此剪开启动填补。",
+      "difficulty": "easy",
+      "tags": [
+        "修复中间态"
+      ],
+      "answer": "AP",
+      "acceptableAnswers": [
+        "AP",
+        "无碱基",
+        "脱嘌呤"
+      ]
+    },
+    {
+      "id": "q022",
+      "type": "fill-in-the-blank",
+      "question": "紫外线照在相邻两个胸腺嘧啶上容易诱发形成环丁烷二聚体之外，另一种引起双螺旋剧烈弯折变形的共价紫外线损伤产物称作____光产物。",
+      "points": 2,
+      "explanation": "环丁烷 TT 二聚体（CPD）与 (6-4) 光产物均是触发 NER 识别双螺旋歪斜的主要靶标。",
+      "difficulty": "medium",
+      "tags": [
+        "UV光损伤"
+      ],
+      "answer": "6-4",
+      "acceptableAnswers": [
+        "6-4",
+        "(6-4)"
+      ]
+    }
+  ]
+}

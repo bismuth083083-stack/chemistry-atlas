@@ -1,0 +1,625 @@
+{
+  "id": "BIOC-L42",
+  "title": "翻译后加工与蛋白质分选",
+  "description": "对应第42章笔记的22题练习：PDI 二硫键重排、凝血酶原 Gla 羧化、N-糖基化 CNX/CRT/UGGT 质控、SRP-Sec61 共翻译、KDEL/M6P 囊泡分选、Ran-GTP 核输入与 26S 蛋白酶体/N-端法则。",
+  "subject": "biochemistry",
+  "chapter": "Chapter 42 · 翻译后加工与蛋白质分选",
+  "version": "1.0.0",
+  "totalPoints": 26,
+  "selection": {
+    "mode": "fixed"
+  },
+  "sources": [
+    {
+      "title": "翻译后加工与蛋白质分选 · Chemistry Atlas 笔记",
+      "url": "https://biochem.chemistryatlas.xyz/chapter-42.html",
+      "role": "章节知识体系"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "type": "single-choice",
+      "question": "新生多肽在内质网（ER）等细胞区室形成正确天然三维构象过程中，催化游离半胱氨酸巯基氧化成正确二硫键以及异构重排错配二硫键的酶是：",
+      "points": 1,
+      "explanation": "PDI（Protein Disulfide Isomerase）位于真核 ER 腔（原核等价物为周质 DsbA/DsbC 系统），利用活性中心 CXXC 基序催化二硫键氧化形成及错误二硫键交换重排。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "肽酰脯氨酰顺反异构酶（PPI）"
+        },
+        {
+          "id": "B",
+          "text": "蛋白质二硫键异构酶（PDI）"
+        },
+        {
+          "id": "C",
+          "text": "胰蛋白酶原激活肽酶"
+        },
+        {
+          "id": "D",
+          "text": "MetAP 甲硫氨酸氨肽酶"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q002",
+      "type": "single-choice",
+      "question": "许多核糖体翻译后的分泌型激素和酶原前体（如前胰岛素原、胰蛋白酶原）必须经过哪类不可逆翻译后修饰才获得最终生物活性？",
+      "points": 1,
+      "explanation": "如前胰岛素原切去信号肽变为胰岛素原（在 ER 形成三条二硫键），再在高尔基体/分泌囊泡中被前蛋白转化酶 PC1/3、PC2 及羧肽酶 E 切除 C 肽，生成成熟 A-B 链活性胰岛素。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "磷酸化修饰"
+        },
+        {
+          "id": "B",
+          "text": "限制性蛋白水解（limited proteolysis）切除信号肽、C 肽或前导肽"
+        },
+        {
+          "id": "C",
+          "text": "组蛋白乙酰化"
+        },
+        {
+          "id": "D",
+          "text": "O-GlcNAc 糖基化"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q003",
+      "type": "single-choice",
+      "question": "参与血液凝固的凝血酶原及凝血因子 VII, IX, X 依赖维生素 K 在其 N 端 Gla 结构域发生何种特殊氨基酸修饰，从而得以通过 Ca²⁺ 锚定到血小板膜磷脂？",
+      "points": 1,
+      "explanation": "γ-谷氨酰羧化酶以还原型维生素 K 为辅因子为谷氨酸引入第二个羧基生成 Gla，提供螯合 Ca²⁺ 的负电荷双齿配位点；华法林（Warfarin）通过抑制维生素 K 环氧化物还原酶（VKOR）发挥抗凝作用。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "赖氨酸羟基化"
+        },
+        {
+          "id": "B",
+          "text": "谷氨酸 γ-羧化（生成 γ-羧基谷氨酸，Gla）"
+        },
+        {
+          "id": "C",
+          "text": "酪氨酸硫酸化"
+        },
+        {
+          "id": "D",
+          "text": "天冬酰胺 N-糖基化"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q004",
+      "type": "single-choice",
+      "question": "蛋白质 N-连接糖基化（N-linked glycosylation）发生在内质网腔，糖链最初是整块（Glc₃Man₉GlcNAc₂）从哪个脂质载体由寡糖基转移酶（OST）转移到多肽 Asn-X-Ser/Thr 序列（X ≠ Pro）的？",
+      "points": 1,
+      "explanation": "N-糖基化前体 14 糖在 ER 膜上以焦磷酸多萜醇为脂质载体跨膜翻转组装完毕后，由 OST 一次性整体转移到新生肽 Asn 侧链酰胺氮上（区别于高尔基体逐个添加的 O-糖基化）。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "CDP-胆碱"
+        },
+        {
+          "id": "B",
+          "text": "焦磷酸多萜醇（Dolichol pyrophosphate）"
+        },
+        {
+          "id": "C",
+          "text": "磷脂酰肌醇（PI）"
+        },
+        {
+          "id": "D",
+          "text": "神经酰胺"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q005",
+      "type": "single-choice",
+      "question": "内质网内经典的钙联蛋白/钙网蛋白（Calnexin / Calreticulin, CNX/CRT）糖蛋白折叠质控循环（ERQC）中，如果糖蛋白尚未正确折叠，哪一个传感器酶会对其单脱甘露糖-高甘露糖核心再加回一个葡萄糖，使之重新进入折叠循环？",
+      "points": 1,
+      "explanation": "葡糖苷酶 I/II 依次切下 3 个终端葡萄糖中的两个留下 Glc₁Man₉ 供 CNX/CRT 结合；若 Glc II 切除最后一个 Glc 后蛋白仍未折好（暴露疏水表面），传感器 UGGT 便重新贴上一个 Glc 让其再次结合伴侣折叠；反复失败则转入甘露糖修剪→ERAD（逆向易位降解）。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "葡糖苷酶 II（Glucosidase II）"
+        },
+        {
+          "id": "B",
+          "text": "UGGT（UDP-葡萄糖：糖蛋白葡糖基转移酶，仅识别暴露疏水斑块的未折叠糖蛋白）"
+        },
+        {
+          "id": "C",
+          "text": "蛋白酶体 20S 核心"
+        },
+        {
+          "id": "D",
+          "text": "信号肽酶"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q006",
+      "type": "single-choice",
+      "question": "下列关于常见蛋白质分选信号肽特征的匹配，错误的是：",
+      "points": 1,
+      "explanation": "ER 腔内可溶性滞留蛋白才拥有 C 端 KDEL（或酵母 HDEL）回收信号，在高尔基体顺面低 pH 下结合 KDEL 受体经 COPI 囊泡运回 ER，且该序列在蛋白成熟后保留不切。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "进入内质网（ER）的信号肽：位于 N 端，含一段核心连续 6–15 个疏水氨基酸残基及 N 端正电荷，入腔后通常被信号肽酶切除"
+        },
+        {
+          "id": "B",
+          "text": "输入线粒体基质的导肽（Presequence）：位于 N 端，富含正电荷碱性残基（Arg, Lys）和羟基氨基酸（Ser, Thr），无负电荷残基，形成双亲性 α 螺旋"
+        },
+        {
+          "id": "C",
+          "text": "核定位信号（NLS）：位于蛋白内部或末端，通常含成簇的碱性氨基酸（Lys/Arg，如 SV40 PKKKRKV），入核后并不被切除"
+        },
+        {
+          "id": "D",
+          "text": "高尔基体定居蛋白回收信号：C 端严格为 KDEL 四肽，且只要蛋白离开细胞质就立刻被切除"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "q007",
+      "type": "single-choice",
+      "question": "按照 Blobel 等人阐明的经典共翻译易位（Co-translational translocation）途径，核糖体上刚露出的疏水 ER 信号肽是如何把整个翻译复合物牵引到内质网膜上的？",
+      "points": 1,
+      "explanation": "SRP 蛋白含有富甲硫氨酸 M 结构域结合可变长度的疏水信号肽，Alu 结构域插入延伸因子结合位点减缓延伸；SRP 与 SR 均是 GTP 酶，异二聚体互助 GTP 水解完成移交。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "依靠胞质 Hsp70 耗 ATP 直接穿膜"
+        },
+        {
+          "id": "B",
+          "text": "信号识别颗粒（SRP）识别信号肽并短暂暂停翻译延伸，随后 SRP 结合 ER 膜上的 SRP 受体（SR），二者互相催化 GTP 水解后释放核糖体并转移至 Sec61 易位子通道继续合成穿膜"
+        },
+        {
+          "id": "C",
+          "text": "先在胞质完全合成折叠完后再去折叠穿过核孔"
+        },
+        {
+          "id": "D",
+          "text": "经由高尔基体 COPII 出芽进入 ER"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q008",
+      "type": "single-choice",
+      "question": "单次跨膜蛋白或多次跨膜蛋白在共翻译插入内质网膜时，膜拓扑朝向（N 端在腔内还是在胞质侧）主要遵循以下哪一项规律？",
+      "points": 1,
+      "explanation": "Sec61 通道具有侧向闸门（lateral gate）使疏水跨膜段滑入脂双层；起始转移与停止转移交替配合正电荷内侧法则决定Ⅰ型、Ⅱ型与多跨膜蛋白的精确取向。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "完全随机决定"
+        },
+        {
+          "id": "B",
+          "text": "由信号-锚定序列（Signal-anchor）侧翼电荷分布遵循“正电荷内侧法则”（Positive-inside rule，正电荷富集侧倾向保留于胞质侧）以及停止转移序列（Stop-transfer）联合确定"
+        },
+        {
+          "id": "C",
+          "text": "由蛋白分子量大小决定"
+        },
+        {
+          "id": "D",
+          "text": "全部蛋白质 N 端必须朝向细胞外"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q009",
+      "type": "single-choice",
+      "question": "溶酶体水解酶之所以不会被分泌出细胞，是因为它在顺面高尔基体（cis-Golgi）获得了什么分选标记，从而在反面高尔基体网络（TGN）被特定受体包裹送往晚期内体/溶酶体？",
+      "points": 1,
+      "explanation": "GlcNAc-磷酸转移酶识别溶酶体酶三维折叠表面“信号斑块”（signal patch），在高甘露糖链 C-6 加上 GlcNAc-1-P，再由磷酸二酯酶切去 GlcNAc 暴露 M6P，在 TGN 被 M6P 受体识别经网格蛋白（Clathrin）囊泡送往溶酶体（I-细胞病即缺乏该转移酶）。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "C 端 KDEL 序列"
+        },
+        {
+          "id": "B",
+          "text": "甘露糖-6-磷酸（M6P）标签"
+        },
+        {
+          "id": "C",
+          "text": "N 端豆蔻酰化修饰"
+        },
+        {
+          "id": "D",
+          "text": "GPI 糖基磷脂酰肌醇锚定"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q010",
+      "type": "single-choice",
+      "question": "胞吐与胞内囊泡运输中，三种典型衣被囊泡（COPI, COPII, Clathrin）各自主要负责的运输方向是：",
+      "points": 1,
+      "explanation": "衣被调控各自对应小 GTP 酶：Sar1 驱动 COPII（顺向 ER→ERGIC/Golgi）；Arf1 驱动 COPI（逆向回 ER 与高尔基池间）；网格蛋白主司 TGN↔内体/质膜双向转运且最后常由 Dynamin GTP 酶剪断颈部。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "COPII 负责从内质网顺向运往高尔基体；COPI 负责高尔基体内部及高尔基体逆向返回内质网；网格蛋白（Clathrin）负责 TGN 至溶酶体/内体以及质膜胞吞方向"
+        },
+        {
+          "id": "B",
+          "text": "COPI 负责 ER 到高尔基体；COPII 负责细胞外吞"
+        },
+        {
+          "id": "C",
+          "text": "Clathrin 只存在于线粒体"
+        },
+        {
+          "id": "D",
+          "text": "三者全部由同一 GTP 酶 Sar1 驱动"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "q011",
+      "type": "single-choice",
+      "question": "决定运输囊泡与靶膜特异性识别并最终催化膜融合拉近的核心蛋白家族及其调节模块是：",
+      "points": 1,
+      "explanation": "Rab-效应物负责远距离识别与栓系，随后 v-SNARE（如 Synaptobrevin）与 t-SNARE（如 Syntaxin/SNAP-25）像拉链一样盘绕放出能量克服膜融合水化能垒。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "仅依赖胞质微管动力蛋白"
+        },
+        {
+          "id": "B",
+          "text": "小 GTP 酶 Rab（负责栓系/tethering 特异性）以及囊泡 v-SNARE 与靶膜 t-SNARE 盘绕形成极其稳定的四螺旋反式-SNARE 复合体（融合后由 NSF 与 α-SNAP 耗 ATP 拆解循环）"
+        },
+        {
+          "id": "C",
+          "text": "信号肽酶与 OST"
+        },
+        {
+          "id": "D",
+          "text": "钙网蛋白与 PDI"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q012",
+      "type": "single-choice",
+      "question": "通过核孔复合体（NPC）的受控核输入/输出过程，其方向性与动力来源是：",
+      "points": 1,
+      "explanation": "Importin 在低 Ran-GTP 胞质侧结合 NLS 货物进核，核内高浓度 Ran-GTP 结合 Importin 迫使其卸载货物；Exportin 则相反，必须与高 Ran-GTP 及 NES 货物形成三元复合物才能出核，到胞质后 RanGAP 诱导 GTP 水解使之解离。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "入核不需要能量且不需要受体，所有蛋白自由进出"
+        },
+        {
+          "id": "B",
+          "text": "依靠 Ran-GTP 在核内富集（核内染色质结合的 RCC1 作为 Ran-GEF）而胞质维持 Ran-GDP（胞质 RanGAP1 刺激水解）形成的 Ran-GTP 浓度梯度，与核转运受体 Importin / Exportin 协同驱动方向性转运"
+        },
+        {
+          "id": "C",
+          "text": "依赖信号肽酶切割 NLS 后释放"
+        },
+        {
+          "id": "D",
+          "text": "依赖 Sec61 通道滑入核内膜"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q013",
+      "type": "single-choice",
+      "question": "多泛素化标记决定靶蛋白被 26S 蛋白酶体降解时，最经典的“降解信号”多聚泛素链连接方式以及降解酶体系分别是：",
+      "points": 1,
+      "explanation": "K48 多泛素链通常引导至 26S 蛋白酶体降解（K63 多参与信号转导与 DNA 损伤修复等非降解功能）；E3 连接酶是靶标识别特异性决定者。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Lys63 连接的多泛素链；溶酶体组织蛋白酶"
+        },
+        {
+          "id": "B",
+          "text": "Lys48（K48）连接的多泛素链（通常至少 4 个泛素）；由 E1（泛素激活酶，耗 ATP）、E2（泛素结合酶）与 E3（泛素连接酶，赋予底物特异性）级联完成，在 26S 蛋白酶体（19S 调控颗粒去泛素化并耗 ATP 解折叠 + 20S 桶状核心水解）降解"
+        },
+        {
+          "id": "C",
+          "text": "单泛素化修饰；内质网信号肽酶"
+        },
+        {
+          "id": "D",
+          "text": "N 端 SUMO 化；高尔基体 Furin 酶"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q014",
+      "type": "single-choice",
+      "question": "关于“N-端法则”（N-end rule / N-degron pathway）决定蛋白质胞内半衰期的描述，正确的是：",
+      "points": 1,
+      "explanation": "Varshavsky 发现的 N-端法则揭示蛋白质游离 N 端残基携带决定半衰期的结构信息，稳定残基半衰期常 >20 h，而去稳定化残基（primary/secondary/tertiary N-degrons）可达数分钟。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "所有以 Met 开头的蛋白质在 1 分钟内被降解"
+        },
+        {
+          "id": "B",
+          "text": "蛋白去甲硫氨酸或经内切暴露出的 N-端第一个氨基酸残基性质直接影响泛素连接酶（N-recognin）的识别：N 端为 Met、Gly、Ala、Ser、Thr、Val 等通常稳定半衰期长，而带正电/大疏水/脱酰胺后精氨酰化修饰（如 Arg, Lys, Phe, Leu, Asp/Asn 等去酰胺/精氨酰化产物）则成为不稳定去稳定化残基，触发快速降解"
+        },
+        {
+          "id": "C",
+          "text": "只发生在分泌出细胞的血浆蛋白"
+        },
+        {
+          "id": "D",
+          "text": "与蛋白酶体完全无关"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q015",
+      "type": "single-choice",
+      "question": "蛋白质进入线粒体基质（经 TOM/TIM23 复合体）时，多肽链的状态和驱动力来源是：",
+      "points": 1,
+      "explanation": "与共翻译、折叠域可穿大孔（核孔 NPC、过氧化物酶体）不同，线粒体 TOM/TIM 通道狭小，蛋白多为翻译后以未折叠形式穿入，并同时需要跨内膜电势 ΔΨ（推动第一步）和基质 mtHsp70/ATP（驱动“布朗棘轮”拉动完成全链转入）。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "必须在胞质完全折叠成紧密天然球状后再穿过 20 nm 大孔道"
+        },
+        {
+          "id": "B",
+          "text": "在胞质由 Hsp70 等分子伴侣维持未折叠/伸展状态，先后依赖外膜 TOM 和内膜 TIM23 通道，借助跨线粒体内膜电化学质子电位（ΔΨ，负电荷朝向基质拉动正电荷导肽）以及基质线粒体 Hsp70（PAM 马达）耗 ATP 拉动完成转运"
+        },
+        {
+          "id": "C",
+          "text": "由 SRP 共翻译直接把核糖体铆接在线粒体外膜"
+        },
+        {
+          "id": "D",
+          "text": "使用 Ran-GTP 梯度完成入线粒体膜"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q016",
+      "type": "multiple-choice",
+      "question": "下列属于真核生物典型翻译后可逆共价调控修饰的有：",
+      "points": 2,
+      "explanation": "磷酸化、乙酰化、SUMO 化及 O-GlcNAc 修饰均存在专职正反向催化酶实现快速可逆调控；脯氨酸羟化通常是不可逆氧化修饰（如 HIF-1α 羟化后被 pVHL 泛素化降解）。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Ser/Thr/Tyr 残基的可逆磷酸化与去磷酸化（激酶 vs 磷酸酶）"
+        },
+        {
+          "id": "B",
+          "text": "组蛋白尾部赖氨酸（Lys）乙酰化与去乙酰化（HAT vs HDAC）"
+        },
+        {
+          "id": "C",
+          "text": "蛋白质羟基脯氨酸的氧化羟化修饰（如胶原蛋白与 HIF-1α 羟化）"
+        },
+        {
+          "id": "D",
+          "text": "单泛素化、SUMO 化与 O-GlcNAc 糖基化修饰"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "D"
+      ]
+    },
+    {
+      "id": "q017",
+      "type": "multiple-choice",
+      "question": "下列关于蛋白酶体与自噬-溶酶体（Autophagy-Lysosome）两条蛋白质量控制降解通路的对比，正确的有：",
+      "points": 2,
+      "explanation": "蛋白酶体激活需要 19S 颗粒 AAA+ ATPase 解折叠拉入；自噬体形成（Atg 偶联系统与 Vps34/ULK1）及溶酶体 V-ATPase 酸化同样耗 ATP。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "泛素-蛋白酶体系统（UPS）主要清除短寿命调节蛋白、单个错误折叠可溶性蛋白（含 ERAD 逆向转运蛋白），需穿过狭小孔道，受限蛋白尺寸及聚集体"
+        },
+        {
+          "id": "B",
+          "text": "巨自噬通过双层膜自噬体包裹整个细胞器（如线粒体自噬 Mitophagy）与大分子蛋白聚集体，最终与溶酶体融合消化"
+        },
+        {
+          "id": "C",
+          "text": "20S 蛋白酶体催化亚基β1/β2/β5分别表现类 Caspase、类胰蛋白酶与类糜蛋白酶水解活性，且均以 N 端催化苏氨酸（Thr1）进攻底物"
+        },
+        {
+          "id": "D",
+          "text": "自噬和蛋白酶体均完全不耗能"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q018",
+      "type": "multiple-choice",
+      "question": "GPI（糖基磷脂酰肌醇）锚定修饰蛋白的生物学与结构特征包括：",
+      "points": 2,
+      "explanation": "ER 腔面拓扑等价于质膜外叶，因此经由囊泡分泌途径运到质膜后，GPI 锚定蛋白朝向细胞外侧，并非胞质内叶。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "通过内质网内侧先切去一段 C 端疏水前导肽，并由转酰胺酶整体置换到预装在 ER 腔面脂双层上的 GPI 糖脂锚上"
+        },
+        {
+          "id": "B",
+          "text": "定位于质膜外叶（细胞表面），常富集于富含胆固醇与鞘脂的脂筏微区"
+        },
+        {
+          "id": "C",
+          "text": "可被磷脂酰肌醇特异性磷脂酶 C（PI-PLC）从膜表面切割释放"
+        },
+        {
+          "id": "D",
+          "text": "GPI 锚使蛋白质定位在胞质面内叶"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q019",
+      "type": "true-false",
+      "question": "某些跨膜蛋白（如尾锚定蛋白 tail-anchored proteins）的唯一疏水跨膜域位于极近 C 末端，因此在翻译终止并脱离核糖体后才暴露出来，它们不经 SRP 途径，而是由 TRC40/GET 通路在翻译后插入内质网膜。",
+      "points": 1,
+      "explanation": "正确。尾锚定蛋白（如 SNAREs、Bcl-2 等）的单个 TMD 在 C 端最后 ~30 个残基内，离开核糖体通道时翻译已结束，依赖 GET/TRC40 途径翻译后靶向插入 ER 膜。",
+      "difficulty": "easy",
+      "tags": [
+        "生物化学"
+      ],
+      "answer": true
+    },
+    {
+      "id": "q020",
+      "type": "true-false",
+      "question": "信号识别颗粒（SRP）之所以能识别多种氨基酸序列完全不同的 ER 信号肽，是因为 M 结构域拥有一条灵活富含甲硫氨酸（Met）的疏水沟槽，通过非侧链特异性的疏水相互作用进行广谱识别。",
+      "points": 1,
+      "explanation": "正确。Met 长而柔软的无分支疏水侧链构成可变塑性的“鬃毛刷”沟槽，从而包容序列高度多样但同具疏水核心的各类信号肽。",
+      "difficulty": "easy",
+      "tags": [
+        "生物化学"
+      ],
+      "answer": true
+    },
+    {
+      "id": "q021",
+      "type": "true-false",
+      "question": "过氧化物酶体（Peroxisome）基质蛋白（带 C 端 PTS1 三肽如 SKL）在进入过氧化物酶体前必须完全去折叠才能穿过膜孔。",
+      "points": 1,
+      "explanation": "错误。与线粒体/内质网明显不同，过氧化物酶体 Pex5/Pex14 输入机器允许高度折叠甚至形成寡聚复合物的基质蛋白直接穿膜进入腔内。",
+      "difficulty": "easy",
+      "tags": [
+        "生物化学"
+      ],
+      "answer": false
+    },
+    {
+      "id": "q022",
+      "type": "fill-in-the-blank",
+      "question": "在内质网（ER）可溶性滞留蛋白 C 末端常见的四肽回收分选信号序列是 ______ 。",
+      "points": 2,
+      "explanation": "KDEL（Lys-Asp-Glu-Leu）序列在高尔基体被 KDEL 受体识别后由 COPI 囊泡运回 ER 腔。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "answer": "KDEL",
+      "acceptableAnswers": [
+        "KDEL",
+        "Lys-Asp-Glu-Leu"
+      ]
+    }
+  ]
+}

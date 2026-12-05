@@ -1,0 +1,628 @@
+{
+  "id": "BIOC-L41",
+  "title": "蛋白质生物合成（翻译）",
+  "description": "对应第41章笔记的22题练习：遗传密码与摆动假说、第二遗传密码与 aaRS 双筛校对、16S 卡尺与 23S PTC 核酶、原核/真核起始差异、四高能磷酸键计算、抗生素靶点与 tmRNA/SECIS 调控。",
+  "subject": "biochemistry",
+  "chapter": "Chapter 41 · 蛋白质生物合成（翻译）",
+  "version": "1.0.0",
+  "totalPoints": 26,
+  "selection": {
+    "mode": "fixed"
+  },
+  "sources": [
+    {
+      "title": "蛋白质生物合成（翻译） · Chemistry Atlas 笔记",
+      "url": "https://biochem.chemistryatlas.xyz/chapter-41.html",
+      "role": "章节知识体系"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "type": "single-choice",
+      "question": "遗传密码子表（标准核基因组密码子）具有多项经典特征，下列叙述错误的是：",
+      "points": 1,
+      "explanation": "标准翻译中遗传密码是非重叠的（non-overlapping）、无标点的连续三联体阅读框。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "总共 64 个三联体密码子中，61 个编码 20 种标准氨基酸，3 个（UAA, UAG, UGA）通常为终止密码子"
+        },
+        {
+          "id": "B",
+          "text": "密码子具有简并性（degeneracy），多数简并差异集中在密码子的第 3 位碱基（摆动位点）"
+        },
+        {
+          "id": "C",
+          "text": "遗传密码子在原核与真核生物核基因组中大体通用，但线粒体等细胞器存在少量例外（如线粒体中 UGA 编码 Trp）"
+        },
+        {
+          "id": "D",
+          "text": "正常 mRNA 阅读框内相邻密码子之间存在 1 个核苷酸的重叠，以压缩基因组长度"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "q002",
+      "type": "single-choice",
+      "question": "克里克（Crick）提出的摆动假说（Wobble Hypothesis）主要解释的是：",
+      "points": 1,
+      "explanation": "摆动配对特指反密码子 5' 第一位（对应密码子 3' 第三位）的非 Watson-Crick 配对规则，例如反密码子首位为 I（肌苷）可识别密码子末位 U、C、A。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "为什么 tRNA 3'-CCA 末端可以翻转"
+        },
+        {
+          "id": "B",
+          "text": "tRNA 反密码子第 1 位（5' 端，常含次黄嘌呤 I 或修饰 U/G）与 mRNA 密码子第 3 位（3' 端）配对时允许非标准氢键配对，从而使单个 tRNA 能识别多个同义密码子"
+        },
+        {
+          "id": "C",
+          "text": "密码子第 1、2 位经常发生碱基错配而不影响翻译"
+        },
+        {
+          "id": "D",
+          "text": "核糖体大小亚基之间的相对棘轮转动"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q003",
+      "type": "single-choice",
+      "question": "下列关于氨酰-tRNA 合成酶（aaRS）催化反应的叙述，准确的是：",
+      "points": 1,
+      "explanation": "aaRS 催化氨基酸羧基活化成高能氨酰-AMP 中间体（ATP → AMP + PPi），随后转移至 tRNA 3'-端 A76 核糖羟基形成高能氨酰酯键（相当于消耗 2 个 ~P，使后续核糖体肽键形成无需额外 ATP）。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "aaRS 仅直接将游离氨基酸连接至 tRNA 的 5'-磷酸末端"
+        },
+        {
+          "id": "B",
+          "text": "aaRS 分两步反应：第一步消耗 ATP 将氨基酸活化为氨酰-AMP（释放 PPi，被焦磷酸酶水解拉动平衡）；第二步将氨酰基转移至对应 tRNA 3'-CCA 末端的 2'-OH 或 3'-OH，共消耗等价 2 个高能磷酸键"
+        },
+        {
+          "id": "C",
+          "text": "I 类与 II 类 aaRS 均唯一将氨基酸连接到 tRNA 3'-端腺苷的 2'-OH"
+        },
+        {
+          "id": "D",
+          "text": "核糖体自身负责为 tRNA 接上正确的氨基酸"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q004",
+      "type": "single-choice",
+      "question": "被称为“第二套遗传密码”（Second Genetic Code）的是：",
+      "points": 1,
+      "explanation": "蛋白质合成的保真度不仅取决于密码子-反密码子配对，前提是 aaRS 将正确氨基酸装入正确 tRNA。tRNA 接纳茎上的决定元件（如 AlaRS 识别 tRNA^Ala 的 G3:U70 摇摆碱基对）被称为“第二套遗传密码”。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "真核 mRNA 的 Kozak 序列"
+        },
+        {
+          "id": "B",
+          "text": "氨酰-tRNA 合成酶（aaRS）特异性识别 tRNA 身份决定元件（identity elements，如接纳茎 G3:U70 碱基对、辨别碱基 N73 及反密码子环特征）的规则"
+        },
+        {
+          "id": "C",
+          "text": "核糖体 16S rRNA 的反 Shine-Dalgarno 序列"
+        },
+        {
+          "id": "D",
+          "text": "终止密码子的上下文碱基效应"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q005",
+      "type": "single-choice",
+      "question": "许多氨酰-tRNA 合成酶具有“双筛”（double-sieve）校对机制，例如异亮氨酰-tRNA 合成酶（IleRS）如何防止误掺入结构相似的缬氨酸（Val）？",
+      "points": 1,
+      "explanation": "双筛编辑是 aaRS 高保真度（错配率低于 10⁻⁴）的经典结构生物化学机制：合成口袋排除更大者，编辑口袋容纳并水解更小者。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "通过 30S 亚基监测核糖体 A 位点排斥 Val-tRNA^Ile"
+        },
+        {
+          "id": "B",
+          "text": "合成催化口袋作为“粗筛”排斥比 Ile 更大的氨基酸（如 Leu），另设的水解编辑口袋（editing site）作为“细筛”容纳更小的 Val-AMP 或误酰化的 Val-tRNA^Ile 并将其水解，而较大正确的 Ile 被空间阻隔"
+        },
+        {
+          "id": "C",
+          "text": "在肽键形成后通过蛋白酶体切除误掺的 Val"
+        },
+        {
+          "id": "D",
+          "text": "利用 EF-Tu 的 GTP 水解将其切下"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q006",
+      "type": "single-choice",
+      "question": "在核糖体小亚基（30S）解码中心（decoding center）检测密码子-反密码子正确 Watson-Crick 配对时，16S rRNA 中哪三个高度保守的核苷酸充当了构象“卡尺”？",
+      "points": 1,
+      "explanation": "只有当第 1、2 位密码子-反密码子形成标准 Watson-Crick 螺旋几何形状时，16S rRNA 的 A1492、A1493 翻出 Helix 44 与 G530 一起通过小沟氢键和空间匹配予以确认，诱导小亚基闭合结构域构象变化并触发 EF-Tu GTP 酶激活。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "A2602, U2585, C2063"
+        },
+        {
+          "id": "B",
+          "text": "A1492, A1493 与 G530"
+        },
+        {
+          "id": "C",
+          "text": "U1, G2, A3"
+        },
+        {
+          "id": "D",
+          "text": "3' 端反 SD 序列 CCUCCU"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q007",
+      "type": "single-choice",
+      "question": "原核与真核翻译起始阶段在起始氨酰-tRNA 与核糖体定位起始密码子方面的典型差异是：",
+      "points": 1,
+      "explanation": "细菌借 SD-antiSD 直接内源定位核糖体（可结合多顺反子内部基因前），而真核多为单顺反子，通过 5'-帽扫描机制（结合 IRES 例外）定位 AUG。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "原核使用未甲酰化的 Met-tRNA_i，直接扫描 5' 帽子；真核使用 fMet-tRNA_f 并依靠 Shine-Dalgarno 序列"
+        },
+        {
+          "id": "B",
+          "text": "原核以 fMet-tRNA^fMet 起始，mRNA 5'-UTR 的 Shine-Dalgarno（SD）富含嘌呤序列（AGGAGG）与 16S rRNA 3'-端配对将 AUG 精准置于 P 位点；真核（胞质）使用未甲酰化的 Met-tRNA^Met_i，eIF4F 识别 5'-m7G 帽后 43S 前起始复合物向 3' 方向扫描寻找 Kozak 上下文中的第一个 AUG"
+        },
+        {
+          "id": "C",
+          "text": "真核翻译起始必须从 3' Poly(A) 尾巴反方向扫描"
+        },
+        {
+          "id": "D",
+          "text": "原核不存在起始因子 IF1/IF2/IF3"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q008",
+      "type": "single-choice",
+      "question": "在真核翻译起始调控中，应激条件下多种激酶（如 PKR, PERK, GCN2, HRI）磷酸化哪个关键因子的 Ser51 位点，从而抑制整体蛋白质合成？",
+      "points": 1,
+      "explanation": "磷酸化后的 eIF2α 变成鸟苷酸交换因子 eIF2B 的竞争性高亲和抑制剂，锁死有限的 eIF2B，从而下调三元复合物（eIF2·GTP·Met-tRNA_i）水平，在抑制全局翻译的同时通过 uORF 跳过机制反而促进 ATF4/GCN4 翻译（整合应激反应 ISR）。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "eIF4E"
+        },
+        {
+          "id": "B",
+          "text": "eIF2α（抑制 eIF2B 的鸟苷酸交换功能，阻止 eIF2·GDP 再生为 eIF2·GTP）"
+        },
+        {
+          "id": "C",
+          "text": "eEF2"
+        },
+        {
+          "id": "D",
+          "text": "eRF3"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q009",
+      "type": "single-choice",
+      "question": "细菌核糖体 50S 亚基肽酰转移酶中心（PTC）催化肽键形成的实质与反应动力学特点是：",
+      "points": 1,
+      "explanation": "高分辨率晶体学证实核糖体肽酰转移酶中心是一个典型的 RNA 催化剂（Ribozyme），GTP 水解消耗在因子构象驱动与移位校对步骤而非直接推动肽键缩合。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "需要 ATP 直接磷酸化 C 端羧基以形成肽键"
+        },
+        {
+          "id": "B",
+          "text": "50S 亚基是纯正的核酶（ribozyme）：活性口袋中心方圆 ~18 Å 内完全由 23S rRNA（如 A2451 等）构成而无核糖体蛋白参与直接催化，利用底物自身 P 位 tRNA A76 2'-OH 介导质子穿梭促成 A 位氨酰基 α-NH₂ 亲核进攻"
+        },
+        {
+          "id": "C",
+          "text": "完全依赖 EF-G 水解 GTP 直接把两个氨基酸缝合在一起"
+        },
+        {
+          "id": "D",
+          "text": "由核糖体蛋白 L1 的丝氨酸残基形成共价酰基酶中间体"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q010",
+      "type": "single-choice",
+      "question": "细菌翻译延伸循环中，负责将氨酰-tRNA 以三元复合物形式递送至核糖体 A 位点，以及负责催化核糖体沿 mRNA 向下移动一个密码子（转位）的 GTPase 因子分别是：",
+      "points": 1,
+      "explanation": "EF-Tu（需 EF-Ts 再生 GTP 态）负责传递与动力学校对正确的氨酰-tRNA 至 A 位；EF-G（真核同源物 eEF2）结构模拟 EF-Tu·tRNA 三元复合物，水解 GTP 驱动大小亚基棘轮转动与 tRNA 从 A/P→P/E 移位。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "IF2 与 RF1"
+        },
+        {
+          "id": "B",
+          "text": "EF-Tu（递送 aa-tRNA·GTP）与 EF-G（转位）"
+        },
+        {
+          "id": "C",
+          "text": "EF-Ts 与 RRF"
+        },
+        {
+          "id": "D",
+          "text": "EF-G 与 IF3"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q011",
+      "type": "single-choice",
+      "question": "当核糖体遇到终止密码子（UAA, UAG, UGA）时，肽链释放的机制是：",
+      "points": 1,
+      "explanation": "没有识别终止密码子的标准 tRNA，而是由蛋白性质的释放因子识别，并将保守 GGQ 环伸入 PTC 水解肽链。释放后细菌还需 RRF + EF-G + IF3 拆解核糖体循环利用。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "特殊的终止 tRNA 携带水分子进入 A 位点水解肽酰-tRNA"
+        },
+        {
+          "id": "B",
+          "text": "I 类释放因子（细菌 RF1 识别 UAA/UAG、RF2 识别 UAA/UGA；真核单一 eRF1 识别全部三种）在 A 位模仿 tRNA 形状，利用保守 GGQ 基序协调水分子亲核水解 P 位肽酰-tRNA 酯键"
+        },
+        {
+          "id": "C",
+          "text": "EF-G 直接将未解离的肽链切下"
+        },
+        {
+          "id": "D",
+          "text": "30S 亚基自行降解 mRNA 终止翻译"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q012",
+      "type": "single-choice",
+      "question": "下列经典抗生素与其抑制原核/真核翻译的精确分子机制匹配错误的是：",
+      "points": 1,
+      "explanation": "放线菌酮（Cycloheximide）特异性结合真核 80S 核糖体大亚基 E 位点阻断转位，是真核而非原核翻译抑制剂。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "嘌呤霉素（Puromycin）：结构模拟氨酰-tRNA 3'-末端，进入 A 位参与肽键形成后因含有不可水解的酰胺键而导致新生肽链提前释放（原核与真核均敏感）"
+        },
+        {
+          "id": "B",
+          "text": "氯霉素（Chloramphenicol）：结合细菌 50S 亚基 PTC 抑制肽酰转移酶活性"
+        },
+        {
+          "id": "C",
+          "text": "四环素（Tetracycline）：结合细菌 30S 亚基 A 位阻断氨酰-tRNA 结合"
+        },
+        {
+          "id": "D",
+          "text": "放线菌酮（Cycloheximide）：特异性强力抑制细菌 70S 核糖体起始阶段而对真核无效"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "q013",
+      "type": "single-choice",
+      "question": "细菌出现 mRNA 受损缺失终止密码子导致核糖体在 3'-端停滞（non-stop mRNA）时，经典救援系统 tmRNA（SsrA）-SmpB 的工作机制是：",
+      "points": 1,
+      "explanation": "tmRNA 兼具 tRNA 样结构域（TLD）和 mRNA 样开放阅读框（MLR），通过反式翻译（trans-translation）一次解决核糖体解救、缺陷 mRNA 销毁与缺陷多肽清除三大问题。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "直接招募蛋白酶体降解整个核糖体"
+        },
+        {
+          "id": "B",
+          "text": "tmRNA 一端模拟 tRNA-Ala 进入空置 A 位并承接停滞肽链，随后切换其内源 mRNA 样模板区让核糖体在尾部加上一小段疏水降解标签（ssrA tag）并遇正常终止密码子释放，标记后的错误蛋白被 ClpXP 蛋白酶降解"
+        },
+        {
+          "id": "C",
+          "text": "逆转录修复断裂的 mRNA"
+        },
+        {
+          "id": "D",
+          "text": "招募 RNase P 将核糖体切开"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q014",
+      "type": "single-choice",
+      "question": "某些基因在翻译时可以通过 UGA 密码子掺入第 21 种天然编码氨基酸——硒代半胱氨酸（Sec, U），该重编码事件依赖哪一顺式 RNA 结构？",
+      "points": 1,
+      "explanation": "Sec 先以 Ser 装入 tRNA^Sec，再经磷酸丝氨酸或直接硒磷酸酶转为 Sec-tRNA^Sec，最后在 SECIS 茎环及专用因子 SelB/SBP2 协同下将 UGA 重编为 Sec 而非终止。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "5'-UTR 的 IRES 元件"
+        },
+        {
+          "id": "B",
+          "text": "mRNA 下游或 3'-UTR 内的茎环元件 SECIS（selenocysteine insertion sequence）与专用延伸因子 SelB / eEFSec"
+        },
+        {
+          "id": "C",
+          "text": "内含子分支点腺苷"
+        },
+        {
+          "id": "D",
+          "text": "Shine-Dalgarno 重复序列"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q015",
+      "type": "single-choice",
+      "question": "真核生物由 4E-BP1 介导的翻译起始调控与 mTORC1 信号通路的关系是：",
+      "points": 1,
+      "explanation": "未磷酸化的 4E-BP1 与 eIF4G 竞争结合 eIF4E；mTORC1 磷酸化 4E-BP1 解除这一封锁，从而将生长信号与蛋白质合成速率直接耦联。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "mTORC1 激活后去磷酸化 4E-BP1，加强 4E-BP1 对 eIF4E 的抑制"
+        },
+        {
+          "id": "B",
+          "text": "营养与生长信号激活 mTORC1，磷酸化 4E-BP1 使之从 eIF4E 上释放，让 eIF4E 得以结合 eIF4G 组装活性 eIF4F 复合物并促进帽子依赖性翻译"
+        },
+        {
+          "id": "C",
+          "text": "4E-BP1 直接降解多聚核糖体"
+        },
+        {
+          "id": "D",
+          "text": "eIF4E 直接结合 mRNA 3'-UTR"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q016",
+      "type": "multiple-choice",
+      "question": "下列关于蛋白质合成过程中能量消耗（高能磷酸键等价物 ~P）的计算与分布，正确的有（按每延伸添加一个普通氨基酸残基计）：",
+      "points": 2,
+      "explanation": "翻译是细胞内最高耗能的合成过程，净消耗至少 4 个 ~P/肽键（活化 2 + 解码 1 + 转位 1）。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "aaRS 活化氨基酸耗用 ATP → AMP + PPi（焦磷酸水解）：等价 2 个 ~P"
+        },
+        {
+          "id": "B",
+          "text": "EF-Tu 递送氨酰-tRNA 到位水解 1 分子 GTP：1 个 ~P"
+        },
+        {
+          "id": "C",
+          "text": "EF-G 驱动核糖体转位水解 1 分子 GTP：1 个 ~P"
+        },
+        {
+          "id": "D",
+          "text": "因此延伸阶段每形成 1 个肽键至少净消耗相当于 4 个高能磷酸键（实际因校对拒斥等还略高于 4）"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "q017",
+      "type": "multiple-choice",
+      "question": "下列关于白喉毒素（Diphtheria toxin）作用机制的描述，正确的有：",
+      "points": 2,
+      "explanation": "细菌 EF-G 缺乏白喉酰胺残基，故不受白喉毒素或假单胞菌外毒素 A 影响。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "靶向真核翻译延伸因子 eEF2"
+        },
+        {
+          "id": "B",
+          "text": "催化 eEF2 上一个独特的转录/翻译后修饰组氨酸残基——白喉酰胺（diphthamide）发生 ADP-核糖基化（以 NAD⁺ 为供体）"
+        },
+        {
+          "id": "C",
+          "text": "修饰后的 eEF2 失去促进转位功能，导致宿主细胞蛋白质合成完全停滞"
+        },
+        {
+          "id": "D",
+          "text": "细菌 EF-G 同样含有 diphthamide 因而也受白喉毒素强烈抑制"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q018",
+      "type": "multiple-choice",
+      "question": "mRNA 出现不依赖 5'-m7G 帽子直接招募真核核糖体的调控或应急策略包括：",
+      "points": 2,
+      "explanation": "IRES（结合特定 ITAF/部分 eIFs）及应激 m6A 招募机制可在整体帽子依赖翻译关闭时维持关键蛋白合成。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "利用内部核糖体进入位点（IRES，常见于小核糖核酸病毒如脊灰病毒、HCV 以及细胞应激蛋白如 Myc/BiP mRNA）"
+        },
+        {
+          "id": "B",
+          "text": "某些病毒蛋白酶（如 2A^pro）切割宿主 eIF4G 使其失去结合 eIF4E 的 N 端结构域，反而让病毒借助残留 C 端 eIF4G 通过 IRES 独占核糖体"
+        },
+        {
+          "id": "C",
+          "text": "mRNA 5'-UTR 的 N6-甲基腺苷（m6A）修饰在应激时招募 eIF3 介导非帽依赖翻译"
+        },
+        {
+          "id": "D",
+          "text": "去除所有核糖体小亚基只保留 60S"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q019",
+      "type": "true-false",
+      "question": "同一条细菌 mRNA 上可同时结合多个核糖体形成多聚核糖体（polysome），且在细菌中 mRNA 尚未转录完成时核糖体就已结合并开始翻译（转录-翻译偶联）。",
+      "points": 1,
+      "explanation": "正确。原核生物无核膜分隔，核糖体随 RNA Pol 合成出 SD 序列即可同步上链并形成多聚核糖体，提高蛋白质合成通量。",
+      "difficulty": "easy",
+      "tags": [
+        "生物化学"
+      ],
+      "answer": true
+    },
+    {
+      "id": "q020",
+      "type": "true-false",
+      "question": "当密码子第 1 位点或第 2 位点发生点突变（例如同义突变）时，绝大部分情况下会导致编码氨基酸发生变化；而第 3 位点的改变往往因密码子简并性与摆动配对维持原氨基酸不变。",
+      "points": 1,
+      "explanation": "正确。密码子表中氨基酸物理化学性质对第 2 位碱基（特别是中央碱基决定疏水性）最敏感，而第 3 位点简并度最高。",
+      "difficulty": "easy",
+      "tags": [
+        "生物化学"
+      ],
+      "answer": true
+    },
+    {
+      "id": "q021",
+      "type": "true-false",
+      "question": "真核生物线粒体与叶绿体核糖体对氯霉素等细菌翻译抑制剂完全耐受，因为它们与真核胞质 80S 核糖体结构完全一致。",
+      "points": 1,
+      "explanation": "错误。基于内共生起源，线粒体与叶绿体核糖体及部分因子保留细菌 70S 样药敏特征，因此高剂量氯霉素可抑制线粒体翻译并引起骨髓抑制毒性。",
+      "difficulty": "easy",
+      "tags": [
+        "生物化学"
+      ],
+      "answer": false
+    },
+    {
+      "id": "q022",
+      "type": "fill-in-the-blank",
+      "question": "在核糖体大小亚基上共有三个 tRNA 结合位点：新进入氨酰-tRNA 结合的是 ______ 位点，肽酰-tRNA 驻留的是 P 位点，卸载后的空载 tRNA 离开前短暂占据 E 位点。",
+      "points": 2,
+      "explanation": "A 位点（Aminoacyl site，受位）接纳新递送的氨酰-tRNA；P 位点（Peptidyl site）持有肽链；E 位点（Exit site）排放脱酰基 tRNA。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "answer": "A",
+      "acceptableAnswers": [
+        "A",
+        "A位点",
+        "氨酰位",
+        "A site"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,627 @@
+{
+  "id": "BIOC-L44",
+  "title": "分子生物学技术（全章收官）",
+  "description": "对应第44章笔记的22题练习：Ⅱ 型限制酶与蓝白斑 α-互补、PCR/qPCR(SYBR vs TaqMan)、Sanger/Illumina/scRNA-seq 测序、ChIP-seq/pET/Gibson 与 ZFN/TALEN/CRISPR-Cas9/BE/PE 基因编辑。",
+  "subject": "biochemistry",
+  "chapter": "Chapter 44 · 分子生物学技术（全章收官）",
+  "version": "1.0.0",
+  "totalPoints": 26,
+  "selection": {
+    "mode": "fixed"
+  },
+  "sources": [
+    {
+      "title": "分子生物学技术（全章收官） · Chemistry Atlas 笔记",
+      "url": "https://biochem.chemistryatlas.xyz/chapter-44.html",
+      "role": "章节知识体系"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "type": "single-choice",
+      "question": "Ⅱ 型限制性核酸内切酶（Type II restriction endonuclease，如 EcoRI, HindIII, BamHI）在分子克隆中被广泛作为“分子手术刀”，其最突出的特征是：",
+      "points": 1,
+      "explanation": "Ⅱ 型限制性内切酶切割位点与识别回文序列重合（只需 Mg²⁺ 而无需 ATP，区别于随机远距离切割且需 ATP 的 Ⅰ 型/Ⅲ 型），因而可稳定预测片段尺寸与末端碱基（与宿主同源甲基化酶构成 R-M 保护系统）。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "随机切割单链 RNA 且消耗大量 ATP"
+        },
+        {
+          "id": "B",
+          "text": "特异性识别双链 DNA 中 4–8 bp 的回文对称序列（palindromic sequence），并在识别位点内部或紧邻处精准切割产生 5'-黏性末端、3'-黏性末端或平末端（不消耗 ATP）"
+        },
+        {
+          "id": "C",
+          "text": "需要与 Cas9 gRNA 配对才能工作"
+        },
+        {
+          "id": "D",
+          "text": "仅切割甲基化的 DNA，对未甲基化质粒无效"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q002",
+      "type": "single-choice",
+      "question": "琼脂糖凝胶电泳分离不同构象的同一分子量质粒 DNA 时，在同一块未加嵌合染料溴化乙锭（EB）的天然凝胶中，电泳迁移速率从快到慢的典型顺序通常为：",
+      "points": 1,
+      "explanation": "质粒紧凑度越高在凝胶网格中摩擦阻力越小，故紧密超螺旋质粒迁移最快，松弛缺刻大环阻力最大最慢（注意若高浓度 EB 嵌入改变超螺旋圈数时顺序可能发生逆转）。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "开环/缺刻环状（nicked）> 线性（linear）> 超螺旋（supercoiled）"
+        },
+        {
+          "id": "B",
+          "text": "超螺旋共价闭合环状（sc / cccDNA，体积最紧缩）> 线性（linear）> 开环/松弛环状（oc / nicked）"
+        },
+        {
+          "id": "C",
+          "text": "线性 > 超螺旋 > 开环"
+        },
+        {
+          "id": "D",
+          "text": "三者迁移率完全一样无法分开"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q003",
+      "type": "single-choice",
+      "question": "在经典的质粒载体蓝白斑筛选（Blue-white screening，如 pUC18/19 载体搭配带有 ΔM15 突变的大肠杆菌宿主）中，长出白色菌落代表什么？",
+      "points": 1,
+      "explanation": "蓝白斑基于 α-互补（α-complementation）：载体编码的 N 端 α 肽与宿主提供的缺失 N 端 ω 肽（lacZΔM15）重组为有活性 β-半乳糖苷酶，在 IPTG 诱导下将无色 X-Gal 水解成深蓝色不溶产物；插入失活后不能互补故呈白色。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "细菌没有转化入任何质粒并发生自溶"
+        },
+        {
+          "id": "B",
+          "text": "外源目的基因成功插入载体多克隆位点（MCS）中，破坏了 α 肽（lacZ'）阅读框，导致 α-互补失败，无法生成活性 β-半乳糖苷酶水解显色底物 X-Gal，从而形成白斑"
+        },
+        {
+          "id": "C",
+          "text": "lacI 基因过量表达导致蓝斑变成白斑"
+        },
+        {
+          "id": "D",
+          "text": "氨苄青霉素完全失活"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q004",
+      "type": "single-choice",
+      "question": "聚合酶链式反应（PCR）标准单轮循环按顺序依次包含哪三个温度阶段及其对应温度范围与作用？",
+      "points": 1,
+      "explanation": "三个温控循环使目标片段呈 2ⁿ 指数级扩增；若需高保真克隆（带 3'→5' 校对）常选用 Pfu/Q5/Phusion 等聚合酶而不用缺乏校对并会在 3' 端加 A 的 Taq 酶。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "退火（~55–65°C）→ 变性（~94–98°C）→ 延伸（~72°C）"
+        },
+        {
+          "id": "B",
+          "text": "高温变性（~94–98°C 解开双链）→ 低温退火（~50–65°C 正反向引物与模板互补配对）→ 中高温延伸（~72°C 耐热 DNA 聚合酶如 Taq/Pfu 沿 5'→3' 延伸新链）"
+        },
+        {
+          "id": "C",
+          "text": "连接（16°C）→ 反转录（42°C）→ 变性（95°C）"
+        },
+        {
+          "id": "D",
+          "text": "室温杂交 → 高温酶切 → 低温跑胶"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q005",
+      "type": "single-choice",
+      "question": "在定量实时荧光 PCR（qPCR）中，SYBR Green I 染料法与 TaqMan 水解探针法最核心的区别是：",
+      "points": 1,
+      "explanation": "注意初始模板越多，达到荧光阈值的循环数 Ct（Cycle threshold）越**小**（每少 1 个 Ct 对应初始量翻倍，前提扩增效率 ~100%）。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "SYBR Green 只结合任何双链 DNA（可能混入引物二聚体与非特异扩增产物，故必须做熔解曲线 Melt curve 质控）；TaqMan 探针利用 5'-报告荧光基团与 3'-淬灭基团及 Taq 酶 5'→3' 外切酶活性切割特定结合探针，具备极高序列特异性与多重检测潜力"
+        },
+        {
+          "id": "B",
+          "text": "TaqMan 探针不需要引物"
+        },
+        {
+          "id": "C",
+          "text": "SYBR Green 的 Ct 值与模板初始浓度正相关（越多 Ct 越大）"
+        },
+        {
+          "id": "D",
+          "text": "两者均无法监测扩增实时动态"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "q006",
+      "type": "single-choice",
+      "question": "以下分子杂交印迹技术（Blotting）与所检测的生物大分子及核心识别原理配对错误的是：",
+      "points": 1,
+      "explanation": "Southwestern blot 用标记的双链 DNA 探针检测转到膜上的 DNA 结合蛋白（如转录因子）；Far-western 检测蛋白-蛋白互作；染色质免疫共沉淀（ChIP）检测活细胞内蛋白-DNA 占据。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Southern blot：检测基因组特定序列 DNA 片段（限制性酶切+变性转膜+标记核酸探针杂交）"
+        },
+        {
+          "id": "B",
+          "text": "Northern blot：检测特定 mRNA 长度与丰度（变性甲醛/乙二醛胶分离 RNA+转膜+核酸探针杂交）"
+        },
+        {
+          "id": "C",
+          "text": "Western blot：检测特定蛋白质表达量与表观分子量（SDS-PAGE 分离+转膜+特异性一抗/酶标二抗免疫结合显色）"
+        },
+        {
+          "id": "D",
+          "text": "Southwestern blot：利用磷酸化特异抗体直接检测 DNA 甲基化"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "q007",
+      "type": "single-choice",
+      "question": "Sanger 双脱氧链终止法测序中引入 2',3'-双脱氧核苷三磷酸（ddNTP）得以精准停在特定碱基位置的化学本质是：",
+      "points": 1,
+      "explanation": "四个反应/四种不同荧光标记 ddNTP 分别在 A, T, C, G 位点随机按比例掺入链终止，经毛细管凝胶按单碱基分辨率电泳读出激光荧光颜色即得序列（最高读长约 700–1000 nt）。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "ddNTP 的碱基能形成额外四个氢键"
+        },
+        {
+          "id": "B",
+          "text": "ddNTP 核糖环的 3'-碳上缺失羟基（-OH），一旦被 DNA 聚合酶掺入增长链 3'-末端，无法再与下一个 dNTP 的 5'-α-磷酸形成磷酸二酯键，导致延伸链在此精准终止"
+        },
+        {
+          "id": "C",
+          "text": "ddNTP 破坏模板链磷酸骨架"
+        },
+        {
+          "id": "D",
+          "text": "ddNTP 阻断引物退火"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q008",
+      "type": "single-choice",
+      "question": "新一代高通量测序技术中以 Illumina 边合成边测序（SBS, Sequencing by Synthesis）为代表，其实现高并行度和单碱基循环读数的两大关键技术支柱是：",
+      "points": 1,
+      "explanation": "可逆链终止子（Reversible terminators）保证每轮仅掺入 1 个碱基并同步读出簇颜色，随后化学切去荧光染料并再生 3'-OH 开启下一轮（区别于 PacBio SMRT 零模波导与 Oxford Nanopore 长读长单分子测序）。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "毛细管柱分离与放射性 ³²P 曝光"
+        },
+        {
+          "id": "B",
+          "text": "芯片表面固相桥式 PCR 扩增生成克隆簇（Clusters）放大光信号 + 带有可逆 3'-O-叠氮甲基封端基团和可剪切荧光标记的核苷酸实现每次严格只延伸 1 个碱基并在成像后脱保护"
+        },
+        {
+          "id": "C",
+          "text": "纳米孔电压电流变化与端粒酶延伸"
+        },
+        {
+          "id": "D",
+          "text": "SMRT 零模波导实时单分子读取"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q009",
+      "type": "single-choice",
+      "question": "构建 cDNA 文库与构建基因组 DNA 文库（Genomic DNA library）之间最根本的生物学差异在于：",
+      "points": 1,
+      "explanation": "由于细菌缺乏剪接体，若想在大肠杆菌中表达真核功能蛋白，一般只能从无内含子的 cDNA 文库克隆编码区（ORF）。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "基因组 DNA 文库不含有任何内含子和调控序列"
+        },
+        {
+          "id": "B",
+          "text": "cDNA 文库是以某特定组织/时期提取的 mRNA 为模板逆转录合成的双链 DNA 集合：不含内含子与非转录调控区，表达量高的基因拷贝数多，可直接用于在原核大肠杆菌中高效表达真核重组蛋白；而基因组文库按染色体等比例覆盖包括内含子、启动子与增强子在内的全部序列"
+        },
+        {
+          "id": "C",
+          "text": "cDNA 文库必须直接使用限制性酶切割天然染色体获得"
+        },
+        {
+          "id": "D",
+          "text": "大肠杆菌可以直接正确剪接人类基因组 DNA 克隆里的所有内含子"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q010",
+      "type": "single-choice",
+      "question": "研究活细胞内某一特定转录因子或修饰组蛋白（如 H3K27ac）在全基因组染色体上的实际结合位点，最常用的实验技术组合是：",
+      "points": 1,
+      "explanation": "ChIP-seq 直接捕获活体染色质中的蛋白-DNA 占据图谱（此外还有更低起始细胞量要求、由 Tn5/MNase 介导的原位方法 CUT&RUN 与 CUT&Tag）。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "RT-qPCR + Western blot"
+        },
+        {
+          "id": "B",
+          "text": "染色质免疫共沉淀结合高通量测序（ChIP-seq：甲醛交联蛋白-DNA→超声打断染色质→特异抗体富集→解交联纯化 DNA→建库测序）"
+        },
+        {
+          "id": "C",
+          "text": "酵母双杂交（Y2H）"
+        },
+        {
+          "id": "D",
+          "text": "等温滴定量热法（ITC）"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q011",
+      "type": "single-choice",
+      "question": "在大肠杆菌中利用 pET 表达系统（含 T7 启动子、lacO 操纵元件与宿主 DE3 溶原 T7 RNA 聚合酶基因）通过 IPTG 诱导高效表达重组蛋白时，T7 RNA 聚合酶与宿主大肠杆菌自身 RNA 聚合酶相比有什么突出优势？",
+      "points": 1,
+      "explanation": "T7 RNA Pol 专一性与超高转录通量是 pET 系列高产量的核心，加入 IPTG 同时解除 DE3 染色体上 T7 RNA Pol 启动子的 LacI 抑制与质粒上 T7-lac 启动子的双重渗漏遏制（常加 pLysS 表达 T7 溶菌酶进一步降低极低毒蛋白的本底渗漏）。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "T7 RNA 聚合酶受阻遏于利福平但能识别多种真核内含子"
+        },
+        {
+          "id": "B",
+          "text": "T7 RNA 聚合酶为单亚基聚合酶，极度专一且高速识别噬菌体 T7 启动子（转录延伸速率比大肠杆菌自身聚合酶快约 5 倍，且不受利福平抑制），一旦诱导即可迅速将全菌转录资源集中于目的基因"
+        },
+        {
+          "id": "C",
+          "text": "T7 RNA 聚合酶只能转录环状 RNA"
+        },
+        {
+          "id": "D",
+          "text": "T7 系统不需要任何核糖体"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q012",
+      "type": "single-choice",
+      "question": "关于基因编辑工具 CRISPR-Cas9 系统的精确工作要求与生物学机理，下列叙述错误的是：",
+      "points": 1,
+      "explanation": "PAM 序列识别是 Cas9 解旋 DNA 双链检测下游互补配对的绝对先决条件（否则无法启动 R-loop 检测）；这也是天然 CRISPR 区分自身基因组序列与外源噬菌体/质粒防止自杀的基础。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "天然双元 RNA（crRNA 与 tracrRNA）可人工融合为一条单向导 RNA（sgRNA），通过其 5' 端约 20 nt 的向导序列识别靶标 DNA"
+        },
+        {
+          "id": "B",
+          "text": "Cas9 核酸酶对靶标双链 DNA 的切割不仅要求 sgRNA 与靶链互补配对，还要求紧邻非靶链 3'-端存在保守的前间区序列邻近基序（PAM，标准 SpCas9 为 5'-NGG-3'）"
+        },
+        {
+          "id": "C",
+          "text": "Cas9 利用 HNH 结构域切割与 sgRNA 互补的目标链，利用 RuvC 结构域切割非互补链，并在 PAM 上游约 3 bp 处产生平端双链断裂（DSB）"
+        },
+        {
+          "id": "D",
+          "text": "Cas9 可以毫无任何序列限制地结合并直接切开任何基因组位点，不需要 PAM 序列"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "q013",
+      "type": "single-choice",
+      "question": "CRISPR-Cas9 在靶位点制造双链 DNA 断裂（DSB）后，哺乳动物细胞通常主要通过哪两条竞争路径进行修复，从而分别达到“基因敲除”或“精准基因敲入/碱基替换”目的？",
+      "points": 1,
+      "explanation": "NHEJ 在整个细胞周期活跃且占优势，极易引入 Indels 实现功能缺失敲除；HDR 需外源单链寡核苷酸或双链供体且主要限于分裂期 S/G2 细胞。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "直接切除整条染色体 vs 滚环复制"
+        },
+        {
+          "id": "B",
+          "text": "非同源末端连接（NHEJ，无需供体模板但易错，常产生随机小片段插入/缺失 Indels 造成移码敲除）vs 同源定向修复（HDR，需外源同源供体模板实现精准点突变或序列敲入，主要活跃于 S/G2 期）"
+        },
+        {
+          "id": "C",
+          "text": "核苷酸切除修复（NER）vs 碱基切除修复（BER）"
+        },
+        {
+          "id": "D",
+          "text": "逆转录（RT）vs 转座"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q014",
+      "type": "single-choice",
+      "question": "以下关于单分子、无 DSB 风险的新型 CRISPR 衍生编辑工具——碱基编辑器（Base Editor, BE）与引导编辑（Prime Editor, PE）以及 CRISPRa/i 的叙述，正确的是：",
+      "points": 1,
+      "explanation": "dCas9 虽失去核酸酶切割活性但依然保持精准靶向结合 DNA 的能力，融合转录激活域（如 VP64/VPR 构成 CRISPRa）或抑制域（如 KRAB 构成 CRISPRi）可实现可逆表观转录调控；CBE/ABE/PE 则利用切口酶（nCas9）或 dCas9 彻底回避危险的 DSB 损伤。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "碱基编辑器由完全保留双链切割活性的野生型 Cas9 驱动，必然导致大量染色体大片段缺失"
+        },
+        {
+          "id": "B",
+          "text": "胞嘧啶碱基编辑器（CBE，如 dCas9/nCas9-胞嘧啶脱氨酶-UGI）可在不引入双链断裂的情况下实现 C·G → T·A 转换；腺嘌呤碱基编辑器（ABE）实现 A·T → G·C 转换；引导编辑（PE）利用 nCas9(H840A) 融合工程化逆转录酶及 pegRNA 实现全部 12 种单碱基替换及精准小片段插删"
+        },
+        {
+          "id": "C",
+          "text": "dCas9（失活 Cas9，D10A/H840A 双突变）因丧失一切 DNA 结合能力无法用于任何基因调控"
+        },
+        {
+          "id": "D",
+          "text": "CRISPRi（dCas9-KRAB）通过永久切除靶基因外显子实现抑制"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q015",
+      "type": "single-choice",
+      "question": "无缝拼接多片段重组 DNA 的常用现代方法 Gibson Assembly（吉布森组装）仅需在等温（50°C）单管内反应即可完成，该单管体系精确协同使用了哪三种酶？",
+      "points": 1,
+      "explanation": "Gibson Assembly 依靠相邻 DNA 片段之间设计的 15–40 bp 末端同源重叠区，50°C 下 T5 外切酶缓切后热失活，由聚合酶与 Taq 连接酶在同管缝合，实现无酶切疤痕的多片段组装。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "限制性内切酶 EcoRI + RNase H + Taq 聚合酶"
+        },
+        {
+          "id": "B",
+          "text": "T5 核酸外切酶（从 5'→3' 适度回切暴露互补 3' 黏性单链末端）、高保真 DNA 聚合酶（填补配对后的单链缺口）与耐热 Taq DNA 连接酶（封闭最终切口）"
+        },
+        {
+          "id": "C",
+          "text": "λ 整合酶 + Cre 重组酶 + TdT 末端转移酶"
+        },
+        {
+          "id": "D",
+          "text": "Cas9 + RecA + RuvC"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q016",
+      "type": "multiple-choice",
+      "question": "下列关于三种主流基因工程核酸酶（ZFN 锌指核酸酶、TALEN 转录激活因子样效应物核酸酶、CRISPR-Cas9）核心特征比较，正确的有：",
+      "points": 2,
+      "explanation": "FokI 必须形成反式对向二聚体才具切割活性，这是 ZFN 与 TALEN 的重要特异性安全锁但同时加重蛋白工程构建复杂度；CRISPR 通过更换廉价 RNA 向导序列即可复用同一 Cas9 蛋白。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "ZFN 与 TALEN 均依靠人工设计的蛋白质结合模块（Cys₂His₂ 锌指每指识 3 bp；TALE 每个 ~34 aa 重复单位第 12/13 位 RVD 识 1 bp）引导非特异性 FokI 核酸酶催化域形成二聚体来切割 DNA"
+        },
+        {
+          "id": "B",
+          "text": "CRISPR-Cas9 依靠一段易合成的 ~20 nt RNA-DNA 碱基互补配对（gRNA）指导 Cas9 核酸酶，而无需为每一个新靶点从头繁琐重组蛋白 DNA 结合模块"
+        },
+        {
+          "id": "C",
+          "text": "同一细胞中同时转入 Cas9 蛋白与多个不同序列的 sgRNA，极易实现多基因位点并行编辑（multiplexing）"
+        },
+        {
+          "id": "D",
+          "text": "FokI 核酸酶单体单独结合在一条 DNA 单链上就能高效切割产生 DSB"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q017",
+      "type": "multiple-choice",
+      "question": "下列关于重组表达蛋白纯化标签与对应层析策略配对正确的有：",
+      "points": 2,
+      "explanation": "四种均为现代结构生物学与蛋白化学中最经典、纯度极高的亲和层析纯化标签体系。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "6×His（多聚组氨酸标签）：固定化金属离子亲和层析（IMAC，如 Ni²⁺-NTA 柱），以梯度咪唑或低 pH 竞争洗脱"
+        },
+        {
+          "id": "B",
+          "text": "GST（谷胱甘肽 S-转移酶标签）：谷胱甘肽（GSH）琼脂糖亲和柱，以还原型谷胱甘肽温和洗脱"
+        },
+        {
+          "id": "C",
+          "text": "MBP（麦芽糖结合蛋白标签）：不仅可用直链淀粉（Amylose）柱亲和纯化，还常显著改善难溶目的蛋白的可溶性折叠"
+        },
+        {
+          "id": "D",
+          "text": "FLAG / Strep-tag II：分别使用单克隆抗 FLAG 抗体柱（3×FLAG 肽洗脱）与链霉亲和素衍生物 Strep-Tactin 柱（脱硫生物素洗脱）"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "q018",
+      "type": "multiple-choice",
+      "question": "欲检测人类细胞或组织样本中某一特定转录本 mRNA 是否剪接正常及精确量化相对表达变化，下列合理实验方案有：",
+      "points": 2,
+      "explanation": "普通热稳定 Taq DNA 聚合酶缺乏高效逆转录活性，RNA 检测定量必须先通过 RT 转为 cDNA（RT-PCR/RNA-seq）或用探针直接杂交（Northern blot）。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "逆转录定量 PCR（RT-qPCR）：以总 RNA 经逆转录酶转为 cDNA，再跨内含子外显子边界设计引物并用内参基因（如 GAPDH/ACTB）ΔΔCt 归一化"
+        },
+        {
+          "id": "B",
+          "text": "RNA-seq（全转录组测序）：去 rRNA 或富集 poly(A)+ mRNA 后建库测序，全面分析剪接异构体（Isoform）与差异表达谱"
+        },
+        {
+          "id": "C",
+          "text": "Northern blot：针对少见明确靶标直接测定其 mRNA 分子真实物理条带长度与丰度"
+        },
+        {
+          "id": "D",
+          "text": "仅用不经过反转录步骤的常规细菌 Taq DNA 聚合酶直接以 mRNA 为模板扩增跑胶"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q019",
+      "type": "true-false",
+      "question": "由于绝大多数真核 mRNA 3'-端均带有 poly(A) 尾巴，在利用反转录酶合成第一链 cDNA 构建常规真核 cDNA 文库时，常使用短链 oligo(dT) 作为引物特异性富集多聚腺苷酸化 mRNA 而避开占总 RNA 90% 以上的 rRNA 与 tRNA。",
+      "points": 1,
+      "explanation": "正确。oligo(dT) 与 mRNA 3'-poly(A) 配对是最经典的真核 mRNA 选择性逆转录起跳策略（若含原核或非 poly(A) lncRNA 需在去 rRNA 后改用随机六聚体 random hexamers）。",
+      "difficulty": "easy",
+      "tags": [
+        "生物化学"
+      ],
+      "answer": true
+    },
+    {
+      "id": "q020",
+      "type": "true-false",
+      "question": "Cre-loxP 系统与 Flp-FRT 系统属于位点特异性重组技术，若两个同向（head-to-tail）排列的 loxP 位点夹持目标基因外显子，激活 Cre 重组酶后该外显子将被永久切离成环状丢弃；若两个 loxP 位点反向（head-to-head）排列，则会发生序列倒位（inversion）。",
+      "points": 1,
+      "explanation": "正确。结合组织特异性（如 Alb-Cre）或药物诱导（Cre-ERT2 + Tamoxifen）即可实现精准的时空条件性基因敲除（cKO）。",
+      "difficulty": "easy",
+      "tags": [
+        "生物化学"
+      ],
+      "answer": true
+    },
+    {
+      "id": "q021",
+      "type": "true-false",
+      "question": "在单细胞 RNA 测序（scRNA-seq，如基于微流控液滴的 10x Chromium 平台）中，每一个凝胶微珠上携带相同细胞条形码（Cell barcode）以标识所有来自同一细胞的转录本，同时为每个独立 mRNA 分子添加随机唯一分子标识符（UMI）用来校正 PCR 扩增偏倚。",
+      "points": 1,
+      "explanation": "正确。Cell barcode 溯源到哪个单细胞，UMI（Unique Molecular Identifier）则去除扩增重复以真实计数值还原原始 mRNA 拷贝数。",
+      "difficulty": "easy",
+      "tags": [
+        "生物化学"
+      ],
+      "answer": true
+    },
+    {
+      "id": "q022",
+      "type": "fill-in-the-blank",
+      "question": "在 CRISPR-Cas9 系统中，紧邻靶标 DNA 互补区 3' 端、由几个碱基构成（如典型 SpCas9 为 5'-NGG-3'）且为 Cas9 识别结合与启动双链解旋的绝对先决条件短序列被称为 ______ 序列。",
+      "points": 2,
+      "explanation": "PAM（Protospacer Adjacent Motif，前间区序列邻近基序）让 Cas9 先快速扫查筛选潜在靶位点再尝试打开 DNA 与 sgRNA 配对，同时保护宿主自身 CRISPR 阵列不被切碎。",
+      "difficulty": "medium",
+      "tags": [
+        "生物化学"
+      ],
+      "answer": "PAM",
+      "acceptableAnswers": [
+        "PAM",
+        "前间区序列邻近基序",
+        "Protospacer Adjacent Motif"
+      ]
+    }
+  ]
+}

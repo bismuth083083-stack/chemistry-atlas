@@ -1,0 +1,471 @@
+{
+  "id": "PCHEM-L22",
+  "title": "电解、极化与 Pourbaix 图",
+  "description": "围绕分解电压、浓差与活化极化、析氢超电势与 Tafel 方程、多离子沉积顺序、Fe–H2O Pourbaix 图界线与金属防腐的 15 题进阶练习。",
+  "subject": "physical-chemistry",
+  "chapter": "Website Lesson 22",
+  "version": "1.0.0",
+  "totalPoints": 15,
+  "selection": {
+    "mode": "fixed"
+  },
+  "sources": [
+    {
+      "title": "第22课：电解、极化与 Pourbaix 图",
+      "url": "https://physical.chemistryatlas.xyz/lesson-22.html",
+      "role": "系统配套测验题库"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "type": "single-choice",
+      "difficulty": "easy",
+      "points": 1,
+      "tags": [
+        "PCHEM-L22"
+      ],
+      "question": "真实电解池维持连续电解所需的分解电压 E_dec 等于：",
+      "options": [
+        {
+          "id": "A",
+          "text": "E_rev − η_a − η_c"
+        },
+        {
+          "id": "B",
+          "text": "E_rev + η_a + η_c + IR"
+        },
+        {
+          "id": "C",
+          "text": "仅仅等于 E_rev"
+        },
+        {
+          "id": "D",
+          "text": "仅由溶液欧姆压降 IR 决定"
+        }
+      ],
+      "answer": "B",
+      "explanation": "电解必须同时克服理论可逆电动势（即最大产物反电动势 E_rev）、阴阳两极极化超电势以及内阻欧姆压降 IR。"
+    },
+    {
+      "id": "q002",
+      "type": "single-choice",
+      "difficulty": "medium",
+      "points": 1,
+      "tags": [
+        "PCHEM-L22"
+      ],
+      "question": "关于电极极化（polarization）对原电池与电解池的影响方向，以下判断准确的是：",
+      "options": [
+        {
+          "id": "A",
+          "text": "极化使电解池阴极电势更正、原电池端电压升高"
+        },
+        {
+          "id": "B",
+          "text": "极化总带来能量耗散：使电解所需外压升高、原电池输出端电压降低"
+        },
+        {
+          "id": "C",
+          "text": "只有阴极发生极化，阳极绝不极化"
+        },
+        {
+          "id": "D",
+          "text": "搅拌可以彻底消除活化超电势"
+        }
+      ],
+      "answer": "B",
+      "explanation": "无论原电池还是电解池，极化使阴极更负、阳极更正，始终增加不可逆电压损失。"
+    },
+    {
+      "id": "q003",
+      "type": "single-choice",
+      "difficulty": "medium",
+      "points": 1,
+      "tags": [
+        "PCHEM-L22"
+      ],
+      "question": "下列措施中能够有效削弱或抑制“浓差极化”的是：",
+      "options": [
+        {
+          "id": "A",
+          "text": "降低反应温度并保持静止"
+        },
+        {
+          "id": "B",
+          "text": "强力搅拌电解液与适当升高温度"
+        },
+        {
+          "id": "C",
+          "text": "换用电阻率更大的隔膜"
+        },
+        {
+          "id": "D",
+          "text": "改用极高电流密度脉冲"
+        }
+      ],
+      "answer": "B",
+      "explanation": "浓差极化来自扩散层物质传输过慢，搅拌可减薄 Nernst 扩散层厚度 δ，升温加快离子扩散。"
+    },
+    {
+      "id": "q004",
+      "type": "single-choice",
+      "difficulty": "medium",
+      "points": 1,
+      "tags": [
+        "PCHEM-L22"
+      ],
+      "question": "在 Tafel 经验公式 η_act = a + b ln i 中，决定不同金属析氢超电势差距极大的关键参数是：",
+      "options": [
+        {
+          "id": "A",
+          "text": "常数 a（随电极材质催化活性剧变）"
+        },
+        {
+          "id": "B",
+          "text": "斜率 b（几乎为常数，约 2RT/F）"
+        },
+        {
+          "id": "C",
+          "text": "电阻率 R"
+        },
+        {
+          "id": "D",
+          "text": "重力加速度 g"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Tafel 线斜率 b 在众多金属上基本接近，唯有反映交换电流密度的截距参数 a 强烈取决于金属电极材质。"
+    },
+    {
+      "id": "q005",
+      "type": "single-choice",
+      "difficulty": "medium",
+      "points": 1,
+      "tags": [
+        "PCHEM-L22"
+      ],
+      "question": "为什么水系锌离子电池（pH=7, 0.1 M ZnSO4）在充电阴极可顺利电镀出金属 Zn 而不先产生大量 H2？",
+      "options": [
+        {
+          "id": "A",
+          "text": "热力学上 Zn²⁺/Zn 标准电势远正于氢电极"
+        },
+        {
+          "id": "B",
+          "text": "H₂ 在该电极上的析出超电势极高（约 0.58 V），把实际析氢电位拉低至 −1.00 V 以下，低于镀锌电位（−0.79 V）"
+        },
+        {
+          "id": "C",
+          "text": "Zn 根本不与任何酸反应"
+        },
+        {
+          "id": "D",
+          "text": "因为水中不含氢离子"
+        }
+      ],
+      "answer": "B",
+      "explanation": "纯粹依赖动力学：金属沉积超电势极小，而高析氢超电势保护了水相锌电镀得以优先进行。"
+    },
+    {
+      "id": "q006",
+      "type": "single-choice",
+      "difficulty": "hard",
+      "points": 1,
+      "tags": [
+        "PCHEM-L22"
+      ],
+      "question": "以 Pt 阴极电解含 Ag⁺、Cd²⁺、Ni²⁺ 与 H⁺ 的混合溶液（金属超电势忽略，H2 在 Pt/Ag/Ni/Cd 上超电势不同），按电势由高到低依次析出的正确顺序分析要点在于：",
+      "options": [
+        {
+          "id": "A",
+          "text": "自始至终固定采用 H₂ 在初始裸 Pt 上的超电势进行比较"
+        },
+        {
+          "id": "B",
+          "text": "当最早析出的 Ag 镀满阴极后，后续析氢必须改按 H₂ 在 Ag（再其后为 Ni）表面上的超电势评估，得 Ag → Ni → H₂ → Cd"
+        },
+        {
+          "id": "C",
+          "text": "所有金属必须同时析出"
+        },
+        {
+          "id": "D",
+          "text": "只要阳极不变，阴极超电势永远不变"
+        }
+      ],
+      "answer": "B",
+      "explanation": "电镀层瞬间改变阴极表层材质，判定后续析氢电位必须实时切换当前镀层对应的超电势数值。"
+    },
+    {
+      "id": "q007",
+      "type": "single-choice",
+      "difficulty": "medium",
+      "points": 1,
+      "tags": [
+        "PCHEM-L22"
+      ],
+      "question": "在 Pourbaix（φ–pH）图中，仅涉及酸碱或水解沉淀平衡、不发生电子得失转移的平衡界线（如 Fe₂O₃/Fe³⁺）呈什么几何形状？",
+      "options": [
+        {
+          "id": "A",
+          "text": "斜率为 −0.05916 V/pH 的斜线"
+        },
+        {
+          "id": "B",
+          "text": "水平直线（与 pH 无关）"
+        },
+        {
+          "id": "C",
+          "text": "竖直直线（仅对应特定平衡 pH，如 1.76）"
+        },
+        {
+          "id": "D",
+          "text": "抛物线"
+        }
+      ],
+      "answer": "C",
+      "explanation": "纯非氧化还原平衡只含 H⁺ 活度而不含电势 φ，故呈与 φ 无关的竖直线。"
+    },
+    {
+      "id": "q008",
+      "type": "single-choice",
+      "difficulty": "easy",
+      "points": 1,
+      "tags": [
+        "PCHEM-L22"
+      ],
+      "question": "水分子在 Pourbaix 图中的稳定区上下边界线 a（析氢）与线 b（析氧）在 298.15 K 下的斜率均等于：",
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "+0.05916 V/pH"
+        },
+        {
+          "id": "C",
+          "text": "−0.05916 V/pH"
+        },
+        {
+          "id": "D",
+          "text": "−0.1773 V/pH"
+        }
+      ],
+      "answer": "C",
+      "explanation": "两反应转移电子数与消耗 H⁺ 数比均为 1:1，Nernst 系数均为 −2.303RT/F = −0.05916 V/pH。"
+    },
+    {
+      "id": "q009",
+      "type": "single-choice",
+      "difficulty": "medium",
+      "points": 1,
+      "tags": [
+        "PCHEM-L22"
+      ],
+      "question": "对于 Fe₂O₃(s) + 6H⁺ + 2e⁻ ⇌ 2Fe²⁺ + 3H₂O(l) 所对应的 Pourbaix 斜线 f，其对 pH 的斜率为：",
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "−0.05916 V/pH"
+        },
+        {
+          "id": "C",
+          "text": "−0.1773 V/pH（3 倍于水界线斜率）"
+        },
+        {
+          "id": "D",
+          "text": "+0.118 V/pH"
+        }
+      ],
+      "answer": "C",
+      "explanation": "6 个 H⁺ 搭配 2 个电子，n_H⁺/n_e⁻ = 3，故斜率为 −3 × 0.05916 = −0.1773 V/pH。"
+    },
+    {
+      "id": "q010",
+      "type": "single-choice",
+      "difficulty": "easy",
+      "points": 1,
+      "tags": [
+        "PCHEM-L22"
+      ],
+      "question": "在 Fe–H₂O Pourbaix 图中，若将钢铁构件施加外负电源保持在 −0.80 V（vs SHE）以下，其处于哪一工程状态？",
+      "options": [
+        {
+          "id": "A",
+          "text": "严重活化腐蚀区（生成 Fe²⁺）"
+        },
+        {
+          "id": "B",
+          "text": "阳极钝化保护区（生成 Fe₂O₃）"
+        },
+        {
+          "id": "C",
+          "text": "热力学免疫区（Immunity，金属 Fe 自身稳定不溶解）"
+        },
+        {
+          "id": "D",
+          "text": "强氧化析氧腐蚀区"
+        }
+      ],
+      "answer": "C",
+      "explanation": "低于 Fe²⁺/Fe 水平线 −0.618 V 的全域属于金属单质自身稳定不腐蚀的免疫区（阴极保护原理）。"
+    },
+    {
+      "id": "q011",
+      "type": "single-choice",
+      "difficulty": "easy",
+      "points": 1,
+      "tags": [
+        "PCHEM-L22"
+      ],
+      "question": "关于铁制品表面镀锌（白铁）与镀锡（马口铁）破损暴露出铁基体后的腐蚀差异，下列说法正确的是：",
+      "options": [
+        {
+          "id": "A",
+          "text": "镀锡层破损后依然能以牺牲阳极保护铁"
+        },
+        {
+          "id": "B",
+          "text": "镀锌层因标准电势更负，破损后充当牺牲阳极优先腐蚀从而保护铁；镀锡层比铁正反而构成大阴极加速铁腐烂"
+        },
+        {
+          "id": "C",
+          "text": "两者一旦破损都同等加速铁生锈"
+        },
+        {
+          "id": "D",
+          "text": "与电极电势无关"
+        }
+      ],
+      "answer": "B",
+      "explanation": "镀锌属于阳极性镀层（阴极保护机制），镀锡为阴极性覆盖层。"
+    },
+    {
+      "id": "q012",
+      "type": "single-choice",
+      "difficulty": "medium",
+      "points": 1,
+      "tags": [
+        "PCHEM-L22"
+      ],
+      "question": "采用“阳极钝化保护（Anodic Protection）”保护不锈钢或铝储罐时，必须精准把金属表面电位维持在：",
+      "options": [
+        {
+          "id": "A",
+          "text": "尽可能负的析氢区"
+        },
+        {
+          "id": "B",
+          "text": "活性极化峰值左侧的自由腐蚀电位"
+        },
+        {
+          "id": "C",
+          "text": "致钝电位以上、表面生长致密连续氧化膜（如 Al₂O₃/Fe₂O₃）的钝化平台区"
+        },
+        {
+          "id": "D",
+          "text": "完全断电状态"
+        }
+      ],
+      "answer": "C",
+      "explanation": "依靠极小维持电流把金属压入 Pourbaix 氧化物钝化保护带内。"
+    },
+    {
+      "id": "q013",
+      "type": "single-choice",
+      "difficulty": "medium",
+      "points": 1,
+      "tags": [
+        "PCHEM-L22"
+      ],
+      "question": "如果某含金属物种 A 在特定 pH 下的 Pourbaix 电势线位于另一物种 B 电势线的正上方（φ_upper > φ_lower），这意味着：",
+      "options": [
+        {
+          "id": "A",
+          "text": "下方物种氧化上方物种"
+        },
+        {
+          "id": "B",
+          "text": "上方电对的氧化态热力学自发倾向氧化下方电对的还原态"
+        },
+        {
+          "id": "C",
+          "text": "两者必定不发生反应"
+        },
+        {
+          "id": "D",
+          "text": "必须先提高 pH 才能比较"
+        }
+      ],
+      "answer": "B",
+      "explanation": "高电位强氧化态与低电位强还原态交叉自发趋于中间稳定态（上氧化、下还原）。"
+    },
+    {
+      "id": "q014",
+      "type": "single-choice",
+      "difficulty": "medium",
+      "points": 1,
+      "tags": [
+        "PCHEM-L22"
+      ],
+      "question": "为什么电解池中连接外电源负极的电极称为“阴极”而连接正极的称“阳极”，刚好与原电池正负极标记相反？",
+      "options": [
+        {
+          "id": "A",
+          "text": "这是历史误标且可以随意调换"
+        },
+        {
+          "id": "B",
+          "text": "因为阴阳极定义严格按界面发生的电化学反应类型决定（阴极永远是还原、阳极永远是氧化），与自发或外驱电源方向无关"
+        },
+        {
+          "id": "C",
+          "text": "原电池没有阴极"
+        },
+        {
+          "id": "D",
+          "text": "电解池中电子在溶液里自由流动"
+        }
+      ],
+      "answer": "B",
+      "explanation": "阳极氧化、阴极还原是放诸原电池与电解池皆准的唯一定义。"
+    },
+    {
+      "id": "q015",
+      "type": "single-choice",
+      "difficulty": "easy",
+      "points": 1,
+      "tags": [
+        "PCHEM-L22"
+      ],
+      "question": "钢铁在潮湿中性中性空气中发生吸氧电化学腐蚀的三项必要条件不包括：",
+      "options": [
+        {
+          "id": "A",
+          "text": "表面存在局域电位差或两种不同金属接触"
+        },
+        {
+          "id": "B",
+          "text": "两微电极之间形成电子导通闭路短路"
+        },
+        {
+          "id": "C",
+          "text": "共同浸没在具备离子导电能力的电解质薄膜中"
+        },
+        {
+          "id": "D",
+          "text": "外加高达 100 V 的交流高压"
+        }
+      ],
+      "answer": "D",
+      "explanation": "仅需微观局部电位差、短路电子通路与电解质离子通路三条件即自发腐蚀。"
+    }
+  ]
+}

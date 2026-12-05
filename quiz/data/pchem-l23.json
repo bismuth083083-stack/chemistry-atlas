@@ -1,0 +1,471 @@
+{
+  "id": "PCHEM-L23",
+  "title": "表面化学（一）：界面能与弯曲界面效应",
+  "description": "围绕表面功与比表面 Gibbs 函数、表面张力温度效应、Young–Laplace 附加压力、Kelvin 蒸气压、Ostwald–Freundlich 溶解度、Gibbs–Thomson 熔点降低与亚稳相平衡的 15 题进阶练习。",
+  "subject": "physical-chemistry",
+  "chapter": "Website Lesson 23",
+  "version": "1.0.0",
+  "totalPoints": 15,
+  "selection": {
+    "mode": "fixed"
+  },
+  "sources": [
+    {
+      "title": "第23课：表面化学（一）",
+      "url": "https://physical.chemistryatlas.xyz/lesson-23.html",
+      "role": "系统配套测验题库"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "type": "single-choice",
+      "difficulty": "easy",
+      "points": 1,
+      "tags": [
+        "PCHEM-L23"
+      ],
+      "question": "液体表面层分子相对于体相分子热力学自由能更高的微观原因是：",
+      "options": [
+        {
+          "id": "A",
+          "text": "表面分子动能更小"
+        },
+        {
+          "id": "B",
+          "text": "表面分子受到不对称引力，指向液相内部的净分子间作用力使其自发趋向收缩减小表面积"
+        },
+        {
+          "id": "C",
+          "text": "表面分子全部发生共价键断裂"
+        },
+        {
+          "id": "D",
+          "text": "表面张力总是使面积无限增大"
+        }
+      ],
+      "answer": "B",
+      "explanation": "体相分子受力球对称抵消，表面分子缺外侧邻居承受净向内拉力。"
+    },
+    {
+      "id": "q002",
+      "type": "single-choice",
+      "difficulty": "easy",
+      "points": 1,
+      "tags": [
+        "PCHEM-L23"
+      ],
+      "question": "在恒温恒压及组成不变条件下，最常用于定义比表面能 <i>γ</i> 的偏微商是：",
+      "options": [
+        {
+          "id": "A",
+          "text": "(∂U/∂A)_{T,p,n}"
+        },
+        {
+          "id": "B",
+          "text": "(∂G/∂A)_{T,p,n}"
+        },
+        {
+          "id": "C",
+          "text": "(∂S/∂A)_{T,p,n}"
+        },
+        {
+          "id": "D",
+          "text": "(∂H/∂A)_{T,V}"
+        }
+      ],
+      "answer": "B",
+      "explanation": "含表面功项 dG = −SdT + Vdp + ∑μdn + γdA，恒 T,p,n 下 γ = (∂G/∂A)。"
+    },
+    {
+      "id": "q003",
+      "type": "single-choice",
+      "difficulty": "easy",
+      "points": 1,
+      "tags": [
+        "PCHEM-L23"
+      ],
+      "question": "随温度 T 升高，纯液体的表面张力 <i>γ</i> 呈何种单调规律，并在临界温度 <i>T</i><sub>c</sub> 处达到什么极限？",
+      "options": [
+        {
+          "id": "A",
+          "text": "单调升高，在临界点无穷大"
+        },
+        {
+          "id": "B",
+          "text": "单调下降，并在临界温度处随气液界面消失降为零"
+        },
+        {
+          "id": "C",
+          "text": "先升后降"
+        },
+        {
+          "id": "D",
+          "text": "与温度完全无关"
+        }
+      ],
+      "answer": "B",
+      "explanation": "(∂γ/∂T) = −(∂S/∂A) < 0；升温使气液密度趋近，界面不对称性消失，在 Tc 时 γ → 0。"
+    },
+    {
+      "id": "q004",
+      "type": "single-choice",
+      "difficulty": "medium",
+      "points": 1,
+      "tags": [
+        "PCHEM-L23"
+      ],
+      "question": "1 g 纯水若被极度粉碎分散成半径 r = 1 nm 的纳米水雾滴（表面能约 220 J），这说明高分散体系具有什么热力学属性？",
+      "options": [
+        {
+          "id": "A",
+          "text": "绝对热力学稳定"
+        },
+        {
+          "id": "B",
+          "text": "高度热力学不稳定，有极强自发聚并合并长大以降低 γA 的趋势"
+        },
+        {
+          "id": "C",
+          "text": "必定发生化学分解成 H₂ 和 O₂"
+        },
+        {
+          "id": "D",
+          "text": "熵完全为零"
+        }
+      ],
+      "answer": "B",
+      "explanation": "巨大的正表面自由能 γA 使任何未加表面稳定剂的高分散体系都自发聚并。"
+    },
+    {
+      "id": "q005",
+      "type": "single-choice",
+      "difficulty": "medium",
+      "points": 1,
+      "tags": [
+        "PCHEM-L23"
+      ],
+      "question": "空气中半径为 r = 1.0 cm、表面张力 γ = 0.040 N·m⁻¹ 的双面液膜肥皂泡，泡内气相压强比外部大气压高出：",
+      "options": [
+        {
+          "id": "A",
+          "text": "4.0 Pa"
+        },
+        {
+          "id": "B",
+          "text": "8.0 Pa"
+        },
+        {
+          "id": "C",
+          "text": "16.0 Pa"
+        },
+        {
+          "id": "D",
+          "text": "32.0 Pa"
+        }
+      ],
+      "answer": "C",
+      "explanation": "空气中的肥皂泡具有内外两层气–液界面，Δp = 4γ/r = 4×0.040 / 0.01 = 16.0 Pa。"
+    },
+    {
+      "id": "q006",
+      "type": "single-choice",
+      "difficulty": "easy",
+      "points": 1,
+      "tags": [
+        "PCHEM-L23"
+      ],
+      "question": "若用中间带开关的三通管连通一大一小两个肥皂泡并打开开关，气体将如何流动？",
+      "options": [
+        {
+          "id": "A",
+          "text": "从大泡流向小泡直至相等"
+        },
+        {
+          "id": "B",
+          "text": "从小泡流向大泡，小泡继续收缩甚至消失、大泡变得更大"
+        },
+        {
+          "id": "C",
+          "text": "完全静止不流动"
+        },
+        {
+          "id": "D",
+          "text": "来回周期性振荡"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Young–Laplace Δp = 4γ/r：小泡半径更小因而附加压力更高，推动气体向低压大泡流动。"
+    },
+    {
+      "id": "q007",
+      "type": "single-choice",
+      "difficulty": "medium",
+      "points": 1,
+      "tags": [
+        "PCHEM-L23"
+      ],
+      "question": "由 Kelvin 方程定量分析半径 10 nm 的微小凸液滴与细毛细管内润湿凹液面相对于平面的平衡蒸气压，下列结论正确的是：",
+      "options": [
+        {
+          "id": "A",
+          "text": "两者蒸气压都低于平面"
+        },
+        {
+          "id": "B",
+          "text": "凸液滴蒸气压高于平面（易蒸发），凹液面蒸气压低于平面（易发生毛细凝聚）"
+        },
+        {
+          "id": "C",
+          "text": "凸液滴蒸气压低于平面"
+        },
+        {
+          "id": "D",
+          "text": "弯曲半径不影响平衡蒸气压"
+        }
+      ],
+      "answer": "B",
+      "explanation": "凸面附加压提高液相化学势导致 pv > pv°；凹面曲率中心在气相（负压力差）压低 pv < pv°。"
+    },
+    {
+      "id": "q008",
+      "type": "single-choice",
+      "difficulty": "medium",
+      "points": 1,
+      "tags": [
+        "PCHEM-L23"
+      ],
+      "question": "把同一块洁净毛细管垂直插入两种不同液体：水与玻璃接触角 θ < 90°，而水银与玻璃 θ > 90°。两者液面相对于槽液面的高度变化分别是：",
+      "options": [
+        {
+          "id": "A",
+          "text": "两者都上升"
+        },
+        {
+          "id": "B",
+          "text": "水柱上升、水银柱下降形成凸面"
+        },
+        {
+          "id": "C",
+          "text": "水柱下降、水银柱上升"
+        },
+        {
+          "id": "D",
+          "text": "均保持水平"
+        }
+      ],
+      "answer": "B",
+      "explanation": "由毛细高度公式 h = 2γ cos θ / (ρgR)：cos θ > 0 上升，cos θ < 0（不润湿）下降。"
+    },
+    {
+      "id": "q009",
+      "type": "single-choice",
+      "difficulty": "hard",
+      "points": 1,
+      "tags": [
+        "PCHEM-L23"
+      ],
+      "question": "重量分析沉淀过程中通常将初沉淀在母液中保温“陈化”（让微晶溶解并长大成粗大晶体），其根本热力学原理对应哪个方程？",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ostwald–Freundlich 方程（小颗粒内部附加压大、化学势高导致溶解度更大）"
+        },
+        {
+          "id": "B",
+          "text": "Tafel 方程"
+        },
+        {
+          "id": "C",
+          "text": "Gibbs–Helmholtz 方程"
+        },
+        {
+          "id": "D",
+          "text": "Faraday 定律"
+        }
+      ],
+      "answer": "A",
+      "explanation": "对粗大晶体已饱和的溶液对极细微晶仍不饱和，小晶溶、大晶长。"
+    },
+    {
+      "id": "q010",
+      "type": "single-choice",
+      "difficulty": "medium",
+      "points": 1,
+      "tags": [
+        "PCHEM-L23"
+      ],
+      "question": "依据 Gibbs–Thomson 方程，纳米尺寸金属微晶的实际熔点 T_m 相较块体正常熔点 T_m° 发生怎样的变化？",
+      "options": [
+        {
+          "id": "A",
+          "text": "升高，因为分子紧缩"
+        },
+        {
+          "id": "B",
+          "text": "降低（T_m < T_m°），因颗粒固相化学势高于块体固体"
+        },
+        {
+          "id": "C",
+          "text": "完全相等"
+        },
+        {
+          "id": "D",
+          "text": "取决于外部磁场"
+        }
+      ],
+      "answer": "B",
+      "explanation": "小颗粒高附加压使固态化学势高于液相，故必须在更低温度 T_m 才能重建平衡。"
+    },
+    {
+      "id": "q011",
+      "type": "single-choice",
+      "difficulty": "easy",
+      "points": 1,
+      "tags": [
+        "PCHEM-L23"
+      ],
+      "question": "干净平滑容器中过热液体出现“沸点高于正常沸点 T_b°”且容易暴沸的微观阻力在于：",
+      "options": [
+        {
+          "id": "A",
+          "text": "水分子氢键突然变为共价键"
+        },
+        {
+          "id": "B",
+          "text": "初生极小气泡内必须承受极大附加压力 2γ/r，需升温使平衡蒸气压升至 p° + Δp 才能核化长大"
+        },
+        {
+          "id": "C",
+          "text": "外大气压突然升至 100 atm"
+        },
+        {
+          "id": "D",
+          "text": "液相熵突然变为负值"
+        }
+      ],
+      "answer": "B",
+      "explanation": "初生纳米级微泡附加压极其惊人，投加多孔沸石旨在预先提供现成较大曲率气泡核。"
+    },
+    {
+      "id": "q012",
+      "type": "single-choice",
+      "difficulty": "medium",
+      "points": 1,
+      "tags": [
+        "PCHEM-L23"
+      ],
+      "question": "对水相中存在的三类典型亚稳相：过饱和蒸气、过热液体与过冷液体，它们共同面临的动力学成核壁垒本质均来源于：",
+      "options": [
+        {
+          "id": "A",
+          "text": "生成新相微小晶核/液滴时必须支付的额外界面功 γA 门槛"
+        },
+        {
+          "id": "B",
+          "text": "体系总体积变化为零"
+        },
+        {
+          "id": "C",
+          "text": "体系绝对零度不可达"
+        },
+        {
+          "id": "D",
+          "text": "气相粘滞阻力"
+        }
+      ],
+      "answer": "A",
+      "explanation": "表面能正比于 r² 而体相降能正比于 r³，未跨过临界晶核半径前的 γA 壁垒造成相变滞后。"
+    },
+    {
+      "id": "q013",
+      "type": "single-choice",
+      "difficulty": "easy",
+      "points": 1,
+      "tags": [
+        "PCHEM-L23"
+      ],
+      "question": "人工降雨在过冷/过饱和云层中播撒微米级 AgI（碘化银）微晶的主要作用机理是：",
+      "options": [
+        {
+          "id": "A",
+          "text": "与水反应放热把云层烤热"
+        },
+        {
+          "id": "B",
+          "text": "作为高效异相凝结核消除从零成核的巨大界面能垒，触发过饱和水汽迅速凝结"
+        },
+        {
+          "id": "C",
+          "text": "吸收二氧化碳"
+        },
+        {
+          "id": "D",
+          "text": "电离云层氧气"
+        }
+      ],
+      "answer": "B",
+      "explanation": "异相成核绕过极小半径高附加压障碍，迅速打破亚稳平衡。"
+    },
+    {
+      "id": "q014",
+      "type": "single-choice",
+      "difficulty": "medium",
+      "points": 1,
+      "tags": [
+        "PCHEM-L23"
+      ],
+      "question": "Ostwald–Freundlich 方程和 Gibbs–Thomson 方程中涉及颗粒与介质间的界面张力符号，应当准确选用：",
+      "options": [
+        {
+          "id": "A",
+          "text": "气–液表面张力 γ_{l-g}"
+        },
+        {
+          "id": "B",
+          "text": "固–液界面张力 γ_{s-l}"
+        },
+        {
+          "id": "C",
+          "text": "真空电子功函数"
+        },
+        {
+          "id": "D",
+          "text": "金属表面电势"
+        }
+      ],
+      "answer": "B",
+      "explanation": "两方程均直接考察微晶固体颗粒与液相母液或自身熔体之间的界面化学势平衡。"
+    },
+    {
+      "id": "q015",
+      "type": "single-choice",
+      "difficulty": "hard",
+      "points": 1,
+      "tags": [
+        "PCHEM-L23"
+      ],
+      "question": "液滴尺寸小至 10 nm（room T water γ ≈ 0.072 N·m⁻¹）时，依据 Young–Laplace 方程估算其内部附加压力可达量级：",
+      "options": [
+        {
+          "id": "A",
+          "text": "约 0.01 bar"
+        },
+        {
+          "id": "B",
+          "text": "约 1.5 bar"
+        },
+        {
+          "id": "C",
+          "text": "约 145 bar（超过百倍大气压！）"
+        },
+        {
+          "id": "D",
+          "text": "小于 1 Pa"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Δp = 2 × 0.072 / 1e-8 = 1.44 × 10⁷ Pa ≈ 144–145 bar！"
+    }
+  ]
+}

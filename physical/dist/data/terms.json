@@ -17,7 +17,7 @@
       "statistical-mechanics",
       "quantum-chemistry"
     ],
-    "source": "第一课：笔记 × 课件 × Atkins"
+    "source": "第一课：笔记 × 课程讲义 × Atkins"
   },
   {
     "slug": "thermodynamics",
@@ -35,7 +35,7 @@
       "chemical-kinetics",
       "state-function"
     ],
-    "source": "第一课：笔记 × 课件 × Atkins"
+    "source": "第一课：笔记 × 课程讲义 × Atkins"
   },
   {
     "slug": "chemical-kinetics",
@@ -52,7 +52,7 @@
     "related": [
       "thermodynamics"
     ],
-    "source": "第一课：笔记 × 课件 × Atkins"
+    "source": "第一课：笔记 × 课程讲义 × Atkins"
   },
   {
     "slug": "statistical-mechanics",
@@ -69,7 +69,7 @@
       "thermodynamics",
       "quantum-chemistry"
     ],
-    "source": "第一课：笔记 × 课件 × Atkins"
+    "source": "第一课：笔记 × 课程讲义 × Atkins"
   },
   {
     "slug": "quantum-chemistry",
@@ -86,7 +86,7 @@
     "related": [
       "statistical-mechanics"
     ],
-    "source": "第一课：笔记 × 课件 × Atkins"
+    "source": "第一课：笔记 × 课程讲义 × Atkins"
   },
   {
     "slug": "state-function",
@@ -103,7 +103,7 @@
       "total-differential",
       "thermodynamics"
     ],
-    "source": "第一课：笔记 × 课件 × Atkins"
+    "source": "第一课：笔记 × 课程讲义 × Atkins"
   },
   {
     "slug": "total-differential",
@@ -124,7 +124,7 @@
       "state-function",
       "euler-chain-relation"
     ],
-    "source": "第一课：笔记 × 课件 × Atkins"
+    "source": "第一课：笔记 × 课程讲义 × Atkins"
   },
   {
     "slug": "euler-chain-relation",
@@ -143,7 +143,7 @@
     "related": [
       "total-differential"
     ],
-    "source": "第一课：笔记 × 课件 × Atkins"
+    "source": "第一课：笔记 × 课程讲义 × Atkins"
   },
   {
     "slug": "perfect-gas",
@@ -164,7 +164,7 @@
       "charles-law",
       "avogadro-principle"
     ],
-    "source": "第一课：笔记 × 课件 × Atkins"
+    "source": "第一课：笔记 × 课程讲义 × Atkins"
   },
   {
     "slug": "boyle-law",
@@ -181,7 +181,7 @@
       "perfect-gas",
       "charles-law"
     ],
-    "source": "第一课：笔记 × 课件 × Atkins"
+    "source": "第一课：笔记 × 课程讲义 × Atkins"
   },
   {
     "slug": "charles-law",
@@ -198,7 +198,7 @@
       "perfect-gas",
       "thermodynamic-temperature"
     ],
-    "source": "第一课：笔记 × 课件 × Atkins"
+    "source": "第一课：笔记 × 课程讲义 × Atkins"
   },
   {
     "slug": "thermodynamic-temperature",
@@ -215,7 +215,7 @@
     "related": [
       "charles-law"
     ],
-    "source": "第一课：笔记 × 课件 × Atkins"
+    "source": "第一课：笔记 × 课程讲义 × Atkins"
   },
   {
     "slug": "avogadro-principle",
@@ -231,7 +231,7 @@
     "related": [
       "perfect-gas"
     ],
-    "source": "第一课：笔记 × 课件 × Atkins"
+    "source": "第一课：笔记 × 课程讲义 × Atkins"
   },
   {
     "slug": "combined-gas-law",
@@ -247,7 +247,7 @@
     "related": [
       "perfect-gas"
     ],
-    "source": "第一课：笔记 × 课件 × Atkins"
+    "source": "第一课：笔记 × 课程讲义 × Atkins"
   },
   {
     "slug": "partial-pressure",
@@ -263,7 +263,7 @@
     "related": [
       "dalton-law"
     ],
-    "source": "第一课：笔记 × 课件 × Atkins"
+    "source": "第一课：笔记 × 课程讲义 × Atkins"
   },
   {
     "slug": "dalton-law",
@@ -280,7 +280,7 @@
       "partial-pressure",
       "perfect-gas"
     ],
-    "source": "第一课：笔记 × 课件 × Atkins"
+    "source": "第一课：笔记 × 课程讲义 × Atkins"
   },
   {
     "slug": "kinetic-model-gases",
@@ -299,7 +299,7 @@
       "maxwell-boltzmann-distribution",
       "root-mean-square-speed"
     ],
-    "source": "第三课：PChem1 lec3 课件"
+    "source": "第三课：PChem1 lec3 课程讲义"
   },
   {
     "slug": "maxwell-boltzmann-distribution",
@@ -319,7 +319,7 @@
       "root-mean-square-speed",
       "mean-relative-speed"
     ],
-    "source": "第三课：PChem1 lec3 课件"
+    "source": "第三课：PChem1 lec3 课程讲义"
   },
   {
     "slug": "root-mean-square-speed",
@@ -338,7 +338,7 @@
       "maxwell-boltzmann-distribution",
       "kinetic-model-gases"
     ],
-    "source": "第三课：PChem1 lec3 课件"
+    "source": "第三课：PChem1 lec3 课程讲义"
   },
   {
     "slug": "mean-relative-speed",
@@ -356,7 +356,7 @@
       "maxwell-boltzmann-distribution",
       "mean-free-path"
     ],
-    "source": "第三课：PChem1 lec3 课件"
+    "source": "第三课：PChem1 lec3 课程讲义"
   },
   {
     "slug": "mean-free-path",
@@ -374,7 +374,7 @@
       "mean-relative-speed",
       "kinetic-model-gases"
     ],
-    "source": "第三课：PChem1 lec3 课件"
+    "source": "第三课：PChem1 lec3 课程讲义"
   },
   {
     "slug": "thermodynamic-system",
@@ -392,7 +392,7 @@
       "state-function",
       "first-law"
     ],
-    "source": "第四课：PChem1 lec34 课件"
+    "source": "第四课：PChem1 lec34 课程讲义"
   },
   {
     "slug": "work-thermodynamics",
@@ -411,7 +411,7 @@
       "first-law",
       "reversible-adiabatic-process"
     ],
-    "source": "第四课：PChem1 lec34 课件"
+    "source": "第四课：PChem1 lec34 课程讲义"
   },
   {
     "slug": "heat",
@@ -430,7 +430,7 @@
       "first-law",
       "heat-capacity"
     ],
-    "source": "第四课：PChem1 lec34 课件"
+    "source": "第四课：PChem1 lec34 课程讲义"
   },
   {
     "slug": "internal-energy",
@@ -450,7 +450,7 @@
       "enthalpy",
       "heat-capacity"
     ],
-    "source": "第四课：PChem1 lec34 课件"
+    "source": "第四课：PChem1 lec34 课程讲义"
   },
   {
     "slug": "first-law",
@@ -470,7 +470,7 @@
       "heat",
       "enthalpy"
     ],
-    "source": "第四课：PChem1 lec34 课件"
+    "source": "第四课：PChem1 lec34 课程讲义"
   },
   {
     "slug": "enthalpy",
@@ -490,7 +490,7 @@
       "first-law",
       "heat-capacity"
     ],
-    "source": "第四课：PChem1 lec34 课件"
+    "source": "第四课：PChem1 lec34 课程讲义"
   },
   {
     "slug": "heat-capacity",
@@ -509,7 +509,7 @@
       "enthalpy",
       "reversible-adiabatic-process"
     ],
-    "source": "第四课：PChem1 lec34 课件"
+    "source": "第四课：PChem1 lec34 课程讲义"
   },
   {
     "slug": "reversible-adiabatic-process",
@@ -529,7 +529,7 @@
       "heat-capacity",
       "first-law"
     ],
-    "source": "第四课：PChem1 lec34 课件"
+    "source": "第四课：PChem1 lec34 课程讲义"
   },
   {
     "slug": "equation-of-state",
@@ -545,7 +545,7 @@
     "related": [
       "perfect-gas"
     ],
-    "source": "第二课：真实气体课件"
+    "source": "第二课：真实气体课程讲义"
   },
   {
     "slug": "mole-fraction",
@@ -565,7 +565,7 @@
       "molar-concentration",
       "mass-fraction"
     ],
-    "source": "第二课：真实气体课件",
+    "source": "第二课：真实气体课程讲义",
     "updatedAt": "2026-10-20"
   },
   {
@@ -583,7 +583,7 @@
       "virial-coefficient",
       "van-der-waals-equation"
     ],
-    "source": "第二课：真实气体课件"
+    "source": "第二课：真实气体课程讲义"
   },
   {
     "slug": "virial-coefficient",
@@ -601,7 +601,7 @@
       "compression-factor",
       "boyle-temperature"
     ],
-    "source": "第二课：真实气体课件与课堂问答"
+    "source": "第二课：真实气体课程讲义与课堂问答"
   },
   {
     "slug": "boyle-temperature",
@@ -617,7 +617,7 @@
     "related": [
       "virial-coefficient"
     ],
-    "source": "第二课：真实气体课件"
+    "source": "第二课：真实气体课程讲义"
   },
   {
     "slug": "critical-point",
@@ -634,7 +634,7 @@
       "van-der-waals-equation",
       "corresponding-states"
     ],
-    "source": "第二课：真实气体课件"
+    "source": "第二课：真实气体课程讲义"
   },
   {
     "slug": "van-der-waals-equation",
@@ -653,7 +653,7 @@
       "critical-point",
       "maxwell-construction"
     ],
-    "source": "第二课：真实气体课件"
+    "source": "第二课：真实气体课程讲义"
   },
   {
     "slug": "maxwell-construction",
@@ -707,7 +707,7 @@
       "reduced-variable",
       "compression-factor"
     ],
-    "source": "第二课：真实气体课件与课堂问答"
+    "source": "第二课：真实气体课程讲义与课堂问答"
   },
   {
     "slug": "second-law",
@@ -728,7 +728,7 @@
       "first-law",
       "clausius-inequality"
     ],
-    "source": "第七课：PChem1 lec78 2nd Law1 课件"
+    "source": "第七课：PChem1 lec78 2nd Law1 课程讲义"
   },
   {
     "slug": "heat-engine",
@@ -749,7 +749,7 @@
       "carnot-cycle",
       "second-law"
     ],
-    "source": "第七课：PChem1 lec78 2nd Law1 课件"
+    "source": "第七课：PChem1 lec78 2nd Law1 课程讲义"
   },
   {
     "slug": "heat-engine-efficiency",
@@ -770,7 +770,7 @@
       "carnot-cycle",
       "carnot-principle"
     ],
-    "source": "第七课：PChem1 lec78 2nd Law1 课件"
+    "source": "第七课：PChem1 lec78 2nd Law1 课程讲义"
   },
   {
     "slug": "reservoir",
@@ -790,7 +790,7 @@
       "entropy",
       "second-law"
     ],
-    "source": "第七课：PChem1 lec78 2nd Law1 课件"
+    "source": "第七课：PChem1 lec78 2nd Law1 课程讲义"
   },
   {
     "slug": "refrigerator",
@@ -810,7 +810,7 @@
       "second-law",
       "carnot-principle"
     ],
-    "source": "第七课：PChem1 lec78 2nd Law1 课件"
+    "source": "第七课：PChem1 lec78 2nd Law1 课程讲义"
   },
   {
     "slug": "spontaneous-change",
@@ -830,7 +830,7 @@
       "second-law",
       "first-law"
     ],
-    "source": "第七课：PChem1 lec78 2nd Law1 课件"
+    "source": "第七课：PChem1 lec78 2nd Law1 课程讲义"
   },
   {
     "slug": "entropy",
@@ -852,7 +852,7 @@
       "clausius-inequality",
       "standard-molar-entropy"
     ],
-    "source": "第七课：PChem1 lec78 2nd Law1 课件"
+    "source": "第七课：PChem1 lec78 2nd Law1 课程讲义"
   },
   {
     "slug": "boltzmann-formula",
@@ -871,7 +871,7 @@
       "entropy",
       "third-law"
     ],
-    "source": "第七课：PChem1 lec78 2nd Law1 课件"
+    "source": "第七课：PChem1 lec78 2nd Law1 课程讲义"
   },
   {
     "slug": "carnot-cycle",
@@ -892,7 +892,7 @@
       "heat-engine-efficiency",
       "entropy"
     ],
-    "source": "第七课：PChem1 lec78 2nd Law1 课件"
+    "source": "第七课：PChem1 lec78 2nd Law1 课程讲义"
   },
   {
     "slug": "carnot-principle",
@@ -913,7 +913,7 @@
       "second-law",
       "entropy"
     ],
-    "source": "第七课：PChem1 lec78 2nd Law1 课件"
+    "source": "第七课：PChem1 lec78 2nd Law1 课程讲义"
   },
   {
     "slug": "clausius-inequality",
@@ -933,7 +933,7 @@
       "second-law",
       "spontaneous-change"
     ],
-    "source": "第七课：PChem1 lec78 2nd Law1 课件"
+    "source": "第七课：PChem1 lec78 2nd Law1 课程讲义"
   },
   {
     "slug": "entropy-of-mixing",
@@ -953,7 +953,7 @@
       "mole-fraction",
       "perfect-gas"
     ],
-    "source": "第七课：PChem1 lec78 2nd Law1 课件"
+    "source": "第七课：PChem1 lec78 2nd Law1 课程讲义"
   },
   {
     "slug": "trouton-rule",
@@ -973,7 +973,7 @@
       "standard-molar-entropy",
       "enthalpy"
     ],
-    "source": "第七课：PChem1 lec78 2nd Law1 课件"
+    "source": "第七课：PChem1 lec78 2nd Law1 课程讲义"
   },
   {
     "slug": "third-law",
@@ -993,7 +993,7 @@
       "standard-molar-entropy",
       "entropy"
     ],
-    "source": "第七课：PChem1 lec78 2nd Law1 课件"
+    "source": "第七课：PChem1 lec78 2nd Law1 课程讲义"
   },
   {
     "slug": "standard-molar-entropy",
@@ -1015,7 +1015,7 @@
       "heat-capacity",
       "enthalpy"
     ],
-    "source": "第七课：PChem1 lec78 2nd Law1 课件"
+    "source": "第七课：PChem1 lec78 2nd Law1 课程讲义"
   },
   {
     "slug": "helmholtz-energy",
@@ -1038,7 +1038,7 @@
       "second-law",
       "fundamental-equation"
     ],
-    "source": "第八课：PChem1 lec78 2nd 3rd Laws2 课件"
+    "source": "第八课：PChem1 lec78 2nd 3rd Laws2 课程讲义"
   },
   {
     "slug": "gibbs-energy",
@@ -1063,7 +1063,7 @@
       "gibbs-helmholtz-equation",
       "second-law"
     ],
-    "source": "第八课：PChem1 lec78 2nd 3rd Laws2 课件"
+    "source": "第八课：PChem1 lec78 2nd 3rd Laws2 课程讲义"
   },
   {
     "slug": "fundamental-equation",
@@ -1086,7 +1086,7 @@
       "enthalpy",
       "state-function"
     ],
-    "source": "第八课：PChem1 lec78 2nd 3rd Laws2 课件"
+    "source": "第八课：PChem1 lec78 2nd 3rd Laws2 课程讲义"
   },
   {
     "slug": "maxwell-relations",
@@ -1108,7 +1108,7 @@
       "state-function",
       "total-differential"
     ],
-    "source": "第八课：PChem1 lec78 2nd 3rd Laws2 课件"
+    "source": "第八课：PChem1 lec78 2nd 3rd Laws2 课程讲义"
   },
   {
     "slug": "internal-pressure",
@@ -1129,7 +1129,7 @@
       "equation-of-state",
       "van-der-waals-equation"
     ],
-    "source": "第八课：PChem1 lec78 2nd 3rd Laws2 课件"
+    "source": "第八课：PChem1 lec78 2nd 3rd Laws2 课程讲义"
   },
   {
     "slug": "gibbs-helmholtz-equation",
@@ -1149,7 +1149,7 @@
       "enthalpy",
       "entropy"
     ],
-    "source": "第八课：PChem1 lec78 2nd 3rd Laws2 课件"
+    "source": "第八课：PChem1 lec78 2nd 3rd Laws2 课程讲义"
   },
   {
     "slug": "chemical-potential",
@@ -1173,7 +1173,7 @@
       "partial-molar-quantity",
       "gibbs-duhem-equation"
     ],
-    "source": "第八课：PChem1 lec78 2nd 3rd Laws2 课件；第11课PDF第5–10页",
+    "source": "第八课：PChem1 lec78 2nd 3rd Laws2 课程讲义；第11课PDF第5–10页",
     "updatedAt": "2026-10-20"
   },
   {
@@ -1197,7 +1197,7 @@
       "van-der-waals-equation",
       "reduced-variable"
     ],
-    "source": "第八课：PChem1 lec78 2nd 3rd Laws2 课件"
+    "source": "第八课：PChem1 lec78 2nd 3rd Laws2 课程讲义"
   },
   {
     "slug": "real-gas",
@@ -1219,7 +1219,7 @@
       "corresponding-states",
       "equation-of-state"
     ],
-    "source": "第八课：PChem1 lec78 2nd 3rd Laws2 课件"
+    "source": "第八课：PChem1 lec78 2nd 3rd Laws2 课程讲义"
   },
   {
     "slug": "standard-gibbs-energy-of-formation",
@@ -1240,7 +1240,7 @@
       "standard-molar-entropy",
       "chemical-potential"
     ],
-    "source": "第八课：PChem1 lec78 2nd 3rd Laws2 课件"
+    "source": "第八课：PChem1 lec78 2nd 3rd Laws2 课程讲义"
   },
   {
     "slug": "phase",
@@ -1259,7 +1259,7 @@
       "phase-transition",
       "component"
     ],
-    "source": "PChem1 lec9–10课件；Atkins第11版Topic 4A/4B；2026-10-15；PChem1_lec14 Phase Diagram1 20261029.pdf，PDF第2–7页",
+    "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15；PChem1_lec14 Phase Diagram1 20261029.pdf，PDF第2–7页",
     "updated": "2026-10-29"
   },
   {
@@ -1279,7 +1279,7 @@
       "metastable-phase",
       "first-order-transition"
     ],
-    "source": "PChem1 lec9–10课件；Atkins第11版Topic 4A/4B；2026-10-15",
+    "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15",
     "updated": "2026-10-15"
   },
   {
@@ -1300,7 +1300,7 @@
       "coexistence-curve",
       "component"
     ],
-    "source": "PChem1 lec9–10课件；Atkins第11版Topic 4A/4B；2026-10-15；PChem1_lec14 Phase Diagram1 20261029.pdf，PDF第2–7页",
+    "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15；PChem1_lec14 Phase Diagram1 20261029.pdf，PDF第2–7页",
     "updated": "2026-10-29"
   },
   {
@@ -1320,7 +1320,7 @@
       "clapeyron-equation",
       "triple-point"
     ],
-    "source": "PChem1 lec9–10课件；Atkins第11版Topic 4A/4B；2026-10-15",
+    "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15",
     "updated": "2026-10-15"
   },
   {
@@ -1340,7 +1340,7 @@
       "critical-point",
       "phase"
     ],
-    "source": "PChem1 lec9–10课件；Atkins第11版Topic 4A/4B；2026-10-15",
+    "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15",
     "updated": "2026-10-15"
   },
   {
@@ -1360,7 +1360,7 @@
       "clausius-clapeyron-equation",
       "poynting-correction"
     ],
-    "source": "PChem1 lec9–10课件；Atkins第11版Topic 4A/4B；2026-10-15",
+    "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15",
     "updated": "2026-10-15"
   },
   {
@@ -1379,28 +1379,26 @@
       "vapour-pressure",
       "critical-point"
     ],
-    "source": "PChem1 lec9–10课件；Atkins第11版Topic 4A/4B；2026-10-15",
+    "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15",
     "updated": "2026-10-15"
   },
   {
     "slug": "metastable-phase",
     "zh": "亚稳相",
     "en": "Metastable phase",
-    "category": "纯物质相平衡",
-    "definition": "给定条件下不是最低G状态，却因转变能垒而可长时间保持的相。",
-    "expanded": "常温常压金刚石有转向石墨的热力学趋势，但键网络重排非常慢。过冷与过热也可形成亚稳分支，成核速率决定其持续时间。 <a href=\"lesson-09.html\">返回本课笔记</a>",
+    "category": "表面化学",
+    "definition": "体系热力学条件已跨过相界线，但因生成新相界面需克服额外界面能（γA）而暂时滞留在原相的状态。",
+    "expanded": "典型例子包括过饱和蒸气、过热液体和过冷液体；加入凝结核、沸石或晶种可绕过成核能垒迅速触发相变。",
     "properties": [
-      "驱动力存在",
-      "动力学阻碍维持"
+      "相变惯性",
+      "受成核界面能壁垒控制"
     ],
-    "confusions": "两相长期同时存在不必是严格平衡共存。",
+    "confusions": "亚稳态并非平衡态，受到微小扰动或引入晶核即不可逆转变为稳定相。",
     "related": [
-      "spontaneous-change",
-      "chemical-potential",
-      "phase-transition"
+      "young-laplace-equation",
+      "kelvin-equation"
     ],
-    "source": "PChem1 lec9–10课件；Atkins第11版Topic 4A/4B；2026-10-15",
-    "updated": "2026-10-15"
+    "source": "第23课"
   },
   {
     "slug": "supercritical-fluid",
@@ -1418,7 +1416,7 @@
       "critical-point",
       "coexistence-curve"
     ],
-    "source": "PChem1 lec9–10课件；Atkins第11版Topic 4A/4B；2026-10-15",
+    "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15",
     "updated": "2026-10-15"
   },
   {
@@ -1437,7 +1435,7 @@
       "lambda-transition",
       "phase-transition"
     ],
-    "source": "PChem1 lec9–10课件；Atkins第11版Topic 4A/4B；2026-10-15",
+    "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15",
     "updated": "2026-10-15"
   },
   {
@@ -1458,7 +1456,7 @@
       "clausius-clapeyron-equation",
       "fusion-enthalpy"
     ],
-    "source": "PChem1 lec9–10课件；Atkins第11版Topic 4A/4B；2026-10-15",
+    "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15",
     "updated": "2026-10-15"
   },
   {
@@ -1479,7 +1477,7 @@
       "vapour-pressure",
       "vaporization-enthalpy"
     ],
-    "source": "PChem1 lec9–10课件；Atkins第11版Topic 4A/4B；2026-10-15",
+    "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15",
     "updated": "2026-10-15"
   },
   {
@@ -1499,7 +1497,7 @@
       "vapour-pressure",
       "fugacity"
     ],
-    "source": "PChem1 lec9–10课件；Atkins第11版Topic 4A/4B；2026-10-15",
+    "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15",
     "updated": "2026-10-15"
   },
   {
@@ -1518,7 +1516,7 @@
       "clapeyron-equation",
       "first-order-transition"
     ],
-    "source": "PChem1 lec9–10课件；Atkins第11版Topic 4A/4B；2026-10-15",
+    "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15",
     "updated": "2026-10-15"
   },
   {
@@ -1537,7 +1535,7 @@
       "clausius-clapeyron-equation",
       "trouton-rule"
     ],
-    "source": "PChem1 lec9–10课件；Atkins第11版Topic 4A/4B；2026-10-15",
+    "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15",
     "updated": "2026-10-15"
   },
   {
@@ -1557,7 +1555,7 @@
       "triple-point",
       "clausius-clapeyron-equation"
     ],
-    "source": "PChem1 lec9–10课件；Atkins第11版Topic 4A/4B；2026-10-15",
+    "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15",
     "updated": "2026-10-15"
   },
   {
@@ -1577,7 +1575,7 @@
       "continuous-transition",
       "latent-heat"
     ],
-    "source": "PChem1 lec9–10课件；Atkins第11版Topic 4A/4B；2026-10-15",
+    "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15",
     "updated": "2026-10-15"
   },
   {
@@ -1596,7 +1594,7 @@
       "first-order-transition",
       "lambda-transition"
     ],
-    "source": "PChem1 lec9–10课件；Atkins第11版Topic 4A/4B；2026-10-15",
+    "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15",
     "updated": "2026-10-15"
   },
   {
@@ -1616,7 +1614,7 @@
       "continuous-transition",
       "heat-capacity"
     ],
-    "source": "PChem1 lec9–10课件；Atkins第11版Topic 4A/4B；2026-10-15",
+    "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15",
     "updated": "2026-10-15"
   },
   {
@@ -1636,7 +1634,7 @@
       "entropy",
       "heat-capacity"
     ],
-    "source": "PChem1 lec9–10课件；Atkins第11版Topic 4A/4B；2026-10-15",
+    "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15",
     "updated": "2026-10-15"
   },
   {
@@ -1656,7 +1654,7 @@
       "continuous-transition",
       "lambda-transition"
     ],
-    "source": "PChem1 lec9–10课件；Atkins第11版Topic 4A/4B；2026-10-15",
+    "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15",
     "updated": "2026-10-15"
   },
   {
@@ -2508,5 +2506,252 @@
     "related": [],
     "source": "PChem1_lec20 Electrochemistry1 20261119.pdf",
     "updated": "2026-11-19"
+  },
+  {
+    "slug": "surface-tension",
+    "zh": "表面张力 / 比表面能",
+    "en": "Surface tension / Specific surface energy",
+    "category": "表面化学",
+    "definition": "恒温恒压下体系每可逆增加单位表面积所需的表面功（γ = (∂G/∂A)_{T,p,n}），数值上等于沿表面切向单位长度的收缩力。",
+    "expanded": "比表面能单位 J·m⁻² 与表面张力单位 N·m⁻¹ 量纲相同、数值相等。纯液体表面张力随温度升高而减小，在临界温度降为零；压力影响极小。",
+    "properties": [
+      "J·m⁻² ≡ N·m⁻¹",
+      "(∂γ/∂T) < 0"
+    ],
+    "confusions": "比表面能与表面张力物理视角不同，但数值和量纲完全一致。",
+    "related": [
+      "young-laplace-equation",
+      "kelvin-equation"
+    ],
+    "source": "第23课"
+  },
+  {
+    "slug": "young-laplace-equation",
+    "zh": "Young–Laplace 方程",
+    "en": "Young–Laplace equation",
+    "category": "表面化学",
+    "definition": "描述弯曲界面两侧附加压力与表面张力及曲率半径关系的方程：球形单界面 Δp = 2γ/r，双面液膜气泡 Δp = 4γ/r。",
+    "expanded": "附加压力始终指向曲率中心：凸液面内部压力高于外压，凹液面内部压力低于外压。曲率半径进入纳米尺度时 Δp 可达数百大气压。",
+    "properties": [
+      "Δp ∝ 1/r",
+      "指向曲率中心"
+    ],
+    "confusions": "空气中的肥皂泡有内外两层界面需用 4γ/r，而液滴或液体中的气泡只有一个界面用 2γ/r。",
+    "related": [
+      "surface-tension",
+      "kelvin-equation"
+    ],
+    "source": "第23课"
+  },
+  {
+    "slug": "kelvin-equation",
+    "zh": "Kelvin 方程",
+    "en": "Kelvin equation",
+    "category": "表面化学",
+    "definition": "描述弯曲液面（或固体小颗粒）平衡饱和蒸气压与曲率半径关系的方程：ln(p_v / p_v°) = 2γM / (RTρr)。",
+    "expanded": "凸液面（小液滴，r > 0）饱和蒸气压高于平面值，易蒸发；凹液面（润湿毛细管，r < 0）饱和蒸气压低于平面值，易发生毛细凝聚。",
+    "properties": [
+      "凸面升高蒸气压",
+      "凹面降低蒸气压"
+    ],
+    "confusions": "推导假定气相为理想气体且凝聚相摩尔体积不随压力变化。",
+    "related": [
+      "young-laplace-equation",
+      "ostwald-freundlich-equation"
+    ],
+    "source": "第23课"
+  },
+  {
+    "slug": "ostwald-freundlich-equation",
+    "zh": "Ostwald–Freundlich 方程",
+    "en": "Ostwald–Freundlich equation",
+    "category": "表面化学",
+    "definition": "定量描述固体小颗粒溶解度随粒径减小而增大的方程：ln(x_B / x_B°) = 2γ_{s-l}M_B / (RTρ_B r)。",
+    "expanded": "颗粒越细，固相附加压力与化学势越高，在正常饱和溶液中呈不饱和状态而继续溶解，是沉淀陈化中“小晶溶、大晶长”的热力学基础。",
+    "properties": [
+      "粒径越小溶解度越大"
+    ],
+    "confusions": "界面张力应取固–液界面张力 γ_{s-l}，而非气–液表面张力。",
+    "related": [
+      "kelvin-equation",
+      "gibbs-thomson-equation"
+    ],
+    "source": "第23课"
+  },
+  {
+    "slug": "gibbs-thomson-equation",
+    "zh": "Gibbs–Thomson 方程",
+    "en": "Gibbs–Thomson equation",
+    "category": "表面化学",
+    "definition": "定量描述纳米固体颗粒熔点随粒径减小而降低的方程：ln(T_m / T_m°) = −2γ_{s-l}M / (Δ_{fus}H_m ρ r)。",
+    "expanded": "因小颗粒固相化学势高于块体固体，在正常熔点处已具熔化趋势，需降温才能重建固–液平衡。",
+    "properties": [
+      "T_m < T_m°"
+    ],
+    "confusions": "标准人名拼写为 Thomson（无 p）。",
+    "related": [
+      "ostwald-freundlich-equation",
+      "metastable-phase"
+    ],
+    "source": "第23课"
+  },
+  {
+    "slug": "decomposition-potential",
+    "zh": "分解电压",
+    "en": "decomposition potential",
+    "category": "电化学动力学与电解",
+    "definition": "使电解池维持连续不断电解反应所需施加的最小外加电压，数值上等于可逆电动势与阴阳极超电势及溶液欧姆压降之和。",
+    "expanded": "公式为 E_dec = E_rev + η_a + η_c + IR。由于微弱极化气体构成反向原电池（反电动势），I–E 曲线需从直线猛增段外推至 I = 0 求得。",
+    "properties": [
+      "实际电压总是大于热力学可逆值",
+      "随工作电流密度增大而继续抬高"
+    ],
+    "confusions": "切勿以为略超 E_rev 即可持续工业电解。",
+    "related": [
+      "overpotential",
+      "tafel-equation"
+    ],
+    "source": "第 22 课"
+  },
+  {
+    "slug": "overpotential",
+    "zh": "超电势",
+    "en": "overpotential",
+    "category": "电化学动力学与电解",
+    "definition": "在有净电流通过时，实际不可逆电极电势 φ_ir 与零电流平衡电势 φ_r 之间偏离的绝对值幅度：η = |φ_ir − φ_r|。",
+    "expanded": "极化可分为浓差极化与活化（电化学）极化；一般金属沉积超电势极小，而气体析出（尤其 H2 和 O2）具有极大超电势，是决定竞争电解先后顺序的关键因素。",
+    "properties": [
+      "电解时阴极电势更负、阳极电势更正",
+      "受电极材料催化活性、电流密度与温度影响"
+    ],
+    "confusions": "评价多组分先后沉积顺序时，当第一批金属析出覆盖基底后，后续析氢超电势必须采用新金属镀层的数值。",
+    "related": [
+      "decomposition-potential",
+      "tafel-equation"
+    ],
+    "source": "第 22 课"
+  },
+  {
+    "slug": "tafel-equation",
+    "zh": "Tafel 方程",
+    "en": "Tafel equation",
+    "category": "电化学动力学与电解",
+    "definition": "定量描述电极活化超电势与电流密度自然对数（或常用对数）呈线性递增关系的经验动力学公式：η_act = a + b ln i。",
+    "expanded": "截距常数 a 随金属表面催化析氢性能剧烈变化（Pt 极低，Zn/Hg/Pb 极高），而斜率 b ≈ 2RT/F 对众多金属接近常数。",
+    "properties": [
+      "适用于高极化不可逆单向区",
+      "截距反映交换电流密度大小"
+    ],
+    "confusions": "低过电势可逆区需用完整 Butler–Volmer 线性化方程，不可强套 Tafel 直线。",
+    "related": [
+      "overpotential",
+      "decomposition-potential"
+    ],
+    "source": "第 22 课"
+  },
+  {
+    "slug": "pourbaix-diagram",
+    "zh": "Pourbaix 图",
+    "en": "Pourbaix diagram (φ–pH diagram)",
+    "category": "电化学热力学",
+    "definition": "以电极电势 φ 为纵轴、溶液 pH 为横轴绘制的等温热力学相图，用于划定金属与水溶液中各种离子、氧化物在腐蚀、钝化或免疫态下的稳定区域。",
+    "expanded": "图中水平线代表纯电子转移平衡，竖直线代表纯酸碱/沉淀平衡，斜线则同时转移质子与电子。高电位物种总倾向氧化低电位还原态。",
+    "properties": [
+      "包含水分子析氢线 a 与析氧线 b 构成稳定带",
+      "受给定离子活度（通常 10^-6）影响"
+    ],
+    "confusions": "Pourbaix 图只预测热力学趋势（可能腐蚀/钝化），不给出实际腐蚀反应速率。",
+    "related": [
+      "overpotential",
+      "decomposition-potential"
+    ],
+    "source": "第 22 课"
+  },
+  {
+    "slug": "young-equation",
+    "zh": "Young 方程",
+    "en": "Young equation",
+    "category": "表面化学",
+    "definition": "联系固–液–气三相交界平衡接触角 θ 与三个界面张力之间力学平衡关系的经典方程：γ_s-g = γ_l-g cos θ + γ_s-l。",
+    "expanded": "与沾湿自由能 ΔG/A = −γ_l-g(1 + cos θ) 联立后，无需直接测定极难测量的固相界面张力便可定量评估液体对固体表面的润湿亲和力。",
+    "properties": [
+      "θ < 90° 为润湿，θ > 90° 为不润湿",
+      "ΔG 越负代表润湿越强"
+    ],
+    "confusions": "方程假设固体表面刚性且微观绝对平滑无滞后。",
+    "related": [
+      "surface-tension",
+      "gibbs-adsorption-equation"
+    ],
+    "source": "第 24 课"
+  },
+  {
+    "slug": "gibbs-adsorption-equation",
+    "zh": "Gibbs 吸附等温式",
+    "en": "Gibbs adsorption equation",
+    "category": "表面化学",
+    "definition": "揭示溶液中溶质表面过剩量 Γ_B 与溶液表面张力随浓度变化率之间精确热力学联系的公式：Γ_B = −(c_B/RT)(∂γ/∂c_B)。",
+    "expanded": "由表面相与体相两套 Gibbs–Duhem 方程联合消去溶剂化学势导出，直接表明凡能降低表面张力的物质均向表层正吸附富集。",
+    "properties": [
+      "(∂γ/∂c) < 0 时 Γ_B > 0（正吸附）",
+      "由极限饱和平台 Γmax 可推算单分子表面截面积"
+    ],
+    "confusions": "无机强电解质增大水表面张力，因此呈负吸附而非正吸附。",
+    "related": [
+      "surface-tension",
+      "critical-micelle-concentration"
+    ],
+    "source": "第 24 课"
+  },
+  {
+    "slug": "critical-micelle-concentration",
+    "zh": "临界胶束浓度",
+    "en": "critical micelle concentration (CMC)",
+    "category": "表面化学",
+    "definition": "表面活性剂分子在水溶液中开始大量自组装缔合形成热力学稳定胶束的最低临界浓度阈值。",
+    "expanded": "当气–液表面铺满单分子膜后，增溶入水相的疏水碳链推动分子抱团以最小化水合自由能；跨过 CMC 后表面张力不再骤降，溶液电导率与浊度等物理性质发生突跃转折。",
+    "properties": [
+      "高于 CMC 胶束呈球形、柱状或层状",
+      "实现难溶有机物增溶与反胶束微反应"
+    ],
+    "confusions": "胶束溶液在热力学上具有低自由能且自发稳定，不同于热力学不稳定的粗乳浊液。",
+    "related": [
+      "gibbs-adsorption-equation"
+    ],
+    "source": "第 24 课"
+  },
+  {
+    "slug": "langmuir-isotherm",
+    "zh": "Langmuir 吸附等温式",
+    "en": "Langmuir adsorption isotherm",
+    "category": "表面化学",
+    "definition": "基于单分子层吸附、均匀表面且被吸附分子间无横向作用三大假设建立的气–固平衡覆盖度方程：θ = bp / (1 + bp)。",
+    "expanded": "利用线性图 p/V = p/V_max + 1/(bV_max) 可分别求出吸附系数 b 与单层饱和吸附体积 V_max；并可直接推广为多组分竞争吸附。",
+    "properties": [
+      "重现 Type I 型单层饱和等温线",
+      "常用于均相表面催化动力学的速率推导"
+    ],
+    "confusions": "若存在明显多层吸附或表面吸附热随覆盖度递减，实测数据将系统性偏离 Langmuir 直线。",
+    "related": [
+      "bet-isotherm"
+    ],
+    "source": "第 24 课"
+  },
+  {
+    "slug": "bet-isotherm",
+    "zh": "BET 多分子层吸附方程",
+    "en": "BET adsorption isotherm",
+    "category": "表面化学",
+    "definition": "由 Brunauer、Emmett 与 Teller 推广的单点均一表面多分子层物理吸附等温方程，是测定多孔固体比表面积的标准方法。",
+    "expanded": "在线性适用窗口 0.05 < p/pv < 0.35 内利用 p/[V(pv − p)] 对 p/pv 作图，即可通过斜率与截距之和的倒数精确计算严格单层铺满吸附量 Vmax 与固体比表面积。",
+    "properties": [
+      "复现无孔固体 S 型 Type II 曲线",
+      "标准氮吸附取液氮 77 K 下 N2 截面积 0.162 nm²"
+    ],
+    "confusions": "超出 0.35 相对压力区间由于毛细凝聚或横向分子相互作用显著，线性拟合失效。",
+    "related": [
+      "langmuir-isotherm"
+    ],
+    "source": "第 24 课"
   }
 ]

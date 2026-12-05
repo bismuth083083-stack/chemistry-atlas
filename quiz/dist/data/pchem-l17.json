@@ -1,7 +1,7 @@
 {
   "id": "PCHEM-L17",
   "title": "化学平衡Ⅰ：Gibbs 能、反应商与平衡常数",
-  "description": "按本周上传课件整理的概念、机理与应用练习。",
+  "description": "围绕本章核心机理、热力学推导与应用的概念、机理与应用练习。",
   "subject": "physical-chemistry",
   "chapter": "Website Lesson 17",
   "version": "1.0.0",
@@ -13,7 +13,7 @@
     {
       "title": "化学平衡Ⅰ：Gibbs 能、反应商与平衡常数",
       "url": "https://physical.chemistryatlas.xyz/lesson-17.html",
-      "role": "依据本周课件及校订笔记编题"
+      "role": "系统配套测验题库"
     }
   ],
   "questions": [

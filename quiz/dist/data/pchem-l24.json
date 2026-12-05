@@ -1,0 +1,471 @@
+{
+  "id": "PCHEM-L24",
+  "title": "表面化学（二）：润湿、胶束与吸附等温线",
+  "description": "覆盖固-液润湿与 Young 方程、Gibbs 吸附等温式、表面活性剂与 CMC、TSK 表面、Langmuir 单层/竞争吸附、BET 比表面积测定与吸附热力学的 15 题进阶练习。",
+  "subject": "physical-chemistry",
+  "chapter": "Website Lesson 24",
+  "version": "1.0.0",
+  "totalPoints": 15,
+  "selection": {
+    "mode": "fixed"
+  },
+  "sources": [
+    {
+      "title": "第24课：表面化学（二）",
+      "url": "https://physical.chemistryatlas.xyz/lesson-24.html",
+      "role": "系统配套测验题库"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "type": "single-choice",
+      "difficulty": "easy",
+      "points": 1,
+      "tags": [
+        "PCHEM-L24"
+      ],
+      "question": "由 Young 方程联立沾湿自由能 ΔG/A = −γ_{l-g}(1 + cos θ) 可知，液体对固体表面呈“润湿（wetting）”时接触角 θ 满足：",
+      "options": [
+        {
+          "id": "A",
+          "text": "θ > 120°"
+        },
+        {
+          "id": "B",
+          "text": "0° ≤ θ < 90°（cos θ > 0），θ 越小润湿越好"
+        },
+        {
+          "id": "C",
+          "text": "90° < θ < 180°"
+        },
+        {
+          "id": "D",
+          "text": "必须 θ = 180°"
+        }
+      ],
+      "answer": "B",
+      "explanation": "cos θ > 0 时 γ_{s-g} > γ_{s-l}，浸湿与沾湿均明显热力学有利；θ = 0° 为完全润湿。"
+    },
+    {
+      "id": "q002",
+      "type": "single-choice",
+      "difficulty": "medium",
+      "points": 1,
+      "tags": [
+        "PCHEM-L24"
+      ],
+      "question": "一滴液体要在洁净固体平面上自动铺展开形成连续液膜（spreading），必须满足的热力学判据是：",
+      "options": [
+        {
+          "id": "A",
+          "text": "γ_{l-g} + γ_{s-l} − γ_{s-g} < 0（铺展使总自由能降低）"
+        },
+        {
+          "id": "B",
+          "text": "γ_{s-g} = 0"
+        },
+        {
+          "id": "C",
+          "text": "γ_{l-g} > γ_{s-g}"
+        },
+        {
+          "id": "D",
+          "text": "接触角必须大于 90°"
+        }
+      ],
+      "answer": "A",
+      "explanation": "铺展消灭 1 份气固界面而新产生 1 份液固 + 1 份气液界面，故 ΔG/A = γ_{l-g} + γ_{s-l} − γ_{s-g} < 0。"
+    },
+    {
+      "id": "q003",
+      "type": "single-choice",
+      "difficulty": "easy",
+      "points": 1,
+      "tags": [
+        "PCHEM-L24"
+      ],
+      "question": "根据 Gibbs 吸附等温式 Γ_B = −(c_B/RT)(∂γ/∂c_B)，若某无机强电解质（如 NaCl）加入水后使其表面张力随浓度略微升高，则其表面过剩量：",
+      "options": [
+        {
+          "id": "A",
+          "text": "Γ_B > 0，发生强烈的正吸附在气液表层堆积"
+        },
+        {
+          "id": "B",
+          "text": "Γ_B < 0，发生负吸附，溶质倾向被水化保留在溶液内部"
+        },
+        {
+          "id": "C",
+          "text": "Γ_B 恒无穷大"
+        },
+        {
+          "id": "D",
+          "text": "导致胶束立即自组装"
+        }
+      ],
+      "answer": "B",
+      "explanation": "(∂γ/∂c_B) > 0 导致 Γ_B < 0（负吸附），水表层溶质浓度反而低于体相。"
+    },
+    {
+      "id": "q004",
+      "type": "single-choice",
+      "difficulty": "hard",
+      "points": 1,
+      "tags": [
+        "PCHEM-L24"
+      ],
+      "question": "在极稀的同系列极性有机物水溶液中测定表面张力随浓度达到饱和平台段后求得极限饱和吸附量 Γ_max，可用于直接定量估算：",
+      "options": [
+        {
+          "id": "A",
+          "text": "溶剂分子摩尔质量"
+        },
+        {
+          "id": "B",
+          "text": "单个吸附溶质分子在液面定向排列所占的截面积 A_m = 1 / (N_A · Γ_max)"
+        },
+        {
+          "id": "C",
+          "text": "固体颗粒布拉维点阵类型"
+        },
+        {
+          "id": "D",
+          "text": "电极扩散层厚度"
+        }
+      ],
+      "answer": "B",
+      "explanation": "单层铺满后每 1 m² 容纳的分子数 N_A·Γ_max 的倒数即单分子平均横截面积。"
+    },
+    {
+      "id": "q005",
+      "type": "single-choice",
+      "difficulty": "easy",
+      "points": 1,
+      "tags": [
+        "PCHEM-L24"
+      ],
+      "question": "关于临界胶束浓度（CMC）以及离子型表面活性剂水溶液性质变化，以下表述准确的是：",
+      "options": [
+        {
+          "id": "A",
+          "text": "CMC 以下表面活性剂主要形成多面体晶体沉淀"
+        },
+        {
+          "id": "B",
+          "text": "跨过 CMC 后疏水长链自组装成内藏碳链、外露极性头的胶束，表面张力随浓度不再急剧下降而趋于平台"
+        },
+        {
+          "id": "C",
+          "text": "CMC 是物理吸附转化成化学吸附的压力点"
+        },
+        {
+          "id": "D",
+          "text": "表面活性剂只能用于制造肥皂气泡，不能形成纳米微反应器"
+        }
+      ],
+      "answer": "B",
+      "explanation": "到达表面单层饱和后，体相分子抱团成热力学稳定的胶束聚集体，并可形成反胶束纳米反应器。"
+    },
+    {
+      "id": "q006",
+      "type": "single-choice",
+      "difficulty": "medium",
+      "points": 1,
+      "tags": [
+        "PCHEM-L24"
+      ],
+      "question": "泡沫液膜在多个气泡交汇处构成凹三角曲面节点（Plateau 边界 / Gibbs 三角）。该处的微观排液动力学机制导致：",
+      "options": [
+        {
+          "id": "A",
+          "text": "交汇节点液体附加压力比平直液膜更高，促使液体逆流回流膜内"
+        },
+        {
+          "id": "B",
+          "text": "交汇节点呈凹液面、内压低于平直膜内部（p2 < p1），导致液体抽吸流向节点、膜逐渐变薄并最终破裂"
+        },
+        {
+          "id": "C",
+          "text": "表面活性剂会加快液膜彻底排干破裂"
+        },
+        {
+          "id": "D",
+          "text": "泡沫永远不会发生重力与压差排液"
+        }
+      ],
+      "answer": "B",
+      "explanation": "加入表面活性剂能生成高粘弹膜与 Marangoni 表面张力恢复梯度从而大大延长泡沫寿命。"
+    },
+    {
+      "id": "q007",
+      "type": "single-choice",
+      "difficulty": "medium",
+      "points": 1,
+      "tags": [
+        "PCHEM-L24"
+      ],
+      "question": "在偏离密排晶面的真实单晶表面 TSK（Terrace–Step–Kink）模型中，为何台阶与扭折原子位点常成为气体解离吸附的最高催化活性中心？",
+      "options": [
+        {
+          "id": "A",
+          "text": "因为这些原子埋在晶体最深体相中心"
+        },
+        {
+          "id": "B",
+          "text": "因为台阶与扭折处表面原子的配位数最低，保留了最多未饱和“悬空键（dangling bonds）”"
+        },
+        {
+          "id": "C",
+          "text": "因为这些位置完全被空气填平"
+        },
+        {
+          "id": "D",
+          "text": "因为它们没有任何表面自由能"
+        }
+      ],
+      "answer": "B",
+      "explanation": "配位数越缺、悬空价键越多，捕获气体分子形成化学键释放的能量越大。"
+    },
+    {
+      "id": "q008",
+      "type": "single-choice",
+      "difficulty": "easy",
+      "points": 1,
+      "tags": [
+        "PCHEM-L24"
+      ],
+      "question": "下列四项前提条件中，不属于经典 Langmuir 单分子层吸附理论基本假设的是：",
+      "options": [
+        {
+          "id": "A",
+          "text": "吸附仅限于在均匀表面形成单分子层"
+        },
+        {
+          "id": "B",
+          "text": "表面全部吸附位的吸附热与能量完全均一"
+        },
+        {
+          "id": "C",
+          "text": "已吸附分子之间不存在横向相互作用力"
+        },
+        {
+          "id": "D",
+          "text": "低压形成单层后在高压下还会继续无限堆叠形成无穷多分子层"
+        }
+      ],
+      "answer": "D",
+      "explanation": "允许无限多层叠置的是 BET 理论，而非严格只止步于单分子层的 Langmuir 模型。"
+    },
+    {
+      "id": "q009",
+      "type": "single-choice",
+      "difficulty": "easy",
+      "points": 1,
+      "tags": [
+        "PCHEM-L24"
+      ],
+      "question": "当两种气体 A(g) 和 B(g) 在同一均一催化剂表面发生竞争吸附且分别拥有吸附系数 b_A 和 b_B 时，组分 A 的表面覆盖度 θ_A 等于：",
+      "options": [
+        {
+          "id": "A",
+          "text": "b_A p_A / (1 + b_A p_A)"
+        },
+        {
+          "id": "B",
+          "text": "b_A p_A / (1 + b_A p_A + b_B p_B)"
+        },
+        {
+          "id": "C",
+          "text": "(b_A + b_B)p_A / (1 + b_A p_A)"
+        },
+        {
+          "id": "D",
+          "text": "b_B p_B / (b_A p_A)"
+        }
+      ],
+      "answer": "B",
+      "explanation": "联立空位分数 (1 − θ_A − θ_B) 动态平衡方程即解出竞争吸附分母多出 b_B p_B 抑制项。"
+    },
+    {
+      "id": "q010",
+      "type": "single-choice",
+      "difficulty": "medium",
+      "points": 1,
+      "tags": [
+        "PCHEM-L24"
+      ],
+      "question": "用液氮 77 K 氮气吸附 BET 多分子层方程测定高孔隙率催化剂比表面积时，最规范的线性化拟合相对压力窗口 p/p_v 为：",
+      "options": [
+        {
+          "id": "A",
+          "text": "p/p_v < 0.001（超低真空极限）"
+        },
+        {
+          "id": "B",
+          "text": "0.05 < p/p_v < 0.35"
+        },
+        {
+          "id": "C",
+          "text": "0.75 < p/p_v < 0.99（接近毛细凝聚）"
+        },
+        {
+          "id": "D",
+          "text": "只能用 p = 100 p_v 高压"
+        }
+      ],
+      "answer": "B",
+      "explanation": "低于 0.05 表面不均匀性显著，高于 0.35 则因多分子横向作用与细孔毛细凝聚显著偏离 BET 线性方程。"
+    },
+    {
+      "id": "q011",
+      "type": "single-choice",
+      "difficulty": "hard",
+      "points": 1,
+      "tags": [
+        "PCHEM-L24"
+      ],
+      "question": "在标准 BET 线性作图中，测得直线斜率为 m = 0.038 cm⁻³，截距为 I = 0.002 cm⁻³，则求出的单层饱和吸附体积 V_max 等于：",
+      "options": [
+        {
+          "id": "A",
+          "text": "25.0 cm³"
+        },
+        {
+          "id": "B",
+          "text": "26.3 cm³"
+        },
+        {
+          "id": "C",
+          "text": "500 cm³"
+        },
+        {
+          "id": "D",
+          "text": "0.040 cm³"
+        }
+      ],
+      "answer": "A",
+      "explanation": "由 BET 方程直线的斜率 m = (C−1)/(V_max C) 与截距 I = 1/(V_max C) 相加直接消去 C：m + I = 1/V_max ⇒ V_max = 1/(0.038 + 0.002) = 25.0 cm³。"
+    },
+    {
+      "id": "q012",
+      "type": "single-choice",
+      "difficulty": "easy",
+      "points": 1,
+      "tags": [
+        "PCHEM-L24"
+      ],
+      "question": "为什么固体自发吸附环境气体分子在热力学上几乎总是放热过程（ΔH_ads < 0）？",
+      "options": [
+        {
+          "id": "A",
+          "text": "因为气体被约束在二维表面失去了绝大部分平动自由度，ΔS_ads < 0；要保证过程自发（ΔG_ads < 0），由 ΔH = ΔG + TΔS 必然要求 ΔH_ads < 0"
+        },
+        {
+          "id": "B",
+          "text": "因为吸附一定使系统熵剧增"
+        },
+        {
+          "id": "C",
+          "text": "因为气体分子本身分解放核能"
+        },
+        {
+          "id": "D",
+          "text": "只有吸热过程才自发"
+        }
+      ],
+      "answer": "A",
+      "explanation": "自由度损失导致熵减，故热力学焓减放热是自发吸附的必要热力学补偿。"
+    },
+    {
+      "id": "q013",
+      "type": "single-choice",
+      "difficulty": "medium",
+      "points": 1,
+      "tags": [
+        "PCHEM-L24"
+      ],
+      "question": "通过在两个相近温度下测出达到相同覆盖度 θ（等量吸附）所需平衡气体压力 p1, p2，应用 Clausius–Clapeyron 类方程求得的物理量是：",
+      "options": [
+        {
+          "id": "A",
+          "text": "催化剂颗粒的密度"
+        },
+        {
+          "id": "B",
+          "text": "表征吸附键结合强弱的等量摩尔吸附焓 ΔH_m"
+        },
+        {
+          "id": "C",
+          "text": "Langmuir 饱和体积 V_max"
+        },
+        {
+          "id": "D",
+          "text": "溶液的表面张力"
+        }
+      ],
+      "answer": "B",
+      "explanation": "(∂ ln p / ∂T)_Γ = −ΔH_m/(RT²)，可直接由两温度等吸附量平衡压力比求吸附热。"
+    },
+    {
+      "id": "q014",
+      "type": "single-choice",
+      "difficulty": "hard",
+      "points": 1,
+      "tags": [
+        "PCHEM-L24"
+      ],
+      "question": "考虑真实非均匀催化剂表面，若吸附热随覆盖度 θ 呈线性递减（q = q_0 − αθ），中等覆盖度下导出的是哪一等温方程？",
+      "options": [
+        {
+          "id": "A",
+          "text": "Langmuir 方程"
+        },
+        {
+          "id": "B",
+          "text": "Freundlich 方程（θ = k p^{1/n}）"
+        },
+        {
+          "id": "C",
+          "text": "Temkin 方程（θ = A ln(Bp)）"
+        },
+        {
+          "id": "D",
+          "text": "Young–Laplace 方程"
+        }
+      ],
+      "answer": "C",
+      "explanation": "指数衰减吸附热（q = q_m − β ln θ）导出 Freundlich，线性递减导出对数型的 Temkin 等温式。"
+    },
+    {
+      "id": "q015",
+      "type": "single-choice",
+      "difficulty": "easy",
+      "points": 1,
+      "tags": [
+        "PCHEM-L24"
+      ],
+      "question": "下列哪项特征清晰地区分了“化学吸附（chemisorption）”与“物理吸附（physisorption）”？",
+      "options": [
+        {
+          "id": "A",
+          "text": "物理吸附仅限单层且放热大于 200 kJ/mol"
+        },
+        {
+          "id": "B",
+          "text": "化学吸附形成真正表面化学键、具有高度化学选择性、吸附热达化学反应焓量级且严格局限于单分子层"
+        },
+        {
+          "id": "C",
+          "text": "物理吸附比化学吸附更难脱附可逆"
+        },
+        {
+          "id": "D",
+          "text": "两者绝对不可在同一种固体表面随温度转换"
+        }
+      ],
+      "answer": "B",
+      "explanation": "物理吸附靠范德华力、可多层且可逆；化学吸附发生化学键重排、严限单层。"
+    }
+  ]
+}

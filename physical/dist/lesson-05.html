@@ -28,7 +28,10 @@
 <a href="lesson-03.html"><span>03</span>气体动理论与分子速率</a>
 <a href="lesson-04.html"><span>04</span>热力学第一定律</a>
 <a class="active" href="lesson-05.html"><span>05</span>第一定律的机械</a>
-<a href="/lesson-06.html"><span>06</span>热化学</a><a href="/lesson-07.html"><span>07</span>热力学第二定律</a><a href="lesson-09.html"><span>09</span>相图与相的稳定性</a><a href="lesson-10.html"><span>10</span>相界线与相变类型</a><a href="lesson-11.html"><span>11</span>混合物、偏摩尔量与化学势</a><a href="lesson-12.html"><span>12</span>混合热力学与真实溶液</a><a href="lesson-13.html"><span>13</span>依数性与活度</a><a href="lesson-14.html"><span>14</span>相律、二元气液相图与分馏</a><a href="lesson-15.html"><span>15</span>真实溶液、共沸与液液相图</a><a href="lesson-16.html"><span>16</span>液固相图：共晶、包晶、固溶体与三元组成</a><a href="lesson-17.html"><span>17</span>化学平衡Ⅰ：Gibbs 能、反应商与平衡常数</a><a href="lesson-18.html"><span>18</span>化学平衡Ⅱ：压力、温度与惰性气体</a><a href="lesson-19.html"><span>19</span>电解质溶液：电导、离子迁移率与迁移数</a><a href="lesson-20.html"><span>20</span>电化学Ⅰ：离子活度、半反应与电池</a></nav>
+<a href="lesson-06.html"><span>06</span>热化学</a><a href="lesson-07.html"><span>07</span>热力学第二定律</a><a href="lesson-09.html"><span>09</span>相图与相的稳定性</a><a href="lesson-10.html"><span>10</span>相界线与相变类型</a><a href="lesson-11.html"><span>11</span>混合物、偏摩尔量与化学势</a><a href="lesson-12.html"><span>12</span>混合热力学与真实溶液</a><a href="lesson-13.html"><span>13</span>依数性与活度</a><a href="lesson-14.html"><span>14</span>相律、二元气液相图与分馏</a><a href="lesson-15.html"><span>15</span>真实溶液、共沸与液液相图</a><a href="lesson-16.html"><span>16</span>液固相图：共晶、包晶、固溶体与三元组成</a><a href="lesson-17.html"><span>17</span>化学平衡Ⅰ：Gibbs 能、反应商与平衡常数</a><a href="lesson-18.html"><span>18</span>化学平衡Ⅱ：压力、温度与惰性气体</a><a href="lesson-19.html"><span>19</span>电解质溶液：电导、离子迁移率与迁移数</a><a href="lesson-20.html"><span>20</span>电化学Ⅰ：离子活度、半反应与电池</a><a href="lesson-21.html"><span>21</span>电化学（二）· 从电动势到热力学</a>
+<a href="lesson-22.html"><span>22</span>电解、极化与 Pourbaix 图</a>
+<a href="lesson-23.html"><span>23</span>表面化学（一）· 界面能与曲率效应</a>
+<a href="lesson-24.html"><span>24</span>表面化学（二）· 润湿、胶束与吸附</a></nav>
 <div class="privacy"><span>●</span><div><b>私人知识库</b><small>仅所有者可访问</small></div></div>
 </aside>
 
@@ -55,8 +58,10 @@
 
       <section>
         <h2>2. 状态函数与路径函数</h2>
+<figure class="ppt-figure ppt-figure-light"><img src="assets/lecture-05/state-vs-path-function.webp" alt="状态函数全微分性质与路径无关性几何对比" loading="lazy" decoding="async"><figcaption>状态函数如内能 U 的变化仅取决于始末状态，沿闭合回路环积分恒等于零；功 w 与热 q 则高度依赖具体路径。<small>图源：物理化学核心机理与实验图解</small></figcaption></figure>
         <div class="comparison-grid">
-          <article><h3>State function 状态函数</h3><p>状态函数的数值只由体系当前状态决定，与采取哪条路径无关。内能 <i>U</i>、焓 <i>H</i>、压力 <i>p</i>、体积 <i>V</i> 和温度 <i>T</i> 都属于状态量。</p></article>
+          <article><h3>State function 状态函数</h3><p>状态函数的数值只由体系当前状态决定，与采取哪条路径无关。内能 <i>U</i>、焓 <i>H</i>、压力 <i>p</i>、体积 <i>V</i> 和温度 <i>T</i> 都属于状态量。</p><section id="l05-summary"><h2>第一定律偏微商关系与热容差总结表</h2><div class="table-scroll" tabindex="0"><table><colgroup><col style="width:25%"/><col style="width:35%"/><col style="width:40%"/></colgroup><thead><tr><th>物性偏微商参数</th><th>标准热力学表达式</th><th>真实气体 vs 理想气体特征</th></tr></thead><tbody><tr><td><b>内压 <i>π</i><sub>T</sub></b></td><td><i>π</i><sub>T</sub> = (∂<i>U</i>/∂<i>V</i>)<sub>T</sub> = <i>T</i>(∂<i>p</i>/∂<i>T</i>)<sub>V</sub> − <i>p</i></td><td>理想气体 <i>π</i><sub>T</sub> = 0；范德华吸引主导区 <i>π</i><sub>T</sub> = <i>a</i>/<i>V</i><sub>m</sub>² &gt; 0</td></tr><tr><td><b>膨胀系数 <i>α</i> 与等温压缩率 <i>κ</i><sub>T</sub></b></td><td><i>α</i> = (1/<i>V</i>)(∂<i>V</i>/∂<i>T</i>)<sub>p</sub>；<i>κ</i><sub>T</sub> = −(1/<i>V</i>)(∂<i>V</i>/∂<i>p</i>)<sub>T</sub></td><td>热力学恒等式：<i>C</i><sub>p</sub> − <i>C</i><sub>V</sub> = <i>T V α</i>² / <i>κ</i><sub>T</sub> ≥ 0（理想气体退化为 <i>nR</i>）</td></tr><tr><td><b>Joule–Thomson 系数 <i>μ</i></b></td><td><i>μ</i> = (∂<i>T</i>/∂<i>p</i>)<sub>H</sub> = −(1/<i>C</i><sub>p</sub>)(∂<i>H</i>/∂<i>p</i>)<sub>T</sub></td><td><i>μ</i> &gt; 0 节流降压致冷；低于转化温度方可液化气体</td></tr></tbody></table></div></section>
+</article>
           <article><h3>Path function 路径函数</h3><p>热 <i>q</i> 和功 <i>w</i> 描述能量如何跨越体系边界传递，取决于过程路径。同一对初态和终态，可以有不同的 <i>q</i> 与 <i>w</i>。</p></article>
         </div>
         <p>状态函数的微小变化写成全微分：</p>
@@ -78,6 +83,7 @@
 
       <section>
         <h2>3. 内压：恒温改变体积时，内能会不会变？</h2>
+<figure class="ppt-figure ppt-figure-light"><img src="assets/lecture-05/internal-pressure-pi-t.webp" alt="真实气体内压 πT 随摩尔体积变化及分子间吸引与排斥的主导区" loading="lazy" decoding="async"><figcaption>理想气体 π<sub>T</sub> = 0；真实气体在中等体积受吸引主导呈正内压（π<sub>T</sub> &gt; 0），极高压区受排斥主导反转为负值。<small>图源：物理化学核心机理与实验图解</small></figcaption></figure>
         <p>对于组成不变的封闭体系，可以把内能写成 <i>U</i>(<i>T</i>, <i>V</i>)。全微分为：</p>
         <div class="formula">d<i>U</i> = <span class="derivative">(<span class="frac"><span>∂<i>U</i></span><span>∂<i>V</i></span></span>)<sub>T</sub></span>d<i>V</i> + <span class="derivative">(<span class="frac"><span>∂<i>U</i></span><span>∂<i>T</i></span></span>)<sub>V</sub></span>d<i>T</i></div>
         <p>定义定容热容：</p>
@@ -203,7 +209,7 @@
         </ol>
       </section>
 
-      <footer class="source">整理依据：PChem1_lec5_1st-Law-20260917 课堂课件；Atkins’ Physical Chemistry 第十一/十二版，Chapter 3（The First Law: the machinery）。公式按课堂符号统一，π<sub>T</sub> 表示内压，α 表示体膨胀系数，κ<sub>T</sub> 表示等温压缩系数，μ 表示 Joule–Thomson 系数。</footer>
+      
     </main>
     <script src="script.js"></script>
   </body>

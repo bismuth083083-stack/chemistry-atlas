@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="第24课：固-液界面润湿与Young方程、Gibbs吸附等温式完整推导、表面活性剂与胶束CMC、TSK晶体表面、Langmuir单层、BET多层比表面积测定、等量吸附热与物理/化学吸附对照。">
+<title>24 表面化学（二）· 润湿、胶束与吸附 · 物理化学知识库</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="content.css">
+<link rel="stylesheet" href="pchem.css">
+<link rel="stylesheet" href="math.css">
+<link rel="stylesheet" href="import-lessons.css">
+<link rel="stylesheet" href="pchem23.css">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#171b1d">
+<style>
+.interactive-lab{margin:22px 0;padding:18px 20px;border:1px solid var(--line,#334155);border-radius:14px;background:var(--surface,#151c24)}
+.lab-grid{display:grid;grid-template-columns:minmax(290px,1.25fr) minmax(240px,0.9fr);gap:18px;align-items:start}
+@media(max-width:780px){.lab-grid{grid-template-columns:1fr}}
+.lab-card{padding:14px 16px;border:1px solid var(--line,#334155);border-radius:10px;background:rgba(128,128,128,.05);font-size:14px;line-height:1.7}
+.lab-controls{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:12px;font-size:13px}
+.lab-controls label{display:flex;align-items:center;gap:6px}
+</style>
+</head>
+<body>
+<header class="topbar">
+<a class="brand" href="index.html"><span class="mark">物</span><span>物理化学知识库</span></a>
+<label class="search"><span>⌕</span><input id="global-search" placeholder="搜索笔记、中文名或英文名…" aria-label="搜索知识库"><kbd>⌘ K</kbd></label>
+<button id="theme" class="icon-button" aria-label="切换明暗主题">◐</button>
+</header>
+<aside class="sidebar"><nav>
+<p class="nav-label">知识库</p>
+<a href="index.html"><span>◫</span>课程笔记</a>
+<a href="terms.html"><span>Aa</span>双语词条库</a>
+<p class="nav-label">物理化学 I</p>
+<a href="lesson-01.html"><span>01</span>绪论、数学基础与理想气体</a>
+<a href="lesson-02.html"><span>02</span>真实气体与状态方程</a>
+<a href="lesson-03.html"><span>03</span>气体动理论与分子速率</a>
+<a href="lesson-04.html"><span>04</span>热力学第一定律</a>
+<a href="lesson-05.html"><span>05</span>第一定律的机械</a>
+<a href="lesson-06.html"><span>06</span>热化学</a>
+<a href="lesson-07.html"><span>07</span>热力学第二定律</a>
+<a href="lesson-08.html"><span>08</span>第二定律的机械</a>
+<a href="lesson-09.html"><span>09</span>相图与相的稳定性</a>
+<a href="lesson-10.html"><span>10</span>相界线与相变类型</a>
+<a href="lesson-11.html"><span>11</span>混合物、偏摩尔量与化学势</a>
+<a href="lesson-12.html"><span>12</span>混合热力学与真实溶液</a>
+<a href="lesson-13.html"><span>13</span>依数性与活度</a>
+<a href="lesson-14.html"><span>14</span>相律、二元气液相图与分馏</a>
+<a href="lesson-15.html"><span>15</span>真实溶液、共沸与液液相图</a>
+<a href="lesson-16.html"><span>16</span>液固相图：共晶、包晶与三元</a>
+<a href="lesson-17.html"><span>17</span>化学平衡Ⅰ：Gibbs能与平衡常数</a>
+<a href="lesson-18.html"><span>18</span>化学平衡Ⅱ：压力、温度与惰气</a>
+<a href="lesson-19.html"><span>19</span>电解质溶液：电导与迁移数</a>
+<a href="lesson-20.html"><span>20</span>电化学Ⅰ：离子活度、半反应与电池</a>
+<a href="lesson-21.html"><span>21</span>电化学（二）· 电动势到热力学</a>
+<a href="lesson-22.html"><span>22</span>电解、极化与 Pourbaix 图</a>
+<a href="lesson-23.html"><span>23</span>表面化学（一）· 界面能与曲率效应</a>
+<a class="active" href="lesson-24.html"><span>24</span>表面化学（二）· 润湿、胶束与吸附</a>
+<div class="lesson-outline pchem23-outline" aria-label="本课章节">
+<a href="#wetting-young"><span>24.1</span>润湿、接触角与铺展判据</a>
+<a href="#gibbs-adsorption"><span>24.2</span>溶液表面张力与 Gibbs 吸附方程</a>
+<a href="#surfactants"><span>24.3</span>表面活性剂、胶束与泡沫稳定性</a>
+<a href="#solid-surface"><span>24.4</span>固体表面结构（TSK）与吸附平衡</a>
+<a href="#langmuir"><span>24.5</span>Langmuir 单层理论与竞争吸附</a>
+<a href="#bet-thermo"><span>24.6</span>BET 多层吸附、吸附热与等温线对比</a>
+<a href="#interactive-adsorption"><span>24.7</span>互动吸附等温线模拟与全章总表</a>
+</div>
+</nav><div class="privacy"><span>●</span><div><b>私人知识库</b><small>仅所有者可访问</small></div></div></aside>
+<main class="workspace">
+<article class="article pchem23">
+<a class="back" href="index.html">← 返回课程笔记</a>
+<header class="article-head">
+<p class="eyebrow">LECTURE 24 · SURFACE CHEMISTRY II · WETTING, GIBBS ADSORPTION, SURFACTANTS &amp; SOLID ADSORPTION</p>
+<h1>表面化学（二）· 润湿、胶束与吸附等温线</h1>
+<p>上一讲讨论纯组分如何通过减小表面积 <i>A</i> 来降低总表面自由能 <i>γA</i>；然而当体系中存在可迁移的溶质分子、表面活性剂或气相分子时，系统还开辟了第二条自发降能通道——<strong>让能降低界面张力的组分向表层富集，主动压低 <i>γ</i></strong>（<i>γ</i>↓）！本讲以此统一逻辑贯通固—液润湿、Gibbs 吸附方程、表面活性剂胶束以及 Langmuir / BET 气体固体表面吸附。</p>
+<div><span>Young 方程与铺展</span><span>Gibbs 方程严格推导</span><span>Langmuir &amp; BET 等温线</span><span>互动吸附模拟台</span></div>
+</header>
+<nav class="pchem23-jump" aria-label="本课目录">
+<a href="#wetting-young">24.1 润湿与铺展</a>
+<a href="#gibbs-adsorption">24.2 Gibbs 吸附方程</a>
+<a href="#surfactants">24.3 表面活性剂与胶束</a>
+<a href="#solid-surface">24.4 固体表面与吸附曲线</a>
+<a href="#langmuir">24.5 Langmuir 单层理论</a>
+<a href="#bet-thermo">24.6 BET 与吸附热力学</a>
+<a href="#interactive-adsorption">24.7 互动模拟台与总表</a>
+</nav>
+
+<section id="wetting-young">
+<p class="section-kicker">24.1 · SOLID–LIQUID WETTING, CONTACT ANGLE &amp; SPREADING</p>
+<h2>24.1 固—液界面润湿、Young 方程与铺展判据</h2>
+<p>液体滴到清洁固体平板上会有截然不同的宏观表现：水滴在洁净玻璃上铺展开（<strong>润湿 wetting</strong>），而水银在玻璃上却收缩成滚圆液珠（<strong>不润湿 non-wetting</strong>）。衡量液体对固体润湿亲和力大小的严格热力学定义是：<strong>液体取代气体并覆盖固体单位面积时的 Gibbs 自由能变化</strong>。记被覆盖接触面积为 <i>A</i>，此过程中消灭了一个气—固界面（<i>A</i><sub>s-g</sub> 减少 <i>A</i>）、同时新生了相等面积的固—液界面和气—液界面（<i>A</i><sub>s-l</sub>、<i>A</i><sub>l-g</sub>）：</p>
+<ul>
+<li><strong>粘附/浸泡型润湿自由能（以单位面积衡量）：</strong> 浸湿（immersion wetting）只代换掉气—固为固—液，Δ<i>G</i>/<i>m</i><sup>2</sup> = <i>γ</i><sub>s-l</sub> − <i>γ</i><sub>s-g</sub>；而以液滴附着衡量的粘附功逆转（沾湿）：Δ<i>G</i>/<i>m</i><sup>2</sup> = <i>γ</i><sub>s-l</sub> − (<i>γ</i><sub>l-g</sub> + <i>γ</i><sub>s-g</sub>) &lt; 0，<strong>Δ<i>G</i> 越负，润湿程度越高</strong>。</li>
+</ul>
+<p>可惜固体表面的 <i>γ</i><sub>s-g</sub> 与 <i>γ</i><sub>s-l</sub> 在实验上极难直接测量。幸好在气—液—固三相交界周线上做水平方向表面张力受力平衡，直接联系到易测的<strong>接触角（contact angle, <i>θ</i>, 0° ≤ <i>θ</i> &lt; 180°）</strong>——即著名的 <strong>Young 方程（Young equation）</strong>：</p>
+<div class="equation"><i>γ</i><sub>s-g</sub> = <i>γ</i><sub>l-g</sub> cos <i>θ</i> + <i>γ</i><sub>s-l</sub> &nbsp;&nbsp;⇒&nbsp;&nbsp; <span class="math-frac"><span>Δ<i>G</i></span><span><i>A</i></span></span><sub>沾湿</sub> = −<i>γ</i><sub>l-g</sub> (1 + cos <i>θ</i>)</div>
+<p>由于 d(Δ<i>G</i>)/d<i>θ</i> = <i>γ</i><sub>l-g</sub> sin <i>θ</i> &gt; 0，Δ<i>G</i> 随 <i>θ</i> 单调递增（<b><i>θ</i> 越小、润湿越强</b>）：</p>
+<ul>
+<li><strong><i>θ</i> = 0°</strong>：<strong>完全润湿（complete wetting）</strong>；</li>
+<li><strong>0° &lt; <i>θ</i> &lt; 90°</strong>：cos <i>θ</i> &gt; 0 ⇒ <i>γ</i><sub>s-g</sub> &gt; <i>γ</i><sub>s-l</sub>，称为<strong>润湿（wetting）</strong>；</li>
+<li><strong>90° &lt; <i>θ</i> &lt; 180°</strong>：cos <i>θ</i> &lt; 0 ⇒ <i>γ</i><sub>s-g</sub> &lt; <i>γ</i><sub>s-l</sub>，称为<strong>不润湿（non-wetting）</strong>。</li>
+</ul>
+<figure class="ppt-figure ppt-figure-light"><img src="assets/lecture-24/wetting-young-eq.webp" alt="三相接触角受力平衡推导 Young 方程及润湿自由能关系" loading="lazy" decoding="async"><figcaption>将极难测定的固相表面张力差 <i>γ</i><sub>s-g</sub> − <i>γ</i><sub>s-l</sub> 等效替换为可测的 <i>γ</i><sub>l-g</sub> cos <i>θ</i>，使界面热力学可量化操作。<small>图源：物理化学原理与实验图解</small></figcaption></figure>
+<p>当进一步讨论液体能否<strong>在固体表面自动铺展（spreading）成极薄液膜</strong>时，消失 1 m<sup>2</sup> 的 <i>s-g</i> 界面却同时新造出 1 m<sup>2</sup> 的 <i>l-g</i> 与 1 m<sup>2</sup> 的 <i>s-l</i> 界面，因此铺展判据为：</p>
+<div class="equation"><span class="math-frac"><span>Δ<i>G</i></span><span><i>A</i></span></span><sub>铺展</sub> = <i>γ</i><sub>l-g</sub> + <i>γ</i><sub>s-l</sub> − <i>γ</i><sub>s-g</sub> &lt; 0 &nbsp;（<b>自动铺展</b>）；&nbsp;&nbsp; ≥ 0 &nbsp;（<b>不铺展</b>）</div>
+<figure class="ppt-figure ppt-figure-light"><img src="assets/lecture-24/spreading-criteria.webp" alt="液体在固体表面铺展自由能判据及毛细上升附加压力复习" loading="lazy" decoding="async"><figcaption>铺展需满足新生成的两种界面张力之和小于原先消除的气–固界面张力，即铺展系数 <i>S</i> = <i>γ</i><sub>s-g</sub> − <i>γ</i><sub>l-g</sub> − <i>γ</i><sub>s-l</sub> &gt; 0。<small>图源：物理化学原理与实验图解</small></figcaption></figure>
+</section>
+
+<section id="gibbs-adsorption">
+<p class="section-kicker">24.2 · SOLUTION SURFACE TENSION &amp; GIBBS ADSORPTION EQUATION</p>
+<h2>24.2 溶液表面吸附与 Gibbs 吸附等温式完整推导</h2>
+<p>与只能通过减小面积 <i>A</i> 降能的纯液体不同，溶液多了一个改变表面成分来拉低 <i>γ</i> 的自由度。测量不同溶质浓度下的表面张力 <i>γ</i>(<i>c</i><sub>B</sub>) 呈现三类迥异趋势：</p>
+<ul>
+<li><strong>Type I（无机强电解质如 NaCl）：</strong> 浓度增大 <i>γ</i> 略微升高（离子强水合趋向留在溶液内部，表层反而近乎纯水）。</li>
+<li><strong>Type II（多数极性小分子有机物如乙醇/乙酸）：</strong> 随浓度增加 <i>γ</i> 稳定降低。</li>
+<li><strong>Type III（表面活性剂如十二烷基硫酸钠）：</strong> 在极低浓度区即引起表面张力陡崖式暴跌，随后达临界点转平缓！</li>
+</ul>
+<figure class="ppt-figure ppt-figure-light"><img src="assets/lecture-24/solution-surface-tension.webp" alt="三类溶质对水溶液表面张力影响曲线（Ⅰ无机盐、Ⅱ极性有机物、Ⅲ表面活性剂）与表面富集/贫化机制" loading="lazy" decoding="async"><figcaption>溶质若减弱溶剂间强烈内聚力则趋向被排挤聚集到表面（正吸附，<i>γ</i> 下降）；强溶剂化离子则趋向留在体相（负吸附，<i>γ</i> 微升）。<small>图源：物理化学原理与实验图解</small></figcaption></figure>
+<p>为定量衡量界面分子富集程度，假设把真实界面层抽象为一个含相同溶剂量 <i>n</i><sub>A</sub><sup>σ</sup> 的数学<strong>表面相（surface phase σ）</strong>：定义相对于体相同量溶剂所溶解的溶质量 <i>n</i><sub>B</sub><sup>sln</sup>，单位面积界面上多出（或减少）的溶质物质的量为<strong>表面过剩量（surface excess, <i>Γ</i><sub>B</sub>，单位 mol·m<sup>−2</sup>）</strong>：</p>
+<div class="equation"><i>Γ</i><sub>B</sub> = <span class="math-frac"><span><i>n</i><sub>B</sub><sup>σ</sup> − <i>n</i><sub>B</sub><sup>sln</sup></span><span><i>A</i></span></span></div>
+<p><strong>核心热力学推导（Gibbs 吸附等温式）：</strong><br>
+① 对表面相 σ 写出含界面功的 Euler 齐次集成方程：<i>G</i><sup>σ</sup> = <i>μ</i><sub>A</sub><sup>σ</sup><i>n</i><sub>A</sub><sup>σ</sup> + <i>μ</i><sub>B</sub><sup>σ</sup><i>n</i><sub>B</sub><sup>σ</sup> + <i>γA</i>，全微分后再减去热力学基本方程 d<i>G</i><sup>σ</sup> = −<i>S</i><sup>σ</sup> d<i>T</i> + <i>V</i><sup>σ</sup> d<i>p</i> + <i>μ</i><sub>A</sub><sup>σ</sup> d<i>n</i><sub>A</sub><sup>σ</sup> + <i>μ</i><sub>B</sub><sup>σ</sup> d<i>n</i><sub>B</sub><sup>σ</sup> + <i>γ</i> d<i>A</i>，恒温恒压下得到<strong>表面 Gibbs–Duhem 方程</strong>：<i>n</i><sub>A</sub><sup>σ</sup> d<i>μ</i><sub>A</sub> + <i>n</i><sub>B</sub><sup>σ</sup> d<i>μ</i><sub>B</sub> + <i>A</i> d<i>γ</i> = 0（平衡态下相间化学势相等 <i>μ</i><sup>σ</sup> = <i>μ</i><sup>sln</sup>）。<br>
+② 对包含同样溶剂物质的量 <i>n</i><sub>A</sub><sup>σ</sup> 的对应体相部分应用普通体相 Gibbs–Duhem 方程：<i>n</i><sub>A</sub><sup>σ</sup> d<i>μ</i><sub>A</sub> + <i>n</i><sub>B</sub><sup>sln</sup> d<i>μ</i><sub>B</sub> = 0 ⇒ d<i>μ</i><sub>A</sub> = −(<i>n</i><sub>B</sub><sup>sln</sup>/<i>n</i><sub>A</sub><sup>σ</sup>) d<i>μ</i><sub>B</sub>。<br>
+③ 将 d<i>μ</i><sub>A</sub> 代入表面方程即瞬间消去溶剂化学势项，结合活度微分 d<i>μ</i><sub>B</sub> = <i>RT</i> d ln <i>a</i><sub>B</sub>（稀溶液 <i>a</i><sub>B</sub> ≈ <i>c</i><sub>B</sub>/<i>c</i><sup>θ</sup>）便得到表面物理化学最著名的定理——<strong>Gibbs 吸附等温式（Gibbs Adsorption Equation）</strong>：</p>
+<div class="equation"><i>Γ</i><sub>B</sub> = −<span class="math-frac"><span><i>a</i><sub>B</sub></span><span><i>RT</i></span></span> <span class="math-frac"><span>∂<i>γ</i></span><span>∂<i>a</i><sub>B</sub></span></span><sub><i>T</i>,<i>p</i></sub> ≈ −<span class="math-frac"><span><i>c</i><sub>B</sub></span><span><i>RT</i></span></span> <span class="math-frac"><span>∂<i>γ</i></span><span>∂<i>c</i><sub>B</sub></span></span><sub><i>T</i>,<i>p</i></sub></div>
+<p>该方程直接把不可微观直接称重的表层过剩量 <i>Γ</i><sub>B</sub> 与宏观上极其好测的 <i>γ</i>–<i>c</i><sub>B</sub> 斜率锁死：<strong>凡能降低表面张力的溶质（(∂<i>γ</i>/∂<i>c</i><sub>B</sub>) &lt; 0）必呈正吸附（<i>Γ</i><sub>B</sub> &gt; 0，向表面浓缩）</strong>；反之无机盐使 (∂<i>γ</i>/∂<i>c</i><sub>B</sub>) &gt; 0 则为负吸附（<i>Γ</i><sub>B</sub> &lt; 0）。当浓度高到表面排满单分子层时，<i>γ</i> 曲线变为直线斜率趋恒，求出的 <i>Γ</i><sub>max</sub> = <span class="math-frac"><span>1</span><span><i>N</i><sub>A</sub><i>A</i><sub>m</sub></span></span> 甚至能直接反推出单个溶质分子在界面占有的横截面积 <i>A</i><sub>m</sub>！</p>
+<figure class="ppt-figure ppt-figure-light"><img src="assets/lecture-24/gibbs-adsorption-max.webp" alt="溶液表面饱和吸附曲线 Γ-cB 平台与饱和吸附量 Γmax 物理意义" loading="lazy" decoding="async"><figcaption>随着体相浓度增大，表面分子排布逐渐致密直至铺满单分子层，<i>Γ</i> 趋于平台饱和吸附值 <i>Γ</i><sub>max</sub>。<small>图源：物理化学原理与实验图解</small></figcaption></figure>
+</section>
+
+<section id="surfactants">
+<p class="section-kicker">24.3 · SURFACTANTS, MICELLES (CMC) &amp; INTERFACIAL APPLICATIONS</p>
+<h2>24.3 表面活性剂（SAA）、临界胶束浓度（CMC）与泡沫/纳米微反应器</h2>
+<p><strong>表面活性剂（Surface Active Agent, SAA）</strong>只需极微量就能急剧拉低水的表面张力，原因全在其<strong>两亲性非对称结构（amphiphilic asymmetry）</strong>：分子一端是亲水极性头基（如 –COO<sup>−</sup>Na<sup>+</sup>、–SO<sub>3</sub><sup>−</sup>Na<sup>+</sup>），另一端是疏水/亲油非极性长碳氢链。依据相似相溶，当 SAA 铺到水—气界面时，头朝水里扎、尾巴齐刷刷伸向空气，在表层形成紧密定向排列的单分子膜。</p>
+<p>一旦水表面已经挤得水泄不通，继续添加 SAA 分子无处落脚、疏水尾留在水里破坏氢键导致吉布斯能升高，体系就会在某一特定临界浓度骤然抱团自组装——所有疏水尾抱进内核躲避水分子、亲水头朝外包裹在水壳上形成热力学低能且稳定分散的微观聚集体，称为<strong>胶束（micelle，呈球形、层状或柱状）</strong>！开始大量形成胶束的浓度阈值称为<strong>临界胶束浓度（Critical Micellar Concentration, CMC）</strong>。按照解离特性，SAA 分为离子型（阴/阳/两性离子）与非离子型（聚氧乙烯/多元醇等）；当浓度继续攀升还可出现液晶相。</p>
+<figure class="ppt-figure ppt-figure-light"><img src="assets/lecture-24/surfactant-micelles.webp" alt="表面活性剂界面定向排列与溶液中球状、层状及柱状胶束自组装" loading="lazy" decoding="async"><figcaption>亲水极性头朝向水相、疏水长链抱团避水，形成降低体相自由能的热力学稳定胶束聚集体。<small>图源：物理化学原理与实验图解</small></figcaption></figure>
+<figure class="ppt-figure ppt-figure-light"><img src="assets/lecture-24/lyotropic-cmc-phase.webp" alt="表面活性剂温度-浓度相图与 CMC、六方相/层状溶致液晶区分布" loading="lazy" decoding="async"><figcaption>越过 Krafft 点温度与 CMC 门槛后胶束大量生成，高浓度区进一步演化为柱状六方液晶（H₁）与层状相（Lₐ）。<small>图源：物理化学原理与实验图解</small></figcaption></figure>
+<ul>
+<li><strong>核心四大工程应用：</strong>① <strong>调节润湿性</strong>（农药加铺展剂防止从蜡质叶面滚落；织物防水整理）；② <strong>增溶作用（solubilization）</strong>（胶束疏水内核溶解原本不溶于水的有机药物与油污）；③ <strong>稳泡消泡（foaming）</strong>：泡沫液膜交叉节点（<strong>Gibbs 三角 / Plateau 通道</strong>）因凹液面导致内部液相压力 <i>p</i><sub>2</sub> 远低于平直液膜压力 <i>p</i><sub>1</sub>（<i>p</i><sub>1</sub> &gt; <i>p</i><sub>2</sub>），液体不断被抽往节点使膜变薄破裂；加入 SAA 形成界面弹性和粘滞保护膜能大幅延长泡沫寿命；④ <strong>反胶束（reverse micelle）纳米微反应器</strong>：在油相中用极少量水包裹于 SAA 内部空腔，形成均匀可控的纳米级反应器合成单分散纳米颗粒。</li>
+</ul>
+<figure class="ppt-figure ppt-figure-light"><img src="assets/lecture-24/foam-plateau-drainage.webp" alt="泡沫交叉节点 Plateau 边界的凹液面压差抽液排液机制及 SAA 稳泡原理" loading="lazy" decoding="async"><figcaption>节点凹液面内压低（<i>p</i><sub>2</sub> &lt; <i>p</i><sub>1</sub>）促使液膜快速排液变薄；加入 SAA 可建立 Marangoni 修复流及粘弹膜大幅延缓破裂。<small>图源：物理化学原理与实验图解</small></figcaption></figure>
+</section>
+
+<section id="solid-surface">
+<p class="section-kicker">24.4 · SOLID SURFACE ATOMIC STRUCTURE &amp; ADSORPTION ISOTHERMS</p>
+<h2>24.4 固体表面原子结构（TSK 模型）、吸附本质与等温线分类</h2>
+<p>理想金属或单晶表面若沿密集原子面（如 FCC (111)）精确劈开，可得原子级平整面；但一旦切面偏离密排方向存在倾角，实际固体表面在微观上都是凹凸不平的——经典的 <strong>TSK 模型（Terrace–Step–Kink Model）</strong>把表面微形貌拆解为<strong>平台（terrace）、台阶（step）与扭折点（kink）</strong>。由于表层原子配位数骤降、存在大量未饱和价态与<strong>悬空键（dangling bonds）</strong>，固体表面拥有极高表面能与极强化学反应活性，迫切需要通过捕获环境气体分子来饱和表面价键、降低体系自由能——这就是<strong>吸附（adsorption，纯粹界面富集）</strong>，注意切勿与进入固体体相内部的<strong>吸收（absorption，体相溶解/反应）</strong>混淆！</p>
+<figure class="ppt-figure ppt-figure-light"><img src="assets/lecture-24/tsk-dangling-bonds.webp" alt="固体表面 TSK 台阶-扭折原子模型与未饱和悬空键（dangling bonds）" loading="lazy" decoding="async"><figcaption>表面原子因邻接配位数骤减形成高活性悬空键，这是多相催化和气体化学吸附优先发生在台阶与扭折位的微观根源。<small>图源：物理化学原理与实验图解</small></figcaption></figure>
+<p>用单位质量（或标准状况体积 <i>V</i>）吸附剂在吸附平衡（吸附速率 <i>r</i><sub>ads</sub> = 脱附速率 <i>r</i><sub>des</sub>）时所捕获的吸附质总量定义吸附量 <i>Γ</i> = <i>f</i>(<i>T</i>, <i>p</i>)。在恒定温度 <i>T</i> 下测得 <i>Γ</i> 随气体平衡压力 <i>p</i> 变化的曲线称为<strong>吸附等温线（adsorption isotherm）</strong>。实验上固态气体物理吸附共归出经典的 I–V 五种等温线型（如 I 型对应微孔或单分子层饱和、II 型对应常规无孔表面多层吸附、IV 型现滞后环对应介孔毛细凝聚等）。</p>
+<figure class="ppt-figure ppt-figure-light"><img src="assets/lecture-24/adsorption-isotherms-types.webp" alt="固–气平衡五类经典吸附等温线（Type I–V）曲线特征概览" loading="lazy" decoding="async"><figcaption>五类等温线形状直接折射吸附剂孔径分布（微孔、无孔多层或介孔毛细凝聚）及气固作用强弱差异。<small>图源：物理化学原理与实验图解</small></figcaption></figure>
+</section>
+
+<section id="langmuir">
+<p class="section-kicker">24.5 · LANGMUIR MONOLAYER ADSORPTION THEORY</p>
+<h2>24.5 Langmuir 单分子层吸附等温式与多组分竞争吸附</h2>
+<p>1916 年 Irving Langmuir 从分子碰撞动力学角度提出首个具有严格物理图像的吸附理论，建立在<strong>三条关键理想假设</strong>之上：</p>
+<ol>
+<li><strong>单分子层吸附（monolayer）：</strong> 每个表面吸附位只能容纳 1 个气体分子，铺满一层即达饱和（<i>θ</i> = 1）。</li>
+<li><strong>表面均匀一致（uniform surface）：</strong> 所有表面吸附位的能量完全等同，吸附热与覆盖度 <i>θ</i> 无关。</li>
+<li><strong>被吸附分子间无横向相互作用（no lateral interaction）：</strong> 某位点能否吸附不受邻位是否已占影响。</li>
+</ol>
+<p>设表面总覆盖分数为 <i>θ</i> = <i>Γ</i>/<i>Γ</i><sub>max</sub> = <i>V</i>/<i>V</i><sub>max</sub>，未占空位比例为 (1 − <i>θ</i>)。平衡时吸附速率正比于撞击到空位上的分子碰撞频率：<i>r</i><sub>ads</sub> = <i>k</i><sub>ads</sub> <i>p</i>(1 − <i>θ</i>)；脱附速率正比于已占比例：<i>r</i><sub>des</sub> = <i>k</i><sub>des</sub> <i>θ</i>。令 <i>r</i><sub>ads</sub> = <i>r</i><sub>des</sub> 并定义仅随温度 <i>T</i> 变化的<strong>吸附平衡常数（吸附系数）<i>b</i> = <i>k</i><sub>ads</sub> / <i>k</i><sub>des</sub></strong>，立刻解出著名的 <strong>Langmuir 吸附等温方程</strong>及其线性检验式：</p>
+<div class="equation"><i>θ</i> = <span class="math-frac"><span><i>bp</i></span><span>1 + <i>bp</i></span></span> &nbsp;⇒&nbsp; <span class="math-frac"><span><i>V</i></span><span><i>V</i><sub>max</sub></span></span> = <span class="math-frac"><span><i>bp</i></span><span>1 + <i>bp</i></span></span> &nbsp;⇒&nbsp; <span class="math-frac"><span><i>p</i></span><span><i>V</i></span></span> = <span class="math-frac"><span>1</span><span><i>V</i><sub>max</sub></span></span> <i>p</i> + <span class="math-frac"><span>1</span><span><i>bV</i><sub>max</sub></span></span></div>
+<p>实验上以 <i>p</i>/<i>V</i> 对 <i>p</i> 作图若呈直线，便直接由<strong>斜率 = 1/<i>V</i><sub>max</sub>、截距 = 1/(<i>bV</i><sub>max</sub>)</strong> 联立求得饱和单层吸附体积 <i>V</i><sub>max</sub> 与吸附常数 <i>b</i>（<i>b</i> 越大代表气体与表面结合越牢、在低压下就更接近饱和；极端情形 <i>bp</i> ≪ 1 时呈线性亨利区 <i>θ</i> ≈ <i>bp</i>，<i>bp</i> ≫ 1 时趋近饱和平台 <i>θ</i> → 1，完整复现 Type I 等温线！）。</p>
+<p><strong>竞争吸附（Competitive Adsorption）扩展：</strong> 若 A、B 两种气体同时在表面争夺同一类活性位点（总空位剩下 1 − <i>θ</i><sub>A</sub> − <i>θ</i><sub>B</sub>），分别列出两套动态平衡式联立求解，得到任意多组分混合体系下的竞争覆盖度通式：</p>
+<div class="equation"><i>θ</i><sub>A</sub> = <span class="math-frac"><span><i>b</i><sub>A</sub><i>p</i><sub>A</sub></span><span>1 + <i>b</i><sub>A</sub><i>p</i><sub>A</sub> + <i>b</i><sub>B</sub><i>p</i><sub>B</sub></span></span> = <span class="math-frac"><span><i>b</i><sub>A</sub><i>p</i><sub>A</sub></span><span>1 + ∑<sub><i>i</i></sub> <i>b</i><sub><i>i</i></sub><i>p</i><sub><i>i</i></sub></span></span></div>
+<figure class="ppt-figure ppt-figure-light"><img src="assets/lecture-24/langmuir-competitive.webp" alt="双组分气体 A(g) 与 B(g) 在同一均匀表面上发生竞争吸附的原理图" loading="lazy" decoding="async"><figcaption>组分 B 占据活性位点将挤占空位分额，从而按分压加权权重压低组分 A 的平衡表面覆盖率（这正是催化毒化与多相抑制的动力学本质）。<small>图源：物理化学原理与实验图解</small></figcaption></figure>
+</section>
+
+<section id="bet-thermo">
+<p class="section-kicker">24.6 · BET MULTILAYER THEORY, ADSORPTION THERMODYNAMICS &amp; COMPARISONS</p>
+<h2>24.6 BET 多层吸附测定比表面积、吸附热力学及等温线全对照</h2>
+<h3>一、BET 多分子层吸附理论（测定固体比表面积的金标准）</h3>
+<p>真实物理吸附中，当压力升至饱和蒸气压 <i>p</i><sub>v</sub> 附近时，先吸附的第一层分子会借助范德华力继续吸引第二层、第三层分子，形成<strong>多分子层吸附（Type II 型）</strong>。1938 年 Brunauer、Emmett 和 Teller 保留 Langmuir 的表面均匀与无横向作用假设，放开多层叠加（第一层吸附热为 <i>Q</i><sub>1</sub>，第二层及以后各层按气体自身液化热 <i>Q</i><sub>L</sub> 处理），推导得出著名的 <strong>BET 吸附等温方程（BET isotherm）</strong>：</p>
+<div class="equation"><span class="math-frac"><span><i>p</i></span><span><i>V</i>(<i>p</i><sub>v</sub> − <i>p</i>)</span></span> = <span class="math-frac"><span>1</span><span><i>V</i><sub>max</sub><i>C</i></span></span> + <span class="math-frac"><span><i>C</i> − 1</span><span><i>V</i><sub>max</sub><i>C</i></span></span> <span class="math-frac"><span><i>p</i></span><span><i>p</i><sub>v</sub></span></span> &nbsp;&nbsp;（常用线性适用相对压力区间：<b>0.05 &lt; <i>p</i>/<i>p</i><sub>v</sub> &lt; 0.35</b>）</div>
+<p>其中 <i>p</i><sub>v</sub> 为吸附质在该测量温度下的饱和蒸气压（常用 77 K 液氮作 N<sub>2</sub> 吸附），<i>C</i> 为与首层净吸附热 exp[(<i>Q</i><sub>1</sub> − <i>Q</i><sub>L</sub>)/<i>RT</i>] 相关的常数。在 0.05 &lt; <i>p</i>/<i>p</i><sub>v</sub> &lt; 0.35 区间以 <span class="math-frac"><span><i>p</i></span><span><i>V</i>(<i>p</i><sub>v</sub> − <i>p</i>)</span></span> 对相对压力 <i>p</i>/<i>p</i><sub>v</sub> 作图得直线，从斜率 <i>m</i> 与截距 <i>I</i> 消去 <i>C</i> 即立即算出单层饱和吸附体积：<strong><i>V</i><sub>max</sub> = <span class="math-frac"><span>1</span><span><i>m</i> + <i>I</i></span></span></strong>！随后利用单个 N<sub>2</sub> 分子已知截面积 <i>A</i><sub>m</sub> ≈ 0.162 nm<sup>2</sup>，换算单位质量固体的总<strong>比表面积</strong>：<i>A</i><sub>sp</sub> = (<span class="math-frac"><span><i>V</i><sub>max</sub></span><span>22414</span></span>) <i>N</i><sub>A</sub> <i>A</i><sub>m</sub> / <i>m</i><sub>solid</sub>。</p>
+<figure class="ppt-figure ppt-figure-light"><img src="assets/lecture-24/bet-multilayer.webp" alt="BET 多分子层物理吸附模型、线性化测定比表面积原理与实验仪器示意" loading="lazy" decoding="async"><figcaption>在相对压力 0.05–0.35 区间做线性作图即可消去参数 C 求出严格单分子层铺满吸附量 <i>V</i><sub>max</sub>，从而精确测定多孔催化材料比表面积。<small>图源：物理化学原理与实验图解</small></figcaption></figure>
+<h3>二、吸附热力学（为什么物理/化学吸附几乎都是放热的？）与等量吸附焓</h3>
+<p>气相自由分子具备三个平动自由度，被钉在二维固体表面后几乎丧失平动自由度，因此<strong>吸附过程熵必明显减少（Δ<i>S</i><sub>ads</sub> &lt; 0）</strong>。既然恒温恒压下吸附能够自发发生（Δ<i>G</i><sub>ads</sub> &lt; 0），由 Δ<i>H</i><sub>ads</sub> = Δ<i>G</i><sub>ads</sub> + <i>T</i>Δ<i>S</i><sub>ads</sub> 必然推出<strong>吸附几乎总是放热过程（Δ<i>H</i><sub>ads</sub> &lt; 0）</strong>！进一步将两相平衡等同于气–液蒸发，在固定吸附量 <i>Γ</i>（即等覆盖度 <i>θ</i> 恒定）下对不同温度测出的吸附平衡压力使用类 Clausius–Clapeyron 方程，即可求出衡量吸附结合强度的<strong>等量摩尔吸附焓 Δ<i>H</i><sub>m</sub></strong>：</p>
+<div class="equation"><span class="math-frac"><span>∂ ln <i>p</i></span><span>∂<i>T</i></span></span><sub><i>Γ</i></sub> = −<span class="math-frac"><span>Δ<i>H</i><sub>m</sub></span><span><i>RT</i><sup>2</sup></span></span> &nbsp;&nbsp;⇒&nbsp;&nbsp; ln <span class="math-frac"><span><i>p</i><sub>1</sub></span><span><i>p</i><sub>2</sub></span></span> = <span class="math-frac"><span>Δ<i>H</i><sub>m</sub></span><span><i>R</i></span></span> (<span class="math-frac"><span>1</span><span><i>T</i><sub>1</sub></span></span> − <span class="math-frac"><span>1</span><span><i>T</i><sub>2</sub></span></span>)</div>
+<h3>三、抛弃“理想均匀”假设：Freundlich 与 Temkin 经验等温线及物吸/化吸对照</h3>
+<p>实际催化剂表面并不均匀，且随覆盖度增大，高活性位点先被占据、剩余位点的吸附热下降：① 若吸附热随覆盖度呈对数衰减（<i>q</i> = <i>q</i><sub>m</sub> − <i>β</i> ln <i>θ</i>），导出<strong>Freundlich 等温式</strong> <i>θ</i> = <i>k p</i><sup>1/<i>n</i></sup>（<i>n</i> &gt; 1，中等覆盖度适用）；② 若吸附热呈线性递减（<i>q</i> = <i>q</i><sub>0</sub> − <i>αθ</i>），导出 <strong>Temkin 等温式</strong> <i>θ</i> = <i>A</i> ln(<i>Bp</i>)。此外从本质上看，<strong>物理吸附</strong>靠无方向范德华力、热效应接近液化焓（~20 kJ/mol）、无选择性、可多层易可逆；而<strong>化学吸附</strong>形成真正表面化学键、放热达反应焓量级（~80–400 kJ/mol）、具有严格化学选择性且限于<strong>单分子层</strong>。</p>
+<figure class="ppt-figure ppt-figure-light"><img src="assets/lecture-24/physisorption-vs-chemisorption.webp" alt="物理吸附与化学吸附在成键机制、吸附热大小、选择性与吸附层数四大核心维度的对比" loading="lazy" decoding="async"><figcaption>化学吸附必须发生电子转移与化学键重组，严格局限于第一层（单分子层）并呈现高度表面晶面与位点选择性。<small>图源：物理化学原理与实验图解</small></figcaption></figure>
+</section>
+
+<section id="interactive-adsorption">
+<p class="section-kicker">24.7 · INTERACTIVE ADSORPTION LAB &amp; SUMMARY TABLE</p>
+<h2>24.7 互动实验台：Langmuir / BET / Freundlich 等温线绘制 &amp; 比表面积计算器</h2>
+<div class="interactive-lab" id="adsorption-lab">
+  <div class="lab-controls">
+    <label>Langmuir 系数 <i>b</i> (kPa<sup>−1</sup>)：<input id="ads-b" type="range" min="0.02" max="1.0" step="0.02" value="0.20"><strong id="ads-b-v">0.20</strong></label>
+    <label>BET 常数 <i>C</i>：<input id="ads-c" type="range" min="2" max="120" step="2" value="30"><strong id="ads-c-v">30</strong></label>
+    <label>单层饱和 <i>V</i><sub>max</sub> (cm³ STP/g)：<input id="ads-vmax" type="range" min="5" max="80" step="1" value="25"><strong id="ads-vmax-v">25</strong></label>
+  </div>
+  <div class="lab-grid">
+    <div class="lab-card" style="padding:10px">
+      <svg id="ads-svg" viewBox="0 0 420 260" style="width:100%;height:auto;display:block" role="img" aria-label="Langmuir、BET 与 Freundlich 等温线实时对比曲线图"></svg>
+    </div>
+    <div class="lab-card" id="ads-readout"></div>
+  </div>
+</div>
+
+<h3>第 24 课界面平衡与吸附全章总结总表</h3>
+<div class="pchem23-table">
+<table>
+<colgroup><col style="width:20%"><col style="width:28%"><col style="width:24%"><col style="width:28%"></colgroup>
+<thead><tr><th>理论 / 等温式</th><th>标准方程</th><th>核心前提条件</th><th>物理含义与计算应用</th></tr></thead>
+<tbody>
+<tr><td><strong>Young 润湿方程</strong></td><td><i>γ</i><sub>s-g</sub> = <i>γ</i><sub>l-g</sub> cos <i>θ</i> + <i>γ</i><sub>s-l</sub><br>Δ<i>G</i>/<i>A</i> = −<i>γ</i><sub>l-g</sub>(1 + cos <i>θ</i>)</td><td>刚性平滑固体、三相线力学平衡</td><td><i>θ</i> &lt; 90° 润湿，<i>θ</i> &gt; 90° 不润湿；铺展要求 <i>γ</i><sub>s-g</sub> &gt; <i>γ</i><sub>l-g</sub> + <i>γ</i><sub>s-l</sub></td></tr>
+<tr><td><strong>Gibbs 吸附方程</strong></td><td><i>Γ</i><sub>B</sub> = −<span class="math-frac"><span><i>c</i><sub>B</sub></span><span><i>RT</i></span></span> (<span class="math-frac"><span>∂<i>γ</i></span><span>∂<i>c</i><sub>B</sub></span></span>)<sub><i>T</i>,<i>p</i></sub></td><td>恒温恒压稀溶液（理想活度近似）</td><td>降张力溶质（∂<i>γ</i>/∂<i>c</i> &lt; 0）必正吸附（<i>Γ</i> &gt; 0）；反推分子截面积 <i>A</i><sub>m</sub></td></tr>
+<tr><td><strong>Langmuir 等温式</strong></td><td><i>θ</i> = <span class="math-frac"><span><i>bp</i></span><span>1 + <i>bp</i></span></span>；<span class="math-frac"><span><i>p</i></span><span><i>V</i></span></span> = <span class="math-frac"><span><i>p</i></span><span><i>V</i><sub>max</sub></span></span> + <span class="math-frac"><span>1</span><span><i>bV</i><sub>max</sub></span></span></td><td>① 单层 ② 均匀表面 ③ 无横向作用</td><td>可外推至竞争吸附；斜率求 <i>V</i><sub>max</sub>、截距求平衡常数 <i>b</i></td></tr>
+<tr><td><strong>BET 多层等温式</strong></td><td><span class="math-frac"><span><i>p</i></span><span><i>V</i>(<i>p</i><sub>v</sub>−<i>p</i>)</span></span> = <span class="math-frac"><span>1</span><span><i>V</i><sub>max</sub><i>C</i></span></span> + <span class="math-frac"><span><i>C</i>−1</span><span><i>V</i><sub>max</sub><i>C</i></span></span> <span class="math-frac"><span><i>p</i></span><span><i>p</i><sub>v</sub></span></span></td><td>均匀无横向多层；适用 0.05 &lt; <i>p</i>/<i>p</i><sub>v</sub> &lt; 0.35</td><td><i>V</i><sub>max</sub> = 1/(斜率+截距)，测定多孔催化材料比表面积（N<sub>2</sub> 截面积 0.162 nm²）</td></tr>
+<tr><td><strong>Freundlich / Temkin</strong></td><td><i>θ</i> = <i>kp</i><sup>1/<i>n</i></sup>（<i>n</i> &gt; 1）；<i>θ</i> = <i>A</i> ln(<i>Bp</i>)</td><td>非均匀表面（中等覆盖度经验式）</td><td>分别对应吸附热随覆盖度呈对数衰减与线性衰减</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section id="chapter-quiz">
+<p class="section-kicker">PRACTICE · 15 QUESTIONS</p>
+<h2>章节测验</h2>
+<p><a class="ghost-button" href="https://quiz.chemistryatlas.xyz/index.html?quiz=PCHEM-L24">进入第 24 课配套测验（15 题，含逐题解析）→</a></p>
+</section>
+
+<div class="pchem23-nav-bar">
+<a href="lesson-23.html">← 上一课：表面化学（一）</a>
+<a href="index.html">课程目录 →</a>
+</div>
+</article>
+</main>
+<script src="script.js"></script>
+<script>
+(function(){
+  const bIn = document.getElementById('ads-b');
+  const cIn = document.getElementById('ads-c');
+  const vIn = document.getElementById('ads-vmax');
+  const svg = document.getElementById('ads-svg');
+  const out = document.getElementById('ads-readout');
+  if (!svg || !bIn) return;
+
+  const X0 = 46, X1 = 398, Y0 = 225, Y1 = 22;
+  // Relative x axis: u = p / pv in [0.02 .. 0.85]; take pv = 100 kPa so p = 100*u
+  const toX = u => X0 + (u / 0.85) * (X1 - X0);
+  const toY = v => Y0 - Math.min(2.6, v / 120) * (Y0 - Y1) / 2.6;
+
+  function render() {
+    const b = parseFloat(bIn.value);
+    const C = parseFloat(cIn.value);
+    const Vmax = parseFloat(vIn.value);
+    document.getElementById('ads-b-v').textContent = b.toFixed(2);
+    document.getElementById('ads-c-v').textContent = C;
+    document.getElementById('ads-vmax-v').textContent = Vmax;
+
+    // Specific surface area assuming N2 at 77K (Am = 0.162 nm^2 = 1.62e-19 m^2)
+    const Vm_mol = (Vmax * 1e-6) / 0.022414;
+    const area_m2 = Vm_mol * 6.022e23 * 1.62e-19;
+
+    let pathL = '', pathB = '', pathF = '';
+    for (let i = 1; i <= 84; i++) {
+      const u = i * 0.01;
+      const p = 100 * u; // kPa
+      const vL = Vmax * (b * p) / (1 + b * p);
+      const vB = Vmax * (C * u) / ((1 - u) * (1 + (C - 1) * u));
+      const vF = Vmax * 0.25 * Math.pow(p, 0.38);
+      const cmd = i === 1 ? 'M' : 'L';
+      pathL += `${cmd}${toX(u).toFixed(1)},${toY(vL).toFixed(1)} `;
+      if (vB <= 300) pathB += `${cmd}${toX(u).toFixed(1)},${toY(vB).toFixed(1)} `;
+      pathF += `${cmd}${toX(u).toFixed(1)},${toY(vF).toFixed(1)} `;
+    }
+
+    let s = '';
+    // BET valid window 0.05..0.35
+    s += `<rect x="${toX(0.05)}" y="${Y1}" width="${toX(0.35)-toX(0.05)}" height="${Y0-Y1}" fill="rgba(56,189,248,0.09)"/>`;
+    s += `<text x="${toX(0.20)}" y="${Y1+14}" text-anchor="middle" fill="#38bdf8" font-size="10">BET 线性测定区 (0.05–0.35)</text>`;
+    s += `<rect x="${X0}" y="${Y1}" width="${X1-X0}" height="${Y0-Y1}" fill="none" stroke="currentColor" stroke-opacity="0.5"/>`;
+    // Vmax reference horizontal line
+    s += `<line x1="${X0}" y1="${toY(Vmax)}" x2="${X1}" y2="${toY(Vmax)}" stroke="#94a3b8" stroke-dasharray="4 3" stroke-width="1.2"/>`;
+    s += `<text x="${X1-4}" y="${toY(Vmax)-4}" text-anchor="end" fill="#94a3b8" font-size="10.5">单层饱和 Vmax=${Vmax}</text>`;
+    s += `<path d="${pathL}" fill="none" stroke="#34d399" stroke-width="2.3"/>`;
+    s += `<path d="${pathB}" fill="none" stroke="#38bdf8" stroke-width="2.3"/>`;
+    s += `<path d="${pathF}" fill="none" stroke="#f59e0b" stroke-width="1.8" stroke-dasharray="5 3"/>`;
+
+    [0.1, 0.3, 0.5, 0.7].forEach(u => {
+      s += `<text x="${toX(u)}" y="${Y0+15}" text-anchor="middle" fill="currentColor" font-size="10.5">${u.toFixed(1)}</text>`;
+    });
+    s += `<text x="${(X0+X1)/2}" y="${Y0+29}" text-anchor="middle" fill="currentColor" font-size="11.5">相对压力 p / pᵥ（设 pᵥ = 100 kPa）</text>`;
+    s += `<text x="14" y="${(Y0+Y1)/2}" transform="rotate(-90, 14, ${(Y0+Y1)/2})" text-anchor="middle" fill="currentColor" font-size="11.5">吸附量 V (cm³ STP/g)</text>`;
+    // Legend
+    s += `<text x="${X0+8}" y="${Y1+32}" fill="#34d399" font-size="10.5" font-weight="600">— Langmuir 单层 (Type I)</text>`;
+    s += `<text x="${X0+8}" y="${Y1+47}" fill="#38bdf8" font-size="10.5" font-weight="600">— BET 多层 (Type II, 上翘)</text>`;
+    s += `<text x="${X0+8}" y="${Y1+62}" fill="#f59e0b" font-size="10.5" font-weight="600">-- Freundlich (非均匀表面)</text>`;
+    svg.innerHTML = s;
+
+    out.innerHTML = `
+      <p style="margin-top:0"><strong>比表面积定量换算（77 K N<sub>2</sub> 吸附）：</strong></p>
+      <p>• 单分子层饱和体积 <i>V</i><sub>max</sub> = <b>${Vmax} cm³ (STP)·g⁻¹</b></p>
+      <p>• 对应单层总分子数：<b>${(Vm_mol*6.022e23).toExponential(2)} 个/g</b></p>
+      <p>• 推算催化剂/多孔固体的 <b>BET 比表面积</b>（取 N₂ 截面积 0.162 nm²）：<br>
+      <span style="font-size:17px;font-weight:700;color:#38bdf8">${area_m2.toFixed(1)} m²·g⁻¹</span></p>
+      <p style="font-size:12.5px;opacity:.88">观察左图特征：在 <i>p</i>/<i>p</i>ᵥ 超过 0.4 后，Langmuir 渐近于水平极限 <i>V</i><sub>max</sub>，而 BET 因二层/多层堆积呈明显 S 型上翘。</p>
+    `;
+  }
+  [bIn, cIn, vIn].forEach(el => el.addEventListener('input', render));
+  render();
+})();
+</script></body></html>

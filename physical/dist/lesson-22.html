@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="第22课：电解、分解电压、浓差与活化极化、析氢超电势与Tafel方程、电解反应竞争顺序、Pourbaix（φ–pH）相图及互动探针、金属腐蚀与电化学保护。">
+<title>22 电解、极化与 Pourbaix 图 · 物理化学知识库</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="content.css">
+<link rel="stylesheet" href="pchem.css">
+<link rel="stylesheet" href="math.css">
+<link rel="stylesheet" href="import-lessons.css">
+<link rel="stylesheet" href="pchem23.css">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#171b1d">
+<style>
+.interactive-lab{margin:22px 0;padding:18px 20px;border:1px solid var(--line,#334155);border-radius:14px;background:var(--surface,#151c24)}
+.lab-grid{display:grid;grid-template-columns:minmax(290px,1.25fr) minmax(240px,0.9fr);gap:18px;align-items:start}
+@media(max-width:780px){.lab-grid{grid-template-columns:1fr}}
+.lab-card{padding:14px 16px;border:1px solid var(--line,#334155);border-radius:10px;background:rgba(128,128,128,.05);font-size:14px;line-height:1.7}
+.lab-controls{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:12px;font-size:13px}
+.lab-controls label{display:flex;align-items:center;gap:6px}
+</style>
+</head>
+<body>
+<header class="topbar">
+<a class="brand" href="index.html"><span class="mark">物</span><span>物理化学知识库</span></a>
+<label class="search"><span>⌕</span><input id="global-search" placeholder="搜索笔记、中文名或英文名…" aria-label="搜索知识库"><kbd>⌘ K</kbd></label>
+<button id="theme" class="icon-button" aria-label="切换明暗主题">◐</button>
+</header>
+<aside class="sidebar"><nav>
+<p class="nav-label">知识库</p>
+<a href="index.html"><span>◫</span>课程笔记</a>
+<a href="terms.html"><span>Aa</span>双语词条库</a>
+<p class="nav-label">物理化学 I</p>
+<a href="lesson-01.html"><span>01</span>绪论、数学基础与理想气体</a>
+<a href="lesson-02.html"><span>02</span>真实气体与状态方程</a>
+<a href="lesson-03.html"><span>03</span>气体动理论与分子速率</a>
+<a href="lesson-04.html"><span>04</span>热力学第一定律</a>
+<a href="lesson-05.html"><span>05</span>第一定律的机械</a>
+<a href="lesson-06.html"><span>06</span>热化学</a>
+<a href="lesson-07.html"><span>07</span>热力学第二定律</a>
+<a href="lesson-08.html"><span>08</span>第二定律的机械</a>
+<a href="lesson-09.html"><span>09</span>相图与相的稳定性</a>
+<a href="lesson-10.html"><span>10</span>相界线与相变类型</a>
+<a href="lesson-11.html"><span>11</span>混合物、偏摩尔量与化学势</a>
+<a href="lesson-12.html"><span>12</span>混合热力学与真实溶液</a>
+<a href="lesson-13.html"><span>13</span>依数性与活度</a>
+<a href="lesson-14.html"><span>14</span>相律、二元气液相图与分馏</a>
+<a href="lesson-15.html"><span>15</span>真实溶液、共沸与液液相图</a>
+<a href="lesson-16.html"><span>16</span>液固相图：共晶、包晶与三元</a>
+<a href="lesson-17.html"><span>17</span>化学平衡Ⅰ：Gibbs能与平衡常数</a>
+<a href="lesson-18.html"><span>18</span>化学平衡Ⅱ：压力、温度与惰气</a>
+<a href="lesson-19.html"><span>19</span>电解质溶液：电导与迁移数</a>
+<a href="lesson-20.html"><span>20</span>电化学Ⅰ：离子活度、半反应与电池</a>
+<a href="lesson-21.html"><span>21</span>电化学（二）· 电动势到热力学</a>
+<a class="active" href="lesson-22.html"><span>22</span>电解、极化与 Pourbaix 图</a>
+<div class="lesson-outline pchem23-outline" aria-label="本课章节">
+<a href="#decomposition"><span>22.1</span>原电池与电解池及分解电压</a>
+<a href="#polarization"><span>22.2</span>浓差极化与活化极化机理</a>
+<a href="#overpotential"><span>22.3</span>超电势、析氢机理与 Tafel 方程</a>
+<a href="#deposition-order"><span>22.4</span>电极反应竞争与沉积顺序例题</a>
+<a href="#pourbaix-theory"><span>22.5</span>Pourbaix（φ–pH）图全线推导</a>
+<a href="#interactive-pourbaix"><span>22.6</span>互动 Pourbaix（φ–pH）实验台</a>
+<a href="#corrosion"><span>22.7</span>金属腐蚀与防腐策略及全章总表</a>
+</div>
+<a href="lesson-23.html"><span>23</span>表面化学（一）· 界面能与曲率效应</a>
+<a href="lesson-24.html"><span>24</span>表面化学（二）· 润湿、胶束与吸附</a>
+</nav><div class="privacy"><span>●</span><div><b>私人知识库</b><small>仅所有者可访问</small></div></div></aside>
+<main class="workspace">
+<article class="article pchem23">
+<a class="back" href="index.html">← 返回课程笔记</a>
+<header class="article-head">
+<p class="eyebrow">LECTURE 22 · ELECTROLYSIS, OVERPOTENTIAL, POURBAIX DIAGRAM &amp; CORROSION</p>
+<h1>电解、极化与 Pourbaix（<i>φ</i>–pH）图</h1>
+<p>前两讲研究可逆电池（接近零电流下的热力学极限 <i>I</i> → 0）。一旦让显著电流通过界面，电池就跨入动力学非平衡区：必须计入电极极化、超电势与欧姆压降。在此基础上，将电化学 Nernst 平衡与酸碱解离绘制在同一张 <i>φ</i>–pH 坐标上，便得到指导材料防腐与湿法冶金的核心工具——Pourbaix 相图。</p>
+<div><span>分解电压推导</span><span>浓差与活化极化</span><span>互动 Fe–H₂O Pourbaix 图</span><span>全章总结表与测验</span></div>
+</header>
+<nav class="pchem23-jump" aria-label="本课目录">
+<a href="#decomposition">22.1 分解电压</a>
+<a href="#polarization">22.2 极化机理</a>
+<a href="#overpotential">22.3 超电势与 Tafel</a>
+<a href="#deposition-order">22.4 沉积顺序</a>
+<a href="#pourbaix-theory">22.5 Pourbaix 推导</a>
+<a href="#interactive-pourbaix">22.6 互动 Pourbaix 台</a>
+<a href="#corrosion">22.7 腐蚀与防腐总表</a>
+</nav>
+
+<section id="decomposition">
+<p class="section-kicker">22.1 · ELECTROLYTIC CELLS &amp; DECOMPOSITION POTENTIAL</p>
+<h2>22.1 电解池与分解电压：为什么实际电解远高于理论可逆电动势？</h2>
+<p>原电池（galvanic cell）把自发的化学能（Δ<sub>r</sub><i>G</i> &lt; 0）输出为电能；<strong>电解池（electrolytic cell）</strong>则利用外加直流电源克服热力学阻力，迫使原本非自发的反应发生（电能 → 化学能）。注意电极极性定义不变：<strong>阴极永远发生还原反应，阳极永远发生氧化反应</strong>；但在电解池中，外电源负极接阴极、正极接阳极（与原电池正负极标记恰反过来）。</p>
+<p>若天真地以为只需施加略大于理论可逆电动势 <i>E</i><sub>rev</sub> 的电压就能持续电解，实验会立即打破这一幻想——例如电解饱和 NaCl 水溶液，理论可逆电动势 <i>E</i><sub>rev</sub> = 2.17 V，但实际工业电解槽往往需要 <b>3.5 V</b> 以上。以 Pt 为电极电解含中性盐的水溶液，逐渐增大外加电压 <i>E</i> 并记录电流 <i>I</i>，可得特征 <i>I</i>–<i>E</i> 分解曲线：</p>
+<ul>
+<li><strong>① 初始几乎无电流段（1–2 区）：</strong> 电压较小时电极表面仅析出微量 H<sub>2</sub> 和 O<sub>2</sub> 溶解在溶液中，分压低于大气压无法逸出；但这些极化产物反过来构成一个与外电源方向相反的<strong>原电池（反电动势 back emf, <i>E</i><sub>b</sub>）</strong>，死死顶住外电压，只有极其微弱的残余扩散电流。</li>
+<li><strong>② 鼓泡饱和与剧增转折段（2–3 区）：</strong> 随着电压继续升高，气相分压达到外压并剧烈鼓泡逸出，反电动势达极大值 <i>E</i><sub>b,max</sub>（即理论可逆分解压 <i>E</i><sub>rev</sub>），此后电流随电压陡峭线性飙升。</li>
+<li><strong>③ 外推分解电压 <i>E</i><sub>dec</sub>：</strong> 将快速上升段的直线延长反推至 <i>I</i> = 0 的截距，定义为维持连续不断电解所需的最小外部电压——<strong>分解电压（decomposition potential, <i>E</i><sub>dec</sub>）</strong>。</li>
+</ul>
+<figure class="ppt-figure ppt-figure-light"><img src="assets/lecture-22/decomposition-curve.webp" alt="水电解装置与 I-E 分解电压实验曲线示意图" loading="lazy" decoding="async"><figcaption>电解过程中必须首先克服产物积累形成的极大反电动势，直线外推至 I = 0 的电压即实际分解电压 <i>E</i><sub>dec</sub>。<small>图源：物理化学原理与实验图解</small></figcaption></figure>
+<p>严格拆解真实电解电压的物理组成，它包含热力学可逆项、动力学不可逆超电势项与溶液电阻压降项三大块：</p>
+<div class="equation"><i>E</i><sub>dec</sub> = <i>E</i><sub>rev</sub> + Δ<i>E</i><sub>irrev</sub> + <i>IR</i> = <i>E</i><sub>rev</sub> + <i>η</i><sub>a</sub> + <i>η</i><sub>c</sub> + <i>IR</i></div>
+<p>其中 <i>η</i><sub>a</sub> 和 <i>η</i><sub>c</sub> 分别为阳极和阴极因电极极化产生的<strong>超电势（均取正值）</strong>，<i>IR</i> 为电解质与外电路欧姆压降。显然，通过电解槽的工作电流 <i>I</i> 越大，所需实际外电压 <i>E</i><sub>dec</sub> 越高。</p>
+</section>
+
+<section id="polarization">
+<p class="section-kicker">22.2 · CONCENTRATION &amp; ACTIVATION POLARIZATION</p>
+<h2>22.2 电极极化的两大根源：浓差极化与活化极化</h2>
+<p>当有宏观电流 <i>I</i> 持续流过电极界面时，电极的实际电势 <i>φ</i><sub>ir</sub> 会偏离零电流热力学平衡值 <i>φ</i><sub>r</sub>，这一现象统称为<strong>电极极化（electrode polarization）</strong>。无论在原电池还是电解池中，<strong>极化总是使性能朝着不利（增加额外能量耗散）的方向移动</strong>：</p>
+<ul>
+<li>在<strong>电解池</strong>中：<strong>阴极电势变得更负</strong>（需更低电平才拽得出电子给还原态），<strong>阳极电势变得更正</strong>（需更高电平才抢走电子），导致 <i>E</i><sub>decomp</sub> = (<i>φ</i><sub>a,r</sub> + <i>η</i><sub>a</sub>) − (<i>φ</i><sub>c,r</sub> − <i>η</i><sub>c</sub>) + <i>IR</i> = <i>E</i><sub>rev</sub> + <i>η</i><sub>a</sub> + <i>η</i><sub>c</sub> + <i>IR</i>。</li>
+<li>在<strong>原电池</strong>中：正极（阴极）电势降低、负极（阳极）电势升高，导致输出端电压跌落：<i>E</i><sub>cell</sub> = <i>E</i><sub>rev</sub> − <i>η</i><sub>c</sub> − <i>η</i><sub>a</sub> − <i>IR</i>。</li>
+</ul>
+<p>电极极化源自两个物理串联步骤中任意一环的迟缓：</p>
+<h3>一、浓差极化（Concentration Polarization）</h3>
+<p>当电极反应速率很快、但体相离子通过厚度为 <i>δ</i> 的 <strong>Nernst 扩散层（Nernst diffusion layer）</strong> 迁移至表面的速率较慢时，电极表面附近的反应物浓度 <i>c</i>′ 将显著低于溶液体相浓度 <i>c</i><sub>0</sub>（<i>c</i>′ &lt; <i>c</i><sub>0</sub>）。以阴极银沉积 Ag<sup>+</sup> + e<sup>−</sup> → Ag 为例，代入 Nernst 方程比较表面平衡电势与体相平衡电势之差：</p>
+<div class="equation"><i>η</i><sub>c</sub> = <i>φ</i><sub>0</sub> − <i>φ</i>′ = <span class="math-frac"><span><i>RT</i></span><span><i>nF</i></span></span> ln <span class="math-frac"><span><i>c</i><sub>0</sub></span><span><i>c</i>′</span></span> &gt; 0 &nbsp;&nbsp;（阴极浓差超电势使表面电势降低）</div>
+<p><strong>消除/削弱浓差极化的工程方法：</strong> 强烈<strong>搅拌（agitation）</strong>以减薄扩散层厚度 <i>δ</i>，或适当<strong>升高温度（raising temperature）</strong>加快离子热运动扩散系数。</p>
+<figure class="ppt-figure ppt-figure-light"><img src="assets/lecture-22/concentration-polarization.webp" alt="阴极 Nernst 扩散层浓度梯度 c&#x27; &lt; c0 导致浓差极化" loading="lazy" decoding="async"><figcaption>在紧贴电极表面的扩散层内，离子消耗速度超过体相补充速度，产生浓度降与对应的负向电势偏移。<small>图源：物理化学原理与实验图解</small></figcaption></figure>
+<h3>二、活化极化（Activation Polarization / Electrochemical Polarization）</h3>
+<p>即使反应物已被源源不断送到表面，界面处实际的电子转移或某步化学前/后置步骤仍存在较高的<strong>动力学活化能壁垒（activation energy of RDS）</strong>：电子从外电路涌入电极的速度快于离子接受电子生成产物的速度，导致过剩负电荷在阴极堆积，进一步把阴极电势推向更负。这一偏离称为<strong>电化学极化（活化极化）</strong>。</p>
+</section>
+
+<section id="overpotential">
+<p class="section-kicker">22.3 · OVERPOTENTIAL, HER MECHANISM &amp; TAFEL EQUATION</p>
+<h2>22.3 超电势（<i>η</i>）、析氢机理与 Tafel 方程</h2>
+<p>定义真实有电流下的电极电势 <i>φ</i><sub>ir</sub> 与可逆平衡电势 <i>φ</i><sub>r</sub> 偏离的绝对值幅度为<strong>超电势（overpotential, <i>η</i>）</strong>：</p>
+<div class="equation"><i>η</i> = | <i>φ</i><sub>ir</sub> − <i>φ</i><sub>r</sub> | ≥ 0</div>
+<p>实验室常采用标准<strong>三电极体系（three-electrode system）</strong>测定超电势：将电流经工作电极（WE）与对电极（CE，辅助电极）通入电解池，同时用盐桥连通无电流通过的参比电极（RE）监测不同电流密度 <i>J</i>（= <i>I</i> / <i>A</i>）下的真实界面电势 <i>φ</i><sub>ir</sub>，绘制 <i>η</i>–<i>J</i> 极化曲线。</p>
+<figure class="ppt-figure ppt-figure-light"><img src="assets/lecture-22/overpotential-measurement.webp" alt="三电极体系（工作电极WE、对电极CE、参比电极RE）测定超电势实验装置" loading="lazy" decoding="async"><figcaption>参比电极支路几乎无电流流过以保持恒定电位基准，从而精确测量工作电极在不同电流密度下的过电势 <i>η</i>。<small>图源：物理化学原理与实验图解</small></figcaption></figure>
+<p><strong>规律对比：</strong> 金属离子在自身金属表面沉积的活化超电势通常很小（常可忽略，仅有数毫伏到几十毫伏）；而<strong>气体析出反应（特别是析氢反应 HER 与析氧反应 OER）在多数电极上具有极大超电势</strong>！这是因为析氢牵涉吸附态 M–H 的生成与断裂四步慢动力学基元步骤：</p>
+<ul>
+<li>(1) 水合质子向表面扩散；(2) 电化学吸附（Volmer 步）：M + H<sub>3</sub>O<sup>+</sup> + e<sup>−</sup> → M–H + H<sub>2</sub>O；(3) 复合脱附（Tafel 步：2 M–H → 2M + H<sub>2</sub>，或 Heyrovský 步：M–H + H<sub>3</sub>O<sup>+</sup> + e<sup>−</sup> → M + H<sub>2</sub> + H<sub>2</sub>O）；(4) 氢气脱附鼓泡。</li>
+</ul>
+<p>超电势强烈依赖于<strong>电极材料与表面粗糙度（电镀光亮/多孔处理）、电流密度 <i>J</i>、电解质类型浓度与温度</strong>。1905 年 Julius Tafel 总结了活化超电势与电流密度 <i>i</i>（或 <i>J</i>）之间的经典半对数经验式——<strong>Tafel 方程（Tafel equation）</strong>：</p>
+<div class="equation"><i>η</i><sub>act</sub> = <i>a</i> + <i>b</i> ln <i>i</i> &nbsp;&nbsp;（或写以10为底：<i>η</i><sub>act</sub> = <i>a</i>′ + <i>b</i>′ lg <i>J</i>）</div>
+<p>其中常数 <strong><i>a</i> 对不同金属电极材料变化剧烈</strong>（反映标准交换电流密度 <i>i</i><sub>0</sub> 差异：如 Pt 黑上 <i>η</i><sub>H₂</sub> 极低、可用作标准氢电极，而 Pb、Hg、Cd、Zn 上析氢极难、<i>a</i> 极大）；而<strong>斜率 <i>b</i> 对多数单电子转移控制金属几乎接近常数</strong>（室温下对 <i>α</i> ≈ 0.5 时 <i>b</i> ≈ 2<i>RT</i>/<i>F</i>，以常用 lg <i>J</i> 坐标衡量约 <b>0.118 V / decade</b>）。</p>
+<figure class="ppt-figure ppt-figure-light"><img src="assets/lecture-22/hydrogen-overpotential.webp" alt="不同金属阴极上的氢气超电势随电流密度 J 变化对比" loading="lazy" decoding="async"><figcaption>金属沉积超电势极微，但 H₂ 在 Zn、Pb、Hg 等电极上超电势极高（可达 0.6–1.2 V），这是水相电镀活泼金属与水系锌电池可行的动力学命门。<small>图源：物理化学原理与实验图解</small></figcaption></figure>
+<figure class="ppt-figure ppt-figure-light"><img src="assets/lecture-22/tafel-equation.webp" alt="Tafel 方程半对数直线斜率与截距对比及常用电极曲线" loading="lazy" decoding="async"><figcaption>在不同金属上 ln i 与 <i>η</i> 呈平行斜率 <i>b</i> 的直线，截距 <i>a</i> 反映各金属催化析氢活性的悬殊差距。<small>图源：物理化学原理与实验图解</small></figcaption></figure>
+</section>
+
+<section id="deposition-order">
+<p class="section-kicker">22.4 · COMPETITIVE ELECTRODE REACTIONS &amp; WORKED EXAMPLES</p>
+<h2>22.4 超电势如何主宰竞争电解产物顺序</h2>
+<p>在真实水溶液中往往同时存在多种可还原阳离子与 H<sup>+</sup>，或者多种可氧化阴离子与阳极金属本身。引入动力学超电势后的真实电极析出规则如下：</p>
+<ul>
+<li><strong>阴极还原判据：</strong> 比较各物种的实际阴极析出电势 <i>φ</i><sub>c,actual</sub> = <i>φ</i><sub>r</sub>(M<sup>z+</sup>/M) − <i>η</i><sub>c</sub>，<strong>实际析出电势最正（最高）的物种最先在阴极还原析出</strong>！</li>
+<li><strong>阳极氧化判据：</strong> 比较各物种的实际阳极氧化电势 <i>φ</i><sub>a,actual</sub> = <i>φ</i><sub>r</sub>(A<sup>z−</sup>/A) + <i>η</i><sub>a</sub>，<strong>实际析出电势最负（最低）的物种最先在阳极氧化失电子</strong>！</li>
+</ul>
+<div class="note">
+<h3>计算精讲 1：为什么中性水系锌离子电池（AZIB）充电能镀上 Zn 而不先放 H<sub>2</sub>？</h3>
+<p>某 0.1 mol·L<sup>−1</sup> ZnSO<sub>4</sub> 溶液，pH = 7（25 °C），以铜或锌为阴极电沉积。比较析氢与镀锌：<br>
+<strong>① 析氢平衡：</strong> 2H<sup>+</sup> + 2e<sup>−</sup> → H<sub>2</sub>，<i>φ</i><sub>r</sub>(H<sup>+</sup>/H<sub>2</sub>) = 0 − 0.059 pH = <b>−0.413 V</b>。纯热力学看，比锌的平衡电势（<i>φ</i><sub>r</sub>(Zn<sup>2+</sup>/Zn) = −0.763 + 0.0295 lg 0.1 = <b>−0.792 V</b>）正得多，似乎必先疯狂产氢。<br>
+<strong>② 计入真实超电势：</strong> 在该体系下 H<sub>2</sub> 析出超电势极大（约 <i>η</i><sub>H₂</sub> ≈ 0.584 V），实际阴极析氢电位被拉低到 <i>φ</i><sub>c,ir</sub>(H<sub>2</sub>) = −0.413 − 0.584 = <b>−0.997 V</b>；而金属锌沉积超电势几乎为零（<i>φ</i><sub>c,ir</sub>(Zn) ≈ −0.792 V）。<br>
+<strong>结论：</strong> 由于 <strong>−0.792 V &gt; −0.997 V</strong>，<strong>Zn 优先发生电沉积而非析氢</strong>！这正是当今水系锌离子电池得以稳定可逆充放电的电化学物理根基。</p>
+</div>
+<div class="note">
+<h3>计算精讲 2：多离子共存电解沉积顺序测定（Example 2）</h3>
+<p>25 °C 下电解液含 Ag<sup>+</sup> (<i>a</i> = 0.05)、Cd<sup>2+</sup> (<i>a</i> = 0.01)、Ni<sup>2+</sup> (<i>a</i> = 0.1) 与 H<sup>+</sup> (<i>a</i> = 0.001)，已知 H<sub>2</sub> 在 Pt, Ag, Cd, Ni 上的超电势依次为 0.12, 0.20, 0.30, 0.24 V（金属沉积在 Pt 上超电势可忽略）。用 Pt 阴极电解并逐渐调负电位，求析出顺序。<br>
+<strong>解：</strong> 先逐一求可逆平衡电位：<br>
+• <i>φ</i>(Ag<sup>+</sup>/Ag) = +0.799 + 0.0592 lg(0.05) = <b>+0.722 V</b>（最正 → <b>第 1 位在 Pt 上析出 Ag</b>）<br>
+• <i>φ</i>(Ni<sup>2+</sup>/Ni) = −0.230 + (0.0592/2) lg(0.1) = <b>−0.260 V</b><br>
+• <i>φ</i>(Cd<sup>2+</sup>/Cd) = −0.402 + (0.0592/2) lg(0.01) = <b>−0.461 V</b>（讲义标示约 −0.492 V，按其标准值）<br>
+• <i>φ</i><sub>r</sub>(H<sup>+</sup>/H<sub>2</sub>) = 0 + 0.0592 lg(0.001) = <b>−0.178 V</b>。<br>
+关键点在于<strong>随着第一批金属覆盖电极表面，后续析氢的基底材料随之改变</strong>：<br>
+当 Ag 析出覆盖 Pt 后，电极变为 <strong>Ag 电极</strong>！此时 H<sub>2</sub> 在 Ag 上的实际析出电位为 −0.178 − 0.20 = <b>−0.378 V</b>，<strong>低于 Ni (−0.260 V) 而高于 Cd (−0.461 V)</strong>！所以：先析出 <strong>Ag</strong>；当电极覆盖 Ag 时，紧接着电位调负先碰到 −0.260 V 从而析出 <strong>Ni</strong>；换为 <strong>Ni 表面</strong>后，析氢电位 = −0.178 − 0.24 = <b>−0.418 V</b>，依然比 Cd<sup>2+</sup> (−0.461 / −0.492 V) 更正！于是第 3 位变成 <strong>H<sub>2</sub> 剧烈析出</strong>，最后若强行压低才轮到 Cd。<br>
+<strong>最终正确析出顺序：Ag → Ni → H<sub>2</sub> → Cd</strong>（绝不能盲目只看原始 Pt 上的 <i>η</i> 而不考虑电极表面动态被先析出金属镀层改变！）。</p>
+</div>
+</section>
+
+<section id="pourbaix-theory">
+<p class="section-kicker">22.5 · POURBAIX DIAGRAMS (φ–pH ELECTROCHEMICAL PHASE DIAGRAMS)</p>
+<h2>22.5 Pourbaix（<i>φ</i>–pH）图全线推导：铁—水体系六条平衡界线</h2>
+<p>由比利时电化学家 Marcel Pourbaix 于 1963 年创立的 <strong><i>φ</i>–pH 图（Pourbaix diagram）</strong> 是电化学界的“相图”：以溶液 <b>pH 为横坐标</b>、<b>电极电势 <i>φ</i>（对标准氢电极 SHE）为纵坐标</b>，用热力学平衡直线把二维平面切分成各个物种的稳定优势区域，直观预告材料腐蚀（corrosion）、钝化（passivation）与热力学免疫（immunity）边界。所有界线按涉及 H<sup>+</sup> 和 e<sup>−</sup> 与否严格归入三类几何形态：</p>
+<ul>
+<li><strong>水平线（只转移电子 e<sup>−</sup>、不涉及 H<sup>+</sup>/OH<sup>−</sup>）</strong>：<i>φ</i> 与 pH 无关（斜率为 0）。</li>
+<li><strong>竖直线（只涉及 H<sup>+</sup>/OH<sup>−</sup> 的纯酸碱/沉淀反应、无电子转移）</strong>：对应恒定平衡 pH（竖直边界）。</li>
+<li><strong>斜线（同时涉及电子 e<sup>−</sup> 与 H<sup>+</sup>/OH<sup>−</sup> 的氧化还原平衡）</strong>：298.15 K 下斜率为 −0.05916 × (<i>n</i><sub>H⁺</sub>/<i>n</i><sub>e⁻</sub>) V / pH。</li>
+</ul>
+<figure class="ppt-figure ppt-figure-light"><img src="assets/lecture-22/pourbaix-water-bounds.webp" alt="水分子稳定区热力学上下界限：线a（析氢线）与线b（析氧线）" loading="lazy" decoding="async"><figcaption>水在任何酸碱度下均位于析氧线 b（上界）与析氢线 a（下界）构成的斜带内；越过线 b 水被氧化放 O₂，低于线 a 水被还原放 H₂。<small>图源：物理化学原理与实验图解</small></figcaption></figure>
+<p>以 298.15 K、<i>p</i>(H<sub>2</sub>) = <i>p</i>(O<sub>2</sub>) = <i>p</i><sup>θ</sup>、总溶解铁活度设定为常规腐蚀判据阈值 <i>a</i>(Fe<sup>n+</sup>) = 10<sup>−6</sup> 为例，逐条定量导出水与铁的 6 条经典界线（a–f）：</p>
+<div class="pchem23-table">
+<table>
+<colgroup><col style="width:10%"><col style="width:30%"><col style="width:26%"><col style="width:34%"></colgroup>
+<thead><tr><th>线号</th><th>平衡电化学 / 酸碱反应式</th><th>推导方程（298.15 K）</th><th>几何形态与区域边界含义</th></tr></thead>
+<tbody>
+<tr><td><strong>a</strong></td><td>H<sup>+</sup> + e<sup>−</sup> ⇌ ½ H<sub>2</sub>(g)</td><td><i>φ</i> = <strong>0 − 0.05916 pH</strong> V</td><td>斜率 −59.16 mV/pH；<strong>线 a 以下水还原析氢</strong></td></tr>
+<tr><td><strong>b</strong></td><td>½ O<sub>2</sub>(g) + 2H<sup>+</sup> + 2e<sup>−</sup> ⇌ H<sub>2</sub>O(l)</td><td><i>φ</i> = <strong>1.229 − 0.05916 pH</strong> V</td><td>斜率 −59.16 mV/pH；<strong>线 b 以上水氧化放氧</strong></td></tr>
+<tr><td><strong>c</strong></td><td>Fe<sub>2</sub>O<sub>3</sub>(s) + 6H<sup>+</sup> ⇌ 2Fe<sup>3+</sup> + 3H<sub>2</sub>O(l)</td><td><i>K</i><sub>eq</sub> = <i>a</i>(Fe<sup>3+</sup>)<sup>2</sup>/<i>a</i>(H<sup>+</sup>)<sup>6</sup> ⇒ <strong>pH = 1.76</strong></td><td><strong>竖直线（纯沉淀水解）</strong>：pH &lt; 1.76 溶解成 Fe<sup>3+</sup>；右侧生成 Fe<sub>2</sub>O<sub>3</sub> 钝化膜</td></tr>
+<tr><td><strong>d</strong></td><td>Fe<sup>3+</sup> + e<sup>−</sup> ⇌ Fe<sup>2+</sup></td><td><i>φ</i> = <i>φ</i><sup>θ</sup> − 0.05916 lg(<i>a</i><sub>Fe²⁺</sub>/<i>a</i><sub>Fe³⁺</sub>) = <strong>+0.771 V</strong></td><td><strong>水平线</strong>（无 H⁺ 参与）：高电位 Fe<sup>3+</sup>，低电位 Fe<sup>2+</sup></td></tr>
+<tr><td><strong>e</strong></td><td>Fe<sup>2+</sup> + 2e<sup>−</sup> ⇌ Fe(s)</td><td><i>φ</i> = −0.440 + 0.02958 lg(10<sup>−6</sup>) = <strong>−0.618 V</strong></td><td><strong>水平线</strong>（无 H⁺ 参与）：低于 −0.618 V 单质铁热力学稳定（<strong>免疫区</strong>）</td></tr>
+<tr><td><strong>f</strong></td><td>Fe<sub>2</sub>O<sub>3</sub>(s) + 6H<sup>+</sup> + 2e<sup>−</sup> ⇌ 2Fe<sup>2+</sup> + 3H<sub>2</sub>O</td><td><i>φ</i> = <i>φ</i><sup>θ</sup> − <span class="math-frac"><span>2.303<i>RT</i></span><span>2<i>F</i></span></span>[lg <i>a</i>(Fe<sup>2+</sup>)<sup>2</sup> + 6 pH] = <strong>1.083 − 0.1773 pH</strong> V</td><td><strong>陡斜线（斜率 −177.3 mV/pH，3 倍于水线！）</strong>，分隔固体 Fe<sub>2</sub>O<sub>3</sub> 钝化区与溶解 Fe<sup>2+</sup> 腐蚀区</td></tr>
+</tbody>
+</table>
+</div>
+<figure class="ppt-figure ppt-figure-light"><img src="assets/lecture-22/pourbaix-fe-complete.webp" alt="铁—水体系完整 Pourbaix 图（a-f 界线）与氧化还原反应方向判定规则" loading="lazy" decoding="async"><figcaption>Pourbaix 图中垂直线上方物种呈强氧化态、可自发氧化下方低电势区域的还原态（如 O₂ 线高于 Fe/Fe²⁺ 线直接解释了铁的生锈）。<small>图源：物理化学原理与实验图解</small></figcaption></figure>
+<p><strong>Pourbaix 图的反应方向读取口诀：</strong>“<strong>上氧化、下还原</strong>”——只要某电对（上层氧化态/还原态）在当前 pH 下处于另一电对<strong>更高的电势 <i>φ</i> 位置</strong>，就有热力学趋势把下方较低电势的还原态氧化掉。例如在中性水 pH = 7 时，铁的免疫保护线（Fe<sup>2+</sup>/Fe，−0.618 V）远低于水析氢线（−0.414 V）与溶氧还原线（+0.815 V），因此在中性含氧水中铁必然腐蚀——要么加厚氧化膜进入 Fe<sub>2</sub>O<sub>3</sub> <strong>钝化区</strong>，要么施加负电势压入 −0.62 V 以下的<strong>免疫保护区</strong>。</p>
+</section>
+
+<section id="interactive-pourbaix">
+<p class="section-kicker">22.6 · INTERACTIVE POURBAIX EXPLORER</p>
+<h2>22.6 互动实验台：Fe–H<sub>2</sub>O体系（298.15 K, <i>a</i> = 10<sup>−6</sup>）实时 Pourbaix 相图探针</h2>
+<div class="interactive-lab" id="pourbaix-lab">
+  <div class="lab-controls">
+    <label>调节 pH：<input id="pb-ph" type="range" min="0" max="14" step="0.2" value="7.0"><strong id="pb-ph-val">7.0</strong></label>
+    <label>调节电势 <i>φ</i> (V vs SHE)：<input id="pb-e" type="range" min="-1.0" max="1.6" step="0.05" value="0.20"><strong id="pb-e-val">+0.20 V</strong></label>
+  </div>
+  <div class="lab-grid">
+    <div class="lab-card" style="padding:10px">
+      <svg id="pourbaix-svg" viewBox="0 0 420 300" style="width:100%;height:auto;display:block;cursor:crosshair" role="img" aria-label="可点击交互式 Fe-H2O Pourbaix 相图"></svg>
+      <p style="margin:6px 0 0;font-size:12px;opacity:.8">提示：可直接在相图内部点击任意位置，或拖动上方滑块观测优势区与腐蚀/钝化/免疫状态变化。</p>
+    </div>
+    <div class="lab-card" id="pourbaix-info"></div>
+  </div>
+</div>
+</section>
+
+<section id="corrosion">
+<p class="section-kicker">22.7 · CORROSION, ANTICORROSION &amp; SUMMARY</p>
+<h2>22.7 金属电化学腐蚀机理、四大防腐途径与全章总表</h2>
+<p>材料表面因金属纯度不均、应力集中或接触不同金属形成微观局域电位差，且与电解质溶液构成短路闭路时，就会爆发原电池式的<strong>电化学腐蚀（electrochemical corrosion）</strong>。以最典型的钢铁吸氧生锈为例：</p>
+<div class="equation">阳极（铁溶解腐蚀）：Fe → Fe<sup>2+</sup> + 2e<sup>−</sup> &nbsp;｜&nbsp; 阴极（氧还原）：O<sub>2</sub> + 4H<sup>+</sup>(或 2H<sub>2</sub>O) + 4e<sup>−</sup> → 2H<sub>2</sub>O(或 4OH<sup>−</sup>)</div>
+<p>生成的 Fe<sup>2+</sup> 进一步氧化沉淀为疏松多孔的 Fe(OH)<sub>3</sub> / Fe<sub>2</sub>O<sub>3</sub>·<i>n</i>H<sub>2</sub>O 铁锈，无法阻隔氧与水分进入。现代工程依据极化与 Pourbaix 理论采用四大经典防腐技术：</p>
+<ul>
+<li><strong>① 金属镀层（Metal Plating）：</strong>电镀或化学镀上更稳定金属层或牺牲金属层（如镀锡马口铁 vs 镀锌白铁皮——一旦破损露铁，镀锌层因更负而充当阳极继续护铁，镀锡层反而因更正而加速铁腐蚀！）。</li>
+<li><strong>② 阳极钝化保护（Anodic Protection）：</strong>利用极小阳极电流将不锈钢、铝或钛等可钝化金属的电位精准推入<strong>钝化区</strong>，在表面生长致密 Al<sub>2</sub>O<sub>3</sub> / Cr<sub>2</sub>O<sub>3</sub> 保护膜使腐蚀电流骤降数个数量级。</li>
+<li><strong>③ 阴极保护（Cathodic Protection）：</strong>通过外加直流电源负极或直接焊连一块电极电位更负的金属（如 Mg、Zn 块贴附于铁船体与地下管线——<strong>牺牲阳极法 sacrificial anode</strong>），强行将钢铁结构阴极极化压入低于 −0.62 V 的 <strong>Pourbaix 免疫区</strong>。</li>
+<li><strong>④ 缓蚀剂（Corrosion Inhibitors）：</strong>添加有机表面活性剂或成膜缓蚀剂吸附在电极界面，大幅增大阳极或阴极活化极化电阻。</li>
+</ul>
+<figure class="ppt-figure ppt-figure-light"><img src="assets/lecture-22/passivation-curve.webp" alt="金属阳极极化钝化曲线与致密氧化膜保护区" loading="lazy" decoding="async"><figcaption>随着阳极电位升高，金属先活化溶解，越过致钝电位后表面骤然生成致密氧化膜（如 Al₂O₃），电流密度骤降至极低钝化值。<small>图源：物理化学原理与实验图解</small></figcaption></figure>
+<figure class="ppt-figure ppt-figure-light"><img src="assets/lecture-22/cathodic-protection.webp" alt="牺牲阳极法（以 Zn 或 Mg 块保护地下/水中钢铁管道）阴极保护原理" loading="lazy" decoding="async"><figcaption>连接电位更负的 Zn/Mg 牺牲阳极后，电子源源不断注入钢铁主体使其成为不发生氧化溶解的阴极（进入免疫保护区）。<small>图源：物理化学原理与实验图解</small></figcaption></figure>
+
+<h3>第 22 课电解、极化与 Pourbaix 图核心总结表</h3>
+<div class="pchem23-table">
+<table>
+<colgroup><col style="width:20%"><col style="width:26%"><col style="width:24%"><col style="width:30%"></colgroup>
+<thead><tr><th>核心概念 / 模型</th><th>决定公式与判据</th><th>影响方向的物理因果</th><th>工业与解题典型场景</th></tr></thead>
+<tbody>
+<tr><td><strong>分解电压 <i>E</i><sub>dec</sub></strong></td><td><i>E</i><sub>dec</sub> = <i>E</i><sub>rev</sub> + <i>η</i><sub>a</sub> + <i>η</i><sub>c</sub> + <i>IR</i></td><td>反电动势 + 极化超电势 + 内阻压降共同抬高实测电压</td><td>饱和食盐水电解（3.5 V vs 2.17 V）；<i>I</i>–<i>E</i> 曲线外推求值</td></tr>
+<tr><td><strong>浓差极化 <i>η</i><sub>conc</sub></strong></td><td><i>η</i> = <span class="math-frac"><span><i>RT</i></span><span><i>nF</i></span></span> ln(<span class="math-frac"><span><i>c</i><sub>0</sub></span><span><i>c</i>′</span></span>)</td><td>扩散迟缓导致表面贫液（<i>c</i>′ &lt; <i>c</i><sub>0</sub>）</td><td>搅拌或升温减薄扩散层可迅速压低浓差极化</td></tr>
+<tr><td><strong>Tafel 活化超电势</strong></td><td><i>η</i><sub>act</sub> = <i>a</i> + <i>b</i> ln <i>i</i></td><td><i>a</i> 取决于电极材料催化活性；<i>b</i> ≈ 2<i>RT</i>/<i>F</i> 几乎通用</td><td>析氢在 Pt 上超电势极低，在 Zn/Hg/Cd 上极高；水系锌电池镀锌而不析氢</td></tr>
+<tr><td><strong>竞争电解秩序</strong></td><td>阴极看最正 <i>φ</i><sub>r</sub> − <i>η</i><sub>c</sub>；阳极看最负 <i>φ</i><sub>r</sub> + <i>η</i><sub>a</sub></td><td>第一批金属镀覆改变基底后需切换新表面的超电势 <i>η</i></td><td>Ag<sup>+</sup>/Ni<sup>2+</sup>/H<sup>+</sup>/Cd<sup>2+</sup> 在 Pt 上依次沉淀顺序为 Ag → Ni → H<sub>2</sub> → Cd</td></tr>
+<tr><td><strong>Pourbaix（<i>φ</i>–pH）图</strong></td><td>水平：纯电子；竖直：纯酸碱；斜线：既 H<sup>+</sup> 又 e<sup>−</sup></td><td>高电位区域氧化态可自发氧化低电位区域还原态；Fe 免疫区 &lt; −0.62 V</td><td>划分腐蚀（Fe<sup>2+</sup>/Fe<sup>3+</sup>）、钝化（Fe<sub>2</sub>O<sub>3</sub>）、免疫（Fe）三大防腐分区</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section id="chapter-quiz">
+<p class="section-kicker">PRACTICE · 15 QUESTIONS</p>
+<h2>章节测验</h2>
+<p><a class="ghost-button" href="https://quiz.chemistryatlas.xyz/index.html?quiz=PCHEM-L22">进入第 22 课配套测验（15 题，含逐题解析）→</a></p>
+</section>
+
+<div class="pchem23-nav-bar">
+<a href="lesson-21.html">← 上一课：电化学（二）</a>
+<a href="lesson-23.html">下一课：表面化学（一） →</a>
+</div>
+</article>
+</main>
+<script src="script.js"></script>
+<script>
+(function(){
+  const phRange = document.getElementById('pb-ph');
+  const eRange = document.getElementById('pb-e');
+  const phVal = document.getElementById('pb-ph-val');
+  const eVal = document.getElementById('pb-e-val');
+  const svg = document.getElementById('pourbaix-svg');
+  const info = document.getElementById('pourbaix-info');
+  if (!svg || !phRange) return;
+
+  // Map pH [0..14] -> x [46..396], E [-1.0..1.6] -> y [265..22]
+  const X0 = 46, X1 = 396, Y0 = 265, Y1 = 22;
+  const toX = ph => X0 + (ph / 14) * (X1 - X0);
+  const toY = E => Y0 - ((E - (-1.0)) / 2.6) * (Y0 - Y1);
+  const fromX = x => Math.max(0, Math.min(14, ((x - X0) / (X1 - X0)) * 14));
+  const fromY = y => Math.max(-1.0, Math.min(1.6, -1.0 + ((Y0 - y) / (Y0 - Y1)) * 2.6));
+
+  // Key intersection for Fe2O3 + 6H+ + 2e -> 2Fe2+ + 3H2O (line f: 1.083 - 0.1773 pH) and line d (0.771): pH = 1.76
+  // Line f meets line e (-0.618) at pH = (1.083 + 0.618)/0.1773 = 9.59
+  // For pH > 9.59, Fe2O3/Fe line (Fe2O3 + 6H+ + 6e -> 2Fe + 3H2O) has E = 0.050 - 0.05916 pH (rough thermodynamic Fe(OH)2/Fe3O4 simplified here as continuation around -0.05 - 0.059*(pH-9.59)... check exact at pH=9.59: E=-0.618!)
+  // Wait: from f: at pH=9.594, E=-0.618. Let line g (Fe2O3/Fe) be E = -0.0504 - 0.05916 * pH (at pH=9.594: -0.0504 - 0.5676 = -0.618!)
+
+  function classify(ph, E) {
+    const eA = -0.05916 * ph;
+    const eB = 1.229 - 0.05916 * ph;
+    const eF = 1.083 - 0.1773 * ph;
+    const eG = -0.0504 - 0.05916 * ph;
+    let species = '', zone = '', clsColor = '#38bdf8';
+    if (ph <= 1.76) {
+      if (E >= 0.771) { species = 'Fe<sup>3+</sup>(aq)'; zone = '腐蚀区（Corrosion）'; clsColor = '#f87171'; }
+      else if (E >= -0.618) { species = 'Fe<sup>2+</sup>(aq)'; zone = '腐蚀区（Corrosion）'; clsColor = '#fb923c'; }
+      else { species = 'Fe(s)'; zone = '免疫保护区（Immunity）'; clsColor = '#34d399'; }
+    } else if (ph <= 9.594) {
+      if (E >= eF) { species = 'Fe<sub>2</sub>O<sub>3</sub>(s)'; zone = '钝化保护区（Passivation）'; clsColor = '#a78bfa'; }
+      else if (E >= -0.618) { species = 'Fe<sup>2+</sup>(aq)'; zone = '腐蚀区（Corrosion）'; clsColor = '#fb923c'; }
+      else { species = 'Fe(s)'; zone = '免疫保护区（Immunity）'; clsColor = '#34d399'; }
+    } else {
+      if (E >= eG) { species = 'Fe<sub>2</sub>O<sub>3</sub>(s)'; zone = '钝化保护区（Passivation）'; clsColor = '#a78bfa'; }
+      else { species = 'Fe(s)'; zone = '免疫保护区（Immunity）'; clsColor = '#34d399'; }
+    }
+    let waterNote = '处于 <b>H<sub>2</sub>O 热力学稳定带（a–b 之间）</b>，溶剂水本身不自发分解。';
+    if (E > eB) waterNote = '位于 <b>线 b 上方（O<sub>2</sub> 优势区）</b>：水分子可被热力学氧化释放 O<sub>2</sub>↑。';
+    else if (E < eA) waterNote = '位于 <b>线 a 下方（H<sub>2</sub> 优势区）</b>：质子/水将自发还原释放 H<sub>2</sub>↑。';
+    return { species, zone, clsColor, waterNote, eA, eB };
+  }
+
+  function render() {
+    const ph = parseFloat(phRange.value);
+    const E = parseFloat(eRange.value);
+    phVal.textContent = ph.toFixed(1);
+    eVal.textContent = (E >= 0 ? '+' : '') + E.toFixed(2) + ' V';
+    const st = classify(ph, E);
+
+    let s = '';
+    // Region fills
+    // Immunity zone polygon
+    s += `<polygon points="${toX(0)},${toY(-0.618)} ${toX(9.594)},${toY(-0.618)} ${toX(14)},${toY(-0.0504-0.05916*14)} ${toX(14)},${toY(-1.0)} ${toX(0)},${toY(-1.0)}" fill="rgba(52,211,153,0.14)"/>`;
+    // Passivation Fe2O3 polygon
+    s += `<polygon points="${toX(1.76)},${toY(1.6)} ${toX(14)},${toY(1.6)} ${toX(14)},${toY(-0.0504-0.05916*14)} ${toX(9.594)},${toY(-0.618)} ${toX(1.76)},${toY(0.771)}" fill="rgba(167,139,250,0.15)"/>`;
+    // Corrosion Fe3+
+    s += `<polygon points="${toX(0)},${toY(1.6)} ${toX(1.76)},${toY(1.6)} ${toX(1.76)},${toY(0.771)} ${toX(0)},${toY(0.771)}" fill="rgba(248,113,113,0.16)"/>`;
+    // Corrosion Fe2+
+    s += `<polygon points="${toX(0)},${toY(0.771)} ${toX(1.76)},${toY(0.771)} ${toX(9.594)},${toY(-0.618)} ${toX(0)},${toY(-0.618)}" fill="rgba(251,146,60,0.16)"/>`;
+
+    // Axes box
+    s += `<rect x="${X0}" y="${Y1}" width="${X1-X0}" height="${Y0-Y1}" fill="none" stroke="currentColor" stroke-opacity="0.55" stroke-width="1.4"/>`;
+    // Water lines a and b (dashed)
+    s += `<line x1="${toX(0)}" y1="${toY(0)}" x2="${toX(14)}" y2="${toY(-0.05916*14)}" stroke="#38bdf8" stroke-dasharray="5 4" stroke-width="1.6"/>`;
+    s += `<line x1="${toX(0)}" y1="${toY(1.229)}" x2="${toX(14)}" y2="${toY(1.229-0.05916*14)}" stroke="#38bdf8" stroke-dasharray="5 4" stroke-width="1.6"/>`;
+    // Iron boundary lines c, d, e, f, g
+    s += `<line x1="${toX(1.76)}" y1="${toY(0.771)}" x2="${toX(1.76)}" y2="${toY(1.6)}" stroke="currentColor" stroke-width="1.8"/>`;
+    s += `<line x1="${toX(0)}" y1="${toY(0.771)}" x2="${toX(1.76)}" y2="${toY(0.771)}" stroke="currentColor" stroke-width="1.8"/>`;
+    s += `<line x1="${toX(0)}" y1="${toY(-0.618)}" x2="${toX(9.594)}" y2="${toY(-0.618)}" stroke="currentColor" stroke-width="1.8"/>`;
+    s += `<line x1="${toX(1.76)}" y1="${toY(0.771)}" x2="${toX(9.594)}" y2="${toY(-0.618)}" stroke="currentColor" stroke-width="1.8"/>`;
+    s += `<line x1="${toX(9.594)}" y1="${toY(-0.618)}" x2="${toX(14)}" y2="${toY(-0.0504-0.05916*14)}" stroke="currentColor" stroke-width="1.8"/>`;
+
+    // Axis ticks & labels
+    [0, 2, 4, 7, 10, 12, 14].forEach(v => {
+      const x = toX(v);
+      s += `<line x1="${x}" y1="${Y0}" x2="${x}" y2="${Y0+5}" stroke="currentColor" stroke-opacity="0.6"/>`;
+      s += `<text x="${x}" y="${Y0+17}" text-anchor="middle" fill="currentColor" font-size="11">${v}</text>`;
+    });
+    [-0.8, -0.4, 0, 0.4, 0.8, 1.2].forEach(v => {
+      const y = toY(v);
+      s += `<line x1="${X0-5}" y1="${y}" x2="${X0}" y2="${y}" stroke="currentColor" stroke-opacity="0.6"/>`;
+      s += `<text x="${X0-8}" y="${y+4}" text-anchor="end" fill="currentColor" font-size="10.5">${v.toFixed(1)}</text>`;
+    });
+    s += `<text x="${(X0+X1)/2}" y="${Y0+31}" text-anchor="middle" fill="currentColor" font-size="12" font-weight="600">pH（溶液酸碱度）</text>`;
+    s += `<text x="14" y="${(Y0+Y1)/2}" transform="rotate(-90, 14, ${(Y0+Y1)/2})" text-anchor="middle" fill="currentColor" font-size="12" font-weight="600">φ / V (vs SHE)</text>`;
+
+    // Region annotations
+    s += `<text x="${toX(0.88)}" y="${toY(1.12)}" text-anchor="middle" fill="currentColor" font-size="11.5" font-weight="700">Fe³⁺</text>`;
+    s += `<text x="${toX(3.5)}" y="${toY(0.1)}" text-anchor="middle" fill="currentColor" font-size="12" font-weight="700">Fe²⁺ (腐蚀)</text>`;
+    s += `<text x="${toX(8.6)}" y="${toY(0.45)}" text-anchor="middle" fill="currentColor" font-size="12" font-weight="700">Fe₂O₃ (钝化膜)</text>`;
+    s += `<text x="${toX(7.0)}" y="${toY(-0.82)}" text-anchor="middle" fill="currentColor" font-size="12" font-weight="700">Fe (免疫区)</text>`;
+    s += `<text x="${toX(12.2)}" y="${toY(0.62)}" fill="#38bdf8" font-size="10.5">线 b (O₂/H₂O)</text>`;
+    s += `<text x="${toX(12.2)}" y="${toY(-0.62)}" fill="#38bdf8" font-size="10.5">线 a (H⁺/H₂)</text>`;
+
+    // Crosshair marker
+    const px = toX(ph), py = toY(E);
+    s += `<line x1="${px}" y1="${Y1}" x2="${px}" y2="${Y0}" stroke="${st.clsColor}" stroke-opacity="0.45" stroke-dasharray="3 3"/>`;
+    s += `<line x1="${X0}" y1="${py}" x2="${X1}" y2="${py}" stroke="${st.clsColor}" stroke-opacity="0.45" stroke-dasharray="3 3"/>`;
+    s += `<circle cx="${px}" cy="${py}" r="6" fill="${st.clsColor}" stroke="#fff" stroke-width="2"/>`;
+    svg.innerHTML = s;
+
+    info.innerHTML = `
+      <p style="margin-top:0"><strong>当前工况坐标：</strong>pH = <b>${ph.toFixed(1)}</b>，<i>φ</i> = <b>${E >= 0 ? '+' : ''}${E.toFixed(2)} V</b></p>
+      <p><strong>热力学最稳定铁物种：</strong><span style="color:${st.clsColor};font-weight:700;font-size:16px">${st.species}</span></p>
+      <p><strong>材料工程分区：</strong><b>${st.zone}</b></p>
+      <p><strong>水相稳定性对比：</strong>${st.waterNote}<br>当前 pH 下水析氢界线 <i>φ</i><sub>a</sub> = ${st.eA.toFixed(2)} V，析氧界线 <i>φ</i><sub>b</sub> = +${st.eB.toFixed(2)} V。</p>
+      <p style="font-size:12.5px;opacity:.85">参考界线：c (pH=1.76)、d (+0.771 V)、e (−0.618 V)、f (1.083−0.1773 pH)。</p>
+    `;
+  }
+
+  svg.addEventListener('click', (ev) => {
+    const rect = svg.getBoundingClientRect();
+    const sx = ((ev.clientX - rect.left) / rect.width) * 420;
+    const sy = ((ev.clientY - rect.top) / rect.height) * 300;
+    phRange.value = fromX(sx).toFixed(1);
+    eRange.value = (Math.round(fromY(sy) * 20) / 20).toFixed(2);
+    render();
+  });
+  phRange.addEventListener('input', render);
+  eRange.addEventListener('input', render);
+  render();
+})();
+</script></body></html>

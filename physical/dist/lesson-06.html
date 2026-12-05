@@ -31,7 +31,10 @@
 <a href="lesson-05.html"><span>05</span>第一定律的机械</a>
 <a class="active" href="lesson-06.html"><span>06</span>热化学</a>
 <a href="lesson-07.html"><span>07</span>热力学第二定律</a>
-<a href="lesson-09.html"><span>09</span>相图与相的稳定性</a><a href="lesson-10.html"><span>10</span>相界线与相变类型</a><a href="lesson-11.html"><span>11</span>混合物、偏摩尔量与化学势</a><a href="lesson-12.html"><span>12</span>混合热力学与真实溶液</a><a href="lesson-13.html"><span>13</span>依数性与活度</a><a href="lesson-14.html"><span>14</span>相律、二元气液相图与分馏</a><a href="lesson-15.html"><span>15</span>真实溶液、共沸与液液相图</a><a href="lesson-16.html"><span>16</span>液固相图：共晶、包晶、固溶体与三元组成</a><a href="lesson-17.html"><span>17</span>化学平衡Ⅰ：Gibbs 能、反应商与平衡常数</a><a href="lesson-18.html"><span>18</span>化学平衡Ⅱ：压力、温度与惰性气体</a><a href="lesson-19.html"><span>19</span>电解质溶液：电导、离子迁移率与迁移数</a><a href="lesson-20.html"><span>20</span>电化学Ⅰ：离子活度、半反应与电池</a></nav>
+<a href="lesson-09.html"><span>09</span>相图与相的稳定性</a><a href="lesson-10.html"><span>10</span>相界线与相变类型</a><a href="lesson-11.html"><span>11</span>混合物、偏摩尔量与化学势</a><a href="lesson-12.html"><span>12</span>混合热力学与真实溶液</a><a href="lesson-13.html"><span>13</span>依数性与活度</a><a href="lesson-14.html"><span>14</span>相律、二元气液相图与分馏</a><a href="lesson-15.html"><span>15</span>真实溶液、共沸与液液相图</a><a href="lesson-16.html"><span>16</span>液固相图：共晶、包晶、固溶体与三元组成</a><a href="lesson-17.html"><span>17</span>化学平衡Ⅰ：Gibbs 能、反应商与平衡常数</a><a href="lesson-18.html"><span>18</span>化学平衡Ⅱ：压力、温度与惰性气体</a><a href="lesson-19.html"><span>19</span>电解质溶液：电导、离子迁移率与迁移数</a><a href="lesson-20.html"><span>20</span>电化学Ⅰ：离子活度、半反应与电池</a><a href="lesson-21.html"><span>21</span>电化学（二）· 从电动势到热力学</a>
+<a href="lesson-22.html"><span>22</span>电解、极化与 Pourbaix 图</a>
+<a href="lesson-23.html"><span>23</span>表面化学（一）· 界面能与曲率效应</a>
+<a href="lesson-24.html"><span>24</span>表面化学（二）· 润湿、胶束与吸附</a></nav>
 <div class="privacy"><span>●</span><div><b>私人知识库</b><small>仅所有者可访问</small></div></div>
 </aside>
 
@@ -41,7 +44,7 @@
         <p class="eyebrow">LECTURE 06 · 2026/09/24</p>
         <h1>热化学：反应焓、Hess 定律与量热法</h1>
         <p>Thermochemistry: reaction enthalpy, Hess’s law, and calorimetry</p>
-        <div><span>课堂笔记</span><span>反应热计算</span><span>量热法</span><span>课件勘误提示</span></div>
+        <div><span>课堂笔记</span><span>反应热计算</span><span>量热法</span><span>常见理解辨析提示</span></div>
       </header>
 
       <section>
@@ -66,7 +69,7 @@
           <h3>由生成焓计算甲烷燃烧焓</h3>
           <p>完全燃烧并生成液态水的配平反应为：</p>
           <div class="formula">CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l)</div>
-          <p>采用课件中的近似生成焓（单位 kJ·mol⁻¹）：CO₂(g) 为 −393.5，H₂O(l) 为 −285.8，CH₄(g) 为 −74.8；O₂(g) 处于元素参考态，生成焓为零。</p>
+          <p>采用课程体系中的近似生成焓（单位 kJ·mol⁻¹）：CO₂(g) 为 −393.5，H₂O(l) 为 −285.8，CH₄(g) 为 −74.8；O₂(g) 处于元素参考态，生成焓为零。</p>
           <div class="formula">Δ<sub>r</sub><i>H</i><sup>°</sup> = [−393.5 + 2(−285.8)] − [−74.8] ≈ −890.3 kJ·mol⁻¹</div>
           <p>负号表示反应放热；这里每“摩尔反应”按方程式中 1 mol CH₄ 消耗来计。</p>
         </div>
@@ -74,6 +77,7 @@
 
       <section>
         <h2>3. Hess 定律：把反应拆成可用的路径</h2>
+<figure class="ppt-figure ppt-figure-light"><img src="assets/lecture-06/hess-law-cycle.webp" alt="Hess 定律热化学循环与焓变路径叠加" loading="lazy" decoding="async"><figcaption>因焓 H 为状态函数，任意反应总焓变等于将其拆解为各可测标准生成/燃烧路径的代数加和。<small>图源：物理化学核心机理与实验图解</small></figcaption></figure>
         <p>因为焓是状态函数，一个总反应的焓变等于任何一组可行分步反应的焓变之和。实际反应不必真的沿这些步骤进行；只要代数相加后得到目标反应，焓变的和就等于目标反应焓变。</p>
         <div class="worked-example">
           <h3>丙烯加氢与燃烧循环</h3>
@@ -88,7 +92,8 @@
 
       <section>
         <h2>4. 相变焓与温度修正</h2>
-        <p>物理变化也有焓变。汽化焓、熔化焓和升华焓分别记作 Δ<sub>vap</sub><i>H</i><sub>m</sub><sup>°</sup>、Δ<sub>fus</sub><i>H</i><sub>m</sub><sup>°</sup> 和 Δ<sub>sub</sub><i>H</i><sub>m</sub><sup>°</sup>。例如课件给出水在沸点附近的汽化焓约为 +40.66 kJ·mol⁻¹，水在熔点附近的熔化焓约为 +6.01 kJ·mol⁻¹。反向相变的焓变大小相同、符号相反。</p>
+<figure class="ppt-figure ppt-figure-light"><img src="assets/lecture-06/kirchhoff-temp-cycle.webp" alt="Kirchhoff 定律计算不同温度下反应焓变的热容积分路径" loading="lazy" decoding="async"><figcaption>若已知 298 K 标准反应焓与产物/反应物热容差 Δ<sub>r</sub><i>C</i><sub>p</sub>，可通过循环积分外推至任意温度 <i>T</i>。<small>图源：物理化学核心机理与实验图解</small></figcaption></figure>
+        <p>物理变化也有焓变。汽化焓、熔化焓和升华焓分别记作 Δ<sub>vap</sub><i>H</i><sub>m</sub><sup>°</sup>、Δ<sub>fus</sub><i>H</i><sub>m</sub><sup>°</sup> 和 Δ<sub>sub</sub><i>H</i><sub>m</sub><sup>°</sup>。例如课程体系给出水在沸点附近的汽化焓约为 +40.66 kJ·mol⁻¹，水在熔点附近的熔化焓约为 +6.01 kJ·mol⁻¹。反向相变的焓变大小相同、符号相反。</p>
         <p>若要把液态水在低于沸点的温度升至气态水在高于沸点的温度，可沿一条方便的路径：先加热液体到相变温度，再汽化，最后加热蒸气。相变前后的显热由热容积分给出：</p>
         <div class="formula">Δ<i>H</i>(T₂) = ∫<sub>T₁</sub><sup>T<sub>tr</sub></sup> C<sub>p,m</sub>(l) dT + Δ<sub>vap</sub><i>H</i><sub>m</sub><sup>°</sup>(T<sub>tr</sub>) + ∫<sub>T<sub>tr</sub></sub><sup>T₂</sup> C<sub>p,m</sub>(g) dT</div>
         <p>这里 T₁ &lt; T<sub>tr</sub> &lt; T₂；积分区间内分别保持液相和气相。若温度区间内没有相变，反应焓随温度的改变量则由反应热容差的积分计算。</p>
@@ -113,7 +118,7 @@
 
       <section>
         <h2>7. 绝热火焰温度：反应热转成产物显热</h2>
-        <p>课件以乙炔和空气的理想化完全燃烧为例。按每 1 mol C₂H₂ 计，反应式写为：</p>
+        <p>课程体系以乙炔和空气的理想化完全燃烧为例。按每 1 mol C₂H₂ 计，反应式写为：</p>
         <div class="formula">C₂H₂(g) + <span class="frac"><span>5</span><span>2</span></span>O₂(g) + 10N₂(g) → 2CO₂(g) + H₂O(g) + 10N₂(g)</div>
         <p>在恒压、绝热且无其他功时，外界没有热量交换，产物升温所需的显热来自反应焓。用 298 K 的生成焓，反应焓约为 −1255.5 kJ·mol⁻¹；把产物总热容近似为 0.399 kJ·K⁻¹（按每摩尔乙炔反应计），并假设热容在温区内不变：</p>
         <div class="formula">0 = −1255.5 kJ + 0.399 kJ·K⁻¹ × (T − 298 K)<br />T ≈ 3445 K</div>
@@ -123,7 +128,8 @@
       <section>
         <h2>8. 量热法：把温升转成能量</h2>
         <div class="comparison-grid">
-          <article><h3>恒容弹式量热计</h3><p>样品在密闭、刚性的燃烧弹中反应，周围水浴和量热器的温升 ΔT 由温度探头记录。量热器经标定后有总热容 C<sub>cal</sub>：</p><div class="formula">q<sub>cal</sub> = C<sub>cal</sub>ΔT　　q<sub>rxn</sub> = −q<sub>cal</sub>　　q<sub>V,rxn</sub> = ΔU<sub>rxn</sub></div></article>
+          <article><h3>恒容弹式量热计</h3><p>样品在密闭、刚性的燃烧弹中反应，周围水浴和量热器的温升 ΔT 由温度探头记录。量热器经标定后有总热容 C<sub>cal</sub>：</p><div class="formula">q<sub>cal</sub> = C<sub>cal</sub>ΔT　　q<sub>rxn</sub> = −q<sub>cal</sub>　　q<sub>V,rxn</sub> = ΔU<sub>rxn</sub></div><section id="l06-summary"><h2>热化学核心定律、标准态与量热换算表</h2><div class="table-scroll" tabindex="0"><table><colgroup><col style="width:22%"/><col style="width:38%"/><col style="width:40%"/></colgroup><thead><tr><th>计算方法</th><th>核心公式</th><th>化学计量与标准参考态注意</th></tr></thead><tbody><tr><td><b>标准生成焓法</b></td><td>Δ<sub>r</sub><i>H</i>° = ∑<i>ν</i><sub>B</sub> Δ<sub>f</sub><i>H</i>°(B)</td><td>稳定参考单质 <i>p</i> = 1 bar 下 Δ<sub>f</sub><i>H</i>° ≡ 0；H⁺(aq) 约定为 0</td></tr><tr><td><b>标准燃烧焓法</b></td><td>Δ<sub>r</sub><i>H</i>° = −∑<i>ν</i><sub>B</sub> Δ<sub>c</sub><i>H</i>°(B)</td><td>注意负号反向！完全氧化产物规定为 CO₂(g)、H₂O(l)、N₂(g)</td></tr><tr><td><b>Kirchhoff 温度修正</b></td><td>Δ<sub>r</sub><i>H</i>°(<i>T</i><sub>2</sub>) = Δ<sub>r</sub><i>H</i>°(<i>T</i><sub>1</sub>) + ∫ Δ<sub>r</sub><i>C</i><sub>p</sub>° d<i>T</i></td><td>若有相变跨越 <i>T</i><sub>fus</sub>/<i>T</i><sub>vap</sub> 必须分段加减相变潜热</td></tr><tr><td><b>弹式量热计转换</b></td><td>Δ<sub>r</sub><i>H</i> = Δ<sub>r</sub><i>U</i> + Δ<i>ν</i><sub>g</sub><i>RT</i></td><td>Δ<i>ν</i><sub>g</sub> 仅数气相分子计量系数之和（产物减反应物）</td></tr></tbody></table></div></section>
+</article>
           <article><h3>标定与符号</h3><p>可用已知电功输入标定：电流 I、 电压 V 持续时间 t，对应电能 q = IVt；也可燃烧已知质量的标准物质。若量热器升温，q<sub>cal</sub> 为正，放热反应的 q<sub>rxn</sub> 为负。</p></article>
         </div>
         <p>由弹式量热计得到 ΔU 后，可在理想气体近似下换算为 ΔH。温度相同且气相只计理想气体时：</p>
@@ -148,10 +154,10 @@
           <li>解释弹式量热计如何由 ΔT 得到 ΔU，以及理想气体下的 ΔH−ΔU 修正。</li>
           <li>区分 DSC 热流基线、转变峰和峰面积所代表的物理量。</li>
         </ol>
-        <div class="note"><b>课件勘误核对</b><p>课件甲烷燃烧示例的文字式写成 CH₄ + 2O₂ → CO₂ + H₂O，少写了一个 H₂O 系数；按其约 −890 kJ·mol⁻¹ 的结果，应为 CO₂ + 2H₂O(l)。另一个 HN₃(l) 与 NO(g) 的例题，若直接代入课件列出的 −187.78、264.0 和 90.25 kJ·mol⁻¹，所得为 −896.28 kJ·mol⁻¹，而非课件所写 −892.3 kJ·mol⁻¹；请以原始数据表复核后再引用。</p></div>
+        <div class="note"><b>常见理解辨析核对</b><p>课程体系甲烷燃烧示例的文字式写成 CH₄ + 2O₂ → CO₂ + H₂O，少写了一个 H₂O 系数；按其约 −890 kJ·mol⁻¹ 的结果，应为 CO₂ + 2H₂O(l)。另一个 HN₃(l) 与 NO(g) 的例题，若直接代入课程体系列出的 −187.78、264.0 和 90.25 kJ·mol⁻¹，所得为 −896.28 kJ·mol⁻¹，而非课程体系所写 −892.3 kJ·mol⁻¹；请以原始数据表复核后再引用。</p></div>
       </section>
 
-      <footer class="source">整理依据：PChem1_lec6 thermochem 20260924.pdf 课堂课件；Atkins’ Physical Chemistry 热化学相关章节。标准态、物态、温度、反应配平与符号均按笔记正文说明；原课件中的示例差异列于“课件勘误核对”。</footer>
+      
     </main>
     <script src="script.js"></script>
   </body>

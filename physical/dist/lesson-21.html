@@ -23,14 +23,19 @@
 <a href="lesson-09.html"><span>09</span>相图与相的稳定性</a><a href="lesson-10.html"><span>10</span>相界线与相变类型</a><a href="lesson-11.html"><span>11</span>混合物、偏摩尔量与化学势</a><a href="lesson-12.html"><span>12</span>混合热力学与真实溶液</a><a href="lesson-13.html"><span>13</span>依数性与活度</a><a href="lesson-14.html"><span>14</span>相律、二元气液相图与分馏</a><a href="lesson-15.html"><span>15</span>真实溶液、共沸与液液相图</a><a href="lesson-16.html"><span>16</span>液固相图：共晶、包晶、固溶体与三元组成</a><a href="lesson-17.html"><span>17</span>化学平衡Ⅰ：Gibbs 能、反应商与平衡常数</a><a href="lesson-18.html"><span>18</span>化学平衡Ⅱ：压力、温度与惰性气体</a><a href="lesson-19.html"><span>19</span>电解质溶液：电导、离子迁移率与迁移数</a><a href="lesson-20.html"><span>20</span>电化学Ⅰ：离子活度、半反应与电池</a><a class="active" href="lesson-21.html"><span>21</span>电化学（二） · 从电动势到热力学</a><div class="lesson-outline nov19-outline" aria-label="本课章节"><a href="#section-21-1"><span>21.1</span>电池写法标明了哪些界面</a><a href="#section-21-2"><span>21.2</span>从最大电功得到
 ΔrG=−nFE</a><a href="#section-21-3"><span>21.3</span>Nernst 方程为什么描述的是组成效应</a><a href="#section-21-4"><span>21.4</span>单个电极的电势如何确定</a><a href="#section-21-5"><span>21.5</span>无液接界的 Harned 电池</a><a href="#section-21-6"><span>21.6</span>用电势求平衡常数、溶度积和 pH</a><a href="#section-21-7"><span>21.7</span>为什么用
 E(T)
-可以测反应焓</a></div></nav>
+可以测反应焓</a></div>
+<a href="lesson-22.html"><span>22</span>电解、极化与 Pourbaix 图</a>
+<a href="lesson-23.html"><span>23</span>表面化学（一）· 界面能与曲率效应</a>
+<a href="lesson-24.html"><span>24</span>表面化学（二）· 润湿、胶束与吸附</a></nav>
 <div class="privacy"><span>●</span><div><b>私人知识库</b><small>仅所有者可访问</small></div></div>
 </aside>
 <main class="workspace"><article class="article lesson import-lesson nov19 nov25"><a class="back" href="index.html">← 返回课程笔记</a><header class="article-head"><p class="eyebrow">LECTURE 21 · Electrochemistry II</p><h1>电化学（二） · 从电动势到热力学</h1></header><nav class="import-jump" aria-label="本课目录"><a href="#section-21-1">21.1 电池写法标明了哪些界面</a><a href="#section-21-2">21.2 从最大电功得到
 ΔrG=−nFE</a><a href="#section-21-3">21.3 Nernst 方程为什么描述的是组成效应</a><a href="#section-21-4">21.4 单个电极的电势如何确定</a><a href="#section-21-5">21.5 无液接界的 Harned 电池</a><a href="#section-21-6">21.6 用电势求平衡常数、溶度积和 pH</a><a href="#section-21-7">21.7 为什么用
 E(T)
 可以测反应焓</a></nav><section id="section-21-1">
-<p class="section-kicker">21.1 · Cell Notation and Junction Potentials</p><h2>电池写法标明了哪些界面</h2><figure><img src="assets/classroom-notes/21-electrochemistry.svg" alt="锌铜原电池及电子流向" loading="lazy" decoding="async" width="660" height="286"><figcaption>放电时电子沿外电路从 Zn 流向 Cu。盐桥经离子迁移闭合内电路。<small>图源：根据 PChem1_lec21 Electrochemistry2 20261124.pdf，第 2–6 页 重绘。</small></figcaption></figure><p>原电池把一个自发氧化还原反应拆到两个位置。阳极（anode）发生氧化，电子经外电路到阴极（cathode）参与还原；内部的离子迁移维持电中性。按常用电池书写约定，左边按氧化、右边按还原相加。例如
+<p class="section-kicker">21.1 · Cell Notation and Junction Potentials</p><h2>电池写法标明了哪些界面</h2>
+<figure class="ppt-figure ppt-figure-light"><img src="assets/lecture-21/electric-double-layer.webp" alt="电极—溶液界面双电层结构（紧密 Helmholtz 层 + 扩散 Gouy-Chapman 层）" loading="lazy" decoding="async"><figcaption>电极表面过剩电荷与溶液反离子在数纳米厚度内形成陡峭电位降梯度，是电极平衡电势与界面电容的微观起源。<small>图源：物理化学核心机理与实验图解</small></figcaption></figure>
+<figure class="ppt-figure ppt-figure-light"><img src="assets/lecture-21/potentiometer-compensation.webp" alt="对消法（电位差计补偿法）在零净电流下精确测量可逆电动势 E" loading="lazy" decoding="async"><figcaption>只有调节标准电阻使检流计指针归零（<i>I</i> → 0），所读电池电动势才不受内阻分压与极化污染，严格等于热力学可逆 <i>E</i><sub>rev</sub>。<small>图源：物理化学核心机理与实验图解</small></figcaption></figure><figure><img src="assets/classroom-notes/21-electrochemistry.svg" alt="锌铜原电池及电子流向" loading="lazy" decoding="async" width="660" height="286"><figcaption>放电时电子沿外电路从 Zn 流向 Cu。盐桥经离子迁移闭合内电路。<small>图源：物理化学原理与实验图解</small></figcaption></figure><p>原电池把一个自发氧化还原反应拆到两个位置。阳极（anode）发生氧化，电子经外电路到阴极（cathode）参与还原；内部的离子迁移维持电中性。按常用电池书写约定，左边按氧化、右边按还原相加。例如
 <span class="chemical">Zn(s)|ZnSO<sub>4</sub>(aq)‖CuSO<sub>4</sub>(aq)|Cu(s)</span>
 表示左边锌溶解，右边铜离子沉积，净反应为
 <span class="chemical">Zn(s)+Cu<sup>2+</sup>(aq)→Zn<sup>2+</sup>(aq)+Cu(s)</span>。在自发放电的原电池中阳极是负极、阴极是正极；阳极和阴极的定义始终由反应类型决定。</p>
@@ -50,6 +55,7 @@ KCl，因为 K⁺ 和 Cl⁻ 的迁移数都接近
 </section><section id="section-21-2">
 <p class="section-kicker">21.2 · Electrical Work and Gibbs Energy</p><h2>从最大电功得到
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Δ</mi><mi mathvariant="normal">r</mi></msub><mi>G</mi><mo>=</mo><mi>−</mi><mi>n</mi><mi>F</mi><mi>E</mi></mrow></semantics></math></h2>
+<figure class="ppt-figure ppt-figure-light"><img src="assets/lecture-21/salt-bridge-junction.webp" alt="高浓度 KCl 盐桥因 K+ 与 Cl- 迁移数极接近而消除液接电势" loading="lazy" decoding="async"><figcaption>饱和 KCl 盐桥中正负离子迁移速率几乎均等（<i>t</i><sub>+</sub> ≈ <i>t</i><sub>−</sub> ≈ 0.5），从而使两侧界面扩散电位近乎抵消为零。<small>图源：物理化学核心机理与实验图解</small></figcaption></figure>
 <p>等温等压时，体系可逆地进行反应，体系对外提供的最大非体积功是
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mi mathvariant="normal">d</mi><mi>G</mi></mrow></semantics></math>。在电池中，反应进度增加
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">d</mi><mi>ξ</mi></mrow></semantics></math>
@@ -79,7 +85,7 @@ EMF）。</p>
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>E</mi><mi>x</mi></msub><mo>=</mo><msub><mi>E</mi><mi>s</mi></msub><mfrac><msub><mo>ℓ</mo><mi>x</mi></msub><msub><mo>ℓ</mo><mi>s</mi></msub></mfrac></mrow></semantics></math>。标准电池如
 Weston 电池可提供已知的
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>E</mi><mi>s</mi></msub></semantics></math>：镉汞齐一端氧化，另一端固体硫酸亚汞还原，饱和硫酸镉体系帮助稳定组成，25
-°C 时课件给出约 1.01822
+°C 时课程体系给出约 1.01822
 V。标准电池的电动势随温度变化，测量中应记录温度。现代可用足够高输入阻抗的仪表近似测开路电压，仍要注意电极是否对应同一可逆半反应。</p>
 </section><section id="section-21-3">
 <p class="section-kicker">21.3 · The Nernst Equation</p><h2>Nernst 方程为什么描述的是组成效应</h2><p>对按
@@ -131,7 +137,7 @@ KCl 浓度需固定，饱和甘汞电极靠饱和溶液建立相应条件。AgCl
 <p>还原电势越正，给定标准状态下相应氧化态接受电子的倾向越大。用标准电势计算电池时先配平、让电子数相消，再用右边的还原电势减左边的还原电势。倍率只用来配平半反应与计算
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi></semantics></math>，不乘到电势上。例如
 Al³⁺/Al 约 −1.66 至 −1.69 V，Sc³⁺/Sc 约 −2.09 V，按左 Sc、右 Al
-的顺序得到约 +0.40 至 +0.43 V。课件该示例的 Al
+的顺序得到约 +0.40 至 +0.43 V。课程体系该示例的 Al
 电势漏写负号。铁在酸性有氧环境中，左侧
 <span class="chemical">Fe<sup>2+</sup>+2e<sup>−</sup>→Fe</span>
 约 −0.44 V，右侧
@@ -171,7 +177,7 @@ K，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>E</mi><mo>∘</mo></msup><mo>=</mo><mn>0.4658</mn><mo>+</mo><mn>2</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>0.02569</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>ln</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>0.00889</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>≃</mo><mn>0.223</mn><mspace width="0.222em"></mspace><mi mathvariant="normal">V</mi></mrow></semantics></math>。电子数若减半，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Q</mi></semantics></math>
 中的指数也减半，最后的
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>E</mi><mo>∘</mo></msup></semantics></math>
-相同。课件例题最后一步的代入行将 0.4658 误排为
+相同。课程体系例题最后一步的代入行将 0.4658 误排为
 0.4685，计算应使用题设读数。</p>
 </section><section id="section-21-6">
 <p class="section-kicker">21.6 · Measuring Chemical Equilibria</p><h2>用电势求平衡常数、溶度积和 pH</h2><p>反应
@@ -231,5 +237,5 @@ K 时
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Δ</mi><mi mathvariant="normal">r</mi></msub><msup><mi>G</mi><mo>∘</mo></msup><mo>=</mo><mi>−</mi><mn>6.88</mn><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">k</mi><mi mathvariant="normal">J</mi><mspace width="0.167em"></mspace><mi mathvariant="normal">m</mi><mi mathvariant="normal">o</mi><msup><mi mathvariant="normal">l</mi><mrow><mi mathvariant="normal">−</mi><mn mathvariant="normal">1</mn></mrow></msup></mrow></mrow></semantics></math>。斜率为
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>4.99</mn><mo>×</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>4</mn></mrow></msup><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">V</mi><mspace width="0.167em"></mspace><msup><mi mathvariant="normal">K</mi><mrow><mi mathvariant="normal">−</mi><mn mathvariant="normal">1</mn></mrow></msup></mrow></mrow></semantics></math>，于是
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Δ</mi><mi mathvariant="normal">r</mi></msub><msup><mi>S</mi><mo>∘</mo></msup><mo>=</mo><mi>−</mi><mn>48.1</mn><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">J</mi><mspace width="0.167em"></mspace><msup><mi mathvariant="normal">K</mi><mrow><mi mathvariant="normal">−</mi><mn mathvariant="normal">1</mn></mrow></msup><mspace width="0.167em"></mspace><mi mathvariant="normal">m</mi><mi mathvariant="normal">o</mi><msup><mi mathvariant="normal">l</mi><mrow><mi mathvariant="normal">−</mi><mn mathvariant="normal">1</mn></mrow></msup></mrow></mrow></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Δ</mi><mi mathvariant="normal">r</mi></msub><msup><mi>H</mi><mo>∘</mo></msup><mo>=</mo><mi>−</mi><mn>21.2</mn><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">k</mi><mi mathvariant="normal">J</mi><mspace width="0.167em"></mspace><mi mathvariant="normal">m</mi><mi mathvariant="normal">o</mi><msup><mi mathvariant="normal">l</mi><mrow><mi mathvariant="normal">−</mi><mn mathvariant="normal">1</mn></mrow></msup></mrow></mrow></semantics></math>。这条办法把标准态热力学量从电压与温度的关系求出，在溶液离子体系中可与量热结果互补。</p>
-<p class="source">来源：PChem1_lec21 Electrochemistry2 20261124.pdf，第 1–38 页。</p>
+
 </section><footer class="lesson-footer"><a href="lesson-20.html">← 前一讲</a><a href="index.html">课程目录 →</a></footer></article></main><script src="script.js"></script></body></html>

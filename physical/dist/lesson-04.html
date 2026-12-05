@@ -11,14 +11,13 @@
     <link rel="stylesheet" href="style.css" />
     <link rel="stylesheet" href="content.css" />
     <link rel="stylesheet" href="pchem.css" />
-    <link rel="stylesheet" href="qa.css" />
     <link rel="stylesheet" href="math.css" />
     <link rel="manifest" href="manifest.webmanifest" />
     <meta name="theme-color" content="#171b1d" />
   </head>
   <body>
     <header class="topbar">
-      <a class="brand" href="/"
+      <a class="brand" href="index.html"
         ><span class="mark">物</span><span>物理化学知识库</span></a
       ><label class="search"
         ><span>⌕</span
@@ -32,23 +31,26 @@
     <aside class="sidebar">
 <nav>
 <p class="nav-label">知识库</p>
-<a href="/"><span>◫</span>课程笔记</a><a href="/terms"><span>Aa</span>双语词条库</a>
+<a href="index.html"><span>◫</span>课程笔记</a><a href="terms.html"><span>Aa</span>双语词条库</a>
 <p class="nav-label">物理化学 I</p>
-<a href="/lesson-01"><span>01</span>绪论、数学基础与理想气体</a><a href="/lesson-02"><span>02</span>真实气体与状态方程</a><a href="/lesson-03"><span>03</span>气体动理论与分子速率</a><a class="active" href="/lesson-04"><span>04</span>热力学第一定律</a><a href="/lesson-05.html"><span>05</span>第一定律的机械</a>
-<a href="/lesson-06.html"><span>06</span>热化学</a><a href="/lesson-07.html"><span>07</span>热力学第二定律</a><a href="lesson-09.html"><span>09</span>相图与相的稳定性</a><a href="lesson-10.html"><span>10</span>相界线与相变类型</a><a href="lesson-11.html"><span>11</span>混合物、偏摩尔量与化学势</a><a href="lesson-12.html"><span>12</span>混合热力学与真实溶液</a><a href="lesson-13.html"><span>13</span>依数性与活度</a><a href="lesson-14.html"><span>14</span>相律、二元气液相图与分馏</a><a href="lesson-15.html"><span>15</span>真实溶液、共沸与液液相图</a><a href="lesson-16.html"><span>16</span>液固相图：共晶、包晶、固溶体与三元组成</a><a href="lesson-17.html"><span>17</span>化学平衡Ⅰ：Gibbs 能、反应商与平衡常数</a><a href="lesson-18.html"><span>18</span>化学平衡Ⅱ：压力、温度与惰性气体</a><a href="lesson-19.html"><span>19</span>电解质溶液：电导、离子迁移率与迁移数</a><a href="lesson-20.html"><span>20</span>电化学Ⅰ：离子活度、半反应与电池</a></nav>
+<a href="lesson-01.html"><span>01</span>绪论、数学基础与理想气体</a><a href="lesson-02.html"><span>02</span>真实气体与状态方程</a><a href="lesson-03.html"><span>03</span>气体动理论与分子速率</a><a class="active" href="lesson-04.html"><span>04</span>热力学第一定律</a><a href="lesson-05.html"><span>05</span>第一定律的机械</a>
+<a href="lesson-06.html"><span>06</span>热化学</a><a href="lesson-07.html"><span>07</span>热力学第二定律</a><a href="lesson-09.html"><span>09</span>相图与相的稳定性</a><a href="lesson-10.html"><span>10</span>相界线与相变类型</a><a href="lesson-11.html"><span>11</span>混合物、偏摩尔量与化学势</a><a href="lesson-12.html"><span>12</span>混合热力学与真实溶液</a><a href="lesson-13.html"><span>13</span>依数性与活度</a><a href="lesson-14.html"><span>14</span>相律、二元气液相图与分馏</a><a href="lesson-15.html"><span>15</span>真实溶液、共沸与液液相图</a><a href="lesson-16.html"><span>16</span>液固相图：共晶、包晶、固溶体与三元组成</a><a href="lesson-17.html"><span>17</span>化学平衡Ⅰ：Gibbs 能、反应商与平衡常数</a><a href="lesson-18.html"><span>18</span>化学平衡Ⅱ：压力、温度与惰性气体</a><a href="lesson-19.html"><span>19</span>电解质溶液：电导、离子迁移率与迁移数</a><a href="lesson-20.html"><span>20</span>电化学Ⅰ：离子活度、半反应与电池</a><a href="lesson-21.html"><span>21</span>电化学（二）· 从电动势到热力学</a>
+<a href="lesson-22.html"><span>22</span>电解、极化与 Pourbaix 图</a>
+<a href="lesson-23.html"><span>23</span>表面化学（一）· 界面能与曲率效应</a>
+<a href="lesson-24.html"><span>24</span>表面化学（二）· 润湿、胶束与吸附</a></nav>
 <div class="privacy">
 <span>●</span>
 <div><b>私人知识库</b><small>仅所有者可访问</small></div>
 </div>
 </aside>
     <main class="workspace article">
-      <a class="back" href="/">← 返回课程笔记</a>
+      <a class="back" href="index.html">← 返回课程笔记</a>
       <header class="article-head">
         <p class="eyebrow">LECTURE 04 · THE FIRST LAW</p>
         <h1>热力学基本概念与第一定律</h1>
         <p>体系、状态与过程；功、热、内能、焓、热容及可逆绝热变化。</p>
         <div>
-          <span>课件重构</span><span>符号约定</span><span>完整推导</span
+          <span>课程体系重构</span><span>符号约定</span><span>完整推导</span
           ><span>参数首现释义</span>
         </div>
       </header>
@@ -56,7 +58,7 @@
       <section>
         <h2>0. 热力学回答什么</h2>
         <p>
-          <a class="term-link" href="/term?slug=thermodynamics">热力学</a
+          <a class="term-link" href="term.html?slug=thermodynamics">热力学</a
           >研究大量粒子构成体系的宏观平衡性质，追踪物理过程、相变与化学反应中的能量转化，并判断变化的方向与限度。它只依赖始末状态，不提供微观反应机理或速率。
         </p>
         <div class="law-grid">
@@ -64,7 +66,9 @@
             <b>第零定律</b>
             <div>定义温度</div>
             <p>热平衡具有传递性。</p>
-          </article>
+          
+<section id="l04-summary"><h2>热力学第一定律各过程功、热与内能焓变总表</h2><div class="table-scroll" tabindex="0"><table><colgroup><col style="width:22%"/><col style="width:24%"/><col style="width:24%"/><col style="width:30%"/></colgroup><thead><tr><th>理想气体变化过程</th><th>功 <i>w</i> 计算公式</th><th>热 <i>q</i> 与 Δ<i>U</i>, Δ<i>H</i></th><th>过程本质与注意细节</th></tr></thead><tbody><tr><td><b>自由膨胀（恒温/真空）</b></td><td><i>w</i> = 0（<i>p</i><sub>ex</sub> = 0）</td><td><i>q</i> = 0，Δ<i>U</i> = Δ<i>H</i> = 0</td><td>不可逆剧烈耗散，<i>T</i> 不变只因理想气体内压为零</td></tr><tr><td><b>恒温可逆膨胀</b></td><td><i>w</i> = −<i>nRT</i> ln(<i>V</i><sub>2</sub>/<i>V</i><sub>1</sub>)</td><td>Δ<i>U</i> = Δ<i>H</i> = 0；<i>q</i> = −<i>w</i></td><td>环境可获取最大绝对膨胀功；可逆过程压强缓慢随体积降</td></tr><tr><td><b>绝热可逆过程（<i>q</i> = 0）</b></td><td><i>w</i> = Δ<i>U</i> = <i>nC</i><sub><i>V</i>,m</sub>Δ<i>T</i></td><td><i>q</i> = 0；<i>pV</i><sup><i>γ</i></sup> = const</td><td><i>γ</i> = <i>C</i><sub>p</sub>/<i>C</i><sub>V</sub>；绝热膨胀比恒温降温更快且做功绝对值更小</td></tr></tbody></table></div></section>
+</article>
           <article>
             <b>第一定律</b>
             <div>定义内能</div>
@@ -86,7 +90,7 @@
       <section>
         <h2>1. 体系、环境与边界</h2>
         <p>
-          <a class="term-link" href="/term?slug=thermodynamic-system">体系</a
+          <a class="term-link" href="term.html?slug=thermodynamic-system">体系</a
           >是研究时划定的对象；体系以外与它相关的部分称环境，两者之间是边界。
         </p>
         <div class="law-grid">
@@ -124,7 +128,7 @@
       <section>
         <h2>2. 状态、路径与过程</h2>
         <p>
-          <a class="term-link" href="/term?slug=state-function">状态函数</a
+          <a class="term-link" href="term.html?slug=state-function">状态函数</a
           >只由当前平衡状态决定，与体系如何到达该状态无关；<var>U</var>、<var>H</var>、<var>p</var>、<var>V</var>、<var
             >T</var
           >
@@ -151,9 +155,9 @@
       <section>
         <h2>3. 功、热与符号约定</h2>
         <p>
-          <a class="term-link" href="/term?slug=work-thermodynamics">功</a>和<a
+          <a class="term-link" href="term.html?slug=work-thermodynamics">功</a>和<a
             class="term-link"
-            href="/term?slug=heat"
+            href="term.html?slug=heat"
             >热</a
           >都不是体系“含有”的性质，而是跨越边界的能量传递方式。本站采用化学约定：能量进入体系为正，离开体系为负。
         </p>
@@ -190,8 +194,9 @@
 
       <section>
         <h2>4. 内能与第一定律</h2>
+<figure class="ppt-figure ppt-figure-light"><img src="assets/lecture-04/internal-energy-modes.webp" alt="分子平动、转动与振动对热力学内能 U 的微观贡献" loading="lazy" decoding="async"><figcaption>双原子与多原子分子内能包含平动、转动、振动动能及势能和分子间作用势能之和。<small>图源：物理化学核心机理与实验图解</small></figcaption></figure>
         <p>
-          <a class="term-link" href="/term?slug=internal-energy">内能</a>
+          <a class="term-link" href="term.html?slug=internal-energy">内能</a>
           <var>U</var>
           是体系内所有微观能量之和，包括平动、转动、振动、电子能以及分子间势能等。它是广度状态函数，摩尔内能
           <var>U<sub>m</sub></var> 是强度性质：
@@ -201,7 +206,7 @@
         </div>
         <div class="formula">ΔU=U<sub>f</sub>−U<sub>i</sub>=q+w</div>
         <p>
-          这就是<a class="term-link" href="/term?slug=first-law"
+          这就是<a class="term-link" href="term.html?slug=first-law"
             >热力学第一定律</a
           >。微小变化写作：
         </p>
@@ -218,6 +223,8 @@
 
       <section>
         <h2>5. 膨胀功</h2>
+<figure class="ppt-figure ppt-figure-light"><img src="assets/lecture-04/expansion-work-const-p.webp" alt="恒外压膨胀功 p-V 面积" loading="lazy" decoding="async"><figcaption>恒外压膨胀功 −p_ex ΔV 对应外压线下的矩形面积。<small>图源：物理化学核心机理与实验图解</small></figcaption></figure>
+<figure class="ppt-figure ppt-figure-light"><img src="assets/lecture-04/reversible-isothermal-pv.webp" alt="理想气体恒温可逆膨胀最大功 p-V 积分" loading="lazy" decoding="async"><figcaption>恒温可逆过程 p–V 曲线下面积 −nRT ln(Vf/Vi) 给出最大可逆功。<small>图源：物理化学核心机理与实验图解</small></figcaption></figure>
         <p>
           活塞面积为 <var>A</var>，外压为 <var>p<sub>ex</sub></var
           >，活塞移动 <var>dz</var> 时 <var>dV=A dz</var>。体系膨胀对环境做功：
@@ -277,7 +284,7 @@
         </p>
         <div class="formula">ΔU=q<sub>V</sub></div>
         <p>
-          <a class="term-link" href="/term?slug=heat-capacity">定容热容</a
+          <a class="term-link" href="term.html?slug=heat-capacity">定容热容</a
           >定义为：
         </p>
         <div class="formula">
@@ -320,7 +327,7 @@
 
       <section>
         <h2>8. 焓与定压热</h2>
-        <p><a class="term-link" href="/term?slug=enthalpy">焓</a>定义为：</p>
+        <p><a class="term-link" href="term.html?slug=enthalpy">焓</a>定义为：</p>
         <div class="formula">H≡U+pV</div>
         <div class="derivation-box">
           <h3>为什么定压热等于焓变</h3>
@@ -410,7 +417,7 @@
       <section>
         <h2>11. 可逆绝热膨胀</h2>
         <p>
-          <a class="term-link" href="/term?slug=reversible-adiabatic-process"
+          <a class="term-link" href="term.html?slug=reversible-adiabatic-process"
             >可逆绝热过程</a
           >同时满足 <var>δq=0</var> 与 <var>δw=−p dV</var>。对理想气体：
         </p>
@@ -705,10 +712,7 @@
           </p>
         </div>
       </section>
-      <footer class="source">
-        主要来源：《PChem1_lec34_1st Law
-        20260915》课程课件；按体系定义—第一定律—膨胀功—热容—焓—绝热过程的逻辑重构。
-      </footer>
+      
     </main>
     <script src="script.js"></script>
   </body>

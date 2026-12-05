@@ -1915,7 +1915,7 @@
     {
       "id": "PCHEM-L15",
       "title": "真实溶液、共沸与液液相图",
-      "description": "按本周上传课件整理的概念、机理与应用练习。",
+      "description": "围绕本章核心理论与应用的概念、机理与应用练习。",
       "subject": "physical-chemistry",
       "type": "lesson",
       "lessonNumber": 15,
@@ -2075,7 +2075,7 @@
     {
       "id": "PCHEM-L17",
       "title": "化学平衡Ⅰ：Gibbs 能、反应商与平衡常数",
-      "description": "按本周上传课件整理的概念、机理与应用练习。",
+      "description": "围绕本章核心理论与应用的概念、机理与应用练习。",
       "subject": "physical-chemistry",
       "type": "lesson",
       "lessonNumber": 17,
@@ -2347,6 +2347,112 @@
         "/inorganic/dist/lesson-10.html"
       ],
       "path": "inorg-l10.json",
+      "mode": "fixed"
+    },
+    {
+      "id": "PCHEM-L22",
+      "title": "电解、极化与 Pourbaix 图",
+      "description": "分解电压、浓差与活化极化、Tafel 方程、竞争沉积顺序、Fe–H2O Pourbaix 相图与金属腐蚀防护的15题进阶练习。",
+      "subject": "physical-chemistry",
+      "type": "lesson",
+      "lessonNumber": 22,
+      "topicNumber": null,
+      "examNumber": null,
+      "chapter": "Website Lesson 22",
+      "lesson": "电解、极化与 Pourbaix 图",
+      "questionCount": 15,
+      "difficulty": "intermediate",
+      "tags": [
+        "PCHEM-L22",
+        "electrolysis",
+        "overpotential",
+        "Tafel",
+        "Pourbaix"
+      ],
+      "knowledgePoints": [
+        "分解电压与反电动势",
+        "浓差与活化极化",
+        "Tafel 方程与析氢排序",
+        "Pourbaix φ–pH 相图推导",
+        "电化学腐蚀与钝化阴极保护"
+      ],
+      "createdAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "relatedNotes": [
+        "/physical/dist/lesson-22.html"
+      ],
+      "path": "pchem-l22.json",
+      "mode": "fixed"
+    },
+    {
+      "id": "PCHEM-L23",
+      "title": "表面化学（一）：界面能与弯曲界面效应",
+      "description": "比表面 Gibbs 函数、表面张力温度规律、Young–Laplace 附加压力、Kelvin 蒸气压、纳米溶解度/熔点与亚稳态的15题进阶练习。",
+      "subject": "physical-chemistry",
+      "type": "lesson",
+      "lessonNumber": 23,
+      "topicNumber": null,
+      "examNumber": null,
+      "chapter": "Website Lesson 23",
+      "lesson": "表面化学（一）· 界面能与弯曲界面效应",
+      "questionCount": 15,
+      "difficulty": "intermediate",
+      "tags": [
+        "PCHEM-L23",
+        "surface-tension",
+        "Young-Laplace",
+        "Kelvin",
+        "Gibbs-Thomson"
+      ],
+      "knowledgePoints": [
+        "比表面能与表面张力",
+        "Young–Laplace 附加压力",
+        "Kelvin 方程与毛细上升",
+        "Ostwald–Freundlich 与 Gibbs–Thomson",
+        "过饱和/过热/过冷亚稳态"
+      ],
+      "createdAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "relatedNotes": [
+        "/physical/dist/lesson-23.html"
+      ],
+      "path": "pchem-l23.json",
+      "mode": "fixed"
+    },
+    {
+      "id": "PCHEM-L24",
+      "title": "表面化学（二）：润湿、胶束与吸附等温线",
+      "description": "Young 润湿方程、Gibbs 吸附等温式、表面活性剂与 CMC、TSK 表面、Langmuir 单层/竞争吸附、BET 比表面积与吸附热力学的15题进阶练习。",
+      "subject": "physical-chemistry",
+      "type": "lesson",
+      "lessonNumber": 24,
+      "topicNumber": null,
+      "examNumber": null,
+      "chapter": "Website Lesson 24",
+      "lesson": "表面化学（二）· 润湿、胶束与吸附",
+      "questionCount": 15,
+      "difficulty": "intermediate",
+      "tags": [
+        "PCHEM-L24",
+        "Young",
+        "Gibbs-adsorption",
+        "CMC",
+        "Langmuir",
+        "BET"
+      ],
+      "knowledgePoints": [
+        "Young 润湿与铺展",
+        "Gibbs 吸附等温式完整推导",
+        "表面活性剂胶束与泡沫稳泡",
+        "Langmuir 单层与竞争吸附",
+        "BET 多层比表面积与吸附热"
+      ],
+      "createdAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "relatedNotes": [
+        "/physical/dist/lesson-24.html"
+      ],
+      "path": "pchem-l24.json",
       "mode": "fixed"
     }
   ]

@@ -1,0 +1,630 @@
+{
+  "id": "BIOC-L32",
+  "title": "氨基酸代谢",
+  "description": "对应第32章笔记的22题练习：直接脱氨（L-氨基酸氧化酶与 GDH）、转氨酶 PLP/PMP 乒乓机理、20 种碳架生糖生酮分类及遗传病、谷氨酰胺合成酶双调控、葡萄糖-丙氨酸循环与尿素循环全貌。",
+  "subject": "biochemistry",
+  "chapter": "Chapter 32 · 氨基酸代谢",
+  "version": "1.0.0",
+  "totalPoints": 31,
+  "selection": {
+    "mode": "fixed"
+  },
+  "sources": [
+    {
+      "title": "氨基酸代谢 · Chemistry Atlas 笔记",
+      "url": "https://biochem.chemistryatlas.xyz/chapter-32.html",
+      "role": "章节知识体系"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "type": "single-choice",
+      "question": "绝大多数转氨酶在催化氨基酸与 α-酮酸可逆互换氨基的反应过程中，所依赖且作为“暂时收留氨基电子槽”的维生素 B₆ 衍生辅酶是？",
+      "points": 1,
+      "explanation": "PLP 与酶活性位点赖氨酸成内席夫碱，收氨基后翻成 PMP 并在下半场交给 α-酮戊二酸复位。",
+      "difficulty": "easy",
+      "tags": [
+        "PLP机制"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "焦磷酸硫胺素（TPP）"
+        },
+        {
+          "id": "B",
+          "text": "磷酸吡哆醛（PLP，转换至磷酸吡哆胺 PMP 完成 Ping-Pong 乒乓催化）"
+        },
+        {
+          "id": "C",
+          "text": "四氢叶酸（THF）"
+        },
+        {
+          "id": "D",
+          "text": "生物素"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q002",
+      "type": "single-choice",
+      "question": "下列哪一组氨基酸是极其罕见地**纯生酮（Strictly ketogenic）**氨基酸，在人体内彻底分解后绝对不能经过糖异生净产生任何一分子新葡萄糖？",
+      "points": 1,
+      "explanation": "Leu 与 Lys 碳架仅归于乙酰 CoA/乙酰乙酰 CoA，动物缺 PDH 逆路故绝不能生糖；TTTIP 五者兼生糖生酮。",
+      "difficulty": "easy",
+      "tags": [
+        "生糖与生酮"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "丙氨酸（Ala）与谷氨酸（Glu）"
+        },
+        {
+          "id": "B",
+          "text": "亮氨酸（Leu）与赖氨酸（Lys）"
+        },
+        {
+          "id": "C",
+          "text": "苯丙氨酸（Phe）与酪氨酸（Tyr）"
+        },
+        {
+          "id": "D",
+          "text": "色氨酸（Trp）与异亮氨酸（Ile）"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q003",
+      "type": "single-choice",
+      "question": "下面哪一组合里的三种氨基酸由于侧链拓扑或独特共价/脱氨基化学性质限制，在体液中通常**不参与典型常规可逆转氨反应**？",
+      "points": 1,
+      "explanation": "Thr、Pro（亚氨基酸环）与 Lys（远端 ε-氨基易环化或专走缩合脱氨）不走经典转氨。",
+      "difficulty": "medium",
+      "tags": [
+        "转氨特例"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "谷氨酸、天冬氨酸、丙氨酸"
+        },
+        {
+          "id": "B",
+          "text": "苏氨酸（Thr）、脯氨酸（Pro）、赖氨酸（Lys）"
+        },
+        {
+          "id": "C",
+          "text": "亮氨酸、缬氨酸、异亮氨酸"
+        },
+        {
+          "id": "D",
+          "text": "丝氨酸、甘氨酸、半胱氨酸"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q004",
+      "type": "single-choice",
+      "question": "在动物肝、肾线粒体内将全细胞氨基酸集中的氨基真正脱下来释放游离 NH₄⁺ 并构成“联合脱氨基途径”核心收官引擎的酶是？",
+      "points": 1,
+      "explanation": "各氨基酸氨基经转氨倒进谷氨酸，随即由线粒体 GDH 氧化脱氨还回 α-KG 并释出 NH₄⁺（高 GTP/ATP 抑之，高 ADP/GDP 促之）。",
+      "difficulty": "easy",
+      "tags": [
+        "联合脱氨基"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "L-氨基酸氧化酶（产生 H₂O₂）"
+        },
+        {
+          "id": "B",
+          "text": "谷氨酸脱氢酶（GDH，罕见地同时兼容 NAD⁺ 与 NADP⁺）"
+        },
+        {
+          "id": "C",
+          "text": "谷氨酰胺合成酶"
+        },
+        {
+          "id": "D",
+          "text": "精氨酸酶"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q005",
+      "type": "single-choice",
+      "question": "过量游离氨（NH₄⁺）在血液一旦偏高极易诱发剧烈脑水肿和昏迷（肝性脑病），其核心生化毒理机制在于大量氨涌入脑细胞后？",
+      "points": 2,
+      "explanation": "抽干 α-KG 令脑细胞 TCA 停摆兼谷氨酰胺飙涨吸水胀死星形胶质细胞是高氨神经毒性核心机制。",
+      "difficulty": "hard",
+      "tags": [
+        "氨中毒机制"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "直接取代呼吸链复合体 I 电子"
+        },
+        {
+          "id": "B",
+          "text": "逆推脑线粒体 GDH 与谷氨酰胺合成酶疯狂吞噬并抽干 TCA 核心底物 α-酮戊二酸，掐断脑神经元 ATP 供应兼产渗透压水肿"
+        },
+        {
+          "id": "C",
+          "text": "迅速将脑糖原全部聚合成淀粉"
+        },
+        {
+          "id": "D",
+          "text": "激活全部蛋白酶体拆毁突触"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q006",
+      "type": "single-choice",
+      "question": "大肠杆菌体内调控谷氨酰胺合成酶（GS）最著名的双重精密控制策略分别是？",
+      "points": 2,
+      "explanation": "每绑一类终产物（Trp, His, CTP, AMP, Ala, Gly 等）即微弱打折降活，集齐越多协同折乘越小；同时 Tyr397 贴 AMP 则关闭活性。",
+      "difficulty": "hard",
+      "tags": [
+        "GS双向控制"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "仅由终产物谷氨酰胺简单竞争抑制"
+        },
+        {
+          "id": "B",
+          "text": "8 种末端氮产物同时参与的“累积反馈抑制”以及由 UTase/PII 传导的 Tyr397 可逆腺苷酰化修饰"
+        },
+        {
+          "id": "C",
+          "text": "受钙离子与钙调蛋白激活"
+        },
+        {
+          "id": "D",
+          "text": "受柠檬酸聚集成长纤维"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q007",
+      "type": "single-choice",
+      "question": "高强收缩的骨骼肌为了既安全外送氨废品、又把宝贵碳架高效送回肝脏借糖异生再造成葡萄糖寄给自己使用，专一采用的跨器官循环通道是？",
+      "points": 1,
+      "explanation": "肌中氨基酸经转氨将氨基交与糖酵解丙酮酸生成中性无毒丙氨酸，入血抵肝脱氨进尿素循环兼将丙酮酸糖异生回血糖。",
+      "difficulty": "easy",
+      "tags": [
+        "肌肝氨碳穿梭"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Cori 乳酸循环"
+        },
+        {
+          "id": "B",
+          "text": "葡萄糖–丙氨酸循环（Glucose–Alanine cycle）"
+        },
+        {
+          "id": "C",
+          "text": "乙醛酸循环"
+        },
+        {
+          "id": "D",
+          "text": "柠檬酸–丙酮酸穿梭"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q008",
+      "type": "single-choice",
+      "question": "人类尿素分子 CO(NH₂)₂ 所含的两颗氮原子分别精准来源于？",
+      "points": 1,
+      "explanation": "CPS-I 收进第 1 氮（游离氨）；ASS 把天冬氨酸携进第 2 氮生成精氨酸代琥珀酸。",
+      "difficulty": "easy",
+      "tags": [
+        "尿素氮源"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "两颗全来自游离 NH₄⁺"
+        },
+        {
+          "id": "B",
+          "text": "一颗来自线粒体游离 NH₄⁺（由 CPS-I 固定为氨甲酰磷酸），另一颗来自胞质天冬氨酸的 α-氨基（由 ASS 嫁接）"
+        },
+        {
+          "id": "C",
+          "text": "两颗全来自谷氨酰胺酰胺氮"
+        },
+        {
+          "id": "D",
+          "text": "一颗来自鸟氨酸、一颗来自甘氨酸"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q009",
+      "type": "single-choice",
+      "question": "横跨线粒体与细胞质的尿素循环中，第一关即线粒体限速酶 CPS-I 必须依赖下列哪一强效专一别构激活剂才能启动排氮？",
+      "points": 1,
+      "explanation": "没有 NAG 时 CPS-I 几乎零活性；精氨酸激活 NAG 合酶大量制造 NAG 迅速同步提速排氮以匹配高蛋白饮食或饥荒拆蛋白。",
+      "difficulty": "medium",
+      "tags": [
+        "尿素调节"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "N-乙酰谷氨酸（NAG，随蛋白高拆下由谷氨酸与乙酰 CoA 合成）"
+        },
+        {
+          "id": "B",
+          "text": "丙二酸单酰 CoA"
+        },
+        {
+          "id": "C",
+          "text": "AMP"
+        },
+        {
+          "id": "D",
+          "text": "精氨酸单独直接取代 CPS-I"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "q010",
+      "type": "single-choice",
+      "question": "尽管尿素循环表面每排出 1 分子尿素消耗相当于 4 个 ATP 高能键（CPS-I 耗 2 + ASS 产 AMP 折耗 2），但凭借精氨酸代琥珀酸裂解酶（ASL）劈下的哪一个产物进 TCA 变回草酰乙酸顺带回收 1 份 NADH（≈ 2.5 ATP），使得实际净花费大幅降低？",
+      "points": 2,
+      "explanation": "延胡索酸经苹果酸氧化成 OAA 收回 ~2.5 ATP 并转氨还为天冬氨酸，使尿素循环净耗仅约 1.5 ATP 等当量！",
+      "difficulty": "hard",
+      "tags": [
+        "Krebs双循环"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "柠檬酸"
+        },
+        {
+          "id": "B",
+          "text": "延胡索酸（Fumarate，即 Krebs 尿素–TCA 双循环核心桥梁）"
+        },
+        {
+          "id": "C",
+          "text": "琥珀酰 CoA"
+        },
+        {
+          "id": "D",
+          "text": "丙酮酸"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q011",
+      "type": "single-choice",
+      "question": "生物依据生存水预算将排氮方式演变成氨、尿素与尿酸三大类，下列配对彻底准确的一组是？",
+      "points": 1,
+      "explanation": "极度缺水的蛋内胚胎与荒漠爬行鸟类选择不增加渗透压且不带走水分子的尿酸沉淀结晶排废。",
+      "difficulty": "easy",
+      "tags": [
+        "氮排泄演化"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "绝大多数鱼类直接排泄剧毒水溶 NH₄⁺；哺乳类主要排易溶安全的尿素；鸟类及陆生爬行动物则不惜高耗能合成微溶保水的尿酸"
+        },
+        {
+          "id": "B",
+          "text": "人类与硬骨鱼类全部排尿素；鸟类直接排游离氨"
+        },
+        {
+          "id": "C",
+          "text": "爬行类排尿素；鱼类以晶体排尿酸"
+        },
+        {
+          "id": "D",
+          "text": "所有哺乳动物均仅靠尿酸排氮"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "q012",
+      "type": "single-choice",
+      "question": "先天缺失苯丙氨酸羟化酶（或缺乏辅因子四氢生物蝶呤 BH₄）会导致无法正常转化产生酪氨酸，从而在体内大量聚积苯丙酮酸引起严重智力受损，该经典遗传病是？",
+      "points": 1,
+      "explanation": "PKU 患者必须终身控制膳食苯丙氨酸（含阿斯巴甜甜味剂禁用！）且原本非必需的酪氨酸对其转为条件必需。",
+      "difficulty": "easy",
+      "tags": [
+        "遗传氨基酸病"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "枫糖尿症（MSUD）"
+        },
+        {
+          "id": "B",
+          "text": "苯丙酮尿症（PKU，须严格低苯丙氨酸并适当补充酪氨酸饮食管理）"
+        },
+        {
+          "id": "C",
+          "text": "痛风"
+        },
+        {
+          "id": "D",
+          "text": "白化病（缺乏酪氨酸酶）"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q013",
+      "type": "single-choice",
+      "question": "全球使用最广泛的广谱除草剂草甘膦（Glyphosate）之所以能高效除草却对人类及哺乳动物急性细胞代谢几乎无干扰，是因为它精确阻断了唯独植物和微生物才具备的哪一条合成通路关键酶 EPSP 合酶？",
+      "points": 1,
+      "explanation": "人类已丢失芳香族氨基酸全套莽草酸合成酶，使靶向该通路的农药拥有极佳安全选择性。",
+      "difficulty": "medium",
+      "tags": [
+        "氨基酸合成应用"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "尿素循环"
+        },
+        {
+          "id": "B",
+          "text": "芳香族氨基酸（Phe, Tyr, Trp）莽草酸生物合成途径"
+        },
+        {
+          "id": "C",
+          "text": "嘌呤补救合成途径"
+        },
+        {
+          "id": "D",
+          "text": "胆固醇甲羟戊酸途径"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q014",
+      "type": "single-choice",
+      "question": "以下关于氨基酸合成前体归类与关键桥梁的说法，错误的是？",
+      "points": 1,
+      "explanation": "哺乳动物因遗失过多长路径酶仅能自造约 10–11 种非必需氨基酸，约 9–10 种必需氨基酸非靠食物供给不可。",
+      "difficulty": "easy",
+      "tags": [
+        "必需氨基酸"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "丝氨酸和甘氨酸衍生自糖酵解中间体 3-磷酸甘油酸，并向四氢叶酸贡献极其重要的一碳单位"
+        },
+        {
+          "id": "B",
+          "text": "组氨酸完全衍生自葡萄糖–戊糖途径的核糖-5-磷酸，并与嘌呤合成密切共享前体"
+        },
+        {
+          "id": "C",
+          "text": "人类能够依靠从头通路把草酰乙酸自由地转化成全部 20 种必需与非必需氨基酸"
+        },
+        {
+          "id": "D",
+          "text": "丙酮酸衍生支链成员包含丙氨酸、缬氨酸与亮氨酸"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "q015",
+      "type": "single-choice",
+      "question": "除氨基酸碳架转化外，谷氨酰胺的侧链 γ-酰胺氮更充当活细胞多种关键含氮化合物合成时不可欠缺的特级“活性氮供体”，它不直接参与下面哪项合成？",
+      "points": 2,
+      "explanation": "肝线粒体尿素循环首酶 CPS-I 用游离 NH₄⁺；胞质嘧啶环起步的 CPS-II 与几乎其余所有酰胺化工程均直吃 Gln 侧链氮。",
+      "difficulty": "hard",
+      "tags": [
+        "谷氨酰胺氮供体"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "天冬酰胺（由天冬酰胺合成酶）"
+        },
+        {
+          "id": "B",
+          "text": "嘌呤环 N3 与 N9、嘧啶合成起始氨甲酰磷酸（CPS-II）及 CTP 胺化"
+        },
+        {
+          "id": "C",
+          "text": "氨基糖（如 N-乙酰葡糖胺）"
+        },
+        {
+          "id": "D",
+          "text": "由肝线粒体 CPS-I 合成的尿素（该步专吃游离 NH₄⁺ 而非谷氨酰胺）"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "q016",
+      "type": "multiple-choice",
+      "question": "既属于生糖氨基酸、同时又有一半碳架可降解变为乙酰 CoA/酮体（即“兼生糖兼生酮 TTTIP”）的成员包括？",
+      "points": 2,
+      "explanation": "亮氨酸（Leu）连同赖氨酸（Lys）绝对纯粹生酮不产糖；TTTIP（Trp, Thr, Tyr, Ile, Phe）五人全军兼备双向归宿。",
+      "difficulty": "medium",
+      "tags": [
+        "碳架归宿"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "色氨酸（Trp）与苏氨酸（Thr）"
+        },
+        {
+          "id": "B",
+          "text": "酪氨酸（Tyr）与苯丙氨酸（Phe）"
+        },
+        {
+          "id": "C",
+          "text": "异亮氨酸（Ile）"
+        },
+        {
+          "id": "D",
+          "text": "亮氨酸（Leu）"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q017",
+      "type": "multiple-choice",
+      "question": "临床血液生化检验单中极具警示意义的“肝功谷丙/谷草转氨酶”正是指？",
+      "points": 2,
+      "explanation": "正常转氨酶严密封锁在肝肌细胞内部，血中骤升是细胞膜破裂放酶的灵敏临床警讯。",
+      "difficulty": "easy",
+      "tags": [
+        "临床酶学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "GPT / ALT（丙氨酸氨基转移酶，剧增敏锐指示肝实质急性细胞坏死释酶）"
+        },
+        {
+          "id": "B",
+          "text": "GOT / AST（天冬氨酸氨基转移酶，心肌梗死及重度肝坏死均显升高）"
+        },
+        {
+          "id": "C",
+          "text": "高活力的精氨酸酶分泌"
+        },
+        {
+          "id": "D",
+          "text": "仅靠非酶法转氨"
+        }
+      ],
+      "answers": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "q018",
+      "type": "multiple-choice",
+      "question": "下列遗传疾病与其背后受损的氮/氨基酸相关酶精确对应无误的是？",
+      "points": 2,
+      "explanation": "尤其是 X 连锁 OTC 缺乏时，堆积在线粒体的氨甲酰磷酸逃去胞质挤疯 CPS-II/ATCase 通道，从尿液大量泻出乳清酸成为临床精准鉴别线索！",
+      "difficulty": "hard",
+      "tags": [
+        "氨基酸病理"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "枫糖尿症（MSUD）— 支链 α-酮酸脱氢酶复合体缺陷"
+        },
+        {
+          "id": "B",
+          "text": "黑尿症（Alkaptonuria）— 酪氨酸降解途中尿黑酸双加氧酶缺陷（尿露空气氧化发黑）"
+        },
+        {
+          "id": "C",
+          "text": "白化病 — 酪氨酸酶（催化酪氨酸转黑色素）缺陷"
+        },
+        {
+          "id": "D",
+          "text": "鸟氨酸氨甲酰转移酶（OTC）缺乏 — 引起严重新生儿伴随乳清酸尿的高氨血症"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "q019",
+      "type": "true-false",
+      "question": "由于尿素循环五步酶中只有 CPS-I 和 OTC 位于线粒体基质、而 ASS/ASL/精氨酸酶驻在细胞质，因此瓜氨酸跨出线粒体内膜与鸟氨酸回流进入线粒体的反向转运体任何损坏都会致命瘫痪整条排氮线。",
+      "points": 1,
+      "explanation": "瓜氨酸出、鸟氨酸入的线粒体膜载体缺陷引发与循环核心酶缺陷一样凶险的高氨血症。",
+      "difficulty": "medium",
+      "tags": [
+        "区室与转运"
+      ],
+      "answer": true
+    },
+    {
+      "id": "q020",
+      "type": "true-false",
+      "question": "胶原蛋白纤维稳定交联所需要的羟脯氨酸和羟赖氨酸并非以自由羟化氨基酸先接上 tRNA 翻译，而是在多肽链合成完毕之后由依赖维生素 C（抗坏血酸）和 α-KG 的羟化酶修饰上去；缺维生素 C 即患坏血病。",
+      "points": 1,
+      "explanation": "胶原修饰缺 Vit C 导致三螺旋热稳定性剧跌、牙龈皮下毛细血管脆弱大出血。",
+      "difficulty": "easy",
+      "tags": [
+        "衍生修饰"
+      ],
+      "answer": true
+    },
+    {
+      "id": "q021",
+      "type": "fill-in-the-blank",
+      "question": "在脑和外周组织捕获剧毒 NH₄⁺ 变为电中性、安全经血液运回肝肾的氨基酸态主力储运形式是____。",
+      "points": 2,
+      "explanation": "经由谷氨酰胺合成酶耗 1 ATP 封固游离氨变成 Gln 运抵肝或肾小管脱氨利用。",
+      "difficulty": "easy",
+      "tags": [
+        "氨运送"
+      ],
+      "answer": "谷氨酰胺",
+      "acceptableAnswers": [
+        "谷氨酰胺",
+        "glutamine",
+        "Gln"
+      ]
+    },
+    {
+      "id": "q022",
+      "type": "fill-in-the-blank",
+      "question": "所有 20 种标准氨基酸降解后的碳骨架在彻底脱氨转化完毕后，最终总计汇入中心能量碳网的仅____种共通代谢中间产物。",
+      "points": 2,
+      "explanation": "分别是丙酮酸、乙酰 CoA、乙酰乙酰 CoA、α-KG、琥珀酰 CoA、延胡索酸与草酰乙酸。",
+      "difficulty": "medium",
+      "tags": [
+        "碳架汇聚"
+      ],
+      "answer": "7",
+      "acceptableAnswers": [
+        "7",
+        "七"
+      ]
+    }
+  ]
+}

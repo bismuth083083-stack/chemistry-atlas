@@ -798,5 +798,105 @@
   "title": "4. 糖原分解与合成两套独立引擎及互逆调控总表",
   "href": "chapter-28.html#ch28-summary",
   "keywords": "4. 糖原分解与合成两套独立引擎及互逆调控总表 id=\"ch28-summary\"> 4. 糖原分解与合成两套独立引擎及互逆调控总表 代谢流程 核心催化酶与特殊辅因子 共价磷酸化活性变化 别构效应与主要遗传疾病 糖原分解引擎 1) 糖原磷酸化酶 （借 PLP 5′-磷酸酸碱质子穿梭，产 Glc-1-P 省 1 ATP） 2) 双功能脱支酶 （转三糖 + α1,6 水"
+ },
+ {
+  "title": "1. 膳食脂肪乳化运送与脂肪组织脂滴的激素门控分解",
+  "href": "chapter-29.html#diet-lipolysis",
+  "keywords": "1. 膳食脂肪乳化运送与脂肪组织脂滴的激素门控分解 id=\"diet-lipolysis\">1. 膳食脂肪乳化运送与脂肪组织脂滴的激素门控分解 三酰甘油（triacylglycerol, TAG / 甘油三酯）既是人类最密集的日常能量输入，也是哺乳动物最核心的长期能量银行。在高度浓缩储存于脂肪细胞（adipocyte）大油滴的同时，TAG 却极度疏水，无法在水性血液或消"
+ },
+ {
+  "title": "2. 甘油的代谢再利用与三酰甘油/磷脂酸的共同合成起点",
+  "href": "chapter-29.html#glycerol-tag-synthesis",
+  "keywords": "2. 甘油的代谢再利用与三酰甘油/磷脂酸的共同合成起点 id=\"glycerol-tag-synthesis\">2. 甘油的代谢再利用与三酰甘油/磷脂酸的共同合成起点 脂解拆下的甘油水溶性极佳，迅速随血流漂往肝脏和肾脏（成熟白色脂肪细胞自身极度缺乏 甘油激酶 glycerol kinase ！这意味着脂肪细胞在脂解时不能原地把游离甘油再磷酸化，而只能依赖糖酵解途经提供合成原"
+ },
+ {
+  "title": "3. 磷脂的水解拓扑、CDP 双重活化策略与糖脂代谢",
+  "href": "chapter-29.html#phospholipid-glycolipid",
+  "keywords": "3. 磷脂的水解拓扑、CDP 双重活化策略与糖脂代谢 id=\"phospholipid-glycolipid\">3. 磷脂的水解拓扑、CDP 双重活化策略与糖脂代谢 生物膜中磷脂分子每天都在被重塑更新与信号征召。依据裂解位点在甘油磷脂骨架上的精确定位，各种 磷脂酶（phospholipases） 各自承担截然不同的生理与毒素机制： PLA₁ 专切 sn-1 位饱和脂肪酰酯"
+ },
+ {
+  "title": "1. 从 Knoop 假说原点到 CoA 活化与肉碱线粒体跨膜穿梭",
+  "href": "chapter-30.html#beta-ox-activation-shuttle",
+  "keywords": "1. 从 Knoop 假说原点到 CoA 活化与肉碱线粒体跨膜穿梭 id=\"beta-ox-activation-shuttle\">1. 从 Knoop 假说原点到 CoA 活化与肉碱线粒体跨膜穿梭 1904 年德国生化学家 Franz Knoop 用苯环做化学标记给犬喂食不同链长 ω-苯基脂肪酸：只要喂入 奇数碳链 苯戊酸等分子，犬尿液必排马尿酸（苯甲酸结合甘氨酸）；只要喂入 偶数碳"
+ },
+ {
+  "title": "2. 经典四步 β-氧化螺旋与棕榈酸 106 ATP 全收益核算",
+  "href": "chapter-30.html#beta-ox-four-steps",
+  "keywords": "2. 经典四步 β-氧化螺旋与棕榈酸 106 ATP 全收益核算 id=\"beta-ox-four-steps\">2. 经典四步 β-氧化螺旋与棕榈酸 106 ATP 全收益核算 一旦饱和脂酰 CoA 抵达线粒体基质，四步紧密咬合的模块化螺旋反应即开始把极度还原、难以断裂的 C α –C β 亚甲基单键逐级改造成易裂的 β-酮硫酯（这前三大招“脱氢→水合→再脱氢造酮基”与三羧酸循环后"
+ },
+ {
+  "title": "3. 不饱和、奇数碳、支链植烷酸的 α-氧化与过氧化物酶体特化路径",
+  "href": "chapter-30.html#beta-ox-variants",
+  "keywords": "3. 不饱和、奇数碳、支链植烷酸的 α-氧化与过氧化物酶体特化路径 id=\"beta-ox-variants\">3. 不饱和、奇数碳、支链植烷酸的 α-氧化与过氧化物酶体特化路径 天然膳食油脂与生物膜脂往往带着顺式双键、奇数碳链、β-位阻甲基乃至 24–26 碳超长链，如果硬套经典四步必将半途卡死——进化为此添装了五套特种救援工具： 五大结构异类难题：顺式 Δ³ 双键阻挡水合与脱氢、共"
+ },
+ {
+  "title": "4. 酮体代谢：肝脏向大脑与心肌出口的“水溶性微型脂酰燃料”",
+  "href": "chapter-30.html#ketone-bodies",
+  "keywords": "4. 酮体代谢：肝脏向大脑与心肌出口的“水溶性微型脂酰燃料” id=\"ketone-bodies\">4. 酮体代谢：肝脏向大脑与心肌出口的“水溶性微型脂酰燃料” 饥饿或碳水极度匮乏时，全身脂解掀起狂潮涌入肝脏线粒体，生成铺天盖地的乙酰 CoA——但因为此时肝脏正在全力借用草酰乙酸（OAA）向糖异生制造葡萄糖喂养红细胞，TCA 循环严重缺乏 OAA 导致海量乙酰 CoA 无处消化！"
+ },
+ {
+  "title": "5. 脂肪酸从头合成：柠檬酸穿梭、ACC1 与巨型 FAS 合酶二聚体",
+  "href": "chapter-30.html#fa-biosynthesis-reg",
+  "keywords": "5. 脂肪酸从头合成：柠檬酸穿梭、ACC1 与巨型 FAS 合酶二聚体 id=\"fa-biosynthesis-reg\">5. 脂肪酸从头合成：柠檬酸穿梭、ACC1 与巨型 FAS 合酶二聚体 遵循第十九章定下的铁律，合成饱满的棕榈酸（C16:0）绝不是在线粒体原地倒行 β-氧化，而是全面搬迁至 细胞质（cytosol） 另起炉灶，展现对称的化学镜像美学： 对称而决不重合的正反途径：从线粒"
+ },
+ {
+  "title": "1. 胆固醇生理使命、乙酰 CoA 唯一碳源与四阶段合环全路径",
+  "href": "chapter-31.html#chol-roles-biosynth",
+  "keywords": "1. 胆固醇生理使命、乙酰 CoA 唯一碳源与四阶段合环全路径 id=\"chol-roles-biosynth\">1. 胆固醇生理使命、乙酰 CoA 唯一碳源与四阶段合环全路径 任何动物细胞质膜几乎皆能自己从零造出胆固醇（仅极少数高度分化的结构除外，合成高峰集中于肝与小肠细胞内质网-胞质界面）。尽管它名声常受心血管疾病牵连，实际上生命靠它维系四大刚需功能：①镶嵌在动物生物膜磷脂双分"
+ },
+ {
+  "title": "2. 血浆脂蛋白物流矩阵：LDL/PCSK9 递送与 HDL 逆向清运",
+  "href": "chapter-31.html#lipoprotein-trafficking",
+  "keywords": "2. 血浆脂蛋白物流矩阵：LDL/PCSK9 递送与 HDL 逆向清运 id=\"lipoprotein-trafficking\">2. 血浆脂蛋白物流矩阵：LDL/PCSK9 递送与 HDL 逆向清运 胆固醇与胆固醇酯均绝不溶于水，必须与三酰甘油一道封进外披极性磷脂与双亲性 载脂蛋白（Apolipoprotein） 的水溶性胶束微型卡车—— 血浆脂蛋白（lipoproteins） 里，才能"
+ },
+ {
+  "title": "3. HMG-CoA 还原酶的四维闭环调控与 SREBP-2 / SCAP 跨膜剪切级联",
+  "href": "chapter-31.html#chol-regulation",
+  "keywords": "3. HMG-CoA 还原酶的四维闭环调控与 SREBP-2 / SCAP 跨膜剪切级联 id=\"chol-regulation\">3. HMG-CoA 还原酶的四维闭环调控与 SREBP-2 / SCAP 跨膜剪切级联 既为了省却每造 1 分子胆固醇所耗用的巨大能量成本，又绝不容许过量尖锐固醇破坏膜脂相稳态，动物演化出精妙绝伦的多重立体监管机制死死锁住 HMG-CoA 还原酶（HMGR） 以及 LDL 受"
+ },
+ {
+  "title": "1. 氨基酸的三大脱氨基途径与磷酸吡哆醛（PLP）“电子槽”机制",
+  "href": "chapter-32.html#deamination-transamination",
+  "keywords": "1. 氨基酸的三大脱氨基途径与磷酸吡哆醛（PLP）“电子槽”机制 id=\"deamination-transamination\">1. 氨基酸的三大脱氨基途径与磷酸吡哆醛（PLP）“电子槽”机制 氨基酸分解代谢的首要动作是干净利落地剥离 α-氨基 ，让剩余碳骨架自由融入能量燃烧或糖异生。生物界主要动用三大脱氨路径协同作业： 直接氧化脱氨基（L-氨基酸氧化酶 &amp; 谷氨酸脱氢酶 "
+ },
+ {
+  "title": "2. 碳骨架归宿、谷氨酰胺无毒运氨与高阶双向调节",
+  "href": "chapter-32.html#carbon-skeletons-nh3",
+  "keywords": "2. 碳骨架归宿、谷氨酰胺无毒运氨与高阶双向调节 id=\"carbon-skeletons-nh3\">2. 碳骨架归宿、谷氨酰胺无毒运氨与高阶双向调节 剥除氨基之后的 20 种五花八门的氨基酸碳骨架，经过各自特异分解步骤最终高度收敛进入柠檬酸循环或糖酵解的 仅七个公共代谢枢纽 ：丙酮酸、乙酰 CoA、乙酰乙酰 CoA、α-酮戊二酸、琥珀酰 CoA、延胡索酸和草酰乙酸。"
+ },
+ {
+  "title": "3. 含氮废物的进化分支、尿素循环五步双室拓扑与氨基酸生物合成家族",
+  "href": "chapter-32.html#urea-cycle-biosynth",
+  "keywords": "3. 含氮废物的进化分支、尿素循环五步双室拓扑与氨基酸生物合成家族 id=\"urea-cycle-biosynth\">3. 含氮废物的进化分支、尿素循环五步双室拓扑与氨基酸生物合成家族 地球动物依据栖息地水资源稀缺程度，演化出三种迥异排氮策（氨游离水排：硬骨鱼类 排氨动物 Ammonotelic ；微溶晶体保水排：鸟与爬行类 排尿酸动物 Uricotelic ；中度耗能高度水溶安全排："
+ },
+ {
+  "title": "1. 嘌呤与嘧啶的从头合成逻辑反差及细胞“补救工程”",
+  "href": "chapter-33.html#purine-pyrimidine-denovo",
+  "keywords": "1. 嘌呤与嘧啶的从头合成逻辑反差及细胞“补救工程” id=\"purine-pyrimidine-denovo\">1. 嘌呤与嘧啶的从头合成逻辑反差及细胞“补救工程” 面对构建含氮杂环核苷酸的双重选择——利用极简氨水与碳片段白手起家的 从头合成（de novo synthesis） ，与回收废旧细胞裂解产生的游离碱基再重新扣上磷酸核糖的 补救合成（salvage path"
+ },
+ {
+  "title": "2. 核糖变脱氧（RNR 自由基机理）与叶酸依赖的 dTMP 攻坚战",
+  "href": "chapter-33.html#rnr-dttp-regulation",
+  "keywords": "2. 核糖变脱氧（RNR 自由基机理）与叶酸依赖的 dTMP 攻坚战 id=\"rnr-dttp-regulation\">2. 核糖变脱氧（RNR 自由基机理）与叶酸依赖的 dTMP 攻坚战 经过前面所有辛劳，细胞手里仅仅握住了用于 RNA 合成与供能的核糖单核苷酸（AMP、GMP、UMP、CMP）。然而要开启细胞增殖复制 DNA，必须一口气攻克两道极棘手的技术难关（也正实证了生命起源极可"
+ },
+ {
+  "title": "3. 嘌呤与嘧啶降解分化、痛风/ADA 免疫缺陷与经典抗代谢化疗魔弹",
+  "href": "chapter-33.html#catabolism-diseases-antimetabolites",
+  "keywords": "3. 嘌呤与嘧啶降解分化、痛风/ADA 免疫缺陷与经典抗代谢化疗魔弹 id=\"catabolism-diseases-antimetabolites\">3. 嘌呤与嘧啶降解分化、痛风/ADA 免疫缺陷与经典抗代谢化疗魔弹 与两条高度对称近似的补救体系恰好相反，嘌呤和嘧啶的拆解归宿可谓天差地别：人类与猿类因进化期间丢失了催化尿酸继续降解为水溶尿囊素（Allantoin）的尿酸氧化酶，所有降"
+ },
+ {
+  "title": "1. 单细胞内部五大整合法则及“拮抗指挥双星” AMPK 与 mTORC1",
+  "href": "chapter-34.html#single-cell-ampk-mtor",
+  "keywords": "1. 单细胞内部五大整合法则及“拮抗指挥双星” AMPK 与 mTORC1 id=\"single-cell-ampk-mtor\">1. 单细胞内部五大整合法则及“拮抗指挥双星” AMPK 与 mTORC1 在单个活细胞直径不过数十微米的狭窄空间内，成千上万条相交甚至相反的化学流必须在热力学上协同共舞而绝不自相残杀。细胞为此严守 五条单细胞整合基本纲领 ：① 以 ATP （供高能键驱动）和 NA"
+ },
+ {
+  "title": "2. 哺乳动物六大器官的代谢专长分工与饱食–空腹–长期饥饿三相演替",
+  "href": "chapter-34.html#organ-specialization-states",
+  "keywords": "2. 哺乳动物六大器官的代谢专长分工与饱食–空腹–长期饥饿三相演替 id=\"organ-specialization-states\">2. 哺乳动物六大器官的代谢专长分工与饱食–空腹–长期饥饿三相演替 跳出单细胞，一个体重 70 kg 的成年哺乳动物之所以能在奔跑搏斗或连续饥饿数周时依然稳稳护住大脑不停机，靠的是各器官之间极度专精却又彼此照应的“代谢共同体”分工网络： 人体六大枢纽器官"
+ },
+ {
+  "title": "3. 激素双极（胰岛素/胰高血糖素/肾上腺素）与下丘脑中枢摄食稳态轴",
+  "href": "chapter-34.html#endocrine-cns-integration",
+  "keywords": "3. 激素双极（胰岛素/胰高血糖素/肾上腺素）与下丘脑中枢摄食稳态轴 id=\"endocrine-cns-integration\">3. 激素双极（胰岛素/胰高血糖素/肾上腺素）与下丘脑中枢摄食稳态轴 在多细胞高等哺乳动物体内，神经电信号脉冲与内分泌血液激素构成了跨越全身组织的立体统帅网： 胰岛素（饱食储蓄之王，借受体酪氨酸激酶启动糖原合酶、PFK-2、ACC1 并关闭激素敏感性脂肪酶 "
  }
 ]

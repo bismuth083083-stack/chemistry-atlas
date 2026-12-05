@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第30章 脂肪酸代谢 · 生物化学</title>
+<link rel="canonical" href="https://biochem.chemistryatlas.xyz/chapter-30.html">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="content.css">
+<link rel="stylesheet" href="biochem-labs.css">
+</head>
+<body>
+<header class="topbar">
+<a class="brand" href="index.html"><span class="mark">B</span><span>生物化学 · Memory Atlas</span></a>
+<label class="search">⌕ <input id="global-search" placeholder="搜索笔记、中文名或英文名…"><kbd>⌘ K</kbd></label>
+<button id="theme">◐</button>
+</header>
+<aside class="sidebar">
+<nav>
+<p class="nav-label">自学空间</p>
+<a href="index.html">◫　学习总览</a>
+<a href="lesson-01.html">01　章节学习</a>
+<a href="recall.html">↻　主动回忆</a>
+<a href="practice.html">✓　练习中心</a>
+<a href="terms.html">Aa　双语词条库</a>
+<p class="nav-label">当前章节</p>
+<a href="chapter-02.html">02　氨基酸</a>
+<a href="chapter-03.html">03　蛋白质的结构</a>
+<a href="chapter-04.html">04　蛋白质的功能</a>
+<a href="chapter-05.html">05　性质与研究方法</a>
+<a href="chapter-06.html">06　核苷酸</a>
+<a href="chapter-07.html">07　核酸的结构与功能</a>
+<a href="chapter-08.html">08　核酸的性质与研究方法</a>
+<a href="chapter-09.html">09　酶学概论</a>
+<a href="chapter-10.html">10　酶动力学</a>
+<a href="chapter-11.html">11　酶的催化机制</a>
+<a href="chapter-12.html">12　核酶</a>
+<a href="chapter-13.html">13　酶活性的调节机制</a>
+<a href="chapter-14.html">14　维生素与辅酶</a>
+<a href="chapter-15.html">15　酶的应用及研究方法</a>
+<a href="chapter-16.html">16　糖类</a>
+<a href="chapter-17.html">17　脂质与生物膜</a>
+<a href="chapter-18.html">18　激素与信号转导</a>
+<a href="chapter-19.html">19　代谢总论</a>
+<a href="chapter-20.html">20　生物能学</a>
+<a href="chapter-21.html">21　生物氧化与氧化磷酸化</a>
+<a href="chapter-22.html">22　消化与吸收</a>
+<a href="chapter-23.html">23　糖酵解</a>
+<a href="chapter-24.html">24　柠檬酸循环（TCA）</a>
+<a href="chapter-25.html">25　磷酸戊糖途径（PPP）</a>
+<a href="chapter-26.html">26　糖异生</a>
+<a href="chapter-27.html">27　光合作用</a>
+<a href="chapter-28.html">28　糖原代谢</a>
+<a href="chapter-29.html">29　脂肪、磷脂与糖脂代谢</a>
+<a class="active" href="chapter-30.html">30　脂肪酸代谢</a>
+<a href="chapter-31.html">31　胆固醇代谢</a>
+<a href="chapter-32.html">32　氨基酸代谢</a>
+<a href="chapter-33.html">33　核苷酸代谢</a>
+<a href="chapter-34.html">34　代谢整合与稳态调控</a>
+</nav>
+<div class="privacy"><b>●　私人知识库</b><small>仅所有者可访问</small></div>
+</aside>
+<main class="workspace article">
+<a class="back" href="lesson-01.html">← 返回章节学习</a>
+<header class="article-head">
+<p class="eyebrow">CHAPTER 30 · FATTY ACID METABOLISM</p>
+<h1>脂肪酸代谢：β/α/ω-氧化、酮体生成、胞质从头合成与丙二酸单酰 CoA 互锁门控</h1>
+<p>人类若想依赖糖原维持数周饥饿是不可能的——糖原既亲水笨重又半饱态氧原子；相比之下，脂肪酸分子近乎纯碳氢骨架，彻底氧化单克放能翻倍有余。本章从 Franz Knoop 的百年同位素思想原点起笔，完整穿透肉碱跨越线粒体双膜的限速关、四步循环产下 106 分子 ATP、专门攻克不饱和键/奇数碳/支链/超长链的高阶修复途径，接着翻转对比胞质内由柠檬酸穿梭护送、ACC1 与 250 kDa 脂肪酸合酶二聚体（FAS）编织棕榈酸的逆向建筑艺术，揭示饥饿与饱食之间如何靠一枚丙二酸单酰 CoA 实现互不内耗。</p>
+<div><span>β-氧化</span><span>肉碱穿梭 CPT-I</span><span>CoA vs ACP</span><span>酮体</span><span>脂肪酸合酶 FAS</span><span>乙酰 CoA 羧化酶 ACC1</span></div>
+</header>
+
+<section>
+<h2 id="beta-ox-activation-shuttle">1. 从 Knoop 假说原点到 CoA 活化与肉碱线粒体跨膜穿梭</h2>
+<p>1904 年德国生化学家 <strong>Franz Knoop</strong> 用苯环做化学标记给犬喂食不同链长 ω-苯基脂肪酸：只要喂入<strong>奇数碳链</strong>苯戊酸等分子，犬尿液必排马尿酸（苯甲酸结合甘氨酸）；只要喂入<strong>偶数碳链</strong>苯丁酸等分子，尿液则一律排苯乙尿酸（苯乙酸结合甘氨酸）。这直接确立了动物体内脂肪酸从羧基端起每隔两个碳原子整齐切裂一次、而且首先在距羧基第二碳即 <strong>β-碳</strong> 动刀的黄金铁律，即<strong>β-氧化（β-oxidation）</strong>（后由 Lehninger 定位其发生于线粒体基质，由 Lynen 证实切下来的不是游离乙酸而是活化的乙酰 CoA）。</p>
+<div class="figure-card"><img src="assets/30-knoop-experiment.webp" alt="Franz Knoop 喂食苯环标记的奇数碳与偶数碳脂肪酸得出马尿酸和苯乙尿酸的经典实验"><p>Knoop 的天才示踪逻辑：奇数链每次削掉 2 个碳终归停留苯甲酸（7C）结合甘氨酸成马尿酸；偶数链无论多长最终只能停驻苯乙酸（8C）成苯乙尿酸。</p></div>
+<p>然而，游离长链脂肪酸躺在胞质中化学惰性极高，且庞大的极性/带电分子绝对穿过不了致密的线粒体内膜。进炉焚烧前必先经由驻留在线粒体外膜或内质网的<strong>脂酰 CoA 合成酶（Acyl-CoA synthetase）</strong>激活与过关穿梭：</p>
+<ul>
+<li><strong>耗尽两枚高能键换取彻底不可逆活化</strong>：脂肪羧酸先亲核攻击 ATP 的 α-磷，制成酶结合的高能混合酸酐中间体<strong>脂酰腺苷酸（Acyl-adenylate）</strong>并吐出焦磷酸（PPᵢ）；紧接着 CoA-SH 巯基取代离去的 AMP 生成脂酰 CoA。尽管单看生成硫酯仅 Δ<em>G</em>°′ ≈ −0.9 kJ/mol，但细胞内极高活性的<strong>无机焦磷酸酶（inorganic pyrophosphatase）</strong>立刻以 −19 kJ/mol 不可逆势能将 PPᵢ 剪成两半（2 Pᵢ），使总活化反应净耗相当于 <strong>2 分子 ATP 高能磷酸键（ATP → AMP + 2 Pᵢ）</strong>并将活化单向锁死向前！</li>
+<li><strong>肉碱穿梭系统（Carnitine shuttle）——整条脂酸氧化的限速总阀</strong>：短链与中链脂肪酸（&le;12C）可直接钻入基质活化；可占主流的 14–20C 长链脂酰 CoA 连同庞大的腺苷 CoA 尾巴一起受阻于线粒体内膜之外。此时外膜<strong>肉碱棕榈酰转移酶 I（CPT-I）</strong>将脂酰基转接给肉碱（carnitine）的羟基形成亲和过膜的<strong>脂酰肉碱（Acyl-carnitine）</strong>并脱下胞质 CoA；接着内膜<strong>肉碱–脂酰肉碱转位酶（CACT）</strong>一换一地把脂酰肉碱运进基质、把空肉碱送出；最后内膜内侧的 <strong>CPT-II</strong> 将脂酰基精准交还线粒体基质内的 CoA-SH。因为基质 CoA 池与胞质 CoA 池严格隔绝，且 <strong>CPT-I 极度敏感地受胞质丙二酸单酰 CoA（malonyl-CoA）抑制</strong>，它便当仁不让地掌控着长链脂肪能否燃脂的总开关。</li>
+</ul>
+<div class="figure-card"><img src="assets/30-fa-activation-amp.webp" alt="脂酰CoA合成酶催化ATP转变为AMP和PPi并将长链脂肪酸变为脂酰CoA的酰基腺苷酸两步机制"><p>两高能键支付活化代价：经酶上脂酰-AMP 混合酸酐过度，焦磷酸立即水解为 2 Pᵢ，提供强烈净负自由能彻底锁定硫酯合成。</p></div>
+<div class="figure-card"><img src="assets/30-carnitine-shuttle.webp" alt="长链脂酰CoA经外膜CPT-I转化为脂酰肉碱穿过转位酶再由CPT-II还原进入线粒体基质"><p>长链脂酰基的跨膜偷渡：借助极性载体肉碱绕开 CoA 无法通透内膜的死墙，保持胞质与线粒体各自独立的 CoA 代谢池，且外膜 CPT-I 是受激素饮食直控的总阀门。</p></div>
+<div class="figure-card"><img src="assets/30-carnitine-chemistry.webp" alt="肉碱与脂酰CoA之间发生可逆酯转移生成脂酰肉碱的化学结构方程式"><p>自由能几乎对等的 O-酯与 S-硫酯交接：由于肉碱氧酯键能量水准逼近硫酯，CPT-I 与 CPT-II 催化极易可逆转换无需额外消耗 ATP。</p></div>
+</section>
+
+<section>
+<h2 id="beta-ox-four-steps">2. 经典四步 β-氧化螺旋与棕榈酸 106 ATP 全收益核算</h2>
+<p>一旦饱和脂酰 CoA 抵达线粒体基质，四步紧密咬合的模块化螺旋反应即开始把极度还原、难以断裂的 C<sub>α</sub>–C<sub>β</sub> 亚甲基单键逐级改造成易裂的 β-酮硫酯（这前三大招“脱氢→水合→再脱氢造酮基”与三羧酸循环后段“琥珀酸→延胡索酸→苹果酸→草酰乙酸”如出一辙，是进化反复借用的经典化学模块！）：</p>
+<ol>
+<li><strong>第一步：脱氢（Acyl-CoA dehydrogenase，FAD 依赖）</strong>。分别对应极长链（VLCAD）、长链（LCAD）、中链（MCAD，最易引发猝死性低血糖遗传缺陷）和短链（SCAD）的同工酶家族，以碱性谷氨酸残基夺去 α-质子并用 FAD 取走 β-氢负离子，压入反式 <strong>trans-Δ²-烯酰 CoA</strong> 双键。因紧邻硫酯双键氧化势低，此处电子交给电子传递黄素蛋白（ETF）再由 ETF:Q 氧化还原酶馈送 CoQ 池，每份 FADH₂ 产 <strong>1.5 ATP</strong>。注意未熟西非荔枝果（Akee fruit）所含<strong>次甘氨酸（hypoglycin）</strong>代谢后不可逆毒杀该步脱氢酶引发凶险呕吐性低血糖脑病！</li>
+<li><strong>第二步：水合（Enoyl-CoA hydratase）</strong>。在双键两端立体专一地反式加一分子水生成 <strong>L-3-羟脂酰 CoA</strong>（顺式异构体水合速度极大受阻甚至停滞）。</li>
+<li><strong>第三步：再脱氢（L-3-Hydroxyacyl-CoA dehydrogenase，NAD⁺ 依赖）</strong>。专一辨认 L-异构体氧化其 β-羟基成为 <strong>3-酮脂酰 CoA</strong>，同时把 1 份 <strong>NADH + H⁺</strong> 交予呼吸链复合体 I 换取 <strong>2.5 ATP</strong>。</li>
+<li><strong>第四步：硫解（β-Ketothiolase / Thiolase）</strong>。这是逆向 Claisen 缩合：活性中心半胱氨酸（Cys）硫醇阴离子先亲核攻击 β-酮基形成酶共价硫酯 intermediate 并放飞 1 分子<strong>乙酰 CoA</strong>（碳负离子受硫酯共轭共振稳定而极易离去），随后游离基质 CoA-SH 进来切下酶上那条缩短了 2 个碳的新脂酰 CoA。尽管又生一条新硫酯，整个反应仍显著放能（Δ<em>G</em>°′ ≈ −6.7 kJ/mol），从而强力拉动前三步奔腾不止。</li>
+</ol>
+<div class="figure-card"><img src="assets/30-beta-ox-4steps.webp" alt="饱和脂肪酸β-氧化的脱氢、水合、再脱氢和硫解四步循环化学反应全图"><p>β-氧化螺旋一轮总账：缩短 2 碳形成更短脂酰 CoA 归零继续循环，同步净削 1 Acetyl-CoA、1 FADH₂ 与 1 NADH。</p></div>
+<div class="figure-card"><img src="assets/30-acyl-coa-dh-etf.webp" alt="脂酰CoA脱氢酶将FADH2电子经ETF与ETF:Q氧化还原酶汇入线粒体CoQ呼吸链"><p>高性价比黄素交接链：电子经过可溶媒介 ETF 转渡给内嵌的 ETF-QO 直接给泛醌池充能（绕过复合体 I）。</p></div>
+<div class="figure-card"><img src="assets/30-thiolase-mechanism.webp" alt="β-酮脂酰CoA硫解酶利用活性位点半胱氨酸行共价催化与逆向Claisen裂解的反应机理"><p>硫解酶的共价夹击：酶表面 Cys-SH 先将长链头抓稳吐出 1 枚稳定共振的乙酰 CoA 碳负离子/乙酰 CoA，随后游离 CoA 接盘收尾。</p></div>
+<p>以自然界最典型的 16 碳饱和脂肪酸<strong>棕榈酸（Palmitate, C16:0）</strong>为例，共经历 <strong>7 轮</strong> β-氧化（因为最后第 7 轮劈开 C₄ 直接产下两颗乙酰 CoA），总共生成 <strong>8 Acetyl-CoA + 7 FADH₂ + 7 NADH</strong>。全部转送 TCA（8 × 10 = 80 ATP）与呼吸链（7 × 1.5 + 7 × 2.5 = 28 ATP）共计毛产 <strong>108 ATP</strong>；别忘减去外膜活化消耗的那等同 2 个高能键的成本，最终每一分子棕榈酸完全燃烧净获 <strong>106 分子 ATP</strong>！（比同等分子质量甚至双倍以上碳数的两颗葡萄糖 2×32 = 64 ATP 丰厚得多，并且脂滴无须携带沉重结合水！）</p>
+<div class="figure-card"><img src="assets/30-palmitate-atp-table.webp" alt="1分子棕榈酰CoA经过7轮β-氧化及8轮TCA完全氧化共计产生108 ATP减2得106 ATP明细表"><p>棕榈酸精算全票单（表内为从已活化棕榈酰 CoA 起步所获 108 ATP，扣除起初外膜激活步 ATP → AMP + PPᵢ 等效 2~P 后，棕榈酸净账精准定格于 <strong>106 ATP</strong>）。</p></div>
+
+<div class="biochem-lab" data-biochem-lab="fa-metabolism-lab"></div>
+</section>
+
+<section>
+<h2 id="beta-ox-variants">3. 不饱和、奇数碳、支链植烷酸的 α-氧化与过氧化物酶体特化路径</h2>
+<p>天然膳食油脂与生物膜脂往往带着顺式双键、奇数碳链、β-位阻甲基乃至 24–26 碳超长链，如果硬套经典四步必将半途卡死——进化为此添装了五套特种救援工具：</p>
+<div class="figure-card"><img src="assets/30-beta-ox-challenges.webp" alt="面临单不饱和、多不饱和、奇数碳、支链植烷酸和超长链五类特殊脂肪酸的β-氧化阻碍"><p>五大结构异类难题：顺式 Δ³ 双键阻挡水合与脱氢、共轭 Δ²/Δ⁴ 双键卡壳、3C 尾端、β-碳甲基阻断，以及无法钻进肉碱穿梭的极长链。</p></div>
+<ul>
+<li><strong>单不饱和脂肪酸（如油酸 C18:1 Δ⁹）</strong>：正常走 3 轮 β-氧化削掉 6 个碳后，遗留的 12C 中间体顺式双键恰好落在 <strong>cis-Δ³-十二碳烯酰 CoA</strong> 位置！脂酰 CoA 脱氢酶既不能给它压反式 Δ² 双键，水合酶也不认 cis-Δ³。此时只需要 1 枚<strong>烯酰 CoA 异构酶（Enoyl-CoA isomerase）</strong>无须任何辅因子把 cis-Δ³ 扭转并移位成天然的 <strong>trans-Δ²</strong> 构型，即刻无缝跳过第一步直接喂给水合酶继续燃烧。（少产 1 次 FADH₂，净减 1.5 ATP）。</li>
+<li><strong>多不饱和脂肪酸（如亚油酸 C18:2 Δ⁹,¹²）</strong>：同样走 3 轮遇到 cis-Δ³ cis-Δ⁶，由烯酰 CoA 异构酶摆平前者变成 trans-Δ² cis-Δ⁶ 后多烧一轮半停在 <strong>trans-Δ² cis-Δ⁴</strong> 僵局。救援酶<strong>2,4-二烯酰 CoA 还原酶（2,4-dienoyl-CoA reductase）</strong>消耗 1 分子 <strong>NADPH</strong> 将这组共轭双键还原成单双键 trans-Δ³，再经异构酶顺手搬入常规路径！</li>
+<li><strong>奇数碳脂肪酸</strong>：烧到底必然留下一颗 3 碳残片<strong>丙酰 CoA（Propionyl-CoA）</strong>。它经三步精巧拼图步入 TCA：①<strong>丙酰 CoA 羧化酶</strong>（依赖生物素 Vit B₇ 与 1 ATP）加羧基成 D-甲基丙二酰 CoA；②<strong>差向异构酶</strong>翻转为 L-构型；③<strong>甲基丙二酰 CoA 变位酶</strong>以<strong>维生素 B₁₂（钴胺素辅酶，5′-脱氧腺苷钴胺素）</strong>借自由基重排罕见地将一整个羰基-SCoA 基团与氢互换位置，变成标准的 TCA 成员<strong>琥珀酰 CoA（Succinyl-CoA）</strong>！因此奇数碳脂肪酸最后 3 个碳能真正绕成 OAA 并投入糖异生净产糖（这也是人类恶补 Vit B₁₂ 缺乏引起甲基丙二酸尿症的核心原因）。</li>
+<li><strong>β-位甲基支链（植烷酸 Phytanic acid）：α-氧化</strong>。叶绿素植醇侧链衍生来的植烷酸在 β-碳位就横着一粒甲基挡路（既无法脱氢又不能硫解出乙酰 CoA）。细胞只得先借驻留过氧化物酶体的<strong>α-氧化（α-oxidation）</strong>机制：先活化为植烷酰 CoA，在 α-位羟化（依赖 α-KG、O₂、Fe²⁺ 与抗坏血酸），再裂解脱下一碳分子甲酰 CoA（终变成 CO₂），把整体向后挪开 1 格化成 <strong>降植烷酸（Pristanic acid）</strong>——这下甲基安分地躺在了 α-位，随后便可轮番削下丙酰 CoA 与乙酰 CoA 交错奔往末尾。该通道缺损引起植烷酸在中枢神经蓄积致命性周围神经病变即<strong>Refsum 病</strong>（须戒食绿色乳制品及反刍肉类）。</li>
+<li><strong>超长链脂肪酸（VLCFA，&ge;22C）与 ω-氧化</strong>：线粒体肉碱穿梭对超长碳链无能为力。VLCFA 先经由 ABC 转运蛋白 <strong>ABCD1</strong> 运入<strong>过氧化物酶体（peroxisome）</strong>做前期短缩氧化（其突变致剧烈髓鞘脱失的<strong>肾上腺脑白质营养不良 ALD</strong>，“罗伦佐的油”即典出于此）。不同于线粒体，过氧化物酶体第一步由 <strong>脂酰 CoA 氧化酶（Acyl-CoA oxidase）</strong>直接把 FADH₂ 电子扔给氧气生成剧毒 <strong>H₂O₂</strong>（不产任何 ATP！全化作热量再由过氧化氢酶分解），把脂肪削短为中链辛酰 CoA 后再转回线粒体精细收割 ATP。万一 β-氧化严重受堵，肝内质网还会启动次要的细胞色素 P450 依赖性 <strong>ω-氧化</strong>，从最末端疏水 ω-甲基碳一步步氧化成水溶性二羧酸随尿排出止损。</li>
+</ul>
+<div class="figure-card"><img src="assets/30-monounsat-isomerase.webp" alt="油酰CoA经3轮β-氧化卡在cis-Δ3烯酰CoA时，由烯酰CoA异构酶直接转为trans-Δ2绕过水合脱氢障碍"><p>单不饱和油脂绕弯逻辑：烯酰 CoA 异构酶一步将 cis-Δ³ 转成天然水合酶底物 trans-Δ² 构型，不需再耗额外能量即重新融入主流螺旋。</p></div>
+<div class="figure-card"><img src="assets/30-propionyl-to-succinyl.webp" alt="奇数碳结尾产下的丙酰CoA耗费ATP经生物素羧化、消旋异构和维生素B12变位重排进入琥珀酰CoA"><p>3-碳尾片升华进入 TCA：从丙酰 CoA 到琥珀酰 CoA 的三步接力串联起生物素（Vit B₇）与罕见的腺苷钴胺素（Vit B₁₂）自由基重排化学。</p></div>
+<div class="figure-card"><img src="assets/30-coenzyme-b12-rearr.webp" alt="辅酶B12介导的L-甲基丙二酰CoA变位酶将羰基SCoA与相邻碳上氢原子互换位置变成琥珀酰CoA"><p>Co–C 共价有机金属键的传奇：辅酶 B₁₂ 同裂产生腺苷自由基，完成分子内几乎不可想象的 C–C 骨架 1,2-重排，瞬间挽回珍贵三碳。</p></div>
+<div class="figure-card"><img src="assets/30-phytanic-alpha-ox.webp" alt="过氧化物酶体植烷酸α-氧化pathway：脱去C1甲酰CoA得到α位甲基的降植烷酸以开启正常β-氧化"><p>α-氧化避障战术：斩去 C₁ 羧基端平移整个碳号坐标，让讨厌的 β-甲基乖乖退位为不碍事的 α-甲基。</p></div>
+<div class="figure-card"><img src="assets/30-peroxisome-vs-mito.webp" alt="线粒体高效收割FADH2 ATP对比过氧化物酶体将电子交O2生成H2O2只切短超长链"><p>双细胞器分工：线粒体追求极限能源榨取，过氧化物酶体舍弃 FADH₂ 能源直接连 O₂ 泄热，专为啃碎顽固的 24–26C 超长碳链并打包送回线粒体。</p></div>
+</section>
+
+<section>
+<h2 id="ketone-bodies">4. 酮体代谢：肝脏向大脑与心肌出口的“水溶性微型脂酰燃料”</h2>
+<p>饥饿或碳水极度匮乏时，全身脂解掀起狂潮涌入肝脏线粒体，生成铺天盖地的乙酰 CoA——但因为此时肝脏正在全力借用草酰乙酸（OAA）向糖异生制造葡萄糖喂养红细胞，TCA 循环严重缺乏 OAA 导致海量乙酰 CoA 无处消化！为了释放宝贵的 CoA-SH 维系脂肪酸氧化不停转，并把“不能穿透血脑屏障的油腻长链脂肪”改制成“极其水溶、畅通穿过血脑屏障且可即刻入脑替代葡萄糖的燃料”，肝细胞线粒体基质独自挑起了<strong>生酮（ketogenesis）</strong>大任：</p>
+<ol>
+<li><strong>生酮三步曲（唯独肝基质富含 HMG-CoA 裂解酶，肝自身却缺少酮体活化酶 SCOT，故绝对“只产不吃”避免内耗！）</strong>：两分子乙酰 CoA 由硫解酶逆向缩合生成乙酰乙酰 CoA；接着<strong>线粒体 HMG-CoA 合酶</strong>引入第三分子乙酰 CoA 制得 <strong>β-羟-β-甲基戊二酰 CoA（HMG-CoA）</strong>（注意此步结构正像胞质胆固醇合成的起跑，却分驻两个不相往来的细胞器！）；随后 <strong>HMG-CoA 裂解酶</strong>直接将其劈出 1 分子<strong>乙酰乙酸（Acetoacetate）</strong>和 1 分子乙酰 CoA。大部分乙酰乙酸随即被基质内的 NADH 还原成更加稳定且顺带额外输送一份还原当量的 <strong>D-β-羟丁酸（D-β-hydroxybutyrate）</strong>入血；另有微量非酶法自发脱羧产物<strong>丙酮（Acetone）</strong>挥发经肺呼出（正是糖尿病酮症酸中毒患者的经典烂苹果甜香呼气味！）。</li>
+<li><strong>肝外耗酮（Ketolysis，脑/心肌/骨骼肌线粒体高效接盘）</strong>：D-β-羟丁酸入血进入大脑神经元与心肌后氧化回乙酰乙酸并白赚 1 NADH；随后利用肝外特有的<strong>β-酮脂酰 CoA 转移酶（SCOT / 琥珀酰 CoA:乙酰乙酸转移酶）</strong>直接从 TCA 循环中间体琥珀酰 CoA 白白“偷走”一枚高能 CoA 硫酯变成乙酰乙酰 CoA（虽然跳过一次基质底物水平磷酸化省了 1 GTP，却一举省却活化消耗 ATP 的代价），最后硫解劈出 2 分子乙酰 CoA 轰入 TCA 烧尽。长期绝食第 3 周，大脑竟有高达 70% 的 ATP 全靠 β-羟丁酸供血，使肌肉蛋白质免于过早拆解崩溃！</li>
+</ol>
+<div class="figure-card"><img src="assets/30-ketogenesis-path.webp" alt="肝细胞线粒体内两分子乙酰CoA缩合为乙酰乙酰CoA、HMG-CoA并由HMG-CoA裂解酶释放乙酰乙酸和β-羟丁酸"><p>肝基质生酮工厂：借逆硫解与 HMG-CoA 裂解迅速回收珍贵的 CoA-SH，顺势打包极高水溶性的乙酰乙酸与 β-羟丁酸入血发往全脑与心肌。</p></div>
+<div class="figure-card"><img src="assets/30-ketolysis-extrahepatic.webp" alt="肝外组织线粒体将D-β-羟丁酸氧化回乙酰乙酸并借SCOT从琥珀酰CoA交换得CoA裂解入TCA"><p>肝外极简烧酮：肝脏唯独缺表达 SCOT 酶，保证了生出的水溶性燃料绝不被肝脏自家白吃掉，100% 出口外援大脑及心肌。</p></div>
+<p>然而在未受控制的 <strong>I 型糖尿病（“富足中的细胞饥饿”）</strong> 中，体内彻底缺乏胰岛素信号，细胞拿不到血里满满的葡萄糖，误判全身饥荒，于是狂拆脂肪且肝内 OAA 被强行榨向糖异生；天量脂肪涌入肝线粒体引发暴走级酮体生成，血液酸性酮体浓度远超肾糖阈与肌肉消耗极限，血浆 pH 急剧坠落——临床危症<strong>糖尿病酮症酸中毒（DKA）</strong>爆发。</p>
+</section>
+
+<section>
+<h2 id="fa-biosynthesis-reg">5. 脂肪酸从头合成：柠檬酸穿梭、ACC1 与巨型 FAS 合酶二聚体</h2>
+<p>遵循第十九章定下的铁律，合成饱满的棕榈酸（C16:0）绝不是在线粒体原地倒行 β-氧化，而是全面搬迁至<strong>细胞质（cytosol）</strong>另起炉灶，展现对称的化学镜像美学：</p>
+<div class="figure-card"><img src="assets/30-ox-vs-synth-compare.webp" alt="脂肪酸β-氧化（线粒体、CoA载体、FAD/NAD+氧化）与胞质合成（ACP载体、NADPH还原、丙二酸单酰CoA驱策）完整对称比较图"><p>对称而决不重合的正反途径：从线粒体搬到胞质、小分子 CoA 换为蛋白 ACP、NADH/FADH₂ 换为 NADPH 还原力、中间物由 L-异构变成 D-β-羟脂酰，并用碳水化合物脱羧的强热力学爆发驱动碳链延长。</p></div>
+<ul>
+<li><strong>乙酰 CoA 出膜与 NADPH 筹措——柠檬酸–丙酮酸穿梭（Citrate–malate–pyruvate shuttle）</strong>：糖酵解及氨基酸降解生成的乙酰 CoA 均被困在线粒体基质里。饱食高能量状态下线粒体内 ATP 和 NADH 暴涨抑死异柠檬酸脱氢酶，堆积起来的<strong>柠檬酸（Citrate）</strong>透过三羧酸转运体逃进胞质！接着胞质高丰度的 <strong>ATP–柠檬酸裂解酶（ACL）</strong>耗费 1 ATP 把柠檬酸还原拆出珍贵的胞质 <strong>乙酰 CoA</strong> 与草酰乙酸；草酰乙酸还原成苹果酸后有两种归路，其重中之重即在胞质受<strong>苹果酸酶（Malic enzyme）</strong>氧化脱羧变成丙酮酸顺路回流线粒体——并且每转一圈白净产 <strong>1 分子胞质 NADPH</strong>！（每合成 1 棕榈酸所需 14 NADPH 里有约 8 枚直接出自这条穿梭循环，其余 6 枚由磷酸戊糖途径补齐！）</li>
+<li><strong>不可逆限速总闸——乙酰 CoA 羧化酶（ACC）</strong>：为何细胞不拿两分子乙酰 CoA 直接拼碳链？因为普通硫酯双乙酰缩合（逆硫解）自由能极微弱甚至略微吸能！细胞的天才解法是先耗费 1 分子 ATP 把乙酰 CoA 接上一枚碳酸氢根变成高能易脱羧的<strong>丙二酸单酰 CoA（Malonyl-CoA）</strong>：由结合 <strong>生物素（Biotin）</strong>的磷酸化-长链摆臂多肽（哺乳动物 ACC1 单链融合生物素羧化酶 BC、生物素羧基载体蛋白 BCCP 与转羧酶 CT 三大功能域，用长约 1.4 nm 柔性赖氨酸生物素臂将活性羧基来回递交）。日后延长每加 2 碳时瞬间甩飞那颗 CO₂，就等同当场引爆“脱羧热力学炸弹”推动碳–碳成键彻底单向向前。</li>
+<li><strong>巨型多酶装配——哺乳动物脂肪酸合酶（FAS I 型二聚体）与磷酸泛酰巯基乙胺摆臂</strong>：区别于大肠杆菌里各自散落的七个独立小酶和自由游走的 77 残基酰基载体蛋白（ACP），动物体内竟将全部七大催化活性域融合在两条头尾反向并联的巨型 250 kDa 同一多肽链上组成高效“流水线化工厂二聚体”。无论是独立小蛋白 ACP 还是 FAS 自带的 ACP 结构域，其核心伸出的“机械长爪”与辅酶 CoA 竟拥有一模一样的活性终端基团——<strong>4′-磷酸泛酰巯基乙胺（phosphopantetheine）</strong>！</li>
+</ul>
+<div class="figure-card"><img src="assets/30-citrate-malate-shuttle.webp" alt="线粒体基质柠檬酸穿入胞质被ACL分解成乙酰CoA供脂合成，同时经苹果酸酶产生大量还原力NADPH回送丙酮酸"><p>碳架带还原力一并偷渡：胞质柠檬酸经 ACL 交付造脂用乙酰 CoA，随后草酰乙酸→苹果酸→丙酮酸不仅完成草酰乙酸碳归还，苹果酸酶还贡献了超过半数造脂刚需的 NADPH。</p></div>
+<div class="figure-card"><img src="assets/30-acc-biotin-arm.webp" alt="乙酰CoA羧化酶ACC的生物素长臂在羧化位点抓起CO2后摆动递交给转羧化位点上的乙酰CoA生成丙二酸单酰CoA"><p>ACC 生物素摆臂摆渡机制：左侧 BC 域耗 1 ATP 让 HCO₃⁻ 与生物素环缩合成羧基生物素，随后长长柔性长臂像吊车般摆到右侧 CT 域把羧基塞进乙酰 CoA。</p></div>
+<div class="figure-card"><img src="assets/30-acp-vs-coa.webp" alt="酰基载体蛋白ACP的丝氨酸结合磷酸泛酰巯基乙胺与游离CoA腺苷二磷酸结构的精准同源对比"><p>异曲同工的双生“长臂”：ACP 只是把 CoA 最末端那个笨重 ADP 换成了连接自身 Ser 残基的骨架蛋白，两端负责挑担碳链的终端硫基长臂分毫不差。</p></div>
+<div class="figure-card"><img src="assets/30-fas-dimer-arch.webp" alt="哺乳动物FAS同源二聚体X型三维构象与三大功能域分布：底物装卸缩合域1、三步还原域2、产物硫酯释放域3"><p>高集成精密机床 FAS 二聚体：两条对称蛋白呈 X 型反平行紧密咬合，各自 ACP 长臂交叉穿梭于两侧 KS 缩合位点及三连还原域之间完成全自动碳链编织。</p></div>
+<p>FAS 工厂共历 7 轮完全相同的缩合-还原循环制造 16 碳饱和脂肪酸棕榈酸：首先由乙酰转移酶（AT）和丙二酸单酰转移酶（MT）上料并把起始乙酰基稳挂在 β-酮脂酰合酶（KS）活性位点半胱氨酸上，再由 ACP-丙二酸单酰上的碳攻击并强力甩飞 CO₂（<strong>第 1–3 步</strong>）；紧跟着连续三步还原消去：<strong>β-酮脂酰 ACP 还原酶（KR，耗 1 NADPH 得 D-构型）→ 脱水酶（DH）→ 烯酰 ACP 还原酶（ER，再耗 1 NADPH）</strong>（<strong>第 4–6 步</strong>），使 2 碳酮基完美抹平成完全饱和亚甲基链！长到 16:0 长度后，<strong>硫酯酶（TE）</strong>量尺精准停机切下释放棕榈酸。故从 8 份乙酰 CoA 出发造 1 分子棕榈酸的总配平化学式为：</p>
+<div class="formula">8 Acetyl-CoA + 7 ATP + 14 NADPH + 14 H⁺ ⟶ Palmitate (C16:0) + 8 CoA-SH + 7 ADP + 7 Pᵢ + 14 NADP⁺ + 6 H₂O</div>
+<div class="figure-card"><img src="assets/30-fas-steps-1-3.webp" alt="FAS合酶前三步反应：乙酰基与丙二酸单酰基依次装载至Cys和ACP泛酰臂并借CO2脱去缩合生成4碳乙酰乙酰-ACP"><p>装配起点（第 1–3 步）：KS 上的乙酰头与 ACP 上的丙二酸单酰交会，脱羧驱动瞬间筑出四碳链，随后那颗碳号原属于丙二酸单酰的新 CO₂ 原样飞回溶液不留痕。</p></div>
+<div class="figure-card"><img src="assets/30-fas-steps-4-6.webp" alt="FAS合酶第4到6步反应：顺次完成NADPH还原、脱水成双键和第二次NADPH还原将羰基化为亚甲基"><p>三连还原清障（第 4–6 步）：两份高能胞质 NADPH 接力将 β-酮基一路抹平压成完全饱满的亚甲基链段，之后再循环交接延长。</p></div>
+<p>若要将 16:0 棕榈酸继续延展为 C18 硬脂酸或更长脂肪酸，及引入顺式双键，则需要移步至<strong>内质网膜延长酶与去饱和酶（Desaturase）系</strong>（或线粒体内依靠逆 β-氧化途径使用 NADPH）。需要注意至关重要的人类营养限制：哺乳动物细胞内质网的去饱和酶至多只能在距离羧基端 Δ⁹ 及靠前的碳位（Δ⁴、Δ⁵、Δ⁶、Δ⁹）插入双键，<strong>绝对无法在 Δ⁹ 以外靠近疏水 ω-甲基末端的碳链位置（如 Δ¹² 或 Δ¹⁵）压入双键</strong>！因此含有 ω-6 双键的<strong>亚油酸（Linoleate, 18:2 cis-Δ⁹,¹²）</strong>与含有 ω-3 双键的<strong>α-亚麻酸（α-Linolenate, 18:3 cis-Δ⁹,¹²,¹⁵）</strong>在医学营养上并称为人类不可替代的<strong>必需脂肪酸（Essential fatty acids）</strong>，更是合成花生四烯酸（20:4）和前列腺素、白三烯等局部信号媒质不可或缺的唯一源头。</p>
+<div class="figure-card"><img src="assets/30-elongation-desaturation.webp" alt="由16:0棕榈酸经内质网延长酶和去饱和酶分化产生ω-9油酸以及人体无法从头合成必须膳食摄取的亚油酸和花生四烯酸"><p>延长与去饱和分叉：人类有能力自己合成 18:1 油酸，但唯独缺少植物专属的 Δ¹² 与 Δ¹⁵ 去饱和酶，使 ω-6 亚油酸和 ω-3 α-亚麻酸沦为硬性膳食必需脂。</p></div>
+<p>如何保证胞质里刚耗费海量 ATP 与 NADPH 造出的新脂肪不会立即转头被线粒体吸入烧光？这全靠细胞对 <strong>ACC1（负责脂肪合成组织如肝与脂肪）及 ACC2（专驻心肌和骨骼肌线粒体外表面调控氧化）</strong>与 <strong>CPT-I</strong> 进行精准的双向互锁联动控制：</p>
+<ul>
+<li><strong>短时化学变构与聚散开关</strong>：当胞质能量丰沛、大量乙酰 CoA 出逃化作 <strong>柠檬酸（Citrate）</strong>时，柠檬酸直接促进未磷酸化的 ACC1 单体聚合成长达数百纳米的超级高活性纤维长丝（filamentous polymer）；反之，合成终点积累下来的多余<strong>棕榈酰 CoA（Palmitoyl-CoA）</strong>立刻负反馈强迫长丝拆散回单体熄火，并且饱食产生的中间产物<strong>丙二酸单酰 CoA 直接锁死 CPT-I</strong> 严禁新生脂肪流进线粒体燃烧！</li>
+<li><strong>全细胞激素与能量磷酸开关（PKA &amp; AMPK）</strong>：饥饿或肾上腺素狂飙时，<strong>PKA</strong> 以及低能传感器 <strong>AMPK</strong> 联手磷酸化修饰 ACC1/ACC2——即使微有柠檬酸存在也令长丝彻底解聚失活！丙二酸单酰 CoA 池迅速枯竭归零，于是 CPT-I 如释重负瞬间开闸，脂酰肉碱蜂拥冲入线粒体大口燃烧供能，同步全关胞质高耗能的脂质合成；而饱餐后高胰岛素激活蛋白磷酸酶 2A（PP2A）拔去 ACC1 磷酸基团，使整个代谢风向标即刻翻转为储油蓄能！</li>
+</ul>
+<div class="figure-card"><img src="assets/30-acc1-regulation.webp" alt="ACC1在去磷酸化激活长丝聚集态受柠檬酸推动，经激酶AMPK或PKA磷酸化后退化为失活单体状态"><p>ACC1 双重锁门机制：PP2A 拔除磷酸根并结合富余柠檬酸组装成高活性长链纤维；一旦能量跌破红线，AMPK/PKA 打上磷酸根彻底打散多聚体关停制造并放行氧化。</p></div>
+
+<div class="compare-table-wrap"><table class="compare-table">
+<thead><tr><th>代谢核心模块</th><th>催化定位与主要辅因子</th><th>关键限速/特异酶与核心能量/调控规律</th></tr></thead>
+<tbody>
+<tr><td><b>长链脂酰活化与穿梭</b></td><td>外膜激活；线粒体外膜/内膜穿膜</td><td>Acyl-CoA 合成酶（净耗 2~P）；CPT-I 为总限速关，受胞质丙二酸单酰 CoA 强力封锁</td></tr>
+<tr><td><b>饱和 FA β-氧化</b></td><td>线粒体基质；FAD、H₂O、NAD⁺、CoA</td><td>7 轮切 C16 生成 8 AcCoA + 7 FADH₂ + 7 NADH，扣除活化净产 <strong>106 ATP</strong></td></tr>
+<tr><td><b>非标准 FA 修整氧化</b></td><td>基质（不饱和/奇碳）或过氧化物酶体（α/VLCFA）</td><td>顺Δ³ 烯酰 CoA 异构酶；2,4-二烯酰 CoA 还原酶；奇碳→丙酰 CoA 依赖 Vit B₇+B₁₂；植烷酸α-氧化；VLCFA ABCD1</td></tr>
+<tr><td><b>酮体输出与利用</b></td><td>仅肝基质合成；仅肝外线粒体（脑/心/肌）燃烧</td><td>肝缺 SCOT 防止内耗；酮体可过血脑屏障；I型糖尿病 OAA 枯竭致酮体暴走引发 DKA</td></tr>
+<tr><td><b>胞质脂肪酸从头合成</b></td><td>胞质；柠檬酸穿梭传质兼产 NADPH；FAS二聚体</td><td>ACC1 为限速关（柠檬酸促进聚合，AMPK/PKA 磷酸化+棕榈酰 CoA 解聚关闭）；人体不能插 Δ¹²/Δ¹⁵ 双键</td></tr>
+</tbody></table></div>
+</section>
+
+<section class="next-step">
+<p class="eyebrow">CONTINUITY</p>
+<h2>知识衔接与巩固</h2>
+<p>梳理完本章代谢机理、反应路线图与对照总表后，建议立刻完成章节测验核验掌握度。</p>
+<a class="primary" href="chapter-31.html">进入第31章 →</a>
+</section>
+<section id="chapter-quiz">
+<h2>章节测验</h2>
+<p><a href="https://quiz.chemistryatlas.xyz/index.html?quiz=BIOC-L30">第30章测验：脂肪酸氧化与合成（22题） →</a></p>
+<p>涵盖代谢步序推导、热力学与穿梭定量计算、病理/毒理机理分析及激素调控，交卷即附详尽逐题解析。</p>
+</section>
+</main>
+<script src="script.js"></script>
+<script src="biochem-labs.js"></script>
+</body>
+</html>

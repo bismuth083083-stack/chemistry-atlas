@@ -509,6 +509,114 @@
     render();
   }
 
+  // 10. Chapter 30: Fatty Acid Beta-Oxidation ATP Calculator & CPT-I/ACC Switch
+  function mountFAMetabolism(host) {
+    const CHAINS = {
+      c12: { name: '月桂酸 C12:0', c: 12, odd: false },
+      c14: { name: '肉豆蔻酸 C14:0', c: 14, odd: false },
+      c16: { name: '棕榈酸 C16:0（经典教材标杆）', c: 16, odd: false },
+      c18: { name: '硬脂酸 C18:0', c: 18, odd: false },
+      c17: { name: '十七烷酸 C17:0（奇数碳特例）', c: 17, odd: true }
+    };
+    const STATES = {
+      fasted: { label: '饥饿/运动（胰高血糖素↑ → AMPK 激活）', desc: 'AMPK 磷酸化解聚失活 <strong>ACC1/ACC2</strong> → 胞质丙二酸单酰 CoA 骤降 → 解除对线粒体外膜 <strong>CPT-I</strong> 的别构刹车，脂酰肉碱大量涌入基质燃烧产能并供肝生酮。' },
+      fed: { label: '饱餐高糖（胰岛素↑ / 柠檬酸↑ → PP2A 激活）', desc: '柠檬酸促进去磷酸化 <strong>ACC1 聚合</strong>生成大量<strong>丙二酸单酰 CoA</strong>（脂肪酸合成直接原料），后者强力变构锁定 <strong>CPT-I</strong> 关死线粒体入口，防止“刚合成的新脂肪立刻在楼下烧掉”。' }
+    };
+    host.innerHTML = `<div class="lab-head"><h3>交互脂肪酸能量与互锁开关模拟器：从碳链计算 ATP 到饥饿/饱餐切换</h3><span>LIPID BIOENERGETICS</span></div>
+      <div class="lab-tabs" data-chains>${Object.entries(CHAINS).map(([k, v], i) => `<button class="lab-btn ${i === 0 ? 'active' : ''}" data-c="${k}">${v.name.split('（')[0]}</button>`).join('')}</div>
+      <div class="lab-tabs" style="margin-top:6px" data-states>${Object.entries(STATES).map(([k, v], i) => `<button class="lab-btn ${i === 0 ? 'active' : ''}" data-s="${k}">${v.label.split('（')[0]}</button>`).join('')}</div>
+      <div class="lab-readout" data-out></div>
+      <div class="lab-note" data-note></div>`;
+    let curC = 'c16', curS = 'fasted';
+    function render() {
+      host.querySelectorAll('[data-c]').forEach(b => b.classList.toggle('active', b.dataset.c === curC));
+      host.querySelectorAll('[data-s]').forEach(b => b.classList.toggle('active', b.dataset.s === curS));
+      const ch = CHAINS[curC];
+      let rounds, acCoa, propCoa = 0, fadh, nadh, extraPropAtp = 0;
+      if (!ch.odd) {
+        rounds = ch.c / 2 - 1;
+        acCoa = ch.c / 2;
+      } else {
+        rounds = (ch.c - 3) / 2;
+        acCoa = rounds;
+        propCoa = 1;
+        // Propionyl-CoA -> Succinyl-CoA costs 1 ATP (biotin carboxylase), then Succinyl-CoA -> OAA in TCA yields 1 GTP + 1 FADH2 + 1 NADH = 5 ATP -> net +4 ATP (plus further OAA/Pyr or +5-1=+4 vs acetyl-CoA? Strictly Propionyl->Succinyl->Malate->OAA = 1 GTP + 1.5 FADH2 + 2.5 NADH - 1 ATP = +4 ATP direct if OAA leaves/cataplerotic, or complete oxidation via PEP/PDH yields ~14 ATP)
+        extraPropAtp = 4;
+      }
+      fadh = rounds;
+      nadh = rounds;
+      const gross = fadh * 1.5 + nadh * 2.5 + acCoa * 10 + extraPropAtp;
+      const net = gross - 2; // ATP -> AMP + PPi consumes 2 high-energy ~P bonds
+      const synthMal = Math.floor(ch.c / 2) - 1;
+      const synthNadph = synthMal * 2;
+      host.querySelector('[data-out]').innerHTML = curS === 'fasted' ? `
+        <div class="lab-stat"><small>β-氧化循环轮数</small><strong>${rounds} 轮</strong></div>
+        <div class="lab-stat"><small>生成 Acetyl-CoA / 丙酰-CoA</small><strong>${acCoa} + ${propCoa}</strong></div>
+        <div class="lab-stat"><small>总还原辅酶 (FADH₂ / NADH)</small><strong>${fadh} / ${nadh}</strong></div>
+        <div class="lab-stat"><small>扣除活化 2~P 净产 ATP</small><strong style="color:var(--moss)">${net.toFixed(1)} ATP</strong></div>` : `
+        <div class="lab-stat"><small>胞质从头合成需丙二酸单酰 CoA</small><strong>${synthMal} 分子</strong></div>
+        <div class="lab-stat"><small>ACC1 消耗 ATP</small><strong>${synthMal} ATP</strong></div>
+        <div class="lab-stat"><small>FAS 双循环总耗 NADPH</small><strong>${synthNadph} NADPH</strong></div>
+        <div class="lab-stat"><small>CPT-I 穿梭状态</small><strong style="color:var(--rust)">Malonyl-CoA 闭锁</strong></div>`;
+      const extraOddNote = ch.odd ? ' 注意奇数碳末端残留 <strong>1 分子丙酰 CoA</strong>，经生物素依赖羧化及 <strong>Vit B₁₂ 甲基丙二酰 CoA 变位酶</strong>重排为琥珀酰 CoA 补入 TCA（也是偶奇脂肪酸中唯一可贡献糖异生净碳的支链！）。' : '';
+      host.querySelector('[data-note]').innerHTML = `<strong>${ch.name} · ${STATES[curS].label}：</strong>${STATES[curS].desc}${curS === 'fasted' ? `（总产 ${gross.toFixed(1)} ATP，扣除活化步 ATP→AMP+PPᵢ 等效 2~P，净得 ${net.toFixed(1)} ATP）${extraOddNote}` : `（若以棕榈酸为例，共需 8 乙酰 CoA、7 ATP 与 14 NADPH；C18 及不饱和双键随后转往内质网/线粒体再加工）。`}`;
+    }
+    host.querySelectorAll('[data-c]').forEach(b => b.addEventListener('click', () => { curC = b.dataset.c; render(); }));
+    host.querySelectorAll('[data-s]').forEach(b => b.addEventListener('click', () => { curS = b.dataset.s; render(); }));
+    render();
+  }
+
+  // 11. Chapter 32/33: Urea Cycle & Nucleotide Salvage / Antimetabolite Explorer
+  function mountNitrogenNucleotide(host) {
+    const PANELS = {
+      urea: {
+        title: '尿素循环与双氨基酸穿梭净核算',
+        s1: ['2 个氮原子来源', '1 个来自游离 NH₄⁺ + 1 个来自天冬氨酸'],
+        s2: ['不可逆决速门卫', '线粒体基质 CPS-I（须 N-乙酰谷氨酸强制激活）'],
+        s3: ['表面耗能 / 净消耗', '表面 4 ~P（3 ATP） / 扣延胡索酸产 NADH 仅净耗 1.5 ~P'],
+        s4: ['临床急救关联', '任意酶遗传缺陷引发高氨血症脑病（可用苯甲酸/苯丁酸旁路排氨）'],
+        note: '<strong>精氨酸代琥珀酸–延胡索酸双循环：</strong>尿素循环胞质第 4 步（ASL）劈下的延胡索酸并非废物，经胞质/线粒体延胡索酸酶和苹果酸脱氢酶回转为草酰乙酸时顺带收割 <strong>1 NADH（≈ 2.5 ATP）</strong>，再转氨变回天冬氨酸送入下一轮循环，绝妙回收过半成本！'
+      },
+      rnr: {
+        title: '核糖核苷酸还原酶 (RNR) 四库平衡变构网',
+        s1: ['底物形态与催化机理', 'NDP → dNDP（利用 R2 亚基 Tyr• 自由基夺取 C3′ 氢）'],
+        s2: ['总活性开关位点 (A位)', 'ATP 开启总活性 ↑ ；过量 dATP 彻底关闸刹车 ↓'],
+        s3: ['底物特异性位点 (S位)', 'ATP→CDP/UDP；dTTP→GDP（停CDP/UDP）；dGTP→ADP'],
+        s4: ['直接临床靶向药', '羟基脲（Hydroxyurea）淬灭酪氨酰自由基阻断 DNA 复制'],
+        note: '<strong>自我均衡的逻辑美学：</strong>当胞内泛起过剩 dATP 时意味着所有脱氧库均已饱和或危及碱基错配突变，dATP 即刻结合总控 A 位关停 RNR；而 dTTP 累积则优先推升 dGTP 制造并关停嘧啶还原，保障 4 种 dNTP 严格等比例喂给 DNA 聚合酶。'
+      },
+      salvage: {
+        title: '嘌呤补救途径 (HGPRT) 与痛风/SCID 病理图谱',
+        s1: ['大脑与红细胞主力', '>90% 游离碱基靠 HGPRT / APRT + PRPP 回收'],
+        s2: ['HGPRT 彻底缺失', 'Lesch–Nyhan 综合征（高尿酸 + 自残神经行为异常）'],
+        s3: ['痛风抑制机制', '别嘌呤醇经黄嘌呤氧化酶转变为别黄嘌呤自杀锁定酶 Mo-中心'],
+        s4: ['ADA 缺陷重症免疫病', '腺苷脱氨酶缺失 → dATP 狂积毒杀 RNR 导致 T/B 淋巴细胞枯竭 (SCID)'],
+        note: '<strong>为何 ADA 缺陷偏偏毒杀 T 淋巴细胞？</strong>胸腺内未成熟 T 细胞激酶活性极高而核苷酸酶极低，无法降解堆积的脱氧腺苷，导致巨量 dATP 死锁 RNR 全面切断 DNA 合成（“泡泡男孩病”）。'
+      },
+      drugs: {
+        title: '经典抗癌与抗病毒抗代谢物靶点矩阵',
+        s1: ['6-巯基嘌呤 (6-MP)', '经 HGPRT 活化成单核苷酸，强力抑制 PRPP 酰胺转移酶首步限速关'],
+        s2: ['5-氟尿嘧啶 / FdUMP', '不可逆共价“自杀抑制”胸苷酸合酶（TS），彻底断绝 dTMP'],
+        s3: ['甲氨蝶呤 (MTX)', '紧咬二氢叶酸还原酶（DHFR）阻止 DHF 再生，饿死一碳单位池'],
+        s4: ['AZT 与阿昔洛韦', '分别依赖 HIV 逆转录酶缺 3′-校对及疱疹病毒 TK 磷酸化激活精准链终止'],
+        note: '<strong>选择性毒力的生化基石：</strong>肿瘤细胞与病毒感染细胞正在极速复制 DNA，对 dNTP/一碳叶酸流渴求度高出静止体细胞数十倍；其中阿昔洛韦仅由病毒自带的胸苷激酶（HSV-TK）高效启动磷酸化，从而高度放过健康宿主细胞。'
+      }
+    };
+    host.innerHTML = `<div class="lab-head"><h3>交互氮与核苷酸代谢临床靶点图谱：尿素循环、RNR变构与抗代谢药物</h3><span>NITROGEN &amp; NUCLEOTIDE LAB</span></div>
+      <div class="lab-tabs" data-tabs>${Object.entries(PANELS).map(([k, v], i) => `<button class="lab-btn ${i === 0 ? 'active' : ''}" data-p="${k}">${v.title.split(' ')[0]}</button>`).join('')}</div>
+      <div class="lab-readout" data-out></div>
+      <div class="lab-note" data-note></div>`;
+    let cur = 'urea';
+    function render() {
+      host.querySelectorAll('[data-p]').forEach(b => b.classList.toggle('active', b.dataset.p === cur));
+      const P = PANELS[cur];
+      host.querySelector('[data-out]').innerHTML = [P.s1, P.s2, P.s3, P.s4].map(([k, v]) => `<div class="lab-stat"><small>${k}</small><strong>${v}</strong></div>`).join('');
+      host.querySelector('[data-note]').innerHTML = P.note;
+    }
+    host.querySelectorAll('[data-p]').forEach(b => b.addEventListener('click', () => { cur = b.dataset.p; render(); }));
+    render();
+  }
+
   document.querySelectorAll('[data-biochem-lab]').forEach(host => {
     const kind = host.getAttribute('data-biochem-lab');
     if (kind === 'aa-titration') mountAATitration(host);
@@ -520,5 +628,7 @@
     else if (kind === 'bioenergetics-calc') mountBioenergetics(host);
     else if (kind === 'oxphos-etc') mountOxPhosETC(host);
     else if (kind === 'glycolysis-tca-atp') mountGlucoseATP(host);
+    else if (kind === 'fa-metabolism-lab') mountFAMetabolism(host);
+    else if (kind === 'nitrogen-nucleotide-lab') mountNitrogenNucleotide(host);
   });
 })();

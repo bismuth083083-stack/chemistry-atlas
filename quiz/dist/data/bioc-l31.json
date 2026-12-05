@@ -1,0 +1,632 @@
+{
+  "id": "BIOC-L31",
+  "title": "胆固醇代谢",
+  "description": "对应第31章笔记的22题练习：胆固醇合成四阶段及唯一碳源、HMG-CoA 还原酶与他汀靶点、五级脂蛋白与载脂蛋白分工、LDLR/PCSK9 机制、HDL 与 LCAT/ABCA1、SREBP-2/SCAP/Insig/S1P–S2P 调节。",
+  "subject": "biochemistry",
+  "chapter": "Chapter 31 · 胆固醇代谢",
+  "version": "1.0.0",
+  "totalPoints": 30,
+  "selection": {
+    "mode": "fixed"
+  },
+  "sources": [
+    {
+      "title": "胆固醇代谢 · Chemistry Atlas 笔记",
+      "url": "https://biochem.chemistryatlas.xyz/chapter-31.html",
+      "role": "章节知识体系"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "type": "single-choice",
+      "question": "27 碳的胆固醇分子四环母核及侧链上所有碳原子归根结底全部来自哪一种极其简单的 2 碳代谢前体？",
+      "points": 1,
+      "explanation": "放射性标记实验证明，所有 27 个碳原子悉数由两碳构件乙酰 CoA 拼合（经甲羟戊酸丢掉一个羧基碳生成 C₅ 异戊二烯）组装而成。",
+      "difficulty": "easy",
+      "tags": [
+        "碳源合成"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "丙酮酸"
+        },
+        {
+          "id": "B",
+          "text": "乙酰 CoA（Acetyl-CoA）"
+        },
+        {
+          "id": "C",
+          "text": "甘油"
+        },
+        {
+          "id": "D",
+          "text": "甲酸"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q002",
+      "type": "single-choice",
+      "question": "整个胆固醇从头生物合成途径中，既定居在光滑内质网膜、又是整个通路最重要且受他汀类降脂药竞争性封堵的不可逆限速步骤催化酶是？",
+      "points": 1,
+      "explanation": "HMGR 耗 2 NADPH 不可逆将 HMG-CoA 还原为甲羟戊酸；洛伐他汀、阿托伐他汀等精准模拟其过渡态结合。",
+      "difficulty": "easy",
+      "tags": [
+        "限速与药物"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "HMG-CoA 合酶"
+        },
+        {
+          "id": "B",
+          "text": "HMG-CoA 还原酶（HMGR）"
+        },
+        {
+          "id": "C",
+          "text": "角鲨烯合酶"
+        },
+        {
+          "id": "D",
+          "text": "甲羟戊酸激酶"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q003",
+      "type": "single-choice",
+      "question": "胆固醇合成第三阶段中，两分子 C₁₅ 法尼基焦磷酸（FPP）是如何与通常“头–尾”拼接截然相反地缩合成直链对称 30 碳角鲨烯（Squalene）的？",
+      "points": 1,
+      "explanation": "DMAPP→GPP→FPP 全是头-尾相连；最后两份 FPP 则是“头对头”正面对接建成 30 碳对称直链角鲨烯。",
+      "difficulty": "medium",
+      "tags": [
+        "异戊二烯缩合"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "在角鲨烯合酶催化下，以罕见的“头–头（Head-to-head）”对称缩合并消耗 NADPH 脱去 2 PPᵢ"
+        },
+        {
+          "id": "B",
+          "text": "头–尾依次再加两步 CO₂"
+        },
+        {
+          "id": "C",
+          "text": "先折环再拼在一起"
+        },
+        {
+          "id": "D",
+          "text": "靠自由基与葡萄糖直接缩合"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "q004",
+      "type": "single-choice",
+      "question": "30 碳线性角鲨烯变成首个经典四环甾核羊毛甾醇（Lanosterol）只需经历？",
+      "points": 2,
+      "explanation": "2,3-环氧角鲨烯单步串联阳离子环化是有机与生物化学中最具艺术感的分子折叠反应之一（需消耗 O₂）。",
+      "difficulty": "hard",
+      "tags": [
+        "关环机理"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "20 步逐个拆环再建环"
+        },
+        {
+          "id": "B",
+          "text": "先由单加氧酶打入 2,3-环氧键生成环氧角鲨烯，再由羊毛甾醇合酶一步协同串联拉链合拢 A/B/C/D 四环并伴有 1,2-重排"
+        },
+        {
+          "id": "C",
+          "text": "在线粒体由柠檬酸合酶拼装"
+        },
+        {
+          "id": "D",
+          "text": "完全不需要氧气分子参与"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q005",
+      "type": "single-choice",
+      "question": "由肝脏分泌、沿途被毛细血管 LPL 不断拔空三酰甘油后浓缩成富含胆固醇酯、且表面仅保留单拷贝哪种载脂蛋白以对接外周细胞受体的就是臭名昭著的 LDL？",
+      "points": 1,
+      "explanation": "VLDL 含 ApoB-100、C-II、E；随脂肪卸空变成 LDL 时唯余唯一一把开启细胞表面 LDLR 的密钥 ApoB-100。",
+      "difficulty": "easy",
+      "tags": [
+        "脂蛋白标识"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "ApoA-I"
+        },
+        {
+          "id": "B",
+          "text": "ApoB-48"
+        },
+        {
+          "id": "C",
+          "text": "ApoB-100"
+        },
+        {
+          "id": "D",
+          "text": "ApoC-II"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "q006",
+      "type": "single-choice",
+      "question": "目前临床极为强效的新型降脂靶向药靶点 PCSK9 之所以一旦活跃就会推高患者血清胆固醇水平，其精准分子病理作用机制是？",
+      "points": 2,
+      "explanation": "正常情况下 LDLR 在酸性内体放下 LDL 后独自循环回到膜面重复用上百趟；PCSK9 充当伴葬胶水令 LDLR 降解清零，故阻断 PCSK9 可大幅升高膜上 LDLR 清空血 LDL。",
+      "difficulty": "hard",
+      "tags": [
+        "PCSK9靶点"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "直接在线粒体抑制胆固醇转化为胆汁酸"
+        },
+        {
+          "id": "B",
+          "text": "分泌入血后咬住 LDL 受体（LDLR）共入内体，阻止受体脱钩回收并将其一并拖进溶酶体强行摧毁降量"
+        },
+        {
+          "id": "C",
+          "text": "把 HDL 转变为 VLDL"
+        },
+        {
+          "id": "D",
+          "text": "疯狂转录激活角鲨烯合酶"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q007",
+      "type": "single-choice",
+      "question": "发挥保护心血管“好胆固醇”作用的 HDL 在血管外周收集细胞多余游离胆固醇时，表面需要依靠哪个载脂蛋白激活血浆酯化酶 LCAT 把胆固醇封入核心？",
+      "points": 1,
+      "explanation": "ApoA-I 既对接外周 ABCA1 抽吸游离胆固醇，又激活 LCAT 将其转化成极度疏水的胆固醇酯沉入 HDL 球心。",
+      "difficulty": "medium",
+      "tags": [
+        "HDL逆向转运"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "ApoB-48"
+        },
+        {
+          "id": "B",
+          "text": "ApoA-I"
+        },
+        {
+          "id": "C",
+          "text": "ApoB-100"
+        },
+        {
+          "id": "D",
+          "text": "ApoD"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q008",
+      "type": "single-choice",
+      "question": "外周正常胞质与动脉内膜下层血管壁巨噬细胞在清除氧化修饰型 LDL（oxLDL）后演化为满腹油花的“泡沫细胞（Foam cells）”形成斑块，为什么此吞噬过程完全失控不会自我叫停？",
+      "points": 1,
+      "explanation": "正常细胞 LDLR 吃饱就借 SREBP-2 关闭门户；唯有清道夫受体来者不拒吃爆自己，在血管内膜铺下粥样硬化致命根源。",
+      "difficulty": "medium",
+      "tags": [
+        "动脉硬化病理"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "巨噬细胞的清道夫受体（Scavenger receptors）专吃修饰氧化态 LDL，且完全不受细胞内胆固醇反馈抑制而关闭"
+        },
+        {
+          "id": "B",
+          "text": "巨噬细胞缺乏所有溶酶体酶"
+        },
+        {
+          "id": "C",
+          "text": "巨噬细胞依靠细胞核直接复制 LDL"
+        },
+        {
+          "id": "D",
+          "text": "巨噬细胞拥有过多 PCSK9"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "q009",
+      "type": "single-choice",
+      "question": "人类细胞究竟主要依靠哪条通道才能彻底将体内的过量胆固醇甾体环“清出体外”，而不是将四环氧化成 CO₂ 烧掉？",
+      "points": 1,
+      "explanation": "胆固醇环极其稳定不能在动物体内氧化供能，全靠肝转化为水溶性胆汁酸排泄（降脂树脂正是绑定肠道胆汁酸阻其重吸收逼肝脏多耗胆固醇造胆汁！）。",
+      "difficulty": "easy",
+      "tags": [
+        "胆固醇归宿"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "在心肌由 β-氧化拆解四环为乙酰 CoA"
+        },
+        {
+          "id": "B",
+          "text": "哺乳动物无法打开/彻底降解胆固醇四环骨架；唯一净出口是在肝脏转为胆汁酸/胆汁盐或直接随胆汁排入肠道粪便排出"
+        },
+        {
+          "id": "C",
+          "text": "直接从肺随丙酮挥发"
+        },
+        {
+          "id": "D",
+          "text": "经肾小球大量以尿酸形态过滤"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q010",
+      "type": "single-choice",
+      "question": "细胞感受到内部胆固醇急剧枯竭（低胆固醇状态）时，转录调控因子 SREBP-2 如何得以摆脱内质网束缚进入细胞核打开 HMGR 与 LDLR 基因转录？",
+      "points": 2,
+      "explanation": "高胆固醇留守 ER（被 Insig 锁住）；低胆固醇解放 SCAP–SREBP-2 去高尔基体接受 S1P/S2P 连续两剪切才释放出进核转录因子。",
+      "difficulty": "hard",
+      "tags": [
+        "SREBP调控"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "SCAP 松脱内质网锚点蛋白 Insig → 护送 SREBP-2 移至高尔基体 → 依次经 S1P 和跨膜蛋白酶 S2P 两刀剪下核活性结构域进核激活"
+        },
+        {
+          "id": "B",
+          "text": "SREBP-2 直接在内质网被泛素蛋白酶体部分削切"
+        },
+        {
+          "id": "C",
+          "text": "AMPK 直接把 SREBP-2 磷酸化送入核孔"
+        },
+        {
+          "id": "D",
+          "text": "高浓度胆固醇强迫 SCAP 拖走 SREBP-2 往高尔基体"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "q011",
+      "type": "single-choice",
+      "question": "当胞内已经吞噬吸收了充足乃至过量游离胆固醇时，除却灭活 SREBP-2 与降解 HMGR 外，细胞利用哪把驻留内质网酶将其就地转化为完全惰性的油滴贮存，从而区分于血浆 HDL 上的 LCAT？",
+      "points": 1,
+      "explanation": "细胞内靠内质网 ACAT（耗脂酰 CoA）酯化入油滴；血浆 HDL 表面靠 LCAT（耗卵磷脂 PC）酯化入脂蛋白核心。",
+      "difficulty": "medium",
+      "tags": [
+        "ACAT vs LCAT"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "乙酰 CoA 羧化酶（ACC）"
+        },
+        {
+          "id": "B",
+          "text": "酰基 CoA:胆固醇酰基转移酶（ACAT，耗脂酰 CoA 成酯贮存）"
+        },
+        {
+          "id": "C",
+          "text": "卵磷脂胆固醇酰基转移酶（LCAT，血浆中借卵磷脂 sn-2 位脂肪酸成酯）"
+        },
+        {
+          "id": "D",
+          "text": "脂蛋白脂肪酶（LPL）"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q012",
+      "type": "single-choice",
+      "question": "除调节蛋白 SREBP-2/SCAP 外，HMG-CoA 还原酶（HMGR）本身也在数小时内借跨膜区哪一感应元件在固醇积聚时直接被泛素化送进蛋白酶体销毁？",
+      "points": 1,
+      "explanation": "HMGR 和 SCAP 共享同源的 5 次跨膜甾醇感应域（SSD），能直接感应膜胆固醇/羊毛甾醇升幅触发泛素蛋白酶体降解。",
+      "difficulty": "medium",
+      "tags": [
+        "受控蛋白降解"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "磷脂酶 C 域"
+        },
+        {
+          "id": "B",
+          "text": "跨膜甾醇感应域（Sterol-sensing domain, SSD，联合 Insig 与 E3 连接酶触发 ERAD 降解）"
+        },
+        {
+          "id": "C",
+          "text": "生物素摆臂域"
+        },
+        {
+          "id": "D",
+          "text": "锌指 DNA 结合域"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q013",
+      "type": "single-choice",
+      "question": "在短效（数分钟级）调节维度上，当细胞面临能源枯竭（AMP 升高）时，哪一激酶负责磷酸化并立即抑制高耗能的 HMG-CoA 还原酶停止造胆固醇？",
+      "points": 1,
+      "explanation": "“没电时不造奢侈膜甾醇”，AMPK 直接磷酸化打断 HMGR 活性（类似调控 ACC）。",
+      "difficulty": "easy",
+      "tags": [
+        "短效磷酸化调控"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "蛋白激酶 C（PKC）"
+        },
+        {
+          "id": "B",
+          "text": "AMP 活化蛋白激酶（AMPK）"
+        },
+        {
+          "id": "C",
+          "text": "酪氨酸激酶胰岛素受体"
+        },
+        {
+          "id": "D",
+          "text": "肌酸激酶"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q014",
+      "type": "single-choice",
+      "question": "下列血浆脂蛋白家族如果按照“直径由最大到最小、核心甘油三酯渐少而蛋白与密度由最小升至最大”的真实物理顺序排列，完全正确的是？",
+      "points": 1,
+      "explanation": "CM 体积最大脂比最高故密度最低（漂浮）；HDL 蛋白占比高达近 50% 体积最小故密度最高。",
+      "difficulty": "easy",
+      "tags": [
+        "脂蛋白分类"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "HDL < LDL < IDL < VLDL < 乳糜微粒 CM"
+        },
+        {
+          "id": "B",
+          "text": "乳糜微粒 CM → VLDL → IDL → LDL → HDL"
+        },
+        {
+          "id": "C",
+          "text": "VLDL → CM → HDL → LDL"
+        },
+        {
+          "id": "D",
+          "text": "LDL → IDL → VLDL → HDL → CM"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q015",
+      "type": "single-choice",
+      "question": "遗传性纯合子家族性高胆固醇血症（FH）患者从童年即饱受极度恶劣早发心肌梗死折磨，其最常见直接分子缺陷基因是？",
+      "points": 1,
+      "explanation": "因外周与肝脏无法借 LDLR 内吞移除血浆 LDL，血清胆固醇飙至常人 3–5 倍并在全身肌腱/冠状动脉猛聚黄色瘤与斑块。",
+      "difficulty": "medium",
+      "tags": [
+        "FH遗传病"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "缺乏载脂蛋白 ApoC-II"
+        },
+        {
+          "id": "B",
+          "text": "编码 LDL 受体（LDLR）基因功能丧失突变导致血中 LDL 完全无法正常内吞清除"
+        },
+        {
+          "id": "C",
+          "text": "体内不能合成胆固醇"
+        },
+        {
+          "id": "D",
+          "text": "高密度脂蛋白过多"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q016",
+      "type": "multiple-choice",
+      "question": "哺乳动物细胞一刻也离不开胆固醇核心生物学的四大不可或缺作用包含？",
+      "points": 2,
+      "explanation": "这四项正是体内需要辛勤合成并保存胆固醇的根本生理理由。",
+      "difficulty": "easy",
+      "tags": [
+        "胆固醇功能"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "调控质膜宽温区双层磷脂流动性（高温防液化、低温阻结板）"
+        },
+        {
+          "id": "B",
+          "text": "转化为乳化消化油脂必须的两亲性胆汁酸/胆汁盐"
+        },
+        {
+          "id": "C",
+          "text": "合成肾上腺皮质醇、醛固酮与男女全系列类固醇性激素的前体母核"
+        },
+        {
+          "id": "D",
+          "text": "皮肤在阳光紫外线作用下开环转为活性维生素 D₃ 前体"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "q017",
+      "type": "multiple-choice",
+      "question": "激活后的细胞异戊烯基焦磷酸（Δ³-IPP）不仅奔向角鲨烯造胆固醇，还是生物界广泛用来合成哪些极其重要非甾体生物活性分子的通用 5 碳构件？",
+      "points": 2,
+      "explanation": "生命界的类异戊二烯/萜类天然产物大家族皆自同一条 C₅ IPP 总库引出。",
+      "difficulty": "medium",
+      "tags": [
+        "异戊二烯分支"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "线粒体呼吸链脂溶性载体泛醌（CoQ）长侧链"
+        },
+        {
+          "id": "B",
+          "text": "脂溶性维生素 A、E 与 K"
+        },
+        {
+          "id": "C",
+          "text": "叶绿素分子的疏水植醇长尾巴"
+        },
+        {
+          "id": "D",
+          "text": "内质网 N-糖基化运载体多萜醇（Dolichol）"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "q018",
+      "type": "multiple-choice",
+      "question": "肝脏表达和调控胆固醇全盘平衡的逻辑中，下列哪些分子事件会导致细胞质膜最终展示**更多**活跃的 LDL 受体以大幅降血清 LDL-C？",
+      "points": 2,
+      "explanation": "他汀降内产诱发代偿性高表达 LDLR 吞噬血 LDL；抗 PCSK9 则延长每把 LDLR 寿命从而产生最强降脂协同！",
+      "difficulty": "hard",
+      "tags": [
+        "降脂药协同机理"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "服用他汀（抑制 HMGR）压低胞内新造胆固醇，激发 SREBP-2 入核同步大量转录 LDLR"
+        },
+        {
+          "id": "B",
+          "text": "注射阻断血液 PCSK9 的单抗或小核酸，防止 LDLR 在内体被拖进溶酶体销毁"
+        },
+        {
+          "id": "C",
+          "text": "高胆固醇饮食瞬间狂升胞内胆固醇抑制 SREBP-2"
+        },
+        {
+          "id": "D",
+          "text": "人为破坏溶酶体酸化环境使 LDLR 与 LDL 无法分离"
+        }
+      ],
+      "answers": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "q019",
+      "type": "true-false",
+      "question": "高密度脂蛋白（HDL）除了交由肝细胞内吞回收外，也能结合肝脏与肾上腺等类固醇合成活跃器官表面的 SR-BI 清道夫受体实现无需摧毁整个 HDL 颗粒的胆固醇酯选择性“卸货（partial transfer）”。",
+      "points": 1,
+      "explanation": "SR-BI 介导选择性脂质提取，掏出胆固醇酯后卸轻的空盘 HDL 可重新返航继续循环去收垃圾。",
+      "difficulty": "medium",
+      "tags": [
+        "HDL卸货机制"
+      ],
+      "answer": true
+    },
+    {
+      "id": "q020",
+      "type": "true-false",
+      "question": "相关调节因子 SREBP-1 主攻调节脂肪酸与甘油三酯合成基因群，而 SREBP-2 则专司胆固醇合成酶（如 HMGR）及 LDL 受体的基因表达稳态。",
+      "points": 1,
+      "explanation": "SREBP 家族亚型在脂质合成总控中清晰分工，且双双仰赖 SCAP-Insig 运送及 S1P/S2P 剪切。",
+      "difficulty": "easy",
+      "tags": [
+        "转录因子分工"
+      ],
+      "answer": true
+    },
+    {
+      "id": "q021",
+      "type": "fill-in-the-blank",
+      "question": "人体内 30 碳角鲨烯经过环氧化生成 2,3-环氧角鲨烯，再由羊毛甾醇合酶一步关环铸就含有四个稠合碳环的第一个甾体中间物称为____。",
+      "points": 2,
+      "explanation": "羊毛甾醇尚比胆固醇多出 3 个多余甲基，再历 19 步精剪成最终胆固醇。",
+      "difficulty": "medium",
+      "tags": [
+        "合成中间体"
+      ],
+      "answer": "羊毛甾醇",
+      "acceptableAnswers": [
+        "羊毛甾醇",
+        "lanosterol"
+      ]
+    },
+    {
+      "id": "q022",
+      "type": "fill-in-the-blank",
+      "question": "临床常见的一线降脂处方药（如洛伐他汀、康百汀 Compactin、阿托伐他汀）统称他汀类药物，其机制是高效竞争性抑制胆固醇合成最核心的限速酶____。",
+      "points": 2,
+      "explanation": "他汀不仅阻内源造胆固醇，更间接狂增肝表面 LDLR 清走血中过剩致病 LDL。",
+      "difficulty": "easy",
+      "tags": [
+        "临床药理"
+      ],
+      "answer": "HMG-CoA还原酶",
+      "acceptableAnswers": [
+        "HMG-CoA还原酶",
+        "HMG-CoA reductase",
+        "HMGR",
+        "羟甲基戊二酸单酰CoA还原酶"
+      ]
+    }
+  ]
+}

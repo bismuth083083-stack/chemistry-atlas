@@ -1,0 +1,634 @@
+{
+  "id": "BIOC-L30",
+  "title": "脂肪酸代谢",
+  "description": "对应第30章笔记的22题练习：Knoop 经典示踪、脂酰 CoA 激活与 CPT-I 肉碱穿梭、β-氧化 106 ATP 核算、不饱和/奇碳/α-氧化/过氧化物酶体特例、酮体与糖尿病、柠檬酸穿梭及 FAS/ACC1 互锁控制。",
+  "subject": "biochemistry",
+  "chapter": "Chapter 30 · 脂肪酸代谢",
+  "version": "1.0.0",
+  "totalPoints": 29,
+  "selection": {
+    "mode": "fixed"
+  },
+  "sources": [
+    {
+      "title": "脂肪酸代谢 · Chemistry Atlas 笔记",
+      "url": "https://biochem.chemistryatlas.xyz/chapter-30.html",
+      "role": "章节知识体系"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "type": "single-choice",
+      "question": "1904 年 Franz Knoop 喂食狗以末端接苯环的“偶数碳”ω-苯基脂肪酸后，狗尿液中一律稳定排出的结合产物是？",
+      "points": 1,
+      "explanation": "偶数链不断两两切掉 2 碳最终剩下 8C 苯乙酸与甘氨酸结成苯乙尿酸；奇数链停留在 7C 苯甲酸成马尿酸，实证每次削 2 碳且动刀于 β-碳。",
+      "difficulty": "medium",
+      "tags": [
+        "经典实验"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "马尿酸（苯甲酸甘氨酸结合物）"
+        },
+        {
+          "id": "B",
+          "text": "苯乙尿酸（苯乙酸甘氨酸结合物）"
+        },
+        {
+          "id": "C",
+          "text": "苯丙酮酸"
+        },
+        {
+          "id": "D",
+          "text": "乙酰乙酸"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q002",
+      "type": "single-choice",
+      "question": "游离脂肪酸被胞质/外膜脂酰 CoA 合成酶彻底活化为高能脂酰 CoA 的过程中，热力学上等效消耗多少分子 ATP 高能磷酸键并依仗什么推力做到单向不可逆？",
+      "points": 1,
+      "explanation": "形成脂酰-AMP 放出 PPᵢ，随后无机焦磷酸酶 −19 kJ/mol 不可逆拆解 PPᵢ 彻底锁死活化。",
+      "difficulty": "easy",
+      "tags": [
+        "脂肪酸活化"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "消耗 1 分子 ATP → ADP + Pᵢ"
+        },
+        {
+          "id": "B",
+          "text": "等效消耗 2 分子 ATP（ATP → AMP + PPᵢ），依赖极其活跃的无机焦磷酸酶即刻将 PPᵢ 水解为 2 Pᵢ 释放额外负自由能拉动"
+        },
+        {
+          "id": "C",
+          "text": "完全不耗能直接交换"
+        },
+        {
+          "id": "D",
+          "text": "消耗 1 分子 GTP 与 NADPH"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q003",
+      "type": "single-choice",
+      "question": "长链脂酰 CoA 必须跨越线粒体内膜进基质燃烧时，下列负责限速总开关并极易被饱餐代谢物丙二酸单酰 CoA 闭锁抑制的酶是？",
+      "points": 1,
+      "explanation": "CPT-I 是长链脂肪酸进入线粒体燃烧的限速门控，被胞质脂肪合成前体 malonyl-CoA 灵敏关闭防止空转。",
+      "difficulty": "easy",
+      "tags": [
+        "肉碱穿梭"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "线粒体内膜 CPT-II"
+        },
+        {
+          "id": "B",
+          "text": "线粒体外膜肉碱棕榈酰转移酶 I（CPT-I）"
+        },
+        {
+          "id": "C",
+          "text": "线粒体基质硫解酶"
+        },
+        {
+          "id": "D",
+          "text": "过氧化物酶体 ABCD1"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q004",
+      "type": "single-choice",
+      "question": "一分子游离 16 碳饱和脂肪酸棕榈酸（Palmitate, C16:0）在动物体细胞线粒体彻底氧化分解为 CO₂ 和 H₂O，扣除外膜活化开销后总共净产生多少分子 ATP（按 NADH=2.5, FADH₂=1.5）？",
+      "points": 1,
+      "explanation": "7 轮 β-氧化产 7 FADH₂ (10.5) + 7 NADH (17.5) + 8 Acetyl-CoA 入 TCA (8×10=80) = 108 ATP；减去活化相当于 2 ATP，净得 106 ATP。",
+      "difficulty": "medium",
+      "tags": [
+        "能量核算"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "108 ATP"
+        },
+        {
+          "id": "B",
+          "text": "106 ATP"
+        },
+        {
+          "id": "C",
+          "text": "129 ATP"
+        },
+        {
+          "id": "D",
+          "text": "96 ATP"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q005",
+      "type": "single-choice",
+      "question": "以下关于脂肪组织在饥饿燃能效率大幅胜过糖原储存的核心分子物理原因，哪一项解释最精确？",
+      "points": 1,
+      "explanation": "纯烃化、无水紧实堆叠是脂肪酸作为持久远行储能库无与伦比的天然物理优势。",
+      "difficulty": "medium",
+      "tags": [
+        "生物能比较"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "脂肪水解不需要任何水溶解步骤且酶速度比糖原快一百倍"
+        },
+        {
+          "id": "B",
+          "text": "脂肪酸碳链高度还原（含氧极少氧化放能远高），且疏水液滴完全无需携裹沉重结合水，同等质量蓄能达水合糖原六倍以上"
+        },
+        {
+          "id": "C",
+          "text": "脂肪可以穿过血脑屏障直接燃尽"
+        },
+        {
+          "id": "D",
+          "text": "糖原无法被肝脏分解"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q006",
+      "type": "single-choice",
+      "question": "食用未成熟西非荔枝果（Akee fruit）所含毒素次甘氨酸（Hypoglycin）能引发严重低血糖甚至致死，其精确抑制的 β-氧化酶步骤是？",
+      "points": 2,
+      "explanation": "Hypoglycin 抑制脂酰 CoA 脱氢酶切断脂肪能量兼耗乏 CoA，引发严重急性低血糖危机。",
+      "difficulty": "hard",
+      "tags": [
+        "毒理与抑制"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "脂酰 CoA 脱氢酶（第 1 步，阻断脂肪氧化迫使全身依赖并耗竭葡萄糖及抑制糖异生）"
+        },
+        {
+          "id": "B",
+          "text": "烯酰 CoA 水合酶"
+        },
+        {
+          "id": "C",
+          "text": "L-3-羟脂酰 CoA 脱氢酶"
+        },
+        {
+          "id": "D",
+          "text": "β-酮脂酰 CoA 硫解酶"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "q007",
+      "type": "single-choice",
+      "question": "代谢油酸（C18:1 cis-Δ⁹）等单不饱和脂肪酸在走完 3 轮常规 β-氧化后停在 cis-Δ³-烯酰 CoA 僵局时，必须靠哪一枚酶无需额外辅因子即可救场延续氧化？",
+      "points": 1,
+      "explanation": "烯酰 CoA 异构酶直接将 cis-Δ³ 移位翻成 trans-Δ² 构型接入第二步水合酶（跳过第一步故少产 1 FADH₂）。",
+      "difficulty": "medium",
+      "tags": [
+        "不饱和氧化"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "2,4-二烯酰 CoA 还原酶"
+        },
+        {
+          "id": "B",
+          "text": "烯酰 CoA 异构酶（将 cis-Δ³ 扭转异构为天然反式 trans-Δ²）"
+        },
+        {
+          "id": "C",
+          "text": "丙酰 CoA 羧化酶"
+        },
+        {
+          "id": "D",
+          "text": "柠檬酸裂解酶"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q008",
+      "type": "single-choice",
+      "question": "奇数碳脂肪酸在 β-氧化尽头遗留的 3 碳片段丙酰 CoA 最终转化进 TCA 循环琥珀酰 CoA 的三步反应里，除生物素（Vit B₇）外还必须使用哪一含金属稀有辅酶？",
+      "points": 1,
+      "explanation": "L-甲基丙二酰 CoA 变位酶倚靠辅酶 B₁₂ 产生自由基完成碳骨架移位转化为琥珀酰 CoA（此碳能入糖异生！）。",
+      "difficulty": "easy",
+      "tags": [
+        "奇数碳氧化"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "维生素 B₁（焦磷酸硫胺素 TPP）"
+        },
+        {
+          "id": "B",
+          "text": "维生素 B₁₂（5′-脱氧腺苷钴胺素，催化甲基丙二酰 CoA 碳骨架重排）"
+        },
+        {
+          "id": "C",
+          "text": "维生素 C"
+        },
+        {
+          "id": "D",
+          "text": "辅酶 Q"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q009",
+      "type": "single-choice",
+      "question": "人类若因过氧化物酶体 α-氧化途径遗传故障（Refsum 病）导致叶绿醇来源的植烷酸在神经蓄积，原因在于植烷酸的哪一个独特结构阻挡了传统 β-氧化？",
+      "points": 1,
+      "explanation": "切去 C₁ 甲酰 CoA 后支链甲基顺理移到不阻碍的 α-位，化作降植烷酸方可顺次切下丙酰 CoA 与乙酰 CoA。",
+      "difficulty": "medium",
+      "tags": [
+        "α-氧化"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "双键太多"
+        },
+        {
+          "id": "B",
+          "text": "β-碳位置本身已经连了一个阻挡脱氢水合及硫解的甲基支链（必须经 α-氧化先切掉 C₁ 才让甲基退到 α-位）"
+        },
+        {
+          "id": "C",
+          "text": "带有苯环"
+        },
+        {
+          "id": "D",
+          "text": "它是短链"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q010",
+      "type": "single-choice",
+      "question": "为什么超长链脂肪酸（VLCFA，如 C24:0 / C26:0）过氧化物酶体先期 β-氧化绝不能如线粒体那般产大量 ATP？",
+      "points": 2,
+      "explanation": "过氧化物酶体的核心使命是利用高氧化力“切短”无法穿肉碱门的 24–26C 超长链送回线粒体精细榨能；ABCD1 转运蛋白突变致肾上腺脑白质营养不良 ALD。",
+      "difficulty": "hard",
+      "tags": [
+        "过氧化物酶体"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "过氧化物酶体只含有很少乙酰 CoA"
+        },
+        {
+          "id": "B",
+          "text": "过氧化物酶体第一步脂酰 CoA 氧化酶直接将 FADH₂ 电子扔给 O₂ 生成 H₂O₂ 以热能白白散失，不与呼吸链质子泵偶联"
+        },
+        {
+          "id": "C",
+          "text": "过氧化物酶体膜不透水"
+        },
+        {
+          "id": "D",
+          "text": "VLCFA 不含有能量"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q011",
+      "type": "single-choice",
+      "question": "为什么肝脏能日夜全速制造大量酮体（乙酰乙酸、D-β-羟丁酸）并向外大量倾销，自己却丝毫不会“吃掉”一滴自己刚生产的酮体？",
+      "points": 1,
+      "explanation": "肝脏唯独缺失 SCOT（琥珀酰 CoA:乙酰乙酸 CoA 转移酶），与糖异生 G6Pase 一样构成严格的“绝不自产自销”单向分工设计。",
+      "difficulty": "easy",
+      "tags": [
+        "酮体代谢"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "肝细胞没有线粒体"
+        },
+        {
+          "id": "B",
+          "text": "肝细胞根本不表达负责把酮体重新装回 CoA 的核心活化酶——β-酮脂酰 CoA 转移酶（SCOT / 琥珀酰 CoA 转移酶）"
+        },
+        {
+          "id": "C",
+          "text": "酮体一旦离开肝脏立刻发生爆炸降解"
+        },
+        {
+          "id": "D",
+          "text": "酮体不可透过肝脏线粒体内膜"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q012",
+      "type": "single-choice",
+      "question": "未获治疗的 I 型糖尿病患者常会出现危险的酮症酸中毒（DKA）且呼气带烂苹果丙酮气味，根本生化原因在于？",
+      "points": 1,
+      "explanation": "胰岛素丧失不仅开闸脂解且因糖异生消耗竭 OAA 使大量乙酰 CoA 无门进 TCA，只能全涌向酸性酮体。",
+      "difficulty": "medium",
+      "tags": [
+        "糖尿病生化"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "胰岛素彻底缺乏引发外周误以为饥荒狂拆脂肪涌入肝线粒体，加之肝内草酰乙酸（OAA）被大量抓往糖异生致 TCA 循环接盘枯竭，巨量乙酰 CoA 被迫冲入生酮狂飙"
+        },
+        {
+          "id": "B",
+          "text": "高血糖直接自身发酵产乙酸"
+        },
+        {
+          "id": "C",
+          "text": "肝脏大量合成脂肪酸阻塞呼吸链"
+        },
+        {
+          "id": "D",
+          "text": "脑神经元制造出大量酮体"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "q013",
+      "type": "single-choice",
+      "question": "以下关于胞质脂肪酸从头合成与线粒体 β-氧化两大途径核心区别的叙述，错误的是？",
+      "points": 1,
+      "explanation": "胞质合成必须耗费高度还原性的 NADPH；线粒体氧化则是产出 FADH₂ 与 NADH 灌注呼吸链。",
+      "difficulty": "easy",
+      "tags": [
+        "正反路径比较"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "合成使用酰基载体蛋白（ACP）巯基，分解使用 CoA 巯基"
+        },
+        {
+          "id": "B",
+          "text": "合成还原链上采用高度专一的还原力 NADH，而氧化生成 NADPH"
+        },
+        {
+          "id": "C",
+          "text": "合成中 β-羟脂酰中间体呈 D-构型，分解则为 L-构型"
+        },
+        {
+          "id": "D",
+          "text": "合成由丙二酸单酰 CoA 脱羧放能驱动单向延长"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q014",
+      "type": "single-choice",
+      "question": "糖与过量碳源在胞质中变为新合成棕榈酸时，线粒体基质内部生成的乙酰 CoA 是依赖何种“木马穿梭”送入胞质并顺手生产逾半造脂所需的 NADPH？",
+      "points": 1,
+      "explanation": "饱食高 ATP 阻滞异柠檬酸脱氢酶致柠檬酸出膜，ACL 拆之产乙酰 CoA，苹果酸酶把 OAA 转苹果酸顺势脱羧成丙酮酸产 NADPH！",
+      "difficulty": "medium",
+      "tags": [
+        "柠檬酸穿梭"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "肉碱–脂酰肉碱穿梭"
+        },
+        {
+          "id": "B",
+          "text": "柠檬酸–苹果酸–丙酮酸穿梭（通过 ATP-柠檬酸裂解酶与胞质苹果酸酶协同产 Acetyl-CoA 和 NADPH）"
+        },
+        {
+          "id": "C",
+          "text": "苹果酸–天冬氨酸穿梭"
+        },
+        {
+          "id": "D",
+          "text": "磷酸甘油穿梭"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q015",
+      "type": "single-choice",
+      "question": "脂肪酸合酶（FAS）中每延长 2 个碳所需热力学推力并非源自两分子乙酰 CoA 直接缩合，而是靠提前耗 1 ATP 由 ACC1 制造的哪一分子并在缩合瞬间甩出 CO₂ 引爆向前？",
+      "points": 1,
+      "explanation": "丙二酸单酰基瞬间脱去那颗原本由碳酸氢根耗 ATP 接上去的 CO₂ 产生强放能驱动。",
+      "difficulty": "easy",
+      "tags": [
+        "脂肪酸合酶"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "丙酮酸"
+        },
+        {
+          "id": "B",
+          "text": "丙二酸单酰 CoA（Malonyl-CoA）"
+        },
+        {
+          "id": "C",
+          "text": "琥珀酰 CoA"
+        },
+        {
+          "id": "D",
+          "text": "3-羟丁酰 ACP"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q016",
+      "type": "multiple-choice",
+      "question": "有关人体内脂肪酸延长与去饱和酶系统的营养生化铁律，正确的描述有？",
+      "points": 2,
+      "explanation": "人类缺植物 Δ¹² 和 Δ¹⁵ 去饱和酶，使亚油酸及 α-亚麻酸成为必需脂质，而亚油酸可延展产花生四烯酸。",
+      "difficulty": "medium",
+      "tags": [
+        "不饱和必需脂"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "哺乳动物脂肪酸合酶 FAS 终点精准定格在 16:0 棕榈酸（Palmitate）"
+        },
+        {
+          "id": "B",
+          "text": "进一步延伸变长与加双键在内质网及线粒体进行，但动物绝无法向距离羧基 Δ⁹ 以外靠 ω-端的碳位（如 Δ¹² 或 Δ¹⁵）插双键"
+        },
+        {
+          "id": "C",
+          "text": "因此富含 ω-6 亚油酸（18:2 cis-Δ⁹,¹²）与 ω-3 α-亚麻酸（18:3 cis-Δ⁹,¹²,¹⁵）成为人体必须靠膳食获取的必需脂肪酸"
+        },
+        {
+          "id": "D",
+          "text": "人类可以从亚油酸进一步延长去饱和合成重要的炎症与信号前体花生四烯酸（20:4）"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "q017",
+      "type": "multiple-choice",
+      "question": "下列各项精准反映乙酰 CoA 羧化酶（ACC1 / ACC2）与脂肪酸氧化调控互锁逻辑的有？",
+      "points": 2,
+      "explanation": "ACC 聚合-解聚动态受柠檬酸（促）/棕榈酰 CoA（抑）变构以及胰岛素(PP2A)/AMPK-PKA 磷酸化全面互锁控制。",
+      "difficulty": "hard",
+      "tags": [
+        "互锁调控"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "ACC1 去磷酸化且在高浓度柠檬酸激活下聚合成为高度活跃的丝状多聚体（filamentous polymer）"
+        },
+        {
+          "id": "B",
+          "text": "能量危机时的 AMPK 与应激激素激活的 PKA 将 ACC 磷酸化，迫使长丝解聚失活，丙二酸单酰 CoA 池迅速跌落"
+        },
+        {
+          "id": "C",
+          "text": "大量终产物棕榈酰 CoA 对 ACC1 施加负反馈解聚抑制"
+        },
+        {
+          "id": "D",
+          "text": "心肌等高度依赖燃脂而不合成脂肪的组织高表达 ACC2，专职制造局部丙二酸单酰 CoA 调节 CPT-I 防止过速烧脂"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "q018",
+      "type": "multiple-choice",
+      "question": "下列各步或试剂分别精准对应的辅酶/辅助因子搭配正确的有？",
+      "points": 2,
+      "explanation": "以上所有辅酶与结构特征完全精准。",
+      "difficulty": "medium",
+      "tags": [
+        "辅酶全匹配"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "ACC（乙酰 CoA 羧化酶）— 生物素（Biotin）"
+        },
+        {
+          "id": "B",
+          "text": "FAS（β-酮脂酰 ACP 还原酶 KR &amp; 烯酰 ACP 还原酶 ER）— NADPH"
+        },
+        {
+          "id": "C",
+          "text": "酰基载体蛋白 ACP 活性长爪末端基团 — 4′-磷酸泛酰巯基乙胺（与 CoA 相同）"
+        },
+        {
+          "id": "D",
+          "text": "β-氧化丙酰 CoA 转琥珀酰 CoA 总路径 — 生物素与维生素 B₁₂"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "q019",
+      "type": "true-false",
+      "question": "在心肌和骨骼肌中，长链脂肪酸从头合成几乎完全不发生，但表达于线粒体外膜表面的 ACC2 依然合成局部丙二酸单酰 CoA 用以直接调控 CPT-I 掌控燃脂速率。",
+      "points": 1,
+      "explanation": "ACC1 主导肝脂从头脂肪建造；氧化为主的肌组织利用 ACC2 局部调节 CPT-I 闸门。",
+      "difficulty": "medium",
+      "tags": [
+        "同工酶分工"
+      ],
+      "answer": true
+    },
+    {
+      "id": "q020",
+      "type": "true-false",
+      "question": "从 8 分子乙酰 CoA 出发在胞质通过 FAS 从头合成 1 分子棕榈酸（C16:0），总共需要投入 7 分子 ATP（由 ACC1 制造丙二酸单酰 CoA 消耗）与 14 分子 NADPH。",
+      "points": 1,
+      "explanation": "7 轮缩合还原各消耗 1 份丙二酸单酰 CoA（1 ATP）和两步还原（2 NADPH），故净计 7 ATP 与 14 NADPH。",
+      "difficulty": "easy",
+      "tags": [
+        "合成计量"
+      ],
+      "answer": true
+    },
+    {
+      "id": "q021",
+      "type": "fill-in-the-blank",
+      "question": "在饱和脂肪酸 β-氧化的第 4 步中，____（β-ketothiolase）借助活性口袋半胱氨酸的共价进攻执行逆向 Claisen 缩合裂解，放出 1 分子乙酰 CoA 并推动整个四步循环向正反应单向推进。",
+      "points": 2,
+      "explanation": "硫解步显著负自由能有效克服前几步脱氢/水合平庸甚至略吸能的障碍。",
+      "difficulty": "medium",
+      "tags": [
+        "反应机理"
+      ],
+      "answer": "硫解酶",
+      "acceptableAnswers": [
+        "硫解酶",
+        "β-酮脂酰CoA硫解酶",
+        "β-酮硫解酶",
+        "thiolase"
+      ]
+    },
+    {
+      "id": "q022",
+      "type": "fill-in-the-blank",
+      "question": "饥饿长期持续超过三天后，大脑神经细胞能逐步将最高约 70% 的 ATP 供应从葡萄糖安全转嫁给能轻松穿过血脑屏障的肝脏导出产物——____（尤其以 D-β-羟丁酸为主）。",
+      "points": 2,
+      "explanation": "酮体替换大脑葡萄糖能耗是救下骨骼肌重要蛋白质免遭分解耗竭的进化护命盾。",
+      "difficulty": "easy",
+      "tags": [
+        "代谢适应"
+      ],
+      "answer": "酮体",
+      "acceptableAnswers": [
+        "酮体",
+        "ketone bodies"
+      ]
+    }
+  ]
+}

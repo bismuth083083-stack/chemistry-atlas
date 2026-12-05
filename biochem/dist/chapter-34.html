@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第34章 代谢整合与稳态调控 · 生物化学</title>
+<link rel="canonical" href="https://biochem.chemistryatlas.xyz/chapter-34.html">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="content.css">
+<link rel="stylesheet" href="biochem-labs.css">
+</head>
+<body>
+<header class="topbar">
+<a class="brand" href="index.html"><span class="mark">B</span><span>生物化学 · Memory Atlas</span></a>
+<label class="search">⌕ <input id="global-search" placeholder="搜索笔记、中文名或英文名…"><kbd>⌘ K</kbd></label>
+<button id="theme">◐</button>
+</header>
+<aside class="sidebar">
+<nav>
+<p class="nav-label">自学空间</p>
+<a href="index.html">◫　学习总览</a>
+<a href="lesson-01.html">01　章节学习</a>
+<a href="recall.html">↻　主动回忆</a>
+<a href="practice.html">✓　练习中心</a>
+<a href="terms.html">Aa　双语词条库</a>
+<p class="nav-label">当前章节</p>
+<a href="chapter-02.html">02　氨基酸</a>
+<a href="chapter-03.html">03　蛋白质的结构</a>
+<a href="chapter-04.html">04　蛋白质的功能</a>
+<a href="chapter-05.html">05　性质与研究方法</a>
+<a href="chapter-06.html">06　核苷酸</a>
+<a href="chapter-07.html">07　核酸的结构与功能</a>
+<a href="chapter-08.html">08　核酸的性质与研究方法</a>
+<a href="chapter-09.html">09　酶学概论</a>
+<a href="chapter-10.html">10　酶动力学</a>
+<a href="chapter-11.html">11　酶的催化机制</a>
+<a href="chapter-12.html">12　核酶</a>
+<a href="chapter-13.html">13　酶活性的调节机制</a>
+<a href="chapter-14.html">14　维生素与辅酶</a>
+<a href="chapter-15.html">15　酶的应用及研究方法</a>
+<a href="chapter-16.html">16　糖类</a>
+<a href="chapter-17.html">17　脂质与生物膜</a>
+<a href="chapter-18.html">18　激素与信号转导</a>
+<a href="chapter-19.html">19　代谢总论</a>
+<a href="chapter-20.html">20　生物能学</a>
+<a href="chapter-21.html">21　生物氧化与氧化磷酸化</a>
+<a href="chapter-22.html">22　消化与吸收</a>
+<a href="chapter-23.html">23　糖酵解</a>
+<a href="chapter-24.html">24　柠檬酸循环（TCA）</a>
+<a href="chapter-25.html">25　磷酸戊糖途径（PPP）</a>
+<a href="chapter-26.html">26　糖异生</a>
+<a href="chapter-27.html">27　光合作用</a>
+<a href="chapter-28.html">28　糖原代谢</a>
+<a href="chapter-29.html">29　脂肪、磷脂与糖脂代谢</a>
+<a href="chapter-30.html">30　脂肪酸代谢</a>
+<a href="chapter-31.html">31　胆固醇代谢</a>
+<a href="chapter-32.html">32　氨基酸代谢</a>
+<a href="chapter-33.html">33　核苷酸代谢</a>
+<a class="active" href="chapter-34.html">34　代谢整合与稳态调控</a>
+</nav>
+<div class="privacy"><b>●　私人知识库</b><small>仅所有者可访问</small></div>
+</aside>
+<main class="workspace article">
+<a class="back" href="lesson-01.html">← 返回章节学习</a>
+<header class="article-head">
+<p class="eyebrow">CHAPTER 34 · INTEGRATION OF METABOLISM</p>
+<h1>代谢整合：单细胞能荷开关、器官燃料分工、饱食-饥饿-长期禁食三相切换与 AMPK/mTOR 指挥网</h1>
+<p>如果把此前所有独立章节喻为交响乐团里的单件乐器（糖酵解、TCA、氧化磷酸化、脂解生酮、尿素循环与核苷酸工厂），本章便是执棒登台的总指挥官——阐述单细胞如何用 ATP/AMP 与 NADPH 货币在毫秒到小时内避免内耗，高等哺乳动物体内高度分化的肝脏、大脑、骨骼肌、心肌、脂肪组织与红细胞如何在胰岛素、胰高血糖素、肾上腺素及下丘脑摄食中枢（Leptin/Ghrelin）统领下完美换挡渡过餐后消化、短期空腹直至数周绝食生死危机，以及细胞内感受贫穷的 AMPK 与感应丰饶的 mTORC1 如何上演终极拔河。</p>
+<div><span>代谢整合</span><span>AMPK 与 mTORC1</span><span>器官代谢分工</span><span>饱食-饥饿三相切换</span><span>胰岛素与胰高血糖素</span><span>瘦素与摄食调控</span></div>
+</header>
+
+<section>
+<h2 id="single-cell-ampk-mtor">1. 单细胞内部五大整合法则及“拮抗指挥双星” AMPK 与 mTORC1</h2>
+<p>在单个活细胞直径不过数十微米的狭窄空间内，成千上万条相交甚至相反的化学流必须在热力学上协同共舞而绝不自相残杀。细胞为此严守<strong>五条单细胞整合基本纲领</strong>：① 以 <strong>ATP</strong>（供高能键驱动）和 <strong>NADPH</strong>（供还原当量合成与护膜）作为全网统一的硬通货耦联分解与合成；② 利用高度放大的 <strong>[ATP] 与 [AMP]/[ADP] 比值</strong>充当细胞实时能荷（Energy charge）最灵敏的指针（注意：因为腺苷酸激酶可逆转化 2 ADP ⇌ ATP + AMP，哪怕 ATP 仅仅微跌 10%，<strong>[AMP] 浓度的相对飙升振幅就能达到惊人的数倍甚至上百倍</strong>！故自然界绝大多数紧急开关首选紧紧盯住 AMP 而不是 ATP 本身！）；③ 相向途径的关键限速步全由单向调节控制实现“<strong>互反调节（Reciprocal regulation）</strong>”（如 F-2,6-BP 同时拉起糖酵解 PFK-1 而踩下糖异生 FBPase-1；丙二酸单酰 CoA 启动合成却死锁 CPT-I 氧化）；④ 借助中间代谢物直接越界联动（如柠檬酸既做糖酵解 PFK-1 刹车片、又是胞质脂肪酸合成 ACC1 的聚合物催化剂，并向外输送碳架）；⑤ 高频采用产物自身<strong>负反馈</strong>稳定各库容大小。</p>
+<div class="figure-card"><img src="assets/34-catabolism-anabolism.webp" alt="单细胞内部借助ATP和NADPH两套核心代谢货币紧扣分解产能（氧化放能）与合成制造（还原吸能）的总环流"><p>细胞经济双本位货币制：分解氧化榨出化学能充盈 ATP 与 NADPH，反手全额投资高度还原的大分子装配，维持零浪费封闭循流。</p></div>
+<p>近年来现代分子细胞生物学最伟大的发现之一，便是彻底破译了在单细胞乃至整个机体层面掌管“究竟省电保命拆旧（分解），还是放量生长增殖（合成）”这一生死抉择的<strong>两大核心激酶总管——AMPK（低能刹车主帅）与 mTORC1（丰裕建造主帅）</strong>：</p>
+<ul>
+<li><strong>能量饥荒总警长——AMP 活化蛋白激酶（AMPK，αβγ 异源三聚体）</strong>：一旦遭遇缺血、低氧、饿极或剧烈运动导致 AMP/ADP 比值飙升，AMP 立刻挤走 γ 调控亚基上的 ATP 并暴露 α 催化亚基关键苏氨酸位点 <strong>Thr172</strong> 接收上游激酶（LKB1 或钙敏 CaMKKβ）的磷酸化彻底唤醒！激活的 P-AMPK 瞬间全线出击：① <strong>全面关闭几乎所有高耗能合成与生长工厂</strong>（磷酸化刹车 ACC 停止造脂、刹车 HMGR 停止造胆固醇、抑制糖原合成与核糖体蛋白质扩增，并磷酸化失活 mTORC1！）；② <strong>全面掀开开源节能快速产能通道</strong>（推高细胞膜 GLUT4 糖转运、狂飙糖酵解、放行线粒体脂肪酸 β-氧化并推动新生线粒体分裂扩军！）。</li>
+<li><strong>营养丰裕生长引擎——雷帕霉素靶蛋白复合体 1（mTORC1）</strong>：仅当外界同时发齐三道“富裕放行令”时才肯点火开工——① 细胞内拥有充足的<strong>游离氨基酸</strong>（尤其是亮氨酸与精氨酸在溶酶体表面驱动 RagA/B·GTP–RagC/D·GDP 异二聚体结合 Ragulator 将游散在胞质的 mTORC1 牢牢拉拢锚定上溶酶体膜！）；② 胰岛素与生长因子借由 PI3K-Akt 信号令抑制复合物 TSC1/2 离去，从而激活同样驻在溶酶体膜面的小 G 蛋白 <strong>Rheb·GTP</strong> 点燃 mTORC1 激酶；③ 细胞能量（ATP）充沛且未受缺氧或 AMPK 制止。火舌一经点燃，mTORC1 全速推动核糖体蛋白翻译（S6K1/4E-BP1）、核酸及脂质大爆发，同时彻底封闭细胞自噬。</li>
+</ul>
+<div class="figure-card"><img src="assets/34-ampk-regulation.webp" alt="细胞能量匮乏导致AMP和ADP飙升结合γ亚基配合LKB1/CaMKKβ磷酸化Thr172唤醒AMPK从而开启分解关闭合成"><p>微观总警报官 AMPK 机制：平时 AMP 结合位点被高浓度 ATP 霸占压制；稍遇缺氧运动耗竭，激增的 AMP 抢占 γ 位点护住 α-Thr172 磷酸化，一举压停合成、狂催烧碳与葡萄糖转运。</p></div>
+<div class="figure-card"><img src="assets/34-mtorc1-activation.webp" alt="只有当溶酶体表面既有氨基酸驱动Rag-Ragulator把mTORC1招来停靠，又有生长因子能量解锁Rheb时mTORC1方才激活"><p>安全与门（AND-Gate）合成开关 mTORC1：必须“氨基酸砖块备齐（经 Rag 招降上溶酶体）”与“生长激素/ATP充沛（经 Rheb 点火）”双重条件同时落地才肯开动细胞增殖建造工程。</p></div>
+</section>
+
+<section>
+<h2 id="organ-specialization-states">2. 哺乳动物六大器官的代谢专长分工与饱食–空腹–长期饥饿三相演替</h2>
+<p>跳出单细胞，一个体重 70 kg 的成年哺乳动物之所以能在奔跑搏斗或连续饥饿数周时依然稳稳护住大脑不停机，靠的是各器官之间极度专精却又彼此照应的“代谢共同体”分工网络：</p>
+<div class="figure-card"><img src="assets/34-organ-profiles.webp" alt="大脑、静止骨骼肌、剧烈运动骨骼肌、心肌、白色脂肪与肝脏各自能源库存、首选燃料及向外出口物资详表"><p>人体六大枢纽器官代谢履历表：脑几乎不存燃料且完全依赖葡萄糖（饥荒末期靠酮体救急）；红细胞因缺线粒体永远只行厌氧糖酵解产乳酸；心肌偏好高效持续燃脂；唯有<strong>肝脏</strong>几乎什么都能做，甘当全身燃料再分配与血糖维稳总调配中心。</p></div>
+<div class="figure-card"><img src="assets/34-organ-metabolite-exchange.webp" alt="体内脑、脂肪、肝与骨骼肌四大组织间葡萄糖、乳酸、丙氨酸、游离脂肪酸、VLDL、尿素及酮体的宏大跨器官输送路线图"><p>人体物质交通立交桥：脂肪库与肌肉往肝脏送交脂肪酸、甘油与丙氨酸，肝脏加工制成血糖（Cori/Ala 循环）、VLDL 与酮体源源外发，全数由血液送向耗能极高的大脑与跳动心肌，废氨则顺手打包尿素出肾。</p></div>
+<p>让我们沿着时间轴追踪一个标准 70 kg 成人从一顿丰盛午餐到长达三周绝对饥饿时的戏剧性代谢换挡全景：</p>
+<ol>
+<li><strong>第一阶段 · 饱餐吸收期（Well-fed / Postprandial state，进食 0–4 小时）</strong>：血糖与氨基酸猛增刺激胰腺 β-细胞喷吐<strong>胰岛素（Insulin）</strong>、压低胰高血糖素。肝脏优先吸取糖分启动糖酵解与 PPP 造 NADPH，将多余血糖疯狂囤成肝糖原并转手拼入 VLDL 送向脂肪库；肌肉吸纳葡萄糖建肌糖原并利用摄入氨基酸兴建新蛋白；脂肪细胞打开 GLUT4 摄糖供应 DHAP，合并 LPL 卸下的乳糜微粒与 VLDL 油脂将脂肪滴封存得满满当当。全身燃糖建库、糖异生与脂解全部熄火。</li>
+<li><strong>第二阶段 · 餐后空腹与短期禁食（Fasting，约 12–48 小时）</strong>：血糖缓降触发胰腺 α-细胞大放<strong>胰高血糖素（Glucagon）</strong>。为了保住几乎毫无储粮的大脑每小时耗掉约 5 g 葡萄糖与红细胞绝对需求，肝糖原率先开闸糖原分解护盘——但肝糖原总库仅约 70–100 g，撑过一天夜间至次日清晨即宣告罄尽！此刻<strong>糖异生立刻挑起顶梁大柱</strong>（肝、肾把脂肪库拆出的甘油，肌肉/红细胞来的乳酸，及开始逐步分解肌蛋白吐出的丙氨酸和谷氨酰胺加班加点造出新葡萄糖）；同时全身肌肉及心肌全线切往直接燃烧游离脂肪酸（顺便省出每一滴珍贵葡萄糖供大脑）。</li>
+<li><strong>第三阶段 · 长期饥饿求生模式（Prolonged starvation，第 3 天起延续数周）</strong>：假如身体继续狂拆骨骼肌蛋白质去糖异生维持大脑高达每天 120 g 的葡萄糖吞吐量，不出两周呼吸肌就会因过度耗损而窒息致命！进化在此刻引爆震撼的<strong>“节氮保肌保命转换”</strong>——全肝开足最高功率疯狂烧脂并大量向外泵送水溶性<strong>酮体（β-羟丁酸与乙酰乙酸）</strong>入血；待血酮浓度跃居高位跨越血脑屏障后，<strong>大脑逐渐学会高达 70% 的 ATP 直接改靠氧化酮体供给</strong>（每日葡萄糖硬需求猛跌至 40 g 仅留给完全无糖不活的红细胞与极少部脑区！）；骨骼肌亦不再消费宝贵酮体好把全额让给大脑并彻底改烧脂肪酸，大幅削减肌蛋白拆解与尿素合成排放。只要体脂库（足足承载约 13.5 万千卡热量，够 70 kg 男子熬近两个月！）尚未彻底告罄，生命便得以安然度过漫长饥荒。</li>
+</ol>
+<div class="figure-card"><img src="assets/34-fed-fasted-starvation.webp" alt="饱食、空腹禁食与长期饥饿三种生理状态下肝/肌/脂肪/脑和红细胞九条主要代谢途径的增减详尽对比表"><p>三相生存换挡账本：紧盯肌蛋白降解与脑部燃料一栏即可看透生存密码——从空腹初段强拆肌肉保糖异生护脑，到长期饥饿由肝爆产酮体让大脑“戒掉纯糖瘾”、全力保全呼吸与运动肌肉蛋白！</p></div>
+</section>
+
+<section>
+<h2 id="endocrine-cns-integration">3. 激素双极（胰岛素/胰高血糖素/肾上腺素）与下丘脑中枢摄食稳态轴</h2>
+<p>在多细胞高等哺乳动物体内，神经电信号脉冲与内分泌血液激素构成了跨越全身组织的立体统帅网：</p>
+<ul>
+<li><strong>胰岛素（饱食储蓄之王，借受体酪氨酸激酶启动糖原合酶、PFK-2、ACC1 并关闭激素敏感性脂肪酶 HSL 与糖异生）</strong>与<strong>胰高血糖素（饥饿肝糖保供使者，仅针对肝细胞和部分脂肪细胞借 GPCR→cAMP→PKA 一脚踩下糖酵解和脂合成、同时全开肝糖原拆解、糖异生及脂肪组织脂解）</strong>构成日常进食与禁食周期的一对精密稳压平衡仪。</li>
+<li><strong>肾上腺素（Epinephrine，应急“战斗或逃跑 Fight-or-flight”强心突击令）</strong>则重点直击<strong>骨骼肌与心肌与脂肪库</strong>：瞬间提升肌肉内 cAMP 推平糖原磷酸化酶、爆发式点燃无氧和有氧糖酵解供肌收缩爆冲，并让脂肪库狂洒游离脂肪酸、配合肝升高血糖全力应对瞬时威胁。（而现代都市常见的 <strong>II 型糖尿病</strong>正是长期过营养导致外周骨骼肌与脂肪出现严重<strong>胰岛素抵抗 Insulin resistance</strong> 兼后期 β 细胞失代偿衰竭，使肝糖异生刹车失灵、高血糖并发脂解失控。）</li>
+<li><strong>摄食行为与全躯体脂肪平衡的下丘脑指挥中枢（Arcuate nucleus 弓状核双向神经元对决）</strong>：人体究竟何时觉得“饱了放下筷子”或“饿得发慌急需觅食”，由下丘脑弓状核内两群彼此强烈互抑的神经核团精准定调——促食欲的 <strong>NPY/AgRP 神经元（产食欲刺激肽）</strong> 与抑食欲促耗能的 <strong>POMC 神经元（释放 α-MSH 激活黑色素皮质素受体 MC4R）</strong>。它们时刻聆听来自外周器官发射的两类反向体液密码：① <strong>饥饿急促催促令（Ghrelin 胃饥饿素）</strong>：空腹时胃部黏膜分泌飙升，强力刺激 NPY/AgRP 令人立刻寻觅食物；② <strong>长期肥胖储量与餐后饱腹双闸（Leptin 瘦素、胰岛素与肠 PYY₃₋₃₆）</strong>：脂肪细胞按体脂总量比例稳步向血液分泌蛋白类激素<strong>瘦素（Leptin）</strong>（肥胖症往往并非缺瘦素，而是血中瘦素奇高却引发了大脑“瘦素抵抗”！），餐后小肠则分泌 <strong>PYY₃₋₃₆</strong>，与胰岛素联手精准压死饥饿组 NPY/AgRP 并同时激活饱腹组 POMC——既按捺摄食冲动又借由交感神经唤醒产热系统甚至促进全身 <strong>AMPK</strong> 激活，将体内能量收支精准铆钉在千古演化打磨出的黄金稳态天平之上。</li>
+</ul>
+<div class="figure-card"><img src="assets/34-hormone-feeding-cns.webp" alt="胃饥饿素Ghrelin激活、瘦素Leptin、胰岛素及肠道PYY3-36抑制下丘脑弓状核NPY/AgRP并激动POMC神经元调节饮食与产热的全通路图"><p>脑–肠–脂轴饮食指挥所：餐前胃粘膜派出 Ghrelin 激起饥饿中枢 NPY/AgRP 觅食；饱餐后小肠 PYY₃₋₃₆、胰岛分泌的胰岛素连同反映脂肪库总存量的脂肪瘦素联手封锁 NPY/AgRP 并高歌 POMC/MC4R 通路让你自觉放碗起身。</p></div>
+<div class="figure-card"><img src="assets/34-ampk-whole-body.webp" alt="AMPK不仅作为单细胞微开关，更统领下丘脑摄食、脂肪库分解与胰岛素增敏、肝脏减产糖与骨骼肌/心脏高效烧糖烧脂的全身代谢协同网络"><p>AMPK 的全身宏观统治版图：除了细胞内控以外，外周脂肪激素瘦素和脂联素乃至经典降糖神药二甲双胍（Metformin）均借助全身组织 AMPK 协同增效：一边刺激骨骼肌和心肌狂吃糖烧脂改善胰岛素抵抗，一边关停肝脏源源不断向外泄放的过多血糖与脂合成。</p></div>
+
+<div class="compare-table-wrap"><table class="compare-table">
+<thead><tr><th>生理或病理核心轴</th><th>主控传感器 / 核心信号激素</th><th>整体代谢流向与生理/临床要点</th></tr></thead>
+<tbody>
+<tr><td><b>细胞能荷与生长拔河</b></td><td><strong>AMPK</strong>（低 ATP/高 AMP） vs <strong>mTORC1</strong>（氨基酸+生长因子+ATP）</td><td>AMPK 开分解耗脂、抑合成；mTORC1 在溶酶体集齐氨基酸/Rheb 方可开动翻译增殖</td></tr>
+<tr><td><b>三大阶段燃料演替</b></td><td>饱食（高胰岛素）→ 空腹（高胰高血糖素）→ 长期饥饿</td><td>肝糖原撑 ~24h → 肝肾糖异生续命 → 第 3 天起肝狂造酮体喂脑高达 70%，保住骨骼肌蛋白</td></tr>
+<tr><td><b>专职器官分工防线</b></td><td>脑（葡/酮体）、红细胞（纯糖酵解）、肌心（脂/糖）、<strong>肝（枢纽）</strong></td><td>唯有肝脏具 G6Pase 放游离糖入血并专属生酮（自无 SCOT 酶）兼包揽尿素解毒</td></tr>
+<tr><td><b>内分泌双极与突发应急</b></td><td>胰岛素 vs 胰高血糖素（肝/脂）；<strong>肾上腺素</strong>（肌/脂为主）</td><td>I 型缺胰岛素引酮症酸中毒（DKA）；II 型由外周肌脂抵抗伴肝糖异生脱控引起高血糖</td></tr>
+<tr><td><b>脑–肠–脂摄食中枢</b></td><td>下丘脑弓状核（<strong>NPY/AgRP 促食</strong> vs <strong>POMC 厌食</strong>）</td><td>Ghrelin 催饿；脂肪 <strong>Leptin 瘦素</strong> + 胰岛素 + 小肠 PYY₃₋₃₆ 抑饿升代谢</td></tr>
+</tbody></table></div>
+</section>
+
+<section class="next-step">
+<p class="eyebrow">CONTINUITY</p>
+<h2>知识衔接与巩固</h2>
+<p>梳理完本章代谢机理、反应路线图与对照总表后，建议立刻完成章节测验核验掌握度。</p>
+<a class="primary" href="lesson-01.html">返回章节总览 →</a>
+</section>
+<section id="chapter-quiz">
+<h2>章节测验</h2>
+<p><a href="https://quiz.chemistryatlas.xyz/index.html?quiz=BIOC-L34">第34章测验：代谢整合与系统稳态（22题） →</a></p>
+<p>涵盖代谢步序推导、热力学与穿梭定量计算、病理/毒理机理分析及激素调控，交卷即附详尽逐题解析。</p>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

@@ -3568,5 +3568,310 @@
    "glycogen-phosphorylase"
   ],
   "source": "第28章 · 糖原代谢"
+ },
+ {
+  "slug": "hormone-sensitive-lipase",
+  "zh": "激素敏感性脂肪酶（HSL）与 ATGL 脂解轴",
+  "en": "ATGL & Hormone-sensitive lipase",
+  "category": "脂质代谢",
+  "definition": "白色脂肪细胞在肾上腺素/胰高血糖素触发 PKA 磷酸化后依次由 ATGL（去首链）、HSL（去二链）与 MGL 水解脂滴三酰甘油的级联系统。",
+  "expanded": "静息时围脂滴蛋白 PLIN1 紧紧锁住共激活子 ABHD5；PKA 磷酸化 PLIN1 与 HSL 令 ABHD5 唤醒 ATGL 启动分解。",
+  "properties": [
+   "仅受饥饿与应激激素升 cAMP 驱动",
+   "胰岛素借 PDE3B 压低 cAMP 严防空腹燃脂"
+  ],
+  "confusions": "白色脂肪缺甘油激酶，故游离甘油须经血流送交肝脏经 DHAP 进入糖异生。",
+  "related": [
+   "beta-oxidation",
+   "chylomicron"
+  ],
+  "source": "第29章 · 脂肪、磷脂与糖脂代谢"
+ },
+ {
+  "slug": "phospholipid-cdp-strategies",
+  "zh": "甘油磷脂合成 CDP 双重活化策略",
+  "en": "CDP-DAG vs CDP-headgroup pathways",
+  "category": "脂质代谢",
+  "definition": "利用高能胞苷三磷酸 CTP 形成焦磷酸离去键构建磷酸二酯键的两套互补路线：策略 1 活化疏水磷脂酸（CDP-DAG 供 PI 与心磷脂）；策略 2（Kennedy 途径）活化极性头基（CDP-胆碱/乙醇胺供 PC/PE）。",
+  "expanded": "肝内还独具消耗 3 SAM 甲基化把 PE 转化为 PC 的备用路径；PS 在动物靠内质网碱基交换合成。",
+  "properties": [
+   "策略 1 与策略 2 共享前体磷脂酸/DAG",
+   "CTP 充当脂合成专属高能磷酰基激活货币"
+  ],
+  "confusions": "不要把 UDP-糖（用于糖脂/糖原）与 CDP-脂（用于甘油磷脂）混淆。",
+  "related": [
+   "hormone-sensitive-lipase"
+  ],
+  "source": "第29章 · 脂肪、磷脂与糖脂代谢"
+ },
+ {
+  "slug": "carnitine-shuttle",
+  "zh": "肉碱穿梭与 CPT-I 总门控",
+  "en": "Carnitine shuttle & CPT-I",
+  "category": "脂质代谢",
+  "definition": "负责将细胞质活化的长链脂酰 CoA 跨越高度不透的线粒体内膜转入基质行 β-氧化的跨膜载体循环，由外膜 CPT-I、CACT 转位酶及内膜 CPT-II 组成。",
+  "expanded": "胞质合成脂肪原料丙二酸单酰 CoA 强烈变构抑制外膜 CPT-I，是防止刚制造的新油脂被瞬间燃烧掉的核心开关。",
+  "properties": [
+   "隔离胞质 CoA 与基质 CoA 池",
+   "短中链脂肪酸无需肉碱即可直接进入基质"
+  ],
+  "confusions": "ACC2 专驻氧化型心肌线粒体表面局部产丙二酸单酰 CoA 刹车 CPT-I。",
+  "related": [
+   "beta-oxidation",
+   "acetyl-coa-carboxylase"
+  ],
+  "source": "第30章 · 脂肪酸代谢"
+ },
+ {
+  "slug": "beta-oxidation",
+  "zh": "脂肪酸 β-氧化螺旋",
+  "en": "Fatty acid β-oxidation",
+  "category": "脂质代谢",
+  "definition": "从脂酰 CoA β-碳启始经过 FAD 脱氢、水合、NAD⁺ 再脱氢和硫解四步循环每次切除 1 分子乙酰 CoA，将 16 碳棕榈酸净产 106 分子 ATP 的核心线粒体燃脂途径。",
+  "expanded": "面对顺式不饱和键靠烯酰 CoA 异构酶/2,4-二烯酰 CoA 还原酶；奇碳尾端丙酰 CoA 靠 Vit B₇/B₁₂ 转琥珀酰 CoA；超长链先入过氧化物酶体切短。",
+  "properties": [
+   "单克净产能远高于水合糖原（无水高度还原）",
+   "过氧化物酶体首步交电子给 O₂ 生成 H₂O₂"
+  ],
+  "confusions": "奇数碳尾端丙酰 CoA 产生的琥珀酰 CoA 是脂肪酸碳中极少数能净转化为血糖的支线。",
+  "related": [
+   "carnitine-shuttle",
+   "ketone-bodies",
+   "acetyl-coa-carboxylase"
+  ],
+  "source": "第30章 · 脂肪酸代谢"
+ },
+ {
+  "slug": "ketone-bodies",
+  "zh": "酮体生成与肝外利用",
+  "en": "Ketone bodies metabolism",
+  "category": "脂质代谢",
+  "definition": "饥饿或 I 型糖尿病极缺胰岛素时，肝脏线粒体将海量无法入 TCA（OAA 枯竭）的乙酰 CoA 通过 HMG-CoA 裂解酶转化为高度水溶的乙酰乙酸与 D-β-羟丁酸输出供脑与心肌燃料。",
+  "expanded": "肝脏缺表达活化酶 SCOT 故只产不吃；长期绝食大脑高达 70% ATP 由酮体承担，从而救下宝贵的骨骼肌蛋白质免遭拆毁。",
+  "properties": [
+   "能顺利穿透血脑屏障救急大脑",
+   "自发脱羧生成丙酮产生烂苹果呼气味"
+  ],
+  "confusions": "不要将线粒体生酮用 HMG-CoA 裂解酶与胞质造胆固醇用 HMG-CoA 还原酶混为一谈。",
+  "related": [
+   "beta-oxidation",
+   "starvation-fuel-switch"
+  ],
+  "source": "第30章 · 脂肪酸代谢"
+ },
+ {
+  "slug": "acetyl-coa-carboxylase",
+  "zh": "乙酰 CoA 羧化酶（ACC）与 FAS 合酶",
+  "en": "ACC1/2 & Fatty Acid Synthase",
+  "category": "脂质代谢",
+  "definition": "利用生物素消耗 1 ATP 制造易脱羧丙二酸单酰 CoA 并馈给多聚化 250 kDa 二聚体脂肪酸合酶（FAS）在胞质使用 ACP 摆臂与 NADPH 从头铸造棕榈酸的代谢工程。",
+  "expanded": "ACC1 受高柠檬酸促长丝聚合激活、受棕榈酰 CoA 解聚抑、受 AMPK/PKA 磷酸化全面锁死并同步放行 CPT-I。",
+  "properties": [
+   "乙酰 CoA 靠柠檬酸–丙酮酸穿梭出膜兼造 NADPH",
+   "哺乳动物缺失 Δ¹²/Δ¹⁵ 去饱和酶故缺亚油酸"
+  ],
+  "confusions": "FAS 自身不带 CoA 分子而是自带与 CoA 同源的 4′-磷酸泛酰巯基乙胺长臂。",
+  "related": [
+   "carnitine-shuttle",
+   "beta-oxidation"
+  ],
+  "source": "第30章 · 脂肪酸代谢"
+ },
+ {
+  "slug": "hmg-coa-reductase",
+  "zh": "HMG-CoA 还原酶与他汀调控",
+  "en": "HMG-CoA reductase & statins",
+  "category": "脂质代谢",
+  "definition": "镶嵌在光滑内质网膜面、耗 2 NADPH 将 HMG-CoA 不可逆还原成甲羟戊酸的胆固醇合成限速门卫，是全球最核心降脂药他汀类的直接竞争抑靶点。",
+  "expanded": "同时接受短效 AMPK 磷酸化关闭、中效甾醇感应域（SSD）泛素蛋白酶体降解，以及长效 SREBP-2 转录轴三重控流。",
+  "properties": [
+   "全身 27 碳甾核均源于乙酰 CoA",
+   "角鲨烯环化直构羊毛甾醇"
+  ],
+  "confusions": "注意 HMG-CoA 还原酶位于胞质/内质网（造胆固醇），而 HMG-CoA 裂解酶位于线粒体基质（生酮）。",
+  "related": [
+   "srebp2-scap",
+   "ldl-pcsk9"
+  ],
+  "source": "第31章 · 胆固醇代谢"
+ },
+ {
+  "slug": "ldl-pcsk9",
+  "zh": "LDL 受体介导内吞与 PCSK9 毁损轴",
+  "en": "LDLR endocytosis & PCSK9",
+  "category": "脂质代谢",
+  "definition": "经 ApoB-100 识别细胞膜 LDLR 网格蛋白内吞卸载胆固醇酯并让空受体循环复用；血浆蛋白 PCSK9 结合 LDLR 后阻断酸解脱钩将其拖入溶酶体共灭从而飙升血 LDL。",
+  "expanded": "HDL 则借 ApoA-I 与 ABCA1/LCAT 回收多余固醇并经肝脏 SR-BI 卸载制胆汁盐出粪便。",
+  "properties": [
+   "LDLR 遗传缺陷引家族性高胆固醇血症",
+   "巨噬细胞清道夫受体无节制吞氧化 LDL 成泡沫细胞"
+  ],
+  "confusions": "抗 PCSK9 单抗通过大幅保住膜表面 LDLR 数量，与他汀阻内产形成惊人临床降脂协同。",
+  "related": [
+   "hmg-coa-reductase",
+   "srebp2-scap"
+  ],
+  "source": "第31章 · 胆固醇代谢"
+ },
+ {
+  "slug": "srebp2-scap",
+  "zh": "SREBP-2 / SCAP / Insig 跨膜剪切感应网",
+  "en": "SREBP-2 / SCAP / Insig pathway",
+  "category": "脂质代谢",
+  "definition": "感应内质网胆固醇库存并统筹整个造甾与摄取基因群的跨膜转录开关：低胆固醇时 SCAP 甩脱 Insig 护送 SREBP-2 赴高尔基体，受 S1P 与 S2P 两刀剪出活性转录因子入核。",
+  "expanded": "高胆固醇则令 SCAP 紧扣 Insig 将前体死锁在 ER，同时经由 ACAT 把游离胆固醇成酯贮存。",
+  "properties": [
+   "S2P 罕见地在疏水脂双层膜内部下刀剪切",
+   "同步调控 HMGR 与 LDLR 基因转录"
+  ],
+  "confusions": "注意内质网酯化封存酶 ACAT 与血浆 HDL 酯化酶 LCAT 的位置及脂肪酰基供体差异。",
+  "related": [
+   "hmg-coa-reductase",
+   "ldl-pcsk9"
+  ],
+  "source": "第31章 · 胆固醇代谢"
+ },
+ {
+  "slug": "plp-transamination",
+  "zh": "PLP 依赖性转氨乒乓机理",
+  "en": "PLP-dependent transamination",
+  "category": "氮与氨基酸代谢",
+  "definition": "转氨酶（ALT/AST）借助维 B₆ 辅酶磷酸吡哆醛（PLP）在活性口袋充当电子沉降槽，先成外席夫碱丢出 α-酮酸并留磷酸化胺 PMP、再交付 α-KG 生成谷氨酸的 Ping-Pong 双底物可逆环。",
+  "expanded": "配合线粒体 GDH 构成动物最高效的联合脱氨基大动脉；唯 Thr、Pro、Lys 通常不直接常规转氨。",
+  "properties": [
+   "PLP 静息态与酶赖氨酸结成内席夫碱",
+   "血中 ALT/AST 陡升指示肝肌实质损伤"
+  ],
+  "confusions": "不要误解转氨酶直接释放游离 NH₄⁺——游离氨主要由线粒体谷氨酸脱氢酶 GDH 吐出！",
+  "related": [
+   "urea-cycle",
+   "glucose-alanine-cycle"
+  ],
+  "source": "第32章 · 氨基酸代谢"
+ },
+ {
+  "slug": "urea-cycle",
+  "zh": "鸟氨酸尿素循环与双氨基酸穿梭",
+  "en": "Urea cycle & Krebs bicycle",
+  "category": "氮与氨基酸代谢",
+  "definition": "横跨肝细胞线粒体（CPS-I, OTC）与细胞质（ASS, ASL, 精氨酸酶）的五步无毒排氨循环，将 1 分子游离 NH₄⁺ 和 1 分子天冬氨酸氮合成为水溶中性尿素。",
+  "expanded": "限速门 CPS-I 绝对依赖 N-乙酰谷氨酸（NAG）激活；胞质 ASL 吐出的延胡索酸转回 OAA 顺带回收 1 NADH（≈ 2.5 ATP），净耗大幅缩水。",
+  "properties": [
+   "表观消耗 4 ~P（含 ASS 产 AMP），净耗仅 ~1.5 ~P",
+   "脑缺此环完全依仗谷氨酰胺合成酶避毒"
+  ],
+  "confusions": "先天缺乏任意酶或瓜氨酸-鸟氨酸转运体均引致死新生儿高氨脑病（OTC 缺常伴乳清酸尿）。",
+  "related": [
+   "plp-transamination",
+   "glucose-alanine-cycle"
+  ],
+  "source": "第32章 · 氨基酸代谢"
+ },
+ {
+  "slug": "glucose-alanine-cycle",
+  "zh": "葡萄糖–丙氨酸与谷氨酰胺运氨网络",
+  "en": "Glucose-Alanine & Gln transport",
+  "category": "氮与氨基酸代谢",
+  "definition": "外周骨骼肌利用转氨把氨基捆绑于糖酵解丙酮酸生成中性丙氨酸经血递交肝脏，肝脏拆出尿素碳架顺手糖异生返送肌肉；脑和其它组织则主要通过谷氨酰胺合成酶运氨。",
+  "expanded": "大肠杆菌 GS 同时承受 8 种终产物的累积反馈抑制与 Tyr397 腺苷酰化共价失活双保险。",
+  "properties": [
+   "预防高氨毒杀大脑耗尽 α-酮戊二酸",
+   "实现安全清氨兼顾碳骨架跨器官回收"
+  ],
+  "confusions": "骨骼肌自身没有完整尿素循环亦缺 G6Pase，必须高度依托肝脏兜底加工。",
+  "related": [
+   "plp-transamination",
+   "urea-cycle"
+  ],
+  "source": "第32章 · 氨基酸代谢"
+ },
+ {
+  "slug": "rnr-allosteric-radical",
+  "zh": "核糖核苷酸还原酶（RNR）自由基与变构网络",
+  "en": "Ribonucleotide Reductase (RNR)",
+  "category": "核酸代谢",
+  "definition": "细胞唯独用来在 NDP 水平借 R2 亚基 Tyr• 自由基诱发 R1 Cys439• 脱除 C2′–OH 生成四种 DNA 前体 dNDP 的酶，依靠硫氧还蛋白消耗 NADPH 复原，并用 A/S 双调控位严保四库平衡。",
+  "expanded": "总活性 A 位被 ATP 开启而被过量 dATP 彻底刹车；抗肿瘤药羟基脲直接猝灭 Tyr•，ADA 缺陷因积 dATP 关停 RNR 引 SCID。",
+  "properties": [
+   "通用催化四种核糖核苷二磷酸",
+   "S 位依 ATP/dTTP/dGTP 顺次切换底物偏好"
+  ],
+  "confusions": "注意 RNR 无法直接制造 TTP，dTMP 须专由胸苷酸合酶经 dUMP 转甲基建成。",
+  "related": [
+   "ts-dhfr-antimetabolites",
+   "hgprt-allopurinol"
+  ],
+  "source": "第33章 · 核苷酸代谢"
+ },
+ {
+  "slug": "ts-dhfr-antimetabolites",
+  "zh": "胸苷酸合酶（TS）、DHFR 与抗代谢魔弹",
+  "en": "TS/DHFR & Antimetabolites",
+  "category": "核酸代谢",
+  "definition": "dUMP 靠胸苷酸合酶从 N⁵,N¹⁰-亚甲基四氢叶酸同时借取甲基与氢负离子制成 DNA 独有 dTMP 并产下二氢叶酸（DHF），必须由二氢叶酸还原酶（DHFR）消耗 NADPH 复原续命。",
+  "expanded": "5-FU (FdUMP) 自杀锁死 TS；甲氨蝶呤紧咬 DHFR；阿昔洛韦靠疱疹病毒 TK 活化；AZT 锁死 HIV 逆转录酶；6-MP 扼杀 GPAT。",
+  "properties": [
+   "解释 DNA 为何放弃 U 改用 5-甲基 U（T）防 C→U 误留",
+   "利用快速增殖肿瘤或病毒特异酶创造巨大治疗窗"
+  ],
+  "confusions": "TS 是少数直接消耗氧化四氢叶酸为 DHF 的酶（绝大多数用 SAM 甲基化酶不动叶酸）。",
+  "related": [
+   "rnr-allosteric-radical",
+   "hgprt-allopurinol"
+  ],
+  "source": "第33章 · 核苷酸代谢"
+ },
+ {
+  "slug": "hgprt-allopurinol",
+  "zh": "HGPRT 补救途径、痛风与别嘌呤醇",
+  "en": "HGPRT, Gout & Allopurinol",
+  "category": "核酸代谢",
+  "definition": "体内逾 90% 嘌呤依赖 HGPRT/APRT 拿废碱基加 PRPP 回收；X 连锁缺失 HGPRT 造成严重痛风及神经自残（Lesch–Nyhan）；黄嘌呤氧化酶止步于难溶尿酸则引发痛风结石。",
+  "expanded": "别嘌呤醇在体内被黄嘌呤氧化酶氧化为别黄嘌呤，死死螯合锁死酶钼中心而截留尿酸降至次黄嘌呤随尿排出。",
+  "properties": [
+   "嘧啶环可水溶完全拆碎，嘌呤止步微溶尿酸",
+   "腺苷脱氨酶（ADA）失活积累 dATP 杀T细胞致 SCID"
+  ],
+  "confusions": "别嘌呤醇其实先当底物被活化后再充当紧密结合不可逆样的自杀机制抑制剂。",
+  "related": [
+   "rnr-allosteric-radical",
+   "ts-dhfr-antimetabolites"
+  ],
+  "source": "第33章 · 核苷酸代谢"
+ },
+ {
+  "slug": "ampk-mtorc1-axis",
+  "zh": "AMPK 与 mTORC1：细胞能荷与丰裕合成总开关",
+  "en": "AMPK vs mTORC1 antagonism",
+  "category": "系统稳态",
+  "definition": "细胞应对贫穷与富饶的一对终极拮抗激酶主帅：能量枯竭（AMP 借助腺苷酸激酶高倍放大）活化 AMPK 打开糖摄取和燃脂并关停 ACC/HMGR/mTORC1；氨基酸加胰岛素共同满足溶酶体 AND 门则激活 mTORC1 加速蛋白与生长合成。",
+  "expanded": "二甲双胍及运动正是通过激起肌肉与肝脏 AMPK 降低胰岛素抵抗兼抑制过度糖异生。",
+  "properties": [
+   "AMPK 感应 Thr172 磷酸化；mTORC1 集齐 Rag+Rheb",
+   "共同主导肿瘤、代谢病及长寿干预核心节点"
+  ],
+  "confusions": "切记不可将高 AMP 单纯视为能量“材料”，其主要是借由腺苷酸激酶指数放大的纯调控警报信号。",
+  "related": [
+   "starvation-fuel-switch"
+  ],
+  "source": "第34章 · 代谢整合与稳态调控"
+ },
+ {
+  "slug": "starvation-fuel-switch",
+  "zh": "饱食-空腹-长期饥饿三相切换与下丘脑摄食轴",
+  "en": "Fed-fasted-starvation & CNS axis",
+  "category": "系统稳态",
+  "definition": "哺乳动物凭肝糖原熬过 ~24 小时后全靠糖异生供糖，进入第三天以后肝脏飙高生酮令大脑转型耗用 70% 酮体大幅削减骨骼肌蛋白分解尿素输出；长期食欲受胃饥饿素 Ghrelin 激 NPY/AgRP 与脂肪瘦素 Leptin/胰岛素激 POMC 严密稳控。",
+  "expanded": "大脑长期饥饿转烧酮体唯独红细胞始终无任何线粒体必须靠最后 40g 血糖无氧续命。",
+  "properties": [
+   "胰岛素统领饱食储蓄，胰高血糖素护空腹肝放糖",
+   "肾上腺素重点爆发性唤醒骨骼肌糖原与脂肪动员"
+  ],
+  "confusions": "骨骼肌细胞缺乏胰高血糖素受体亦缺 G6Pase，绝不参与日常空腹向外释血糖。",
+  "related": [
+   "ampk-mtorc1-axis",
+   "ketone-bodies"
+  ],
+  "source": "第34章 · 代谢整合与稳态调控"
  }
 ]

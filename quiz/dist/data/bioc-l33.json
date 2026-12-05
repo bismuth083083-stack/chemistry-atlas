@@ -1,0 +1,630 @@
+{
+  "id": "BIOC-L33",
+  "title": "核苷酸代谢",
+  "description": "对应第33章笔记的22题练习：嘌呤 vs 嘧啶从头拼接相反逻辑、PRPP/HGPRT/Lesch-Nyhan 病、RNR 自由基减氧机制及两层变构协调、dUTPase 与 TS/DHFR、痛风/ADA-SCID 与抗代谢化疗药。",
+  "subject": "biochemistry",
+  "chapter": "Chapter 33 · 核苷酸代谢",
+  "version": "1.0.0",
+  "totalPoints": 30,
+  "selection": {
+    "mode": "fixed"
+  },
+  "sources": [
+    {
+      "title": "核苷酸代谢 · Chemistry Atlas 笔记",
+      "url": "https://biochem.chemistryatlas.xyz/chapter-33.html",
+      "role": "章节知识体系"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "type": "single-choice",
+      "question": "比较嘌呤核苷酸与嘧啶核苷酸从头合成（de novo）的碳环与核糖组装先后秩序，完全正确的描述是？",
+      "points": 1,
+      "explanation": "这条结构组装秩序的根本反转是区分嘌呤（直接造 IMP）和嘧啶（先造乳清酸再接糖变 OMP→UMP）的首要分水岭。",
+      "difficulty": "easy",
+      "tags": [
+        "从头途径逻辑"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "两者都在核糖外拼成游离环再连接核糖"
+        },
+        {
+          "id": "B",
+          "text": "嘌呤直接在激活核糖（PRPP）支架上一砖一瓦砌成九元环；嘧啶恰恰相反，先在胞质建完整六元乳清酸环再去对接 PRPP"
+        },
+        {
+          "id": "C",
+          "text": "两者都是先构建好核糖磷酸链再同时插入全部氮原子"
+        },
+        {
+          "id": "D",
+          "text": "嘧啶直接从尿酸氧化反转而来"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q002",
+      "type": "single-choice",
+      "question": "构成完整九元嘌呤双环的 9 个骨架原子里，恰好整块切取并献出连续 3 个核心骨架原子（C4、C5 与 N7）的氨基酸是？",
+      "points": 1,
+      "explanation": "甘氨酸提供 C4, C5, N7；天冬氨酸只贡献 N1（另两步做过客捐 NH₂ 丢富马酸）；Gln 贡献 N3, N9；甲酰 THF 贡献 C2, C8；CO₂ 供 C6。",
+      "difficulty": "easy",
+      "tags": [
+        "环原子溯源"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "天冬氨酸（供 N1）"
+        },
+        {
+          "id": "B",
+          "text": "甘氨酸（Glycine）"
+        },
+        {
+          "id": "C",
+          "text": "谷氨酰胺（供 N3 和 N9）"
+        },
+        {
+          "id": "D",
+          "text": "丝氨酸"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q003",
+      "type": "single-choice",
+      "question": "在共同前体 IMP 分叉前往 AMP 与 GMP 两条支路的交叉配平反应中，分别需要消耗哪两种不同的高能核苷三磷酸驱动对方合成？",
+      "points": 1,
+      "explanation": "腺苷酸代琥珀酸合成耗 GTP 得 AMP；GMP 合成酶耗 ATP 得 GMP，构成极优美的能量互补互控闭环。",
+      "difficulty": "easy",
+      "tags": [
+        "交叉平衡"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "造 AMP 用 ATP；造 GMP 用 GTP"
+        },
+        {
+          "id": "B",
+          "text": "造 AMP 必须耗用 GTP；而造 GMP 必须耗用 ATP，借此天然维护细胞内嘌呤双向等比例供应"
+        },
+        {
+          "id": "C",
+          "text": "两者全消耗 UTP"
+        },
+        {
+          "id": "D",
+          "text": "两者均消耗 CTP"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q004",
+      "type": "single-choice",
+      "question": "X 连锁显性基因破坏嘌呤补救关键酶 HGPRT（次黄嘌呤–鸟嘌呤磷酸核糖转移酶）后，诱发重症痛风结石、神经痉挛和患者可怕的自我啃咬自残行为的疾病是？",
+      "points": 1,
+      "explanation": "脑部高度依仗补救合成，HGPRT 失活导致大量 PRPP 空耗逼疯从头合成爆产尿酸并损伤基底节多巴胺通路。",
+      "difficulty": "medium",
+      "tags": [
+        "补救途径与病理"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Tay–Sachs 病"
+        },
+        {
+          "id": "B",
+          "text": "Lesch–Nyhan 综合征"
+        },
+        {
+          "id": "C",
+          "text": "von Gierke 糖原病"
+        },
+        {
+          "id": "D",
+          "text": "SCID 泡泡男孩病"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q005",
+      "type": "single-choice",
+      "question": "负责催化全部四种核糖核苷二磷酸（NDP：ADP, GDP, CDP, UDP）在 C-2′ 位强力拔除氧羟基化作脱氧 dNDP 的唯一通吃主酶是？",
+      "points": 1,
+      "explanation": "细胞并未进化四种酶分别去氧，而是集约式地使用同一套 α₂β₂ 四聚体 RNR 在二磷酸 NDP 级别一并解决。",
+      "difficulty": "easy",
+      "tags": [
+        "RNR总括"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "胸苷酸合酶（TS）"
+        },
+        {
+          "id": "B",
+          "text": "核糖核苷酸还原酶（Ribonucleotide reductase, RNR）"
+        },
+        {
+          "id": "C",
+          "text": "PRPP 合成酶"
+        },
+        {
+          "id": "D",
+          "text": "二氢叶酸还原酶（DHFR）"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q006",
+      "type": "single-choice",
+      "question": "I 型核糖核苷酸还原酶（RNR）在温和生理条件下斩断强极性 C2′–OH 键所依靠的核心化学催化机制，以及其直接最终向细胞提取电子复原活性二硫键的上游还原蛋白系统分别是？",
+      "points": 2,
+      "explanation": "自由基长距离穿蛋白跳跃及 NADPH→FAD(TrxR)→Trx→RNR(Cys225/462) 的电子水泵体系堪称酶催化神迹。",
+      "difficulty": "hard",
+      "tags": [
+        "RNR自由基机理"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "双价锌离子水解机理；直接使用丙酮酸氧化复原"
+        },
+        {
+          "id": "B",
+          "text": "R2 亚基双铁中心稳定的酪氨酰自由基（Tyr•）跨亚基诱发 Cys439• 自由基夺取 C3′ 氢推动 C2′ 脱水离去；经硫氧还蛋白（Thioredoxin）+ TrxR 耗 NADPH 复原"
+        },
+        {
+          "id": "C",
+          "text": "借助维生素 B₁₂ 产生甲基自由基"
+        },
+        {
+          "id": "D",
+          "text": "直接与 O₂ 反应氧化拔水"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q007",
+      "type": "single-choice",
+      "question": "核糖核苷酸还原酶 R1 亚基利用两类独立变构位点（总活性 A 位 与 底物特异性 S 位）协调四类 dNTP 平衡。当细胞内全部四种脱氧核苷酸已经过多爆仓时，最终哪一分子抢先咬住 A 位下达“全面彻底熄火关机”的总刹车指令？",
+      "points": 1,
+      "explanation": "A 位上 ATP 充当开机加速油门，而极易导致突变错配的堆积物 dATP 则成为压倒一切的总开关刹车；dTTP 抑制 CDP/UDP 却激起 GDP 还原！",
+      "difficulty": "medium",
+      "tags": [
+        "RNR变构调控"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "高浓度 ATP"
+        },
+        {
+          "id": "B",
+          "text": "高浓度 dATP"
+        },
+        {
+          "id": "C",
+          "text": "高浓度 dCTP"
+        },
+        {
+          "id": "D",
+          "text": "高浓度 UTP"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q008",
+      "type": "single-choice",
+      "question": "为了制造 DNA 专属的“含甲基尿嘧啶（dTMP）”并竭力防止尿嘧啶 dUTP 浑水摸鱼混入基因组，胸苷酸合酶（TS）使用哪一种一碳叶酸供体在交出甲基的同时也被氧化损耗成了必须靠 DHFR 再充的二氢叶酸（DHF）？",
+      "points": 1,
+      "explanation": "普通甲基化只耗 SAM（不动氧化态）；唯有 TS 既要该叶酸上那个碳又要上面两颗氢负离子还原亚甲基变成 –CH₃，直接将其榨干成 DHF。",
+      "difficulty": "medium",
+      "tags": [
+        "dTMP合成"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "S-腺苷甲硫氨酸（SAM）"
+        },
+        {
+          "id": "B",
+          "text": "N⁵,N¹⁰-亚甲基四氢叶酸（N⁵,N¹⁰-Methylene-THF）"
+        },
+        {
+          "id": "C",
+          "text": "N¹⁰-甲酰四氢叶酸"
+        },
+        {
+          "id": "D",
+          "text": "生物素"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q009",
+      "type": "single-choice",
+      "question": "人类痛风（Gout）病人关节沉淀出刺痛性针状尿酸钠结晶，临床经典药物别嘌呤醇（Allopurinol）发挥长效强力控尿酸的机制其实是？",
+      "points": 1,
+      "explanation": "Allopurinol 经自杀性转化成 Alloxanthine 紧密嵌牢酶活性钼中心，让嘌呤终产物截流停留在水溶性好得多得多的次黄嘌呤和黄嘌呤顺利尿排。",
+      "difficulty": "medium",
+      "tags": [
+        "痛风药理"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "把尿酸溶解变成尿囊素从肠道排出"
+        },
+        {
+          "id": "B",
+          "text": "作为假底物先被黄嘌呤氧化酶轻微氧化转变成别黄嘌呤（Alloxanthine），进而变成强力死死螯合锁死酶中心 Mo(IV) 的“自杀性抑制剂”"
+        },
+        {
+          "id": "C",
+          "text": "破坏肝内全部 PRPP 合成酶"
+        },
+        {
+          "id": "D",
+          "text": "阻断肾小球重新吸收钠离子"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q010",
+      "type": "single-choice",
+      "question": "严重联合免疫缺陷（SCID，“泡泡男孩病”）婴儿往往因先天彻底丢失腺苷脱氨酶（ADA）引起 T/B 淋巴细胞几近死光。请问 ADA 缺失为何专一毒杀了高表达磷酸激酶的免疫淋巴细胞？",
+      "points": 2,
+      "explanation": "淋巴母细胞极高脱氧胞苷激酶兼极低 5′-核苷酸酶令 dATP 蓄积如山，活活利用 RNR 的 A 位刹车机制锁死细胞增殖周期！",
+      "difficulty": "hard",
+      "tags": [
+        "ADA免疫缺陷"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "缺乏 ADA 会让 T 细胞失去细胞膜骨架蛋白"
+        },
+        {
+          "id": "B",
+          "text": "未及降解的脱氧腺苷被淋巴细胞狂热磷酸化堆成巨量 dATP，全面关停 RNR 使全部其余 dNTP 彻底清零断绝 DNA 复制分裂"
+        },
+        {
+          "id": "C",
+          "text": "体内产生大量反式脂肪酸破坏胸腺"
+        },
+        {
+          "id": "D",
+          "text": "细胞完全失去产 ATP 能力"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q011",
+      "type": "single-choice",
+      "question": "关于嘌呤与嘧啶各自在生物降解路径上的迥异命运，最贴切的描述是？",
+      "points": 1,
+      "explanation": "“补救高度相似，降解截然相反”正是核苷酸分解的黄金对照规律。",
+      "difficulty": "easy",
+      "tags": [
+        "降解对比"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "两者最后全部缩合成尿素入尿"
+        },
+        {
+          "id": "B",
+          "text": "嘌呤固守双环核心，人在终点仅止步于微溶尿酸（痛风危机源）；而嘧啶六元环则彻底还原切开分解为极水溶的 β-丙氨酸或 β-氨基异丁酸及氨与 CO₂"
+        },
+        {
+          "id": "C",
+          "text": "嘧啶绝对不能分解只得从汗液蒸发"
+        },
+        {
+          "id": "D",
+          "text": "嘌呤降解出 β-丙氨酸，嘧啶降解出尿酸"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q012",
+      "type": "single-choice",
+      "question": "抗肿瘤与抗自身免疫化疗元老甲氨蝶呤（Methotrexate, MTX）以及专攻细菌的抗菌药甲氧苄啶（Trimethoprim）共同精准阻断的核心酶靶点是？",
+      "points": 1,
+      "explanation": "MTX 结构酷似叶酸对人类 DHFR 亲和力超天然底物上千倍，令快速分裂瘤细胞陷于全盘一碳匮乏死局。",
+      "difficulty": "easy",
+      "tags": [
+        "抗叶酸化疗"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "黄嘌呤氧化酶"
+        },
+        {
+          "id": "B",
+          "text": "二氢叶酸还原酶（DHFR，阻止 DHF 再生回 THF 从而同时饿死 dTMP 与从头嘌呤双通道）"
+        },
+        {
+          "id": "C",
+          "text": "核糖核苷酸还原酶 R2 亚基"
+        },
+        {
+          "id": "D",
+          "text": "DNA 连接酶"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q013",
+      "type": "single-choice",
+      "question": "氟尿嘧啶（5-FU）在肿瘤体内转为 FdUMP 后，是如何实现令胸苷酸合酶（TS）彻底陷入万劫不复的“自杀式共价锁死”的？",
+      "points": 2,
+      "explanation": "C-F 键牢不可断导致催化中途停留在共价酶-FdUMP-亚甲基 THF 死亡三合体中！",
+      "difficulty": "hard",
+      "tags": [
+        "5-FU自杀机理"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "替代 ATP 抑制核苷二磷酸激酶"
+        },
+        {
+          "id": "B",
+          "text": "TS 本来会用半胱氨酸攻击底物并切出 C-5 氢转移给亚甲基生成甲基；可 FdUMP 的 C-5 上把氢换成了拉电子更死且不可作为正离子甩脱的“氟原子 F”，使三元共价复合物永远解不开卡死酶口袋！"
+        },
+        {
+          "id": "C",
+          "text": "直接切割肿瘤核糖体 28S RNA"
+        },
+        {
+          "id": "D",
+          "text": "强迫肿瘤进入自噬降解"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q014",
+      "type": "single-choice",
+      "question": "极高安全窗口的抗单纯疱疹病毒（HSV）明星药物阿昔洛韦（Acyclovir，无环鸟苷）之所以高效消灭病毒感染细胞却对健康正常宿主细胞近乎毫无毒副作用，原因在于？",
+      "points": 1,
+      "explanation": "凭借病毒编码酶主动激活前药的“精准生物开关”，使其成为抗病毒药物设计史上最杰出的典范之一。",
+      "difficulty": "medium",
+      "tags": [
+        "抗病毒选择性"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "正常宿主细胞质膜完全不允许阿昔洛韦进入"
+        },
+        {
+          "id": "B",
+          "text": "阿昔洛韦只是一颗懒惰前体药，健康人激酶几乎不碰它；唯有受感染细胞中**病毒自带的胸苷激酶（HSV-TK）**将其高效率磷酸化激活启动成三磷酸链终止毒弹专炸病毒聚合酶"
+        },
+        {
+          "id": "C",
+          "text": "病毒拥有自己专用的高浓度 PRPP"
+        },
+        {
+          "id": "D",
+          "text": "人类细胞核不含鸟嘌呤"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q015",
+      "type": "single-choice",
+      "question": "治疗慢性粒细胞白血病或真性红细胞增多症的经典快速可逆细胞周期 S 期阻滞剂“羟基脲（Hydroxyurea）”，其极其简单直白的生化靶向部位是？",
+      "points": 1,
+      "explanation": "无 Tyr• 自由基便无从在 NDP 拔氧，令细胞快速缺 dNTP 卡停在 S 期（由于极快排泄往往需持续维持）。",
+      "difficulty": "medium",
+      "tags": [
+        "羟基脲机制"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "直接把 DNA 双链彻底降解"
+        },
+        {
+          "id": "B",
+          "text": "自由基猝灭剂精准抹杀核糖核苷酸还原酶 R2 亚基深埋的关键活性酪氨酰自由基（Tyr122•），瞬间阻断 dNDP 合成而不妨碍 RNA 合成"
+        },
+        {
+          "id": "C",
+          "text": "抑制氨甲酰磷酸合酶 II"
+        },
+        {
+          "id": "D",
+          "text": "阻断胞嘧啶脱氨酶"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q016",
+      "type": "multiple-choice",
+      "question": "下列药物或类似物分别通过纳入核酸合成链终止或妨碍正常配对来打击快速扩增肿瘤与逆转录病毒的有？",
+      "points": 2,
+      "explanation": "araC 与 AZT（转三磷酸）充当聚合酶链终止子；6-MP 转单核苷酸后直接别构扼死 PRPP 酰胺转移酶及 IMP 转分化。",
+      "difficulty": "easy",
+      "tags": [
+        "抗代谢全谱"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "阿糖胞苷（araC，C2′ 位翻转立体构型阻碍 DNA 链延长，主治急性白血病）"
+        },
+        {
+          "id": "B",
+          "text": "叠氮胸苷（AZT，缺 3′-OH 代之以 –N₃ 叠氮基高亲和阻断 HIV 病毒逆转录酶延展）"
+        },
+        {
+          "id": "C",
+          "text": "6-巯基嘌呤（6-MP，经 HGPRT 转成单核苷酸猛力抑制嘌呤从头合成首关 GPAT）"
+        },
+        {
+          "id": "D",
+          "text": "丙酮酸（激活肿瘤呼吸）"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q017",
+      "type": "multiple-choice",
+      "question": "下列关于人类核苷酸从头合成调控机制完全准确的叙述有？",
+      "points": 2,
+      "explanation": "哺乳动物 CAD 与 UMP 合酶均位于胞质，唯有第 4 步二氢乳清酸脱氢酶（DHODH）锚定在线粒体内膜外侧把电子传进泛醌 CoQ。",
+      "difficulty": "hard",
+      "tags": [
+        "双路精细调控"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "真核嘧啶从头合成首关 CPS-II（融合于 CAD 多酶体）被终产物 UTP 强烈抑制、而被 ATP 和 PRPP 激活"
+        },
+        {
+          "id": "B",
+          "text": "嘌呤从头合成限速步 GPAT 遭到下游累积产物 IMP、AMP 及 GMP 的联合协同负反馈抑制"
+        },
+        {
+          "id": "C",
+          "text": "一旦高活性 PRPP 合成酶因为基因点突变丧失对 ADP/GDP 的负反馈敏感性，常会诱发 PRPP 爆仓及原发性痛风"
+        },
+        {
+          "id": "D",
+          "text": "嘧啶从头途径的乳清酸合酶与脱羧酶位于细胞核核仁中"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q018",
+      "type": "multiple-choice",
+      "question": "细胞内能够把“单磷酸水平”一路高效精准组装到最终可用于直接参与 DNA/RNA 聚合的高能“三磷酸”与防错“T”的协作酶类包括？",
+      "points": 2,
+      "explanation": "正是这一套紧密配套的激酶与清理脱氨网保证了四种高纯度、无 U 污染的 dNTP 及时就位。",
+      "difficulty": "medium",
+      "tags": [
+        "激酶与防错"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "碱基专一性核苷一磷酸激酶（如腺苷酸激酶 AMP+ATP⇄2ADP）"
+        },
+        {
+          "id": "B",
+          "text": "毫无碱基偏见、高通量统一升维至三磷酸的核苷二磷酸激酶（NDPK）"
+        },
+        {
+          "id": "C",
+          "text": "高活力的 dUTPase（即刻将潜在致错配的 dUTP 迅速劈碎回 dUMP 供应胸苷酸合酶）"
+        },
+        {
+          "id": "D",
+          "text": "dCMP 脱氨酶（将过多 dCMP 转为 dUMP 分担 T 供给）"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "q019",
+      "type": "true-false",
+      "question": "人体大脑神经细胞与成熟红细胞缺乏完备的嘌呤从头合成全套酶系，主要倚赖补救酶 HGPRT 与 APRT 借肝脏外送来的嘌呤碱基及核糖回收再生所需核苷酸。",
+      "points": 1,
+      "explanation": "这也恰恰解释了为什么缺乏 HGPRT 的 Lesch–Nyhan 综合征患者出现最剧烈的基底节神经学病变。",
+      "difficulty": "easy",
+      "tags": [
+        "组织特异性"
+      ],
+      "answer": true
+    },
+    {
+      "id": "q020",
+      "type": "true-false",
+      "question": "人类基因组复制演化选用胸腺嘧啶（T，即 5-甲基尿嘧啶）而非直接与 RNA 相同采用尿嘧啶（U），一个核心生物化学优势在于：一旦胞嘧啶（C）自发水解脱氨基变成 U，修复酶立刻一眼识破它是非法“假货”迅速剔除，避免大量 C→T 不可挽回的点突变发生。",
+      "points": 1,
+      "explanation": "若 DNA 本来就用合法 U，修复体系根本无从分辨哪些 U 是原本基因序列、哪些 U 是 C 坏掉脱氨基变来的！",
+      "difficulty": "medium",
+      "tags": [
+        "进化逻辑"
+      ],
+      "answer": true
+    },
+    {
+      "id": "q021",
+      "type": "fill-in-the-blank",
+      "question": "核糖-5-磷酸必须先由磷酸核糖焦磷酸合酶消耗 ATP（放出 AMP）活化成携带α-焦磷酸离去基的高能底座____，方能启动嘌呤、嘧啶的合成以及补救回收。",
+      "points": 2,
+      "explanation": "PRPP 是衔接糖磷酸戊糖途径（PPP）与全部核酸生物合成大厦的黄金桥梁。",
+      "difficulty": "easy",
+      "tags": [
+        "活化核糖"
+      ],
+      "answer": "PRPP",
+      "acceptableAnswers": [
+        "PRPP",
+        "5-磷酸核糖-1-焦磷酸"
+      ]
+    },
+    {
+      "id": "q022",
+      "type": "fill-in-the-blank",
+      "question": "在人类及猿猴体内由于遗失了尿酸氧化酶，嘌呤碱基分解代谢停留在微溶于水的终产物____，一旦过饱和即易在关节沉积引起剧痛性痛风炎症。",
+      "points": 2,
+      "explanation": "痛风既可源于核蛋白过高饮食或细胞大溃解（如肿瘤化疗溶解综合症），也可源于 HGPRT 缺失或 PRPP 合成酶失控过活。",
+      "difficulty": "easy",
+      "tags": [
+        "嘌呤降解"
+      ],
+      "answer": "尿酸",
+      "acceptableAnswers": [
+        "尿酸",
+        "uric acid"
+      ]
+    }
+  ]
+}

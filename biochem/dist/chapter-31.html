@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第31章 胆固醇代谢 · 生物化学</title>
+<link rel="canonical" href="https://biochem.chemistryatlas.xyz/chapter-31.html">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="content.css">
+<link rel="stylesheet" href="biochem-labs.css">
+</head>
+<body>
+<header class="topbar">
+<a class="brand" href="index.html"><span class="mark">B</span><span>生物化学 · Memory Atlas</span></a>
+<label class="search">⌕ <input id="global-search" placeholder="搜索笔记、中文名或英文名…"><kbd>⌘ K</kbd></label>
+<button id="theme">◐</button>
+</header>
+<aside class="sidebar">
+<nav>
+<p class="nav-label">自学空间</p>
+<a href="index.html">◫　学习总览</a>
+<a href="lesson-01.html">01　章节学习</a>
+<a href="recall.html">↻　主动回忆</a>
+<a href="practice.html">✓　练习中心</a>
+<a href="terms.html">Aa　双语词条库</a>
+<p class="nav-label">当前章节</p>
+<a href="chapter-02.html">02　氨基酸</a>
+<a href="chapter-03.html">03　蛋白质的结构</a>
+<a href="chapter-04.html">04　蛋白质的功能</a>
+<a href="chapter-05.html">05　性质与研究方法</a>
+<a href="chapter-06.html">06　核苷酸</a>
+<a href="chapter-07.html">07　核酸的结构与功能</a>
+<a href="chapter-08.html">08　核酸的性质与研究方法</a>
+<a href="chapter-09.html">09　酶学概论</a>
+<a href="chapter-10.html">10　酶动力学</a>
+<a href="chapter-11.html">11　酶的催化机制</a>
+<a href="chapter-12.html">12　核酶</a>
+<a href="chapter-13.html">13　酶活性的调节机制</a>
+<a href="chapter-14.html">14　维生素与辅酶</a>
+<a href="chapter-15.html">15　酶的应用及研究方法</a>
+<a href="chapter-16.html">16　糖类</a>
+<a href="chapter-17.html">17　脂质与生物膜</a>
+<a href="chapter-18.html">18　激素与信号转导</a>
+<a href="chapter-19.html">19　代谢总论</a>
+<a href="chapter-20.html">20　生物能学</a>
+<a href="chapter-21.html">21　生物氧化与氧化磷酸化</a>
+<a href="chapter-22.html">22　消化与吸收</a>
+<a href="chapter-23.html">23　糖酵解</a>
+<a href="chapter-24.html">24　柠檬酸循环（TCA）</a>
+<a href="chapter-25.html">25　磷酸戊糖途径（PPP）</a>
+<a href="chapter-26.html">26　糖异生</a>
+<a href="chapter-27.html">27　光合作用</a>
+<a href="chapter-28.html">28　糖原代谢</a>
+<a href="chapter-29.html">29　脂肪、磷脂与糖脂代谢</a>
+<a href="chapter-30.html">30　脂肪酸代谢</a>
+<a class="active" href="chapter-31.html">31　胆固醇代谢</a>
+<a href="chapter-32.html">32　氨基酸代谢</a>
+<a href="chapter-33.html">33　核苷酸代谢</a>
+<a href="chapter-34.html">34　代谢整合与稳态调控</a>
+</nav>
+<div class="privacy"><b>●　私人知识库</b><small>仅所有者可访问</small></div>
+</aside>
+<main class="workspace article">
+<a class="back" href="lesson-01.html">← 返回章节学习</a>
+<header class="article-head">
+<p class="eyebrow">CHAPTER 31 · CHOLESTEROL & LIPOPROTEIN METABOLISM</p>
+<h1>胆固醇代谢：四阶段类异戊二烯合环、血浆脂蛋白逆向穿梭、PCSK9 与 SREBP-2 全程门控</h1>
+<p>人类既厌恶高 LDL 胆固醇在动脉血管内壁掀起的致命粥样斑块，却又一刻也离不开这枚含 27 个碳的刚性四环甾体分子——它是调控动物质膜宽温区流动性的定海神针，更是全部胆汁盐、皮质醇、性激素与维生素 D 的唯一天然祖宗。本章从两分子乙酰 CoA 出发一路追踪异戊二烯拼接、角鲨烯惊艳合环形成羊毛甾醇再变身为胆固醇的全链化学逻辑，解密脂蛋白（VLDL→IDL→LDL 与 HDL）的双向血管运输网、LDLR 与 PCSK9 博弈，并展现动物细胞如何依托位于内质网的 SREBP-2/SCAP/Insig 胆固醇传感器精准踩刹车。</p>
+<div><span>胆固醇四阶段合成</span><span>HMG-CoA 还原酶</span><span>VLDL/LDL/HDL</span><span>LDL 受体内吞</span><span>PCSK9</span><span>SREBP-2 / SCAP</span></div>
+</header>
+
+<section>
+<h2 id="chol-roles-biosynth">1. 胆固醇生理使命、乙酰 CoA 唯一碳源与四阶段合环全路径</h2>
+<p>任何动物细胞质膜几乎皆能自己从零造出胆固醇（仅极少数高度分化的结构除外，合成高峰集中于肝与小肠细胞内质网-胞质界面）。尽管它名声常受心血管疾病牵连，实际上生命靠它维系四大刚需功能：①镶嵌在动物生物膜磷脂双分子层间双向调节流动性（高温防过于涣散、低温阻聚晶板结）；②在肝细胞转化为乳化油脂不可替代的<strong>胆汁酸与胆汁盐（bile acids/salts）</strong>；③在肾上腺皮质、睾丸及卵巢劈剪支链化身为糖皮质激素（皮质醇）、盐皮质激素（醛固酮）以及雌孕雄等全部<strong>类固醇激素</strong>；④在皮肤受紫外线激发裂解 B 环转变为<strong>维生素 D₃（骨化三醇前体）</strong>。</p>
+<p>令人拍案叫绝的是，经过长达近半个世纪的放射性同位素标定，科学家发现胆固醇那精巧复杂的 27 碳四环（A、B、C、D 环）加脂肪烃侧链中<strong>每一个碳原子全部源自最简单的 2 碳构件——乙酰 CoA</strong>！且整个胞质/内质网宏大工程高度条理化地分四大阶梯稳步合龙（<strong>C₂ 乙酰 → C₅ 异戊二烯 → C₃₀ 角鲨烯 → C₂₇ 胆固醇</strong>）：</p>
+<div class="figure-card"><img src="assets/31-cholesterol-structure.webp" alt="胆固醇27碳ABCD四环骨架各碳原子全部来自乙酰CoA的甲基或羧基标注图及C3羟基成酯位点"><p>27 碳全部源于乙酰 CoA：A–D 四环呈高度平面反式稠合刚性结构，C-3 唯一的亲水 β-羟基既令游离胆固醇能在细胞膜“探出头”，又是高脂库储脂酶（ACAT/LCAT）连上长链脂肪酸造出绝对疏水“胆固醇酯”的锚点。</p></div>
+<div class="figure-card"><img src="assets/31-four-stages-synth.webp" alt="胆固醇合成四大阶段总路线图：由线粒体柠檬酸出逃胞质转为HMG-CoA、甲羟戊酸、法尼基焦磷酸、角鲨烯与羊毛甾醇最终变成胆固醇"><p>四段接力建筑图：在胞质与光滑内质网膜面协作推进，耗用海量 ATP（18~P）与 NADPH（14–16 份）自小块建构 27 碳甾体巨头。</p></div>
+<ol>
+<li><strong>第一阶段（C₂ → C₆ 甲羟戊酸，包含全线不可逆限速闸口）</strong>：胞质两分子乙酰 CoA 缩合出乙酰乙酰 CoA，随后在胞质 HMG-CoA 合酶作用下接第三分子乙酰 CoA 变成 <strong>HMG-CoA</strong>。最至关重要的决速一刀由深深锚定在内质网膜上的<strong>HMG-CoA 还原酶（HMGR）</strong>完成——连耗 2 分子胞质 <strong>NADPH</strong> 将硫酯彻底不可逆还原成游离伯醇<strong>甲羟戊酸（Mevalonate, C₆）</strong>。正是这把酶成为了全球销售额最高他汀类降脂药（如洛伐他汀 Lovastatin、阿托伐他汀、最初的莫那可林/康百汀 Compactin）精准扼喉的竞争性模拟靶点！</li>
+<li><strong>第二阶段（C₆ → C₅ 活化的类异戊二烯双体）</strong>：甲羟戊酸连吞 3 分子 ATP 磷酸化并在 3-羟基脱去磷酸和 1 个 CO₂ 脱羧驱动下转化为具有强生物合成通用砖块性质的 5 碳异戊烯基焦磷酸（<strong>Δ³-IPP</strong>），随即部分异构化互变为亲核受电体二甲烯丙基焦磷酸（<strong>DMAPP</strong>）。（请铭记 IPP 不仅仅是造胆固醇的砖头——维生素 A/E/K、叶绿素植醇尾、电子传递体泛醌 CoQ 侧链、天然橡胶与内质网糖基化运载载体多萜醇均出自这一条活性 C₅ 总线！）</li>
+<li><strong>第三阶段（6 个 C₅ 接力缩合为 C₃₀ 角鲨烯）</strong>：DMAPP 与 IPP 首先借焦磷酸离去碳正离子推进“头-尾”缩合成 C₁₀ <strong>牻牛儿焦磷酸（GPP）</strong>；GPP 再抓一枚 IPP 缩成关键分叉站 C₁₅ <strong>法尼基焦磷酸（FPP）</strong>（许多膜蛋白如 Ras 的法尼基化锚定正用此中间体！）；最后两分子 FPP 在 <strong>角鲨烯合酶（Squalene synthase）</strong>催化下以罕见的“头-头”对称合并、并由 1 份 NADPH 协助脱去 2 PPᵢ，拼接出直链全反式 30 碳聚异戊二烯链——<strong>角鲨烯（Squalene）</strong>！</li>
+<li><strong>第四阶段（C₃₀ 一键优雅关环成 C₂₇ 胆固醇）</strong>：先由内质网<strong>角鲨烯单加氧酶（加 O₂ 与 NADPH）</strong>打上 2,3-环氧键生成环氧角鲨烯；紧接着<strong>羊毛甾醇合酶（氧化角鲨烯环化酶）</strong>如精密分子折纸般一步连续协同关合 A/B/C/D 整整四座环系并伴随着一连串氢/甲基 1,2-重排铸就首个四环甾体<strong>羊毛甾醇（Lanosterol）</strong>；最终经过由 19 步氧化脱甲基（削走三个多余甲基化作 3 CO₂/甲酸）、双键挪位与双键还原收尾，27 碳成品<strong>胆固醇</strong>辉煌诞生！</li>
+</ol>
+<div class="figure-card"><img src="assets/31-mevalonate-step1.webp" alt="胆固醇合成第一步：两分子乙酰CoA逐步变为HMG-CoA，并被内质网HMG-CoA还原酶消耗2 NADPH不可逆还原为甲羟戊酸"><p>核心决速口：HMG-CoA 还原酶消耗两分子胞质 NADPH 彻底不可逆地抹掉高能硫酯键生成甲羟戊酸，他汀类分子模拟其过渡态直接锁闭该口袋。</p></div>
+<div class="figure-card"><img src="assets/31-isoprene-activation.webp" alt="甲羟戊酸历经三轮ATP磷酸化脱羧后转化为Δ3-异戊烯基焦磷酸（IPP）并可异构为DMAPP"><p>制造五碳分子乐高砖：耗尽 3 ATP 只是为了让 C₃-羟基变成绝佳磷酸离去基，通过 CO₂ 飞脱驱动生成带焦磷酸活头的五碳链 IPP 与 DMAPP。</p></div>
+<div class="figure-card"><img src="assets/31-head-to-tail-cond.webp" alt="DMAPP与IPP头尾缩合生成10碳GPP（再与IPP缩合得15碳FPP）的异戊烯基转移酶反应式"><p>头-尾缩合拼接：DMAPP 甩脱高能 PPᵢ 生成稳定烯丙基碳正离子，招引 IPP 双键电子发动攻击延伸为 10 碳 GPP，再依样加码至 15 碳 FPP。</p></div>
+<div class="figure-card"><img src="assets/31-squalene-to-chol.webp" alt="30碳角鲨烯先环氧化为2,3-环氧角鲨烯再串联成环变成羊毛甾醇并多步修剪掉三个甲基转为胆固醇"><p>生物化学界最炫目的环化折叠：柔顺长蛇般的角鲨烯环氧化物沿着折叠模子在酶口袋内一瞬间如拉链般收紧扣合出四环甾体母核羊毛甾醇。</p></div>
+</section>
+
+<section>
+<h2 id="lipoprotein-trafficking">2. 血浆脂蛋白物流矩阵：LDL/PCSK9 递送与 HDL 逆向清运</h2>
+<p>胆固醇与胆固醇酯均绝不溶于水，必须与三酰甘油一道封进外披极性磷脂与双亲性<strong>载脂蛋白（Apolipoprotein）</strong>的水溶性胶束微型卡车——<strong>血浆脂蛋白（lipoproteins）</strong>里，才能在人体循环血液安然通行。因为纯脂密度低于蛋白，随着油脂逐渐卸空而蛋白占比飙升，血液脂蛋白颗粒由大到小、由轻到重清晰排成五大家族队列：<strong>乳糜微粒（CM）→ 极低密度脂蛋白（VLDL）→ 中间密度脂蛋白（IDL）→ 低密度脂蛋白（LDL）→ 高密度脂蛋白（HDL）</strong>。</p>
+<div class="figure-card"><img src="assets/31-lipoprotein-trafficking.webp" alt="人体内外源双路脂蛋白循环：肠道发出乳糜微粒、肝脏发出VLDL经IDL转为LDL递送外周，HDL负责逆转回肝清运"><p>双循环立体血管物流：外源食物走 CM 经淋巴分发脂肪后回肝；肝脏自产油酯走 VLDL 出港，逐级经 LPL 卸去甘油三酯浓缩成富含胆固醇酯的 LDL 给全身各处交货；HDL 则扮演环卫清道夫沿途拾荒倒回肝脏转为胆汁。</p></div>
+<div class="figure-card"><img src="assets/31-apolipoprotein-table.webp" alt="血浆各主要载脂蛋白（ApoA-I、ApoB-48、ApoB-100、ApoC-II、ApoE等）分布、核心生理职能及病变特征总表"><p>脂蛋白的“车牌号与操作键”：载脂蛋白不仅稳住脂球壳，更精准充当酶激活开关（如 ApoA-I 激活 LCAT、ApoC-II 启动 LPL）及受体对接钥匙（如 ApoB-100 认 LDL 受体）。</p></div>
+<ul>
+<li><strong>VLDL → IDL → LDL（“坏胆固醇”外送专线与受体介导内吞）</strong>：肝脏将自造脂肪和内源胆固醇酯装载入带全长 <strong>ApoB-100</strong> 与 ApoC-II/ApoE 的 VLDL 发往全身。随血液毛细血管 LPL 不断拔空货舱内的三酰甘油后，VLDL 萎缩为 IDL（一半靠 ApoE 被肝收编回收），另一半甩光 ApoC/E 唯余唯一单拷贝 <strong>ApoB-100</strong> 浓缩成专载胆固醇酯的核心小圆球——<strong>LDL（低密度脂蛋白）</strong>。外周细胞欲索取原料时，在网格蛋白凹陷处亮出跨膜 <strong>LDL 受体（LDLR）</strong>紧扣 ApoB-100 → 吞入形成早期内体 → 酸化脱下并回收 LDLR 回到细胞表面重复上百趟 → LDL 送入溶酶体彻底消化卸下游离胆固醇。若任一基因破坏 LDLR 识别或内化能力即引发致命常染色体显性遗传病<strong>家族性高胆固醇血症（FH）</strong>：患者幼年即可血中 LDL 暴升并死于剧烈心肌梗死！</li>
+<li><strong>PCSK9——破坏 LDL 受体循环的隐蔽刹车</strong>：近年划时代降脂新药靶点<strong>前蛋白转化酶枯草溶菌素 9（PCSK9）</strong>由肝脏分泌入血，专找细胞表面的 LDLR 并附身与其共入内体，阻碍 LDLR 在酸性内体中和 LDL 脱钩，导致<strong>受体连同 LDL 被一道押送进溶酶体拆碎消灭</strong>！研发中的 PCSK9 单抗或 siRNA（英克司兰）正通过拦截该过程令细胞膜重披大量 LDLR 狂扫血中 LDL，使血清 LDL-C 直降 60% 以上。</li>
+<li><strong>HDL（“好胆固醇”逆向清道夫）与动脉粥样硬化斑块机制</strong>：肝与小肠分泌扁平空盘状新生 HDL，依托表面 <strong>ApoA-I</strong> 与外周血管内巨噬细胞和血管壁膜转运体 <strong>ABCA1</strong> 接头收拢多余游离胆固醇，并由随车酶<strong>卵磷脂胆固醇酰基转移酶（LCAT）</strong>将胆固醇瞬间酯化塞入球心变为圆球成熟 HDL₃/₂，之后回到肝脏经清道夫受体 <strong>SR-BI</strong> 选择性卸载交由肝转化为胆汁酸排进肠道粪便（胆固醇甾环人体不可彻底降解氧化，排胆汁是唯一净出路！）。相反，倘若循环里过剩且滞留的 LDL 渗进血管内皮下层遭活性氧修饰成氧化型 <strong>oxLDL</strong>，它们逃脱正常的受调节 LDLR 口袋，转而遭血管清道夫受体疯狂乱吞、吃胀变成死去的满腹油花<strong>泡沫细胞（Foam cell）</strong>，吸引平滑肌增生与纤维钙化结痂堵死冠脉引发<strong>动脉粥样硬化（Atherosclerosis）</strong>。</li>
+</ul>
+<div class="figure-card"><img src="assets/31-ldl-structure.webp" alt="低密度脂蛋白LDL结构剖面：磷脂单层外裹单拷贝巨型ApoB-100蛋白包裹胆固醇酯疏水核心"><p>单分子 ApoB-100 箍住整个脂球：正是这一条超大型极易氧化的载脂蛋白负责充当打开全身细胞 LDLR 门锁的唯一对接密钥。</p></div>
+<div class="figure-card"><img src="assets/31-ldl-hdl-endocytosis.webp" alt="正常细胞利用LDLR吞噬LDL并在ABCA1助推下向HDL卸出多余胆固醇；对比家族性高胆固醇血症受体故障蓄积后果"><p>细胞胆固醇进出天平（正常 vs FH）：左图正常细胞依需拿 LDL、有盈余便靠 ABCA1 顺手交付 HDL；右图基因缺陷缺失 LDLR 导致 LDL 长期在血管内皮漂荡氧化招惹泡沫斑块。</p></div>
+<div class="figure-card"><img src="assets/31-pcsk9-ldlr.webp" alt="分泌型PCSK9结合LDL受体后阻碍酸解脱钩导致LDLR一并坠入溶酶体降解，对比正常回收重利用路径"><p>现代精准心血管新靶点 PCSK9：犹如一块强力胶死锁住 LDLR 令其在内体无法与货物分家，逼着细胞不得不把昂贵的受体送进溶酶体销毁，使血浆胆固醇飙升。</p></div>
+<div class="figure-card"><img src="assets/31-atherosclerosis.webp" alt="修饰型LDL渗入血管内膜下层诱发单核巨噬细胞吞噬演变为泡沫细胞并招募血小板形成阻塞动脉粥样硬化的四步发展过程"><p>动脉阻塞编年史：受损内皮允许过多 LDL 渗入并遭氧化（A）→ 招引单核细胞转化为狂吞修饰 LDL 的巨噬细胞并滞留成死油滴泡沫细胞（B–C）→ 平滑肌迁移盖帽甚至破裂引爆血栓（D）。</p></div>
+</section>
+
+<section>
+<h2 id="chol-regulation">3. HMG-CoA 还原酶的四维闭环调控与 SREBP-2 / SCAP 跨膜剪切级联</h2>
+<p>既为了省却每造 1 分子胆固醇所耗用的巨大能量成本，又绝不容许过量尖锐固醇破坏膜脂相稳态，动物演化出精妙绝伦的多重立体监管机制死死锁住<strong>HMG-CoA 还原酶（HMGR）</strong>以及<strong>LDL 受体表达</strong>：</p>
+<ul>
+<li><strong>即时短效开关（磷酸化失活，秒–分钟级）</strong>：细胞能量警报蛋白 <strong>AMPK</strong> 一旦察觉 ATP 吃紧（AMP 上升），立刻把磷酸化标签打在 HMGR 上令其迅速瘫痪——道理直观不过：细胞快没电了绝不能把高耗能资源白白拿来建固醇！</li>
+<li><strong>受甾醇加速的蛋白酶体降解（小时级）</strong>：HMGR 自身膜域携有一段直插内质网膜的<strong>甾醇感应域（Sterol-sensing domain, SSD）</strong>。当胞内胆固醇、氧固醇或非固醇代谢物如法尼醇/羊毛甾醇急剧积高，它们驱动膜驻留衔接蛋白 <strong>Insig</strong> 携同泛素连接酶 E3 绑紧 HMGR 并打上多聚泛素链，送出内质网膜投喂 26S 蛋白酶体拆得干干净净！</li>
+<li><strong>转录级开关——SREBP-2 / SCAP / Insig / S1P–S2P 剪切旅行（昼夜级核心调控）</strong>：真正掌控包括 HMGR 和 LDLR 等整个生胆固醇基因家族转录生杀大权的，是内质网膜上的一对搭档——跨膜调节子前体 <strong>SREBP-2</strong> 与同带甾醇感应域的“护卫司机”<strong>SCAP</strong>。<br>
+  ① <em>高胆固醇时（刹车锁定）</em>：过剩胆固醇嵌入 SCAP 感应域促使其变构死死钩住内质网驻留锚点蛋白 <strong>Insig-1/2</strong>，从而把整个 SREBP-2/SCAP 复合物困在光滑内质网寸步难行！<br>
+  ② <em>低胆固醇时（高尔基体两连剪放虎归山）</em>：膜胆固醇跌破警戒线，SCAP 脱钩甩脱 Insig，随即裹进 COPII 囊泡带着 SREBP-2 奔赴<strong>高尔基体（Golgi）</strong>；高尔基体跨膜蛋白酶 <strong>S1P（Site-1 protease）</strong>首先从管腔侧削下一刀切断环颈，紧接膜内切酶 <strong>S2P（Site-2 protease）</strong>神奇地在脂双层疏水内部削断第二刀，彻底解放出 N-端的强力碱性螺旋-环-螺旋亮氨酸拉链（bHLH-Zip）转录因子域冲进细胞核，精准咬住靶基因的甾醇调控元件（SRE）大量扩产 <strong>HMGR 与 LDL 受体</strong>！</li>
+<li><strong>胞内过剩平衡收尾：ACAT 与 LDLR 负反馈下调</strong>：多余游离胆固醇一方面被内质网驻留酶<strong>酰基 CoA:胆固醇酰基转移酶（ACAT）</strong>酯化成完全惰性的胆固醇酯脂滴暂存（有别于血浆 HDL 上的 LCAT！）；另一方面因 SREBP-2 停产使得膜表面 LDLR 下架关闭继续外购进货渠道。</li>
+</ul>
+<div class="figure-card"><img src="assets/31-srebp-high-chol.webp" alt="高胆固醇时SCAP结合胆固醇与Insig紧密锚定在内质网膜中阻止SREBP运往高尔基体"><p>高固醇封锁态：多余胆固醇迫使 SCAP 变构拥抱内质网钉子户 Insig，把尚绑在膜里的前体转录因子 SREBP 牢牢按死在原地无法启程。</p></div>
+<div class="figure-card"><img src="assets/31-srebp-low-chol.webp" alt="低胆固醇时SCAP-SREBP顺COPII囊泡赴高尔基体依次受S1P与跨膜内切酶S2P剪切释放出进核激活转录的bHLH域"><p>低固醇救援放行：胆固醇告急后 SCAP 松开 Insig，运送 SREBP 前往高尔基体挨过 S1P 与跨膜内剪 S2P 两刀剪裁，核转录激活域进核全面增产 HMGR 与 LDLR。</p></div>
+<div class="figure-card"><img src="assets/31-chol-feedback-map.webp" alt="体内HMG-CoA还原酶、ACAT酯化与LDLR内吞三方协同稳定胞内胆固醇稳态调控图"><p>进出平衡三方会审：高胞内胆固醇一方面借助降解 HMGR 与灭活 SREBP 停产（内控），同时封死 LDLR 关闸（外堵），多余库存经 ACAT 化作酯滴封存；激素层面则受胰岛素激活、受胰高血糖素借 AMPK 抑制。</p></div>
+
+<div class="compare-table-wrap"><table class="compare-table">
+<thead><tr><th>核心分子或病理环节</th><th>分子定位与专属标志特征</th><th>生理功能与临床/药理学干预</th></tr></thead>
+<tbody>
+<tr><td><b>HMG-CoA 还原酶 (HMGR)</b></td><td>光滑 ER 整合膜蛋白；含跨膜甾醇感应域 (SSD)</td><td>催化 HMG-CoA → 甲羟戊酸（不可逆决速步）；受他汀类药物竞争性高效抑制</td></tr>
+<tr><td><b>VLDL → IDL → LDL</b></td><td>肝脏输出内源油脂；终末仅余单分子 <strong>ApoB-100</strong></td><td>经 LDLR 网格蛋白内吞向全身卸交胆固醇；过量易氧化被清道夫乱吞致斑块</td></tr>
+<tr><td><b>HDL &amp; LCAT / ABCA1</b></td><td>肝与小肠发起；含关键外周接驳蛋白 <strong>ApoA-I</strong></td><td>经 ABCA1 从泡沫/外周收回胆固醇并用 LCAT 酯化，借 SR-BI 归肝化成胆汁酸</td></tr>
+<tr><td><b>PCSK9 与家族高脂血症</b></td><td>血浆可溶蛋白酶（非破坏酶，而是架桥陪葬伴侣）</td><td>绑定 LDLR 共入溶酶体摧毁循环回收；单抗/siRNA 阻断 PCSK9 狂升 LDLR 降血脂</td></tr>
+<tr><td><b>SREBP-2 / SCAP / Insig</b></td><td>低固醇时奔赴高尔基体挨 <strong>S1P &amp; S2P</strong> 跨膜两刀</td><td>统筹协调 HMGR 合成与 LDLR 摄取基因群；胞内多余游离胆固醇靠 <strong>ACAT</strong> 成酯封存</td></tr>
+</tbody></table></div>
+</section>
+
+<section class="next-step">
+<p class="eyebrow">CONTINUITY</p>
+<h2>知识衔接与巩固</h2>
+<p>梳理完本章代谢机理、反应路线图与对照总表后，建议立刻完成章节测验核验掌握度。</p>
+<a class="primary" href="chapter-32.html">进入第32章 →</a>
+</section>
+<section id="chapter-quiz">
+<h2>章节测验</h2>
+<p><a href="https://quiz.chemistryatlas.xyz/index.html?quiz=BIOC-L31">第31章测验：胆固醇与脂蛋白代谢（22题） →</a></p>
+<p>涵盖代谢步序推导、热力学与穿梭定量计算、病理/毒理机理分析及激素调控，交卷即附详尽逐题解析。</p>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

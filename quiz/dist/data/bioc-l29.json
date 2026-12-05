@@ -1,0 +1,630 @@
+{
+  "id": "BIOC-L29",
+  "title": "脂肪与磷脂代谢",
+  "description": "对应第29章笔记的22题练习：膳食脂消化与乳糜微粒、脂滴三连水解（ATGL/HSL/MGL）、甘油代谢与成熟脂肪细胞缺陷、磷脂酸及 CDP 双策略合成、磷脂酶 A₁/A₂/C/D。",
+  "subject": "biochemistry",
+  "chapter": "Chapter 29 · 脂肪与磷脂代谢",
+  "version": "1.0.0",
+  "totalPoints": 29,
+  "selection": {
+    "mode": "fixed"
+  },
+  "sources": [
+    {
+      "title": "脂肪与磷脂代谢 · Chemistry Atlas 笔记",
+      "url": "https://biochem.chemistryatlas.xyz/chapter-29.html",
+      "role": "章节知识体系"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "type": "single-choice",
+      "question": "膳食三酰甘油（TAG）经十二指肠胰脂肪酶消化、被小肠上皮吸收并在内质网重酯化后，必须依赖哪一种巨型脂蛋白颗粒率先进入淋巴循环绕开肝脏首过掠夺？",
+      "points": 1,
+      "explanation": "长链脂肪在小肠组装成含 ApoB-48 的乳糜微粒胞吐入乳糜管淋巴网，经胸导管入体循环。",
+      "difficulty": "easy",
+      "tags": [
+        "脂质吸收"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "极低密度脂蛋白（VLDL）"
+        },
+        {
+          "id": "B",
+          "text": "乳糜微粒（Chylomicron，含 ApoB-48）"
+        },
+        {
+          "id": "C",
+          "text": "高密度脂蛋白（HDL）"
+        },
+        {
+          "id": "D",
+          "text": "白蛋白–游离脂肪酸复合物"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q002",
+      "type": "single-choice",
+      "question": "毛细血管内皮表面锚定的脂蛋白脂肪酶（LPL）需要乳糜微粒与 VLDL 表面携带哪一载脂蛋白来强力激活卸货？",
+      "points": 1,
+      "explanation": "ApoC-II 是激活毛细血管壁 LPL 催化 TAG 水解供组织吸收脂肪酸的特异性配体蛋白。",
+      "difficulty": "medium",
+      "tags": [
+        "脂蛋白代谢"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "ApoB-48"
+        },
+        {
+          "id": "B",
+          "text": "ApoC-II"
+        },
+        {
+          "id": "C",
+          "text": "ApoA-I"
+        },
+        {
+          "id": "D",
+          "text": "ApoE"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q003",
+      "type": "single-choice",
+      "question": "在激素刺激白色脂肪细胞动员脂滴储存时，负责切掉三酰甘油（TAG）第 1 条脂酰链生成 DAG 的起始限速脂肪酶是？",
+      "points": 1,
+      "explanation": "PKA 磷酸化 PLIN1 释放共激活因子 ABHD5/CGI-58 触发 ATGL 执行首刀水解，HSL 紧接水解 DAG，MGL 清收 MAG。",
+      "difficulty": "medium",
+      "tags": [
+        "脂解机制"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "单酰甘油脂肪酶（MGL）"
+        },
+        {
+          "id": "B",
+          "text": "激素敏感性脂肪酶（HSL）"
+        },
+        {
+          "id": "C",
+          "text": "脂肪甘油三酯脂肪酶（ATGL，受解禁的 ABHD5 激活）"
+        },
+        {
+          "id": "D",
+          "text": "胰脂肪酶"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "q004",
+      "type": "single-choice",
+      "question": "静息状态下阻止脂肪滴表面 ATGL 启动分解、将共激活蛋白 ABHD5 牢牢锁死在自己身上的脂滴外壳蛋白是？",
+      "points": 1,
+      "explanation": "PLIN1 是由 PKA 磷酸化操控的脂滴“保护伞/门锁”蛋白。",
+      "difficulty": "easy",
+      "tags": [
+        "脂滴调控"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "围脂滴蛋白 1（Perilipin 1, PLIN1）"
+        },
+        {
+          "id": "B",
+          "text": "网格蛋白（Clathrin）"
+        },
+        {
+          "id": "C",
+          "text": "肌钙蛋白"
+        },
+        {
+          "id": "D",
+          "text": "肝脂肪酶"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "q005",
+      "type": "single-choice",
+      "question": "脂肪动员拆下的游离甘油为何无法在成熟白色脂肪细胞内直接原地磷酸化再合成甘油三酯，而必须入血运往肝脏处理？",
+      "points": 2,
+      "explanation": "脂肪细胞缺乏甘油激酶，这是高血糖/胰岛素促进脂肪细胞吸收葡萄糖供 DHAP 才能顺利囤脂的关键原因。",
+      "difficulty": "hard",
+      "tags": [
+        "甘油代谢"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "甘油不能透过脂肪细胞质膜"
+        },
+        {
+          "id": "B",
+          "text": "脂肪细胞极度缺乏甘油激酶（Glycerol kinase），只能依赖糖酵解产物 DHAP 还原提供 L-3-磷酸甘油"
+        },
+        {
+          "id": "C",
+          "text": "脂肪细胞里没有 ATP"
+        },
+        {
+          "id": "D",
+          "text": "甘油激酶只存在于溶酶体"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q006",
+      "type": "single-choice",
+      "question": "以下哪一个磷酸化中间体同时是三酰甘油（TAG）与甘油磷脂两大合成路径交汇的共同分子底座？",
+      "points": 1,
+      "explanation": "L-3-磷酸甘油经两次脂酰基转移形成磷脂酸；脱磷酸成 DAG 后可造 TAG 或策略 2 磷脂，也可直接用 CTP 走策略 1。",
+      "difficulty": "medium",
+      "tags": [
+        "脂质合成"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "1,2-二酰甘油（DAG）"
+        },
+        {
+          "id": "B",
+          "text": "磷脂酸（Phosphatidate，1,2-二酰甘油-3-磷酸）"
+        },
+        {
+          "id": "C",
+          "text": "CDP-胆碱"
+        },
+        {
+          "id": "D",
+          "text": "神经酰胺"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q007",
+      "type": "single-choice",
+      "question": "许多剧毒蛇毒与蜂毒成分能瞬间溶解红细胞引爆溶血，其生物化学本质属于高活性胞外？",
+      "points": 1,
+      "explanation": "蛇毒 PLA₂ 疯狂切裂膜磷脂 sn-2 位脂肪酸留下具备强去垢破膜效应的溶血磷脂，引发急性溶血兼花生四烯酸级联炎症。",
+      "difficulty": "medium",
+      "tags": [
+        "磷脂酶"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "磷脂酶 A₂（PLA₂）"
+        },
+        {
+          "id": "B",
+          "text": "胰脂肪酶"
+        },
+        {
+          "id": "C",
+          "text": "酰基转移酶"
+        },
+        {
+          "id": "D",
+          "text": "磷脂酶 D"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "q008",
+      "type": "single-choice",
+      "question": "在细胞膜信号转导中，专门劈开磷脂酰肌醇-4,5-二磷酸（PIP₂）释放双第二信使 DAG 与 IP₃ 的水解酶是？",
+      "points": 1,
+      "explanation": "PLC 切裂 C3 甘油羟基与磷酸之间的酯键产生膜内留守的 DAG 与水溶释放的 IP₃。",
+      "difficulty": "easy",
+      "tags": [
+        "磷脂酶信号"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "磷脂酶 A₁（PLA₁）"
+        },
+        {
+          "id": "B",
+          "text": "磷脂酶 A₂（PLA₂）"
+        },
+        {
+          "id": "C",
+          "text": "磷脂酶 C（PLC）"
+        },
+        {
+          "id": "D",
+          "text": "磷脂酸磷酸酶（Lipin）"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "q009",
+      "type": "single-choice",
+      "question": "真核生物从头合成膜上最丰沛的磷脂酰胆碱（PC，卵磷脂）与磷脂酰乙醇胺（PE）主要走哪条 CDP 活化策略？",
+      "points": 2,
+      "explanation": "PC 与 PE 采用策略 2（活化头基）；而心磷脂、PI 和细菌所有磷脂采用策略 1（活化 DAG 为 CDP-DAG）。",
+      "difficulty": "hard",
+      "tags": [
+        "磷脂合成"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "策略 1：以 CTP 先活化磷脂酸形成 CDP-二酰甘油"
+        },
+        {
+          "id": "B",
+          "text": "策略 2（Kennedy 途径）：以 CTP 先活化磷酸胆碱或磷酸乙醇胺变成 CDP-胆碱/CDP-乙醇胺再与 DAG 缩合"
+        },
+        {
+          "id": "C",
+          "text": "完全无需 CTP 或 ATP，直接缩合"
+        },
+        {
+          "id": "D",
+          "text": "由胆固醇直接转移头基"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q010",
+      "type": "single-choice",
+      "question": "哺乳动物肝脏中除 Kennedy 途径外，还能通过消耗 3 分子哪一种甲基供体直接把 PE 逐级甲基化变身为 PC？",
+      "points": 1,
+      "explanation": "PE N-甲基转移酶（PEMT）耗 3 SAM 在肝内将 PE 转为重要膜脂与 VLDL 表面必须的 PC。",
+      "difficulty": "medium",
+      "tags": [
+        "磷脂转化"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "N⁵,N¹⁰-亚甲基四氢叶酸"
+        },
+        {
+          "id": "B",
+          "text": "S-腺苷甲硫氨酸（SAM）"
+        },
+        {
+          "id": "C",
+          "text": "生物素"
+        },
+        {
+          "id": "D",
+          "text": "乙酰 CoA"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q011",
+      "type": "single-choice",
+      "question": "决定细胞膜磷脂酰肌醇（PI）及线粒体内膜特征磷脂心磷脂（Cardiolipin）缩合的 CTP 活化前体是？",
+      "points": 1,
+      "explanation": "PI、PG 和线粒体标志心磷脂均遵循策略 1 先将磷脂酸变成 CDP-DAG 再接纳醇羟基头基。",
+      "difficulty": "medium",
+      "tags": [
+        "磷脂合成"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "CDP-二酰甘油（CDP-DAG）"
+        },
+        {
+          "id": "B",
+          "text": "CDP-胆碱"
+        },
+        {
+          "id": "C",
+          "text": "UDP-葡萄糖"
+        },
+        {
+          "id": "D",
+          "text": "CMP-唾液酸"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "q012",
+      "type": "single-choice",
+      "question": "所有鞘脂（包括鞘磷脂及神经节苷脂）共有的非甘油疏水骨架母核“神经酰胺（Ceramide）”最初是由哪两个前体在 PLP 辅酶协助下缩合而成的？",
+      "points": 1,
+      "explanation": "丝氨酸棕榈酰转移酶（PLP 依赖）把丝氨酸与棕榈酰 CoA 缩合脱羧生成 3-酮二氢鞘氨醇进而建成神经酰胺。",
+      "difficulty": "medium",
+      "tags": [
+        "鞘脂代谢"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "甘油-3-磷酸 + 油酰 CoA"
+        },
+        {
+          "id": "B",
+          "text": "丝氨酸 + 棕榈酰 CoA"
+        },
+        {
+          "id": "C",
+          "text": "乙酰 CoA + 丙氨酸"
+        },
+        {
+          "id": "D",
+          "text": "胆碱 + 花生四烯酸"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q013",
+      "type": "single-choice",
+      "question": "糖脂（脑苷脂与神经节苷脂）分子外端伸出的单糖或寡糖链是由高尔基体内哪类高能糖供体逐个递交嫁接的？",
+      "points": 1,
+      "explanation": "高尔基体糖基转移酶分别耗用 UDP-半乳糖/UDP-Glc/CMP-NANA 逐阶拼装糖脂天线。",
+      "difficulty": "easy",
+      "tags": [
+        "糖脂合成"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "游离葡萄糖直接脱水缩合"
+        },
+        {
+          "id": "B",
+          "text": "UDP-葡萄糖 / UDP-半乳糖 / CMP-唾液酸等核苷酸糖"
+        },
+        {
+          "id": "C",
+          "text": "CDP-二酰甘油"
+        },
+        {
+          "id": "D",
+          "text": "ATP 磷酸化糖"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q014",
+      "type": "single-choice",
+      "question": "致命神经退行性溶酶体贮积病 Tay–Sachs 病患者神经节细胞暴胀溃灭的直接生化病因是？",
+      "points": 1,
+      "explanation": "复杂鞘糖脂必须在溶酶体按糖链顺次水解回收；任意步溶酶体糖苷酶失效均引发致命神经蓄积病。",
+      "difficulty": "medium",
+      "tags": [
+        "临床代谢病"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "缺少细胞膜胆碱激酶"
+        },
+        {
+          "id": "B",
+          "text": "溶酶体缺乏己糖胺酶 A 导致神经节苷脂 GM2 无法依次剪切降解而在脑神经元堆积"
+        },
+        {
+          "id": "C",
+          "text": "胰脂肪酶缺失引发脂肪泻"
+        },
+        {
+          "id": "D",
+          "text": "肝内不能合成磷脂酸"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q015",
+      "type": "single-choice",
+      "question": "为什么饮食消化时胆汁盐必须率先乳化混合胶束，胰脂肪酶和辅脂酶才得以高效开工？",
+      "points": 1,
+      "explanation": "脂肪水解属于典型跨油水两相异相反应，界面面积与辅脂酶定位锚定决定了酶动力学效率。",
+      "difficulty": "medium",
+      "tags": [
+        "脂质消化"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "胆汁盐直接替代酶催化断裂酯键"
+        },
+        {
+          "id": "B",
+          "text": "油脂高度疏水而胰脂肪酶水溶，唯有乳化并借辅脂酶把酶铆定到微小油水界面极大扩大接触面积方能水解"
+        },
+        {
+          "id": "C",
+          "text": "没有胆汁盐脂肪酶会在小肠沉淀失去二级结构"
+        },
+        {
+          "id": "D",
+          "text": "胆汁盐将长链脂转化为丙酮酸"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q016",
+      "type": "multiple-choice",
+      "question": "下列激素中，在空腹饥饿、剧烈运动或应激状态下能够结合脂肪细胞受体提高 cAMP 触发 PKA、强力刺激脂肪组织脂解的有？",
+      "points": 2,
+      "explanation": "胰高血糖素、肾上腺素与 ACTH 均可提升脂肪细胞 cAMP 促脂解；胰岛素则激活 PDE3B 降 cAMP 并去磷酸化彻底刹车止脂解。",
+      "difficulty": "easy",
+      "tags": [
+        "激素调节"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "胰高血糖素（Glucagon）"
+        },
+        {
+          "id": "B",
+          "text": "肾上腺素（Epinephrine）"
+        },
+        {
+          "id": "C",
+          "text": "促肾上腺皮质激素（ACTH）"
+        },
+        {
+          "id": "D",
+          "text": "胰岛素（Insulin）"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q017",
+      "type": "multiple-choice",
+      "question": "下列关于人类糖脂和磷脂降解/重构的描述正确的有？",
+      "points": 2,
+      "explanation": "动物与真核生物自身拥有完备内质网膜磷脂重塑与合成全系统。",
+      "difficulty": "medium",
+      "tags": [
+        "磷脂生物化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "天然甘油磷脂往往在 sn-1 位优先酯化饱和脂肪酸，在 sn-2 位优先富集多不饱和脂肪酸（如花生四烯酸）"
+        },
+        {
+          "id": "B",
+          "text": "PLA₂ 酶切释放的花生四烯酸正是合成前列腺素和白三烯等局部炎性激素的前体"
+        },
+        {
+          "id": "C",
+          "text": "动物细胞内质网主要靠碱基交换反应由 PE/PC 和游离丝氨酸相互置换得到磷脂酰丝氨酸（PS）"
+        },
+        {
+          "id": "D",
+          "text": "植物细胞可以合成磷脂而动物细胞绝无能力合成磷脂"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q018",
+      "type": "multiple-choice",
+      "question": "关于膳食来源短/中链脂肪酸（&le;10C）与长链脂肪酸在小肠吸收入血路线的关键差异，正确的有？",
+      "points": 2,
+      "explanation": "短中链脂肪吸收不需复杂乳糜组装与淋巴运输，临床常用于乳糜微粒组装障碍或淋巴漏患者代偿供能。",
+      "difficulty": "hard",
+      "tags": [
+        "消化吸收"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "短中链水溶性较佳，不需打包进乳糜微粒，可直接渗入小肠绒毛毛细血管走门静脉去往肝脏"
+        },
+        {
+          "id": "B",
+          "text": "长链脂肪酸和 2-MAG 须重酯化成 TAG 后包进乳糜微粒走淋巴管避开肝脏首过吸收"
+        },
+        {
+          "id": "C",
+          "text": "所有长度脂肪酸都在小肠直接变为乙酰 CoA"
+        },
+        {
+          "id": "D",
+          "text": "乳糜微粒成熟依赖小肠专属 ApoB-48"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "D"
+      ]
+    },
+    {
+      "id": "q019",
+      "type": "true-false",
+      "question": "激素敏感性脂肪酶（HSL）必须先由蛋白激酶 A（PKA）磷酸化激活，才能高效配合被解放的 ATGL 催化脂肪滴三酰甘油的序贯水解。",
+      "points": 1,
+      "explanation": "静息时 PLIN1 隔离 ABHD5 且抑制 HSL；PKA 磷酸化 PLIN1 与 HSL 令 ABHD5 激活 ATGL、HSL 附着脂滴大举拆脂。",
+      "difficulty": "easy",
+      "tags": [
+        "脂解调控"
+      ],
+      "answer": true
+    },
+    {
+      "id": "q020",
+      "type": "true-false",
+      "question": "肝脏利用自身高度丰富的甘油激酶将脂解入血归来的甘油转化成 L-3-磷酸甘油，并可以经过 DHAP 进一步流向糖异生挽救空腹血糖。",
+      "points": 1,
+      "explanation": "这是饥饿状态下脂肪组织唯一能为血液补充新造葡萄糖（碳架来源）的支流。",
+      "difficulty": "medium",
+      "tags": [
+        "甘油代谢"
+      ],
+      "answer": true
+    },
+    {
+      "id": "q021",
+      "type": "fill-in-the-blank",
+      "question": "磷脂酸在经磷脂酸磷酸酶切除 C-3 磷酸基团后直接生成的脂质中间物称为 1,2-____（缩写 DAG），它既能进一步酰化变身三酰甘油，又能直接与 CDP-胆碱缩合为卵磷脂。",
+      "points": 2,
+      "explanation": "DAG 处于中性储存脂（TAG）与策略 2 膜磷脂分叉路口的绝对中心。",
+      "difficulty": "medium",
+      "tags": [
+        "脂质代谢交叉点"
+      ],
+      "answer": "二酰甘油",
+      "acceptableAnswers": [
+        "二酰甘油",
+        "甘油二酯",
+        "diacylglycerol"
+      ]
+    },
+    {
+      "id": "q022",
+      "type": "fill-in-the-blank",
+      "question": "胰脂肪酶在肠道浓厚胆汁酸胶束界面往往会被挤走而失活，必须仰赖同样随胰液分泌的辅助蛋白____（colipase）像桥梁一样将酶固定在脂滴油水界面。",
+      "points": 2,
+      "explanation": "胰辅脂酶以亲水锚与疏水指抓稳界面与脂肪酶构象。",
+      "difficulty": "medium",
+      "tags": [
+        "脂质消化"
+      ],
+      "answer": "辅脂酶",
+      "acceptableAnswers": [
+        "辅脂酶",
+        "colipase"
+      ]
+    }
+  ]
+}

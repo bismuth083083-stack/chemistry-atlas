@@ -3012,6 +3012,192 @@
       ],
       "path": "bioc-l28.json",
       "mode": "fixed"
+    },
+    {
+      "id": "BIOC-L29",
+      "title": "脂肪与磷脂代谢",
+      "description": "对应第29章笔记的22题练习：膳食脂消化与乳糜微粒、脂滴三连水解（ATGL/HSL/MGL）、甘油代谢与成熟脂肪细胞缺陷、磷脂酸及 CDP 双策略合成、磷脂酶 A₁/A₂/C/D。",
+      "subject": "biochemistry",
+      "type": "lesson",
+      "lessonNumber": 29,
+      "topicNumber": null,
+      "examNumber": null,
+      "chapter": "Chapter 29 · Fat, Phospholipid & Glycolipid Metabolism",
+      "lesson": "脂肪与磷脂代谢",
+      "questionCount": 22,
+      "difficulty": "intermediate",
+      "tags": [
+        "磷脂合成",
+        "磷脂酶信号",
+        "磷脂生物化学",
+        "脂质消化",
+        "鞘脂代谢"
+      ],
+      "knowledgePoints": [
+        "脂肪与磷脂代谢"
+      ],
+      "createdAt": "2026-12-06",
+      "updatedAt": "2026-12-06",
+      "relatedNotes": [
+        "/biochem/dist/chapter-29.html"
+      ],
+      "path": "bioc-l29.json",
+      "mode": "fixed"
+    },
+    {
+      "id": "BIOC-L30",
+      "title": "脂肪酸代谢",
+      "description": "对应第30章笔记的22题练习：Knoop 经典示踪、脂酰 CoA 激活与 CPT-I 肉碱穿梭、β-氧化 106 ATP 核算、不饱和/奇碳/α-氧化/过氧化物酶体特例、酮体与糖尿病、柠檬酸穿梭及 FAS/ACC1 互锁控制。",
+      "subject": "biochemistry",
+      "type": "lesson",
+      "lessonNumber": 30,
+      "topicNumber": null,
+      "examNumber": null,
+      "chapter": "Chapter 30 · Fatty Acid Metabolism",
+      "lesson": "脂肪酸代谢",
+      "questionCount": 22,
+      "difficulty": "intermediate",
+      "tags": [
+        "生物能比较",
+        "奇数碳氧化",
+        "α-氧化",
+        "不饱和氧化",
+        "毒理与抑制"
+      ],
+      "knowledgePoints": [
+        "脂肪酸代谢"
+      ],
+      "createdAt": "2026-12-06",
+      "updatedAt": "2026-12-06",
+      "relatedNotes": [
+        "/biochem/dist/chapter-30.html"
+      ],
+      "path": "bioc-l30.json",
+      "mode": "fixed"
+    },
+    {
+      "id": "BIOC-L31",
+      "title": "胆固醇代谢",
+      "description": "对应第31章笔记的22题练习：胆固醇合成四阶段及唯一碳源、HMG-CoA 还原酶与他汀靶点、五级脂蛋白与载脂蛋白分工、LDLR/PCSK9 机制、HDL 与 LCAT/ABCA1、SREBP-2/SCAP/Insig/S1P–S2P 调节。",
+      "subject": "biochemistry",
+      "type": "lesson",
+      "lessonNumber": 31,
+      "topicNumber": null,
+      "examNumber": null,
+      "chapter": "Chapter 31 · Cholesterol & Lipoprotein Metabolism",
+      "lesson": "胆固醇代谢",
+      "questionCount": 22,
+      "difficulty": "intermediate",
+      "tags": [
+        "异戊二烯缩合",
+        "碳源合成",
+        "受控蛋白降解",
+        "PCSK9靶点",
+        "胆固醇归宿"
+      ],
+      "knowledgePoints": [
+        "胆固醇代谢"
+      ],
+      "createdAt": "2026-12-06",
+      "updatedAt": "2026-12-06",
+      "relatedNotes": [
+        "/biochem/dist/chapter-31.html"
+      ],
+      "path": "bioc-l31.json",
+      "mode": "fixed"
+    },
+    {
+      "id": "BIOC-L32",
+      "title": "氨基酸代谢",
+      "description": "对应第32章笔记的22题练习：直接脱氨（L-氨基酸氧化酶与 GDH）、转氨酶 PLP/PMP 乒乓机理、20 种碳架生糖生酮分类及遗传病、谷氨酰胺合成酶双调控、葡萄糖-丙氨酸循环与尿素循环全貌。",
+      "subject": "biochemistry",
+      "type": "lesson",
+      "lessonNumber": 32,
+      "topicNumber": null,
+      "examNumber": null,
+      "chapter": "Chapter 32 · Amino Acid & Nitrogen Metabolism",
+      "lesson": "氨基酸代谢",
+      "questionCount": 22,
+      "difficulty": "intermediate",
+      "tags": [
+        "PLP机制",
+        "转氨特例",
+        "区室与转运",
+        "氨运送",
+        "碳架汇聚"
+      ],
+      "knowledgePoints": [
+        "氨基酸代谢"
+      ],
+      "createdAt": "2026-12-06",
+      "updatedAt": "2026-12-06",
+      "relatedNotes": [
+        "/biochem/dist/chapter-32.html"
+      ],
+      "path": "bioc-l32.json",
+      "mode": "fixed"
+    },
+    {
+      "id": "BIOC-L33",
+      "title": "核苷酸代谢",
+      "description": "对应第33章笔记的22题练习：嘌呤 vs 嘧啶从头拼接相反逻辑、PRPP/HGPRT/Lesch-Nyhan 病、RNR 自由基减氧机制及两层变构协调、dUTPase 与 TS/DHFR、痛风/ADA-SCID 与抗代谢化疗药。",
+      "subject": "biochemistry",
+      "type": "lesson",
+      "lessonNumber": 33,
+      "topicNumber": null,
+      "examNumber": null,
+      "chapter": "Chapter 33 · Nucleotide Metabolism",
+      "lesson": "核苷酸代谢",
+      "questionCount": 22,
+      "difficulty": "intermediate",
+      "tags": [
+        "5-FU自杀机理",
+        "RNR变构调控",
+        "痛风药理",
+        "嘌呤降解",
+        "补救途径与病理"
+      ],
+      "knowledgePoints": [
+        "核苷酸代谢"
+      ],
+      "createdAt": "2026-12-06",
+      "updatedAt": "2026-12-06",
+      "relatedNotes": [
+        "/biochem/dist/chapter-33.html"
+      ],
+      "path": "bioc-l33.json",
+      "mode": "fixed"
+    },
+    {
+      "id": "BIOC-L34",
+      "title": "代谢整合与稳态调控",
+      "description": "对应第34章笔记的22题练习：单细胞五大能荷整合律、AMPK vs mTORC1 拮抗开关、六大器官专职互补代谢画像、饱食-空腹-长期饥饿三相燃料换挡及胰岛素/胰高血糖素/肾上腺素与下丘脑弓状核摄食网。",
+      "subject": "biochemistry",
+      "type": "lesson",
+      "lessonNumber": 34,
+      "topicNumber": null,
+      "examNumber": null,
+      "chapter": "Chapter 34 · Integration of Metabolism",
+      "lesson": "代谢整合与稳态调控",
+      "questionCount": 22,
+      "difficulty": "intermediate",
+      "tags": [
+        "胃肠脑轴",
+        "组织代谢总览",
+        "器官专长",
+        "AMPK指挥",
+        "红细胞专一性"
+      ],
+      "knowledgePoints": [
+        "代谢整合与稳态调控"
+      ],
+      "createdAt": "2026-12-06",
+      "updatedAt": "2026-12-06",
+      "relatedNotes": [
+        "/biochem/dist/chapter-34.html"
+      ],
+      "path": "bioc-l34.json",
+      "mode": "fixed"
     }
   ]
 }

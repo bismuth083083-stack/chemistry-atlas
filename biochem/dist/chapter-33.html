@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第33章 核苷酸代谢 · 生物化学</title>
+<link rel="canonical" href="https://biochem.chemistryatlas.xyz/chapter-33.html">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="content.css">
+<link rel="stylesheet" href="biochem-labs.css">
+</head>
+<body>
+<header class="topbar">
+<a class="brand" href="index.html"><span class="mark">B</span><span>生物化学 · Memory Atlas</span></a>
+<label class="search">⌕ <input id="global-search" placeholder="搜索笔记、中文名或英文名…"><kbd>⌘ K</kbd></label>
+<button id="theme">◐</button>
+</header>
+<aside class="sidebar">
+<nav>
+<p class="nav-label">自学空间</p>
+<a href="index.html">◫　学习总览</a>
+<a href="lesson-01.html">01　章节学习</a>
+<a href="recall.html">↻　主动回忆</a>
+<a href="practice.html">✓　练习中心</a>
+<a href="terms.html">Aa　双语词条库</a>
+<p class="nav-label">当前章节</p>
+<a href="chapter-02.html">02　氨基酸</a>
+<a href="chapter-03.html">03　蛋白质的结构</a>
+<a href="chapter-04.html">04　蛋白质的功能</a>
+<a href="chapter-05.html">05　性质与研究方法</a>
+<a href="chapter-06.html">06　核苷酸</a>
+<a href="chapter-07.html">07　核酸的结构与功能</a>
+<a href="chapter-08.html">08　核酸的性质与研究方法</a>
+<a href="chapter-09.html">09　酶学概论</a>
+<a href="chapter-10.html">10　酶动力学</a>
+<a href="chapter-11.html">11　酶的催化机制</a>
+<a href="chapter-12.html">12　核酶</a>
+<a href="chapter-13.html">13　酶活性的调节机制</a>
+<a href="chapter-14.html">14　维生素与辅酶</a>
+<a href="chapter-15.html">15　酶的应用及研究方法</a>
+<a href="chapter-16.html">16　糖类</a>
+<a href="chapter-17.html">17　脂质与生物膜</a>
+<a href="chapter-18.html">18　激素与信号转导</a>
+<a href="chapter-19.html">19　代谢总论</a>
+<a href="chapter-20.html">20　生物能学</a>
+<a href="chapter-21.html">21　生物氧化与氧化磷酸化</a>
+<a href="chapter-22.html">22　消化与吸收</a>
+<a href="chapter-23.html">23　糖酵解</a>
+<a href="chapter-24.html">24　柠檬酸循环（TCA）</a>
+<a href="chapter-25.html">25　磷酸戊糖途径（PPP）</a>
+<a href="chapter-26.html">26　糖异生</a>
+<a href="chapter-27.html">27　光合作用</a>
+<a href="chapter-28.html">28　糖原代谢</a>
+<a href="chapter-29.html">29　脂肪、磷脂与糖脂代谢</a>
+<a href="chapter-30.html">30　脂肪酸代谢</a>
+<a href="chapter-31.html">31　胆固醇代谢</a>
+<a href="chapter-32.html">32　氨基酸代谢</a>
+<a class="active" href="chapter-33.html">33　核苷酸代谢</a>
+<a href="chapter-34.html">34　代谢整合与稳态调控</a>
+</nav>
+<div class="privacy"><b>●　私人知识库</b><small>仅所有者可访问</small></div>
+</aside>
+<main class="workspace article">
+<a class="back" href="lesson-01.html">← 返回章节学习</a>
+<header class="article-head">
+<p class="eyebrow">CHAPTER 33 · NUCLEOTIDE METABOLISM</p>
+<h1>核苷酸代谢：嘌呤与嘧啶从头/补救合成分道扬镳、RNR 自由基减氧、dTMP 合成与抗代谢化疗药</h1>
+<p>所有 DNA 与 RNA 巨分子、能量通货 ATP/GTP 以及辅酶 NAD/FAD/CoA 的基本砌块均归于核苷酸。有趣的是，从饮食消化而来的核酸绝大部分在体内直接被分解丢弃，细胞却严密运转着截然分岔的两大制造系统：耗能巨大的从头合成途径（嘌呤直接在 PRPP 核糖支架上搭起九元环，而嘧啶恰好相反，先在胞质拼好六元嘧啶环再去拥抱 PRPP！）与极度省能、人类大脑赖以为生的补救途径。本章深入剖开从核糖核苷酸借由自由基转化为脱氧核苷酸（dNDP）的神奇化学、四氢叶酸驱动的 dTMP 诞生，以及一众精准打击肿瘤快速分裂与病毒复制的抗代谢魔弹。</p>
+<div><span>嘌呤/嘧啶从头合成</span><span>PRPP 与 HGPRT</span><span>核糖核苷酸还原酶 RNR</span><span>胸苷酸合酶 TS</span><span>痛风与别嘌呤醇</span><span>抗代谢化疗药物</span></div>
+</header>
+
+<section>
+<h2 id="purine-pyrimidine-denovo">1. 嘌呤与嘧啶的从头合成逻辑反差及细胞“补救工程”</h2>
+<p>面对构建含氮杂环核苷酸的双重选择——利用极简氨水与碳片段白手起家的<strong>从头合成（de novo synthesis）</strong>，与回收废旧细胞裂解产生的游离碱基再重新扣上磷酸核糖的<strong>补救合成（salvage pathway）</strong>——体内每天超过 <strong>90%</strong> 的嘌呤竟然依赖省能十倍的补救通道循环利用；从头工程则集中安置在肝脏内高耗能地统筹调控并按需向外输送核苷/碱基。更加引人深思的是，进化在嘌呤与嘧啶的“先有环还是先有糖”顺序上做出了完全相反的设计：</p>
+<ul>
+<li><strong>策略 A · 嘌呤从头合成（“先筑地基 PRPP，直接在核糖上逐砖盖楼”）</strong>：首先<strong>磷酸核糖焦磷酸合酶（PRPP synthetase）</strong>耗费 1 ATP（切至 AMP！）把来自磷酸戊糖途径的核糖-5-磷酸 C-1 羟基活化成高能 α-构型焦磷酸离去基团——<strong>PRPP（5-磷酸核糖-1-焦磷酸）</strong>。紧接着，全路最关键的不可逆限速步由<strong>谷氨酰胺-PRPP 酰胺转移酶（GPAT）</strong>操刀：谷氨酰胺酰胺基以 S<sub>N</sub>2 亲核置换掉 PRPP 的 α-焦磷酸翻转生成天然的 β-构型 <strong>5-磷酸核糖胺（β-PRA）</strong>，随即以此氨基为地基依次吸纳甘氨酸（占 C4, C5, N7 整颗主力骨干）、N¹⁰-甲酰四氢叶酸（供 C8 与 C2）、另两份谷氨酰胺酰胺氮（N3, N9）、呼吸来的 CO₂（C6）以及天冬氨酸氨基（N1），经十步（真核中多名多酶自发抱团成“<strong>嘌呤体 Purinosome</strong>”极速通道化）一举封顶生成共有母体<strong>次黄嘌呤核苷酸（IMP）</strong>！随后 IMP 的双叉精妙无比地实现<strong>交叉互促配平</strong>：向 AMP 分支要耗 <strong>GTP</strong>，而向 GMP 分支要耗 <strong>ATP</strong>！确保体内 A 与 G 绝对等比例涨落，并各自严密负反馈抑制自身支路限速酶及上游 PRPP 合成酶与 GPAT。</li>
+<li><strong>策略 B · 嘧啶从头合成（“先建完整六元环乳清酸，后一步塞上 PRPP”）</strong>：真核生物由位于细胞质的巨大三功能合一多酶体 <strong>CAD</strong>（融合 <strong>CPS-II</strong>、天冬氨酸转氨甲酰酶 ATCase 与二氢乳清酸酶 DHOase）打头阵：胞质 <strong>CPS-II</strong> 直接拿谷氨酰胺与碳酸氢根在耗 2 ATP 下合成氨甲酰磷酸（既不需要 N-乙酰谷氨酸，且绝不受线粒体尿素循环的 CPS-I 混乱污染，限速关被终产物 UTP 强烈刹车而遭 ATP/PRPP 激活！）；天冬氨酸接上并合环脱氢（线粒体膜上与 CoQ 连动的 DHODH 氧化酶，免疫抑制剂来氟米特精准阻断！）生成游离无糖碱基环——<strong>乳清酸（Orotate）</strong>；此刻再用转移酶抓来 PRPP 合并生成 OMP，随后脱羧（由同一双功能酶 UMP 合酶执行）变成首个成品<strong>UMP</strong>！随后 <strong>CTP 合酶</strong>耗 1 ATP 借谷氨酰胺胺化 UTP 直接产下 CTP（CTP 负反馈抑制自身）。</li>
+<li><strong>至关重要的嘌呤补救酶（HGPRT &amp; APRT）与 Lesch–Nyhan 综合征</strong>：大脑与红细胞根本不具备完善的嘌呤从头合成机械，全靠<strong>次黄嘌呤–鸟嘌呤磷酸核糖转移酶（HGPRT）</strong>与<strong>腺嘌呤磷酸核糖转移酶（APRT）</strong>拿废旧游离碱基与 PRPP 一步反应重铸为 IMP、GMP 与 AMP。倘若 X 连锁隐性基因完全摧毁 <strong>HGPRT</strong>，游离的次黄嘌呤与鸟嘌呤无路可走只好疯狂降解成巨量尿酸引发痛风结石，同时堆积下来的无主 PRPP 激疯肝脏从头合成加剧灾难——更由于大脑基底节缺乏嘌呤核苷酸神经调控导致<strong>Lesch–Nyhan 综合征（自残综合征）</strong>，患儿出现严重痉挛、智力障碍与不由自主咬伤嘴唇手指的惨烈强迫自残行为。</li>
+</ul>
+<div class="figure-card"><img src="assets/33-purine-ring-origins.webp" alt="九元嘌呤双环各原子精确溯源图：N1来自天冬氨酸，C2与C8来自N10-甲酰THF，N3和N9来自谷氨酰胺，C4/C5/N7来自甘氨酸，C6来自CO2"><p>九元嘌呤环的完美化学拼图：记住五路供体各自贡献的位置（N1←Asp、C2/C8←N¹⁰-甲酰THF、N3/N9←Gln、C4/C5/N7←Gly、C6←CO₂）就能一眼洞悉为何抗叶酸药物会瘫痪整个核苷酸工厂。</p></div>
+<div class="figure-card"><img src="assets/33-prpp-synthetase.webp" alt="PRPP合成酶消耗ATP直接将焦磷酸基整个转移给核糖-5-磷酸C1位制成高能α-PRPP并放出AMP"><p>通用活跃糖底座 PRPP：唯一由焦磷酸激酶整体切裂交付高能焦磷酸基团（释放 AMP）的磷酸化反应，为嘌呤、嘧啶及组氨酸/色氨酸同时备好优质离开基。</p></div>
+<div class="figure-card"><img src="assets/33-gpat-committed.webp" alt="谷氨酰胺-PRPP酰胺转移酶催化PRPP与谷氨酰胺发生构型翻转生成β-5-磷酸核糖胺（β-PRA）"><p>嘌呤全线限速起点：α-PRPP 遭受谷氨酰胺释放的游离氨（经内部氨气通道直达！）进攻发生完美构型翻转，锁成生理唯一通用的 β-糖苷构型。</p></div>
+<div class="figure-card"><img src="assets/33-imp-to-amp-gmp.webp" alt="共同枢纽IMP经由消耗GTP生成AMP和消耗ATP生成GMP的交叉配平双叉合成路线"><p>ATP 与 GTP 的绝对互惠耦合：造 AMP 非得先用掉一颗 GTP 不可；反过来造 GMP 必先砸进去一颗 ATP，自动强行维护两者稳恒比值。</p></div>
+<div class="figure-card"><img src="assets/33-pyrimidine-de-novo.webp" alt="胞质CAD多酶体起步由CPS-II、ATCase及DHOase筑出乳清酸再接PRPP生成OMP并脱羧变成UMP的嘧啶合成全链"><p>嘧啶六步流水线：先组装完整嘧啶乳清酸环再统一搭上 PRPP 核糖，全六步活性被进化优雅地拼合进仅 CAD 与 UMP 合酶这两条多功能巨链里提高效率。</p></div>
+<div class="figure-card"><img src="assets/33-ctp-synthetase.webp" alt="CTP合成酶利用ATP磷酸化激活UTP的C4羰基并由谷氨酰胺酰胺氮亲核取代生成CTP"><p>U 变 C 的高压胺化：在三磷酸水平完成最终修补，耗 1 ATP 暂借磷酸激活 C-4 氧后立即被谷氨酰胺供出的 NH₃ 替换掉。</p></div>
+</section>
+
+<section>
+<h2 id="rnr-dttp-regulation">2. 核糖变脱氧（RNR 自由基机理）与叶酸依赖的 dTMP 攻坚战</h2>
+<p>经过前面所有辛劳，细胞手里仅仅握住了用于 RNA 合成与供能的核糖单核苷酸（AMP、GMP、UMP、CMP）。然而要开启细胞增殖复制 DNA，必须一口气攻克两道极棘手的技术难关（也正实证了生命起源极可能先有 RNA 世界，而后才演进出专一修补 C-2′ 羟基的 DNA 世界！）：</p>
+<ol>
+<li><strong>第一难关：硬生生拔除核糖 C-2′ 上的那个稳定羟基氧——核糖核苷酸还原酶（Ribonucleotide Reductase, RNR）</strong>。<br>
+  在通用激酶与核苷二磷酸激酶（NDPK，对碱基无差别一视同仁地把 ATP 磷酸匀给所有 NDP）把单磷酸升成二磷酸后，细胞不再为每一种碱基单独设立还原机器，而是让<strong>唯一一种通吃的 I 类 RNR 四聚体（R1 α₂ + R2 β₂）</strong>在 <strong>NDP（ADP, GDP, CDP, UDP）</strong> 层面一网打尽拔氧变成 dNDP！那怎么可能轻易在温和环境下剥落 C-2′ 极性很强的 –OH？答案是惊心动魄的<strong>蛋白质长程自由基接力机理</strong>：R2 亚基双核铁中心（Fe³⁺–O²⁻–Fe³⁺）长期稳定怀抱一枚极为珍稀的<strong>酪氨酰自由基（Tyr122•）</strong>；底物一入伙，自由基跨距约 35 Å 精准传递至 R1 活性口袋半胱氨酸 <strong>Cys439•</strong> 化为硫基自由基，从核糖 C-3′ 强行抽走一颗氢原子引发电子重排，把 C-2′ –OH 转成水分子一脚踢出！随后由下方对称两颗保守半胱氨酸（Cys225 与 Cys462）合力献出双电子还原补回氢（并自身结成一对二硫键），最后交回 C-3′ 氢、复位 Cys439• 完成单次催化！而那对氧化耗竭的活性口袋二硫键，全靠细胞质经典的<strong>硫氧还蛋白（Thioredoxin）</strong>以及依赖 <strong>NADPH 与 FAD 的硫氧还蛋白还原酶（TrxR）</strong>（或者谷氧还蛋白系统）接力洗刷复原！</li>
+<li><strong>RNR 的超级两层变构网（确保四种 dNTP 等量不致基因突变）</strong>：一旦某种 dNTP 失控过量，DNA 复制错配突变率就会暴涨。为此每个 R1 亚基都配备了两套互不混淆的别构槽位：① <strong>总活性控制位（A site）</strong>：ATP 结合即刻“开闸开机”；反之终极堆积物 <strong>dATP 结合即刻“全面熄火刹车”</strong>（代表四大脱氧建材全部爆仓，关机保命）；② <strong>底物特异性选择位（S site）</strong>：ATP/dATP 激发还原 CDP 与 UDP → 生成的 dTTP 反手结合 S 位“关掉 CDP/UDP、转手只促 GDP” → 新生的 dGTP 再占据 S 位“关掉其它全部转促 ADP” → 直至蓄满 dATP 回 A 位关停全局，完美画出一圈优雅自洽的全闭环精密交响！</li>
+<li><strong>第二难关：如何防止尿嘧啶混进 DNA 序列并制造专属 dTMP——dUTPase 与胸苷酸合酶（TS）</strong>。<br>
+  由于 RNR 直接按 UDP → dUDP 与 CDP → dCDP 运作，若把它们继续磷酸化成 dUTP 混进 DNA 复制就会满篇都是“错碱基 U”，于是细胞高表达活性极高的 <strong>dUTPase</strong>（把游离 dUTP 迅雷不及掩耳水解回 <strong>dUMP + PPᵢ</strong> 彻底清空 dUTP 池同时供料，并依赖 dCMP 脱氨酶补充绝大多数 dUMP！）。然后 <strong>胸苷酸合酶（Thymidylate synthase, TS）</strong>以 <strong>N⁵,N¹⁰-亚甲基四氢叶酸（N⁵,N¹⁰-Methylene-THF）</strong>同时身兼“供碳甲基”与“供氢负离子”双重苦力，把 dUMP 变成细胞唯独专属 DNA 的 <strong>dTMP</strong>——代价比常规甲基化反应（用 SAM 只丢甲基）高昂之处在于，THF 不但甩出一枚甲基还贡献出环上两颗氢，致使自身被直接氧化损耗成毫无活性的<strong>二氢叶酸（DHF）</strong>！必须由<strong>二氢叶酸还原酶（DHFR）</strong>连同 NADPH 与丝氨酸羟甲基转移酶日夜不停重充回收，方能续命 dTMP 流水线！</li>
+</ol>
+<div class="figure-card"><img src="assets/33-rnr-reaction.webp" alt="核糖核苷酸还原酶RNR以NDP为底物消耗NADPH还原拔除C2'羟基生成四种脱氧核苷二磷酸dNDP"><p>唯一通用脱氧网关：生物界用这一座共享的核糖核苷酸还原酶在 NDP 层面一并解决四大脱氧难题（CTP/AMP 等高能源可做辅控指示标）。</p></div>
+<div class="figure-card"><img src="assets/33-rnr-radical-mech.webp" alt="RNR活性位点Cys439自由基抽取C3'氢诱导C2'离去水分子并由Cys225/Cys462献出还原氢形成二硫键的自由基催化周期"><p>自由基手术刀的鬼斧神工：活性口袋上端 Tyr• 触发生成的 Cys439• 自由基如隔山打牛般抽离 C-3′ 氢促使 C-2′ 水分子瞬时摆脱，再借一对近邻半胱氨酸彻底稳住新脱氧核糖环。</p></div>
+<div class="figure-card"><img src="assets/33-rnr-electron-relay.webp" alt="还原力电子自NADPH经硫氧还蛋白还原酶FADH2、硫氧还蛋白双硫交换最终还原复原RNR活性口袋的过程"><p>还原水泵的后台供电站：由胞质 NADPH 一层层向下接力洗刷还原硫氧还蛋白和 RNR 二硫键，重启自由基还原循环。</p></div>
+<div class="figure-card"><img src="assets/33-rnr-allosteric.webp" alt="R1亚基的活性控制位（ATP激活/dATP抑制）与特异性决定位（ATP/dTTP/dGTP）按顺序精确调控四种dNDP产生的互锁矩阵"><p>R1 亚基精密电子控制盘：总闸看 ATP/dATP 决定开或停；特异性槽依次接收 ATP → dTTP → dGTP 轮番切换催化口偏爱方向，天然稳保 dNTP 库容平衡。</p></div>
+<div class="figure-card"><img src="assets/33-dutpase-pathway.webp" alt="由UDP和CDP经RNR先变dUDP/dCDP再借dUTPase清除任何潜在dUTP并汇聚dUMP供胸苷酸合酶产dTMP的路径"><p>零容错防 U 入 DNA 工程：极高活力的 dUTPase 第一时间将 dUTP 水解斩回 dUMP（放出 PPᵢ 强驱动）并结合脱氨供应给 TS 制成真正在 DNA 中替代 U 的“标记防伪版本” T（dTMP）——正是为了随时用糖苷酶轻易揪出胞嘧啶自发脱氨基产生的假 U 突变！</p></div>
+<div class="figure-card"><img src="assets/33-thymidylate-synthase.webp" alt="胸苷酸合酶耗费N5,N10-亚甲基四氢叶酸催化dUMP甲基化为dTMP并产下DHF，及DHFR与FdUMP/MTX等药物靶向点"><p>一碳叶酸的绝妙循环：TS 把 dUMP 化作 dTMP 并榨干出一份 DHF；只要在 DHFR 处堵上甲氨蝶呤（MTX）或在 TS 处伏击 5-FU 衍生物 FdUMP，快速分裂的癌细胞会在几小时内因“胸腺嘧啶饥饿死”彻底崩溃。</p></div>
+</section>
+
+<section>
+<h2 id="catabolism-diseases-antimetabolites">3. 嘌呤与嘧啶降解分化、痛风/ADA 免疫缺陷与经典抗代谢化疗魔弹</h2>
+<p>与两条高度对称近似的补救体系恰好相反，嘌呤和嘧啶的拆解归宿可谓天差地别：人类与猿类因进化期间丢失了催化尿酸继续降解为水溶尿囊素（Allantoin）的尿酸氧化酶，所有降解完毕的黄嘌呤和次黄嘌呤在<strong>黄嘌呤氧化酶（Xanthine oxidase）</strong>两步催化下全数止步于微溶于水的<strong>尿酸（Uric acid）</strong>；相反，嘧啶六元环则干脆敞开切碎、完全彻底水溶降解为 β-丙氨酸（来自 C/U）或 β-氨基异丁酸（来自 T）并安全入循环代谢。</p>
+<ul>
+<li><strong>高尿酸血症、痛风（Gout）与别嘌呤醇“自杀式”机制</strong>：血液尿酸超饱和在低温肢端关节（尤其大脚趾跖趾关节）析出针状尿酸钠结晶刺痛白细胞招致剧痛性急性炎症即痛风。痛风首席临床特效药<strong>别嘌呤醇（Allopurinol）</strong>正模仿次黄嘌呤结构欺骗黄嘌呤氧化酶将其氧化成<strong>别黄嘌呤（Alloxanthine / Oxypurinol）</strong>——后者瞬间变成一颗“特洛伊木马”死死螯合锁死酶核心的还原态钼（Mo(IV)）辅助因子令酶完全瘫痪，把剧难排的尿酸截流停留在水溶性相对显著高的黄嘌呤与次黄嘌呤从容随尿排走！</li>
+<li><strong>腺苷脱氨酶（ADA）缺乏与重症联合免疫缺陷（SCID，“泡泡男孩病”）</strong>：作为嘌呤分解前段的关键酶，ADA 专门负责把腺苷与脱氧腺苷迅速脱氨变成肌苷以清场。先天缺失 ADA 的婴儿体内大量堆积脱氧腺苷，在磷酸化激酶丰富而 5′-核苷酸酶极度匮乏的<strong>未成熟 T/B 淋巴细胞内聚集成恐怖高浓度的 dATP</strong>——前面刚学过的 RNR A 位总闸门感应到海量 dATP 后立刻全场死机关闭，令所有其他三种 dNTP 彻底清零！淋巴细胞无法分裂扩增致死性瘫痪，婴幼儿只得长期活在完全无菌隔离塑料泡泡之中（正是 1990 年 Ashanti De Silva 成为全球首例成功人类基因治疗患者的传奇病种！）。</li>
+<li><strong>现代肿瘤与抗病毒“抗代谢物（Antimetabolites）”药物矩阵</strong>：高速复制分化的癌细胞及疯狂复制基因组的病毒远比静止健康人体细胞极度饥渴于 dNTP 与四氢叶酸，构成了完美的生化“选择性治疗窗口”：
+  <br>① <strong>嘌呤拟似物</strong>：<strong>6-巯基嘌呤（6-MP）</strong>入胞经 HGPRT 转为 6-MP 核糖核苷酸强力阻遏 PRPP 酰胺转移酶第一关，从根部把儿童急性淋巴细胞白血病治愈率自 1963 年的 4% 逆转拉升至超过 80%！
+  <br>② <strong>破坏 DNA 合成的直接嘧啶/核糖类似物</strong>：<strong>阿糖胞苷（araC，胞嘧啶阿拉伯糖苷）</strong>靠把核糖 C-2′ –OH 翻了个面阻碍 DNA 聚合酶延展彻底杀伤急性白血病；抗 HIV 名药 <strong>AZT（叠氮胸苷）</strong>干脆把 3′-OH 换成一个惰性叠氮基（–N₃），而逆转录酶比人类自身高保真 DNA 聚合酶粗糙得多极易把 AZT 误接进去引发强力链终止；抗疱疹病毒特效药 <strong>阿昔洛韦（Acyclovir）</strong>更是双保险无毒设计的巅峰——人类自身激酶几乎完全不识别这颗“残缺糖链鸟嘌呤”，唯独潜伏感染细胞里的<strong>疱疹病毒专属胸苷激酶（HSV-TK）</strong>会主动将其磷酸化启动三磷酸化链终止炸弹，从而做到精准引爆被感染病灶却完全放过健康人体正常细胞！
+  <br>③ <strong>靶向 TS 与 DHFR 的抗叶酸双剑客及 RNR 淬灭剂</strong>：<strong>5-氟尿嘧啶（5-FU）</strong>转成 FdUMP 诱骗胸苷酸合酶形成“脱不掉的共价三元死亡锁死复合物”实现<strong>自杀抑制（Suicide inhibition）</strong>；<strong>氨蝶呤 / 甲氨蝶呤（MTX）</strong>（人类抗肿瘤与抗自身免疫病元老，甲氧苄啶则专攻细菌 DHFR！）则像强力胶一般以远胜天然 DHF 千倍亲和力竞争性占据<strong>DHFR</strong> 口袋，断绝四氢叶酸供应同时掐死 dTMP 与从头嘌呤；<strong>羟基脲（Hydroxyurea）</strong>则精专直接猝灭 RNR R2 亚基的酪氨酰自由基而迅速拦截细胞周期 S 期推进。</li>
+</ul>
+<div class="figure-card"><img src="assets/33-purine-catabolism.webp" alt="AMP与GMP多步水解脱氨汇入次黄嘌呤和黄嘌呤最终全被黄嘌呤氧化酶氧化成尿酸并展现ADA脱氨酶站位"><p>嘌呤碎解流水线：经核苷酸酶与嘌呤核苷磷酸化酶（PNP）剥壳脱糖后汇聚黄嘌呤氧化酶产尿酸；若中途 ADA 罢工即致 dATP 暴涨引发致命免疫崩溃（SCID）。</p></div>
+<div class="figure-card"><img src="assets/33-allopurinol-gout.webp" alt="别嘌呤醇与天然次黄嘌呤高度似像并通过黄嘌呤氧化酶转化为紧咬酶Mo位点失活的别黄嘌呤结构对比"><p>别嘌呤醇（N7/C8 与次黄嘌呤恰恰互换）一经黄嘌呤氧化酶轻微氧化即变身极紧致死锁 Mo 中心的<strong>别黄嘌呤</strong>，化尿酸大难为可溶排出之微物。</p></div>
+<div class="figure-card"><img src="assets/33-pyrimidine-degrad.webp" alt="嘧啶碱基胞嘧啶/尿嘧啶全面开环产NH4+、CO2和β-丙氨酸，胸腺嘧啶降解产β-氨基异丁酸及代谢利用全图"><p>干净彻底的嘧啶拆解：不像坚固双环嘌呤只得以尿酸结晶形式收场，嘧啶先还原饱和开环、随后分解得极具水溶性的 β-丙氨酸与 β-氨基异丁酸（可用于检测临床化疗大量细胞崩解的肿瘤负荷标志！）。</p></div>
+<div class="figure-card"><img src="assets/33-arac-structure.webp" alt="抗白血病核苷类似物阿糖胞苷araC在2'-碳上翻转羟基为阿拉伯糖立体构型的结构图"><p>颠倒一根立体键的致命陷阱：阿糖胞苷仅把糖环 C-2′ 的羟基推到与常规核糖恰好反方向的平面另一侧，掺入 DNA 末端即令空间位阻卡死后续延伸。</p></div>
+<div class="figure-card"><img src="assets/33-antifolates-struct.webp" alt="结构极似天然叶酸的抗癌抗叶酸药物氨蝶呤、甲氨蝶呤以及专攻细菌DHFR的甲氧苄啶分子构造"><p>抢椅子的死对头：甲氨蝶呤（在蝶啶环多出关键氨基并带有甲基）与细菌专杀的甲氧苄啶紧密霸占 DHFR，一举切断叶酸一碳供应链。</p></div>
+<div class="figure-card"><img src="assets/33-antimetabolites-table.webp" alt="抗癌抗病毒经典靶向机制总览表：胸苷酸合酶自杀抑制、DHFR竞争性抑制与核苷类似物直接链终止"><p>药物分子狙击逻辑三大流派：自杀不可逆锁死酶袋（FdUMP 对 TS）、千倍强亲和力占坑排挤（MTX 对 DHFR），以及冒牌掺入核酸断链（araC / AZT / Acyclovir）。</p></div>
+
+<div class="compare-table-wrap"><table class="compare-table">
+<thead><tr><th>核苷酸代谢主题</th><th>主要代表酶 / 分子药物</th><th>决定性生化特点与医学应用</th></tr></thead>
+<tbody>
+<tr><td><b>嘌呤 vs 嘧啶从头途径</b></td><td>GPAT (先建 PRPP 再砌九环) vs CAD/CPS-II (先造环后接 PRPP)</td><td>均强烈耗能及用 Gln/Asp；IMP 借 GTP/ATP 交叉平衡 AMP 与 GMP</td></tr>
+<tr><td><b>补救循环与神经免疫</b></td><td>HGPRT / APRT；ADA（腺苷脱氨酶）</td><td>HGPRT 缺失引致痛风及自残神经 <strong>Lesch–Nyhan 病</strong>；ADA 缺引高 dATP 杀T细胞成 <strong>SCID</strong></td></tr>
+<tr><td><b>脱氧化与 T 造专路</b></td><td>RNR（R2 Tyr• 自由基）；TS（胸苷酸合酶）&amp; DHFR</td><td>RNR 用 ATP/dATP 总控与 dTTP/dGTP 分控确保 4 dNTP 均衡；TS 耗亚甲基 THF 兼产 DHF 须 DHFR 再生</td></tr>
+<tr><td><b>抗代谢药精准靶点</b></td><td>5-FU(FdUMP), MTX, 6-MP, 别嘌呤醇, 羟基脲, 阿昔洛韦, AZT</td><td>高细胞增殖（癌）及病毒专属活化酶（HSV-TK/RT）提供强大临床安全窗口</td></tr>
+</tbody></table></div>
+</section>
+
+<section class="next-step">
+<p class="eyebrow">CONTINUITY</p>
+<h2>知识衔接与巩固</h2>
+<p>梳理完本章代谢机理、反应路线图与对照总表后，建议立刻完成章节测验核验掌握度。</p>
+<a class="primary" href="chapter-34.html">进入第34章 →</a>
+</section>
+<section id="chapter-quiz">
+<h2>章节测验</h2>
+<p><a href="https://quiz.chemistryatlas.xyz/index.html?quiz=BIOC-L33">第33章测验：核苷酸与抗代谢药物（22题） →</a></p>
+<p>涵盖代谢步序推导、热力学与穿梭定量计算、病理/毒理机理分析及激素调控，交卷即附详尽逐题解析。</p>
+</section>
+</main>
+<script src="script.js"></script>
+<script src="biochem-labs.js"></script>
+</body>
+</html>

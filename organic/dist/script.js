@@ -200,7 +200,17 @@ const TERM_IMAGES={
   'swern-oxidation':['lecture-24/l24-oxidation-examples-grid.webp','低温无铬斯文氧化（DMSO / 草酰氯 / Et3N）高选择性将伯、仲醇氧化为醛、酮。','第 24 课 · RDKit 结构式重绘'],
   'tosylate':['lecture-24/l24-mech-tosylate-sn2.webp','手性对甲苯磺酸酯（ROTs）经背面 SN2 亲核取代发生瓦尔登构型翻转。','第 24 课 · TikZ + RDKit 机理重绘'],
   'lucas-reagent':['lecture-24/l24-mech-hbr-hydride-shift.webp','强酸/路易斯酸条件下仲醇经碳正离子电离反应及潜在的 1,2-氢迁移重排。','第 24 课 · TikZ + RDKit 机理重绘'],
-  'sni-mechanism':['lecture-24/l24-mech-socl2-attack.webp','醇进攻亚硫酰氯生成氯代亚硫酸酯中间体，随后经紧密离子对 SNi 保持构型。','第 24 课 · TikZ + RDKit 机理重绘']
+  'sni-mechanism':['lecture-24/l24-mech-socl2-attack.webp','醇进攻亚硫酰氯生成氯代亚硫酸酯中间体，随后经紧密离子对 SNi 保持构型。','第 24 课 · TikZ + RDKit 机理重绘'],
+  'infrared-spectroscopy':['lecture-26/ir-regions.webp','红外光谱官能团区（4000–1500）与指纹区（1500–500 cm⁻¹）划分。','第 26 课 · 红外光谱图解'],
+  'wavenumber':['lecture-26/em-spectrum.webp','波数与频率及光子能量成正比，中红外对应化学键振动能级。','第 26 课 · 电磁波谱图解'],
+  'fingerprint-region':['lecture-26/ir-summary-table.webp','红外特征官能团波数速查与指纹区区分定位原则。','第 26 课 · 红外光谱速查表'],
+  'mass-spectrometry':['lecture-26/ms-sector-analyzer.webp','磁扇形质谱仪经电子轰击、加速与磁场偏转分离不同 m/z 离子。','第 26 课 · 质谱仪原理图'],
+  'molecular-ion':['lecture-26/ms-base-peak.webp','2,4-二甲基戊烷质谱：分子离子峰 M⁺（m/z 100）与基峰（m/z 41）。','第 26 课 · 质谱图解'],
+  'base-peak':['lecture-26/ms-base-peak.webp','基峰固定定义为相对丰度 100% 的最强峰，未必等于分子离子峰。','第 26 课 · 质谱图解'],
+  'nitrogen-rule':['lecture-26/ms-isotope-s-cl.webp','结合名义分子量奇偶性（氮规则）与 M+2 同位素簇锁定分子式。','第 26 课 · 同位素与氮规则'],
+  'pinacol-rearrangement':['lecture-25/l25-mech-pinacol-shift.webp','频哪醇重排关键步：1,2-甲基迁移生成全八隅体共振稳定氧鎓离子。','第 25 课 · TikZ+RDKit 机理图'],
+  'periodic-acid-cleavage':['lecture-25/periodate-cleavage.webp','邻二醇经五元环状高碘酸酯中间体协同断裂生成醛或酮。','第 25 课 · 机理图解'],
+  'williamson-ether-synthesis':['lecture-25/l25-mech-williamson-ether.webp','大位阻烷氧基负离子背面 SN2 进攻无位阻伯卤代烷生成醚。','第 25 课 · TikZ+RDKit 机理图']
 };
 function termRow(t){return `<a class="term-table row" href="term.html?slug=${encodeURIComponent(t.slug)}"><strong>${t.zh}</strong><span>${t.en}</span><span>${t.category}</span><span>${t.related.length}</span></a>`}
 async function loadTerms(){const terms=await getTerms();const list=document.querySelector('#term-list');document.querySelector('#term-count').textContent=terms.length;const render=()=>{const q=(termSearch?.value||'').trim().toLowerCase();const shown=terms.filter(t=>[t.zh,t.en,t.category,...(t.properties||[])].join(' ').toLowerCase().includes(q));list.className=shown.length?'':'table-empty';list.innerHTML=shown.length?shown.map(termRow).join(''):'<b>没有匹配词条</b><p>尝试中文名、英文名或分类。</p>'};termSearch?.addEventListener('input',render);render()}

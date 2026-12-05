@@ -2242,6 +2242,76 @@
       ],
       "path": "org-l24.json",
       "mode": "fixed"
+    },
+    {
+      "id": "ORG-L25",
+      "title": "醇Ⅳ：脱水、重排、酯化与成醚",
+      "description": "围绕醇酸催化脱水重排、双分子脱水成醚、频哪醇重排与扩环、高碘酸断裂邻二醇、羧酸/无机含氧酸酯及威廉姆逊醚合成的15题进阶练习。",
+      "subject": "organic-chemistry",
+      "type": "lesson",
+      "lessonNumber": 25,
+      "topicNumber": null,
+      "examNumber": null,
+      "chapter": "Website Lesson 25 · Chapter 11-2",
+      "lesson": "醇Ⅳ：脱水、重排、酯化与成醚",
+      "questionCount": 15,
+      "difficulty": "intermediate",
+      "tags": [
+        "ORG-L25",
+        "dehydration",
+        "pinacol",
+        "periodate",
+        "Williamson"
+      ],
+      "knowledgePoints": [
+        "酸催化 E1 脱水与 1,2-迁移重排",
+        "双分子脱水成醚的温度选择性",
+        "频哪醇重排的氧鎓八隅体驱动力",
+        "邻二醇高碘酸（HIO4）氧化断裂",
+        "羧酸/硫酸/硝酸/磷酸酯与威廉姆逊成醚"
+      ],
+      "createdAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "relatedNotes": [
+        "/organic/dist/lesson-25.html"
+      ],
+      "path": "org-l25.json",
+      "mode": "fixed"
+    },
+    {
+      "id": "ORG-L26",
+      "title": "红外光谱与质谱",
+      "description": "围绕红外光谱波数规律与红外活性、官能团特征峰与共轭红移、EI 质谱与 HRMS、同位素峰比例、氮规则及裂解机理的15题进阶练习。",
+      "subject": "organic-chemistry",
+      "type": "lesson",
+      "lessonNumber": 26,
+      "topicNumber": null,
+      "examNumber": null,
+      "chapter": "Website Lesson 26 · Chapter 12-1-2",
+      "lesson": "红外光谱与质谱",
+      "questionCount": 15,
+      "difficulty": "intermediate",
+      "tags": [
+        "ORG-L26",
+        "IR",
+        "MS",
+        "HRMS",
+        "nitrogen-rule"
+      ],
+      "knowledgePoints": [
+        "电磁波谱、波数与简谐振子规律",
+        "分子振动模式与偶极矩红外选律",
+        "官能团区特征吸收与共轭/张力位移",
+        "EI 离子化、HRMS、同位素簇与氮规则",
+        "烷烃、烯丙基、苄基、α-裂解与醇类脱水"
+      ],
+      "createdAt": "2026-12-01",
+      "updatedAt": "2026-12-05",
+      "relatedNotes": [
+        "/organic/dist/lesson-26.html"
+      ],
+      "path": "org-l26.json",
+      "mode": "fixed"
     }
   ]
 }

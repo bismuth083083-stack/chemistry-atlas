@@ -3885,5 +3885,211 @@
     ],
     "source": "第 24 课 · 醇Ⅲ：氧化、磺酸酯与卤代转化",
     "updated": "2026-11-28"
+  },
+  {
+    "slug": "infrared-spectroscopy",
+    "zh": "红外光谱",
+    "en": "Infrared spectroscopy (IR)",
+    "category": "波谱解析",
+    "definition": "利用分子吸收中红外辐射（4000–400 cm⁻¹）激发化学键振动，从而鉴别官能团的吸收光谱技术。",
+    "expanded": "吸收位置由化学键力常数与成键原子折合质量共同决定；只有振动时引起偶极矩变化的模式才具有红外活性。",
+    "properties": [
+      "非破坏性分析",
+      "横坐标为波数 cm⁻¹，纵坐标为透光率 %T"
+    ],
+    "confusions": "红外光谱主要确定官能团，难以单独确定完整碳骨架连接方式。",
+    "related": [
+      "wavenumber",
+      "fingerprint-region"
+    ],
+    "source": "第 26 课 · 红外光谱与质谱",
+    "aliases": [],
+    "updated": "2026-12-05"
+  },
+  {
+    "slug": "wavenumber",
+    "zh": "波数",
+    "en": "Wavenumber",
+    "category": "波谱解析",
+    "definition": "波长的倒数（ν̃ = 1/λ），单位通常为 cm⁻¹，与频率和光子能量成正比。",
+    "expanded": "中红外区 2.5–25 μm 对应 4000–400 cm⁻¹。波数越高代表振动频率与对应光子能量越高。",
+    "properties": [
+      "与能量成正比",
+      "有机红外谱图自左向右递减"
+    ],
+    "confusions": "波数不是频率本身，两者相差光速因子 c。",
+    "related": [
+      "infrared-spectroscopy"
+    ],
+    "source": "第 26 课 · 红外光谱与质谱",
+    "aliases": [],
+    "updated": "2026-12-05"
+  },
+  {
+    "slug": "fingerprint-region",
+    "zh": "指纹区",
+    "en": "Fingerprint region",
+    "category": "波谱解析",
+    "definition": "红外光谱低波数区（约 1500–500 cm⁻¹），富含单键伸缩与弯曲耦合吸收，具有高度分子专一性。",
+    "expanded": "不同化合物即使官能团相同，指纹区吸收图样也几乎完全不同，可用于与标准谱图逐峰比对确证。",
+    "properties": [
+      "峰形密集复杂",
+      "用于确证化合物身份"
+    ],
+    "confusions": "通常不优先在指纹区逐个指认孤立官能团，应先看 4000–1500 cm⁻¹ 官能团区。",
+    "related": [
+      "infrared-spectroscopy"
+    ],
+    "source": "第 26 课 · 红外光谱与质谱",
+    "aliases": [],
+    "updated": "2026-12-05"
+  },
+  {
+    "slug": "mass-spectrometry",
+    "zh": "质谱",
+    "en": "Mass spectrometry (MS)",
+    "category": "波谱解析",
+    "definition": "将样品离子化后按质荷比（m/z）分离检测的分析方法，用于测定分子量、分子式及碎片结构。",
+    "expanded": "质谱不涉及电磁辐射的吸收或发射。高分辨质谱（HRMS）可凭精确质量直接确定分子式，结合 M+1/M+2 同位素峰可识别 Cl、Br、S 等元素。",
+    "properties": [
+      "仅检测带电离子",
+      "样品用量极微但具有破坏性"
+    ],
+    "confusions": "基峰是相对丰度 100% 的最强峰，不一定是分子离子峰 M⁺。",
+    "related": [
+      "molecular-ion",
+      "base-peak",
+      "nitrogen-rule"
+    ],
+    "source": "第 26 课 · 红外光谱与质谱",
+    "aliases": [],
+    "updated": "2026-12-05"
+  },
+  {
+    "slug": "molecular-ion",
+    "zh": "分子离子",
+    "en": "Molecular ion ([M]+•)",
+    "category": "波谱解析",
+    "definition": "中性分子在电子轰击下失去一个电子后形成的自由基阳离子，其 m/z 对应化合物的分子量。",
+    "expanded": "分子离子可进一步裂解为阳离子碎片与中性自由基；对于支链烷烃或醇，分子离子峰往往很弱甚至消失。",
+    "properties": [
+      "同时带正电荷与未成对电子",
+      "位于完整谱图高 m/z 端（不含同位素峰）"
+    ],
+    "confusions": "醇类质谱中最高质量峰常是 M−18 脱水峰，而非真正的 M⁺。",
+    "related": [
+      "mass-spectrometry",
+      "base-peak"
+    ],
+    "source": "第 26 课 · 红外光谱与质谱",
+    "aliases": [],
+    "updated": "2026-12-05"
+  },
+  {
+    "slug": "base-peak",
+    "zh": "基峰",
+    "en": "Base peak",
+    "category": "波谱解析",
+    "definition": "质谱图中强度最高、相对丰度人为定为 100% 的离子峰。",
+    "expanded": "基峰通常对应最稳定或生成路径最优势的碎片离子，其余各峰均以基峰的百分比表示。",
+    "properties": [
+      "相对丰度恒为 100%"
+    ],
+    "confusions": "基峰与分子离子峰是两个独立概念，二者不必重合。",
+    "related": [
+      "molecular-ion",
+      "mass-spectrometry"
+    ],
+    "source": "第 26 课 · 红外光谱与质谱",
+    "aliases": [],
+    "updated": "2026-12-05"
+  },
+  {
+    "slug": "nitrogen-rule",
+    "zh": "氮规则",
+    "en": "Nitrogen rule",
+    "category": "波谱解析",
+    "definition": "含奇数个氮原子的有机中性分子具有奇数名义分子量，含零个或偶数个氮原子则具有偶数名义分子量。",
+    "expanded": "该规则源于氮原子原子量（14，偶数）与化合价（3，奇数）的奇偶不匹配。单键裂解含氮分子离子常产生偶数 m/z 的重要碎片。",
+    "properties": [
+      "适用于含 C、H、O、N、S、卤素的常见有机分子"
+    ],
+    "confusions": "仅针对中性分子的分子离子（奇电子离子），偶电子碎片离子的奇偶性正好相反。",
+    "related": [
+      "mass-spectrometry",
+      "molecular-ion"
+    ],
+    "source": "第 26 课 · 红外光谱与质谱",
+    "aliases": [],
+    "updated": "2026-12-05"
+  },
+  {
+    "slug": "pinacol-rearrangement",
+    "zh": "频哪醇重排",
+    "en": "Pinacol rearrangement",
+    "aliases": [
+      "1,2-二醇酸催化重排"
+    ],
+    "category": "醇与二醇反应",
+    "definition": "邻二醇在酸催化下失去一分子水，并伴随邻位烷基、芳基或氢的 1,2-迁移重排生成酮或醛的反应。",
+    "expanded": "反应经质子化、失水形成碳正离子后，迁移基团携带成键电子对移向缺电子碳，使正电荷转移至仍保留 –OH 的碳上；氧孤对电子迅速共振稳定该正电荷形成全八隅体氧鎓离子，构成重排的热力学驱动力。",
+    "properties": [
+      "形式上是邻二醇脱水，实质伴随碳骨架 1,2-迁移重排",
+      "类频哪醇扩环可将高张力环丙基/四氢呋喃衍生醇转化为环丁酮或二氢吡喃"
+    ],
+    "confusions": "重排的真正驱动力不是“三级换三级”，而是将普通碳正离子转化为氧原子参与共振、全部重原子满足八隅体的质子化羰基。",
+    "related": [
+      "carbocation-rearrangement",
+      "alkyl-shift",
+      "alcohol"
+    ],
+    "source": "第 25 课 · 醇Ⅳ：脱水、重排、酯化与成醚",
+    "updated": "2026-12-05"
+  },
+  {
+    "slug": "periodic-acid-cleavage",
+    "zh": "高碘酸氧化断裂",
+    "en": "Periodic acid cleavage",
+    "aliases": [
+      "邻二醇高碘酸裂解",
+      "HIO4 裂解"
+    ],
+    "category": "醇与二醇反应",
+    "definition": "邻二醇（1,2-diol）在室温下被高碘酸（HIO₄ 或 NaIO₄）切断碳碳单键并氧化生成两分子醛或酮的专一反应。",
+    "expanded": "两个邻位羟基与高碘酸缩合生成五元环状高碘酸酯中间体，随后发生协同电子重组断键。配合前序的 OsO₄ 顺式双羟基化，可实现与还原性臭氧分解完全相同的碳骨架双键氧化切断效果。",
+    "properties": [
+      "高度专一于 1,2-邻二醇，1,3-二醇及普通单醇不反应",
+      "停留在醛和酮阶段，不会像热浓 KMnO₄ 那样把醛过氧化成羧酸"
+    ],
+    "confusions": "成环中间体要求两个羟基能接近共平面；刚性反式双直立环二醇无法闭合五元高碘酸酯，因此反应极慢或不发生。",
+    "related": [
+      "alcohol"
+    ],
+    "source": "第 25 课 · 醇Ⅳ：脱水、重排、酯化与成醚",
+    "updated": "2026-12-05"
+  },
+  {
+    "slug": "williamson-ether-synthesis",
+    "zh": "威廉姆逊醚合成",
+    "en": "Williamson ether synthesis",
+    "aliases": [
+      "Williamson 成醚"
+    ],
+    "category": "醇与醚合成",
+    "definition": "由醇先制成强亲核性烷氧基负离子（RO⁻），再与无位阻甲基或伯卤代烷（或伯对甲苯磺酸酯）通过 SN2 取代制备对称或不对称醚的方法。",
+    "expanded": "由于烷氧基负离子同时具有强碱性，亲电卤代烷端必须低位阻以便顺利进行背面进攻；合成不对称醚 R–O–R′ 时需将位阻较大的基团作为醇盐、将小基团作为伯卤代烷。",
+    "properties": [
+      "反应按标准 SN2 背面进攻进行，手性卤代烷/磺酸酯中心构型翻转",
+      "适用于制备绝大多数不对称混合醚，弥补酸脱水法仅限对称伯醚的局限"
+    ],
+    "confusions": "切勿拿仲卤代烷或叔卤代烷与强碱 RO⁻ 反应，否则 E2 消除生成烯烃将成为绝对主反应。",
+    "related": [
+      "alkoxide-ion",
+      "sn2",
+      "tosylate",
+      "e2"
+    ],
+    "source": "第 25 课 · 醇Ⅳ：脱水、重排、酯化与成醚",
+    "updated": "2026-12-05"
   }
 ]

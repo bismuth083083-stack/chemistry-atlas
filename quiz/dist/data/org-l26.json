@@ -1,0 +1,475 @@
+{
+  "id": "ORG-L26",
+  "title": "红外光谱与质谱",
+  "description": "红外选律、特征吸收波数、共轭效应，以及质谱 EI 离子化、HRMS、同位素峰、氮规则与裂解规律。",
+  "subject": "organic-chemistry",
+  "chapter": "Lecture 26 · Chapter 12-1-2",
+  "version": "1.0.0",
+  "totalPoints": 15,
+  "selection": {
+    "mode": "fixed"
+  },
+  "sources": [
+    {
+      "title": "第26课笔记：红外光谱与质谱",
+      "url": "https://organic.chemistryatlas.xyz/lesson-26.html",
+      "role": "系统配套测验题库"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "type": "single-choice",
+      "difficulty": "easy",
+      "points": 1,
+      "tags": [
+        "IR",
+        "selection-rule"
+      ],
+      "question": "一个分子振动模式要成为红外活性（IR-active），必须满足的核心条件是什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "振动过程中引起分子偶极矩发生变化"
+        },
+        {
+          "id": "B",
+          "text": "分子必须含有芳香环或共轭双键"
+        },
+        {
+          "id": "C",
+          "text": "分子必须在磁场中发生核自旋翻转"
+        },
+        {
+          "id": "D",
+          "text": "成键两原子的原子质量必须完全相同"
+        }
+      ],
+      "answer": "A",
+      "explanation": "红外辐射的交变电场只与偶极矩发生变化的振动耦合；偶极矩始终为零的对称伸缩（如对称内炔 C≡C）为红外非活性。"
+    },
+    {
+      "id": "q002",
+      "type": "single-choice",
+      "difficulty": "easy",
+      "points": 1,
+      "tags": [
+        "IR",
+        "wavenumber"
+      ],
+      "question": "有机化学常用的中红外波长范围 2.5–25 μm 对应的波数范围是？",
+      "options": [
+        {
+          "id": "A",
+          "text": "4000–400 cm⁻¹"
+        },
+        {
+          "id": "B",
+          "text": "12500–4000 cm⁻¹"
+        },
+        {
+          "id": "C",
+          "text": "400–20 cm⁻¹"
+        },
+        {
+          "id": "D",
+          "text": "1000–100 cm⁻¹"
+        }
+      ],
+      "answer": "A",
+      "explanation": "1 μm = 10⁻⁴ cm，由 ν̃ = 1/λ 可得 2.5 μm 对应 4000 cm⁻¹，25 μm 对应 400 cm⁻¹。"
+    },
+    {
+      "id": "q003",
+      "type": "single-choice",
+      "difficulty": "easy",
+      "points": 1,
+      "tags": [
+        "IR",
+        "hydrocarbons"
+      ],
+      "question": "下列三种 C–H 键的红外伸缩波数从高到低排列正确的是？",
+      "options": [
+        {
+          "id": "A",
+          "text": "sp C–H > sp² C–H > sp³ C–H"
+        },
+        {
+          "id": "B",
+          "text": "sp³ C–H > sp² C–H > sp C–H"
+        },
+        {
+          "id": "C",
+          "text": "sp² C–H > sp C–H > sp³ C–H"
+        },
+        {
+          "id": "D",
+          "text": "三者均重合在 2900 cm⁻¹ 处"
+        }
+      ],
+      "answer": "A",
+      "explanation": "随着碳杂化轨道 s 成分增加（50% > 33% > 25%），C–H 键更强更短，伸缩波数依次为 ~3300 > 3000–3100 > 2800–3000 cm⁻¹。"
+    },
+    {
+      "id": "q004",
+      "type": "true-false",
+      "difficulty": "easy",
+      "points": 1,
+      "tags": [
+        "MS",
+        "base-peak"
+      ],
+      "question": "在质谱图中，相对丰度为 100% 的基峰（base peak）一定就是分子离子峰（M⁺）。",
+      "answer": false,
+      "explanation": "基峰仅指谱图中强度最高的峰；许多化合物（如支链烷烃、醇）的分子离子极易裂解，基峰往往是某个更稳定的碎片离子。"
+    },
+    {
+      "id": "q005",
+      "type": "single-choice",
+      "difficulty": "easy",
+      "points": 1,
+      "tags": [
+        "MS",
+        "isotopes"
+      ],
+      "question": "某有机化合物质谱中 M⁺ 与 M+2 峰高度近似 1:1，说明分子中最可能含有一个什么原子？",
+      "options": [
+        {
+          "id": "A",
+          "text": "溴（Br）"
+        },
+        {
+          "id": "B",
+          "text": "氯（Cl）"
+        },
+        {
+          "id": "C",
+          "text": "硫（S）"
+        },
+        {
+          "id": "D",
+          "text": "碘（I）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "天然溴由 ⁷⁹Br（50.5%）与 ⁸¹Br（49.5%）组成，因此含单个溴原子的分子呈现约 1:1 的 M⁺ 与 M+2 双峰。"
+    },
+    {
+      "id": "q006",
+      "type": "single-choice",
+      "difficulty": "medium",
+      "points": 1,
+      "tags": [
+        "IR",
+        "alkynes"
+      ],
+      "question": "如何用红外光谱快速区分 1-辛炔和 4-辛炔？",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-辛炔在 ~3313 cm⁻¹ 有尖锐 ≡C–H 峰且 ~2119 cm⁻¹ 有 C≡C 峰，而 4-辛炔两处均无可见峰"
+        },
+        {
+          "id": "B",
+          "text": "4-辛炔在 3300 cm⁻¹ 有极宽吸收峰，而 1-辛炔没有"
+        },
+        {
+          "id": "C",
+          "text": "两者在 2250 cm⁻¹ 均有极强吸收，只能靠指纹区区分"
+        },
+        {
+          "id": "D",
+          "text": "1-辛炔在 1710 cm⁻¹ 有强峰，而 4-辛炔在 1650 cm⁻¹ 有强峰"
+        }
+      ],
+      "answer": "A",
+      "explanation": "1-辛炔是端炔，具有 ≡C–H（~3300 cm⁻¹ 尖峰）和不对称 C≡C（~2120 cm⁻¹）；4-辛炔为对称内炔，无 ≡C–H 且 C≡C 伸缩偶极变化为零（红外非活性）。"
+    },
+    {
+      "id": "q007",
+      "type": "single-choice",
+      "difficulty": "medium",
+      "points": 1,
+      "tags": [
+        "IR",
+        "carbonyl"
+      ],
+      "question": "红外谱图中约 1724 cm⁻¹ 处出现极强峰，同时 2720 与 2820 cm⁻¹ 处出现一对特征双峰，最符合下列哪类化合物？",
+      "options": [
+        {
+          "id": "A",
+          "text": "脂肪醛"
+        },
+        {
+          "id": "B",
+          "text": "脂肪酮"
+        },
+        {
+          "id": "C",
+          "text": "羧酸酯"
+        },
+        {
+          "id": "D",
+          "text": "伯酰胺"
+        }
+      ],
+      "answer": "A",
+      "explanation": "2700 与 2800 cm⁻¹ 附近的双峰是醛基 C–H 的特征吸收，配合 ~1725 cm⁻¹ 的 C=O 伸缩峰可直接确认脂肪醛。"
+    },
+    {
+      "id": "q008",
+      "type": "single-choice",
+      "difficulty": "medium",
+      "points": 1,
+      "tags": [
+        "IR",
+        "conjugation"
+      ],
+      "question": "与普通饱和酮（~1710 cm⁻¹）相比，共轭烯酮（如环己-2-烯酮，1685 cm⁻¹）与酰胺（1640–1680 cm⁻¹）的 C=O 伸缩波数明显降低，主要原因是？",
+      "options": [
+        {
+          "id": "A",
+          "text": "共振离域使 C=O 键带有更多单键成分，键强减弱"
+        },
+        {
+          "id": "B",
+          "text": "氧原子质量显著增大"
+        },
+        {
+          "id": "C",
+          "text": "分子间氢键完全消失"
+        },
+        {
+          "id": "D",
+          "text": "碳氧键由双键变为三键"
+        }
+      ],
+      "answer": "A",
+      "explanation": "π 电子共轭或氮孤对电子给电子共振使 C=O 的极性单键共振式权重上升，力常数 k 减小，因此吸收向低波数移动。"
+    },
+    {
+      "id": "q009",
+      "type": "single-choice",
+      "difficulty": "medium",
+      "points": 1,
+      "tags": [
+        "IR",
+        "O-H",
+        "N-H"
+      ],
+      "question": "某化合物在 2500–3500 cm⁻¹ 呈现极宽阔吸收带（几乎覆盖 3000 cm⁻¹ C–H 峰），并在 ~1710 cm⁻¹ 存在强吸收，它最可能是？",
+      "options": [
+        {
+          "id": "A",
+          "text": "羧酸"
+        },
+        {
+          "id": "B",
+          "text": "伯醇"
+        },
+        {
+          "id": "C",
+          "text": "仲胺"
+        },
+        {
+          "id": "D",
+          "text": "脂肪酮"
+        }
+      ],
+      "answer": "A",
+      "explanation": "羧酸因强二聚体氢键产生横跨 2500–3500 cm⁻¹ 的极宽 O–H 吸收，同时在 ~1710 cm⁻¹ 具有强 C=O 峰。"
+    },
+    {
+      "id": "q010",
+      "type": "single-choice",
+      "difficulty": "medium",
+      "points": 1,
+      "tags": [
+        "MS",
+        "isotopes"
+      ],
+      "question": "某含氯有机物的分子离子峰在 m/z 78（相对强度 15%），则其 M+2 峰最可能出现在哪里且强度约为多少？",
+      "options": [
+        {
+          "id": "A",
+          "text": "m/z 80，强度约 5%"
+        },
+        {
+          "id": "B",
+          "text": "m/z 80，强度约 15%"
+        },
+        {
+          "id": "C",
+          "text": "m/z 79，强度约 5%"
+        },
+        {
+          "id": "D",
+          "text": "m/z 80，强度约 0.6%"
+        }
+      ],
+      "answer": "A",
+      "explanation": "天然氯 ³⁵Cl : ³⁷Cl ≈ 3 : 1，因此 M+2（m/z 80）约为 M⁺（m/z 78）强度的三分之一，即约 5%。"
+    },
+    {
+      "id": "q011",
+      "type": "single-choice",
+      "difficulty": "medium",
+      "points": 1,
+      "tags": [
+        "MS",
+        "nitrogen-rule"
+      ],
+      "question": "按照氮规则，若某中性有机物的名义分子离子峰 M⁺ 为奇数（如 m/z 73），则该分子中最可能含有？",
+      "options": [
+        {
+          "id": "A",
+          "text": "奇数个氮原子（如 1 个或 3 个 N）"
+        },
+        {
+          "id": "B",
+          "text": "偶数个氮原子（包括 0 个 N）"
+        },
+        {
+          "id": "C",
+          "text": "一定含有一个溴原子"
+        },
+        {
+          "id": "D",
+          "text": "一定含有一个氧原子"
+        }
+      ],
+      "answer": "A",
+      "explanation": "常见有机元素中仅氮的原子量（偶数 14）与常规价态（奇数 3）奇偶相反，因此奇数个氮原子导致奇数分子量。"
+    },
+    {
+      "id": "q012",
+      "type": "single-choice",
+      "difficulty": "hard",
+      "points": 1,
+      "tags": [
+        "MS",
+        "alcohols"
+      ],
+      "question": "2,6-二甲基-4-庚醇（C₉H₂₀O，MW = 144）质谱中观察到 m/z 126、111 和 87 三个显著峰，下列归属正确的是？",
+      "options": [
+        {
+          "id": "A",
+          "text": "126 为 M−18（失 H₂O），111 为 126 再失 ·CH₃，87 为 α-裂解失异丁基自由基"
+        },
+        {
+          "id": "B",
+          "text": "126 为分子离子峰，111 为失 CH₃，87 为失 H₂O"
+        },
+        {
+          "id": "C",
+          "text": "126 为 α-裂解峰，87 为 M−18 脱水峰"
+        },
+        {
+          "id": "D",
+          "text": "三个峰均由同位素 ³⁷Cl 与 ⁸¹Br 产生"
+        }
+      ],
+      "answer": "A",
+      "explanation": "144 − 18 = 126（脱水）；126 − 15 = 111（烯丙位裂解失甲基自由基）；144 − 57 = 87（羟基 α-裂解失去质量 57 的异丁基自由基，生成共振稳定氧鎓离子）。"
+    },
+    {
+      "id": "q013",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "points": 1,
+      "tags": [
+        "IR",
+        "ring-strain",
+        "C-N"
+      ],
+      "question": "关于红外吸收特征的下列判断中，哪些是正确的？",
+      "options": [
+        {
+          "id": "A",
+          "text": "四元环环丁酮因环张力增大，C=O 吸收升高至约 1785 cm⁻¹"
+        },
+        {
+          "id": "B",
+          "text": "腈类 C≡N 伸缩位于 >2200 cm⁻¹ 且通常强于炔烃 C≡C（<2200 cm⁻¹）"
+        },
+        {
+          "id": "C",
+          "text": "氘代将 C–H 变为 C–D 后，伸缩波数由 ~3000 cm⁻¹ 升至 ~4200 cm⁻¹"
+        },
+        {
+          "id": "D",
+          "text": "分子间氢键使醇的 O–H 峰变宽"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "D"
+      ],
+      "explanation": "环丁酮张力使环外 C=O s 成分增加而蓝移至 1785 cm⁻¹；C≡N 极性大且在 >2200 cm⁻¹；氢键使 O–H 展宽；氘原子质量增大应使 C–D 波数降低至 ~2100 cm⁻¹，故 C 错误。"
+    },
+    {
+      "id": "q014",
+      "type": "single-choice",
+      "difficulty": "hard",
+      "points": 1,
+      "tags": [
+        "MS",
+        "alkanes"
+      ],
+      "question": "正己烷（M⁺ = 86）与 2-甲基戊烷（M⁺ = 86）互为同分异构体，在质谱中最显著的差异之一是？",
+      "options": [
+        {
+          "id": "A",
+          "text": "2-甲基戊烷在 m/z 43（异丙基正离子）形成基峰，且 m/z 71（M−15）比正己烷明显更强"
+        },
+        {
+          "id": "B",
+          "text": "正己烷在 m/z 15（甲基正离子）形成基峰"
+        },
+        {
+          "id": "C",
+          "text": "2-甲基戊烷的分子离子峰 M⁺ 比正己烷高得多"
+        },
+        {
+          "id": "D",
+          "text": "两者分子式相同，因此质谱碎片峰比例完全一致"
+        }
+      ],
+      "answer": "A",
+      "explanation": "支链烷烃优先在支链碳断键生成更稳定的仲碳正离子（m/z 43 异丙基正离子与 m/z 71 2-戊基正离子），因此 M−43 与 M−15 显著增强，而 M⁺ 更弱。"
+    },
+    {
+      "id": "q015",
+      "type": "single-choice",
+      "difficulty": "challenging",
+      "points": 1,
+      "tags": [
+        "IR",
+        "MS",
+        "synthesis"
+      ],
+      "question": "将反-2,5-二甲基-3-己烯溴加成后再用 KOH 加热消除，产物 MS 显示 M⁺ = 110、基峰 m/z 95，IR 在 >3000 cm⁻¹ 出现 =C–H 峰并在 ~1650 cm⁻¹ 出现 C=C 峰。最合理的产物结构是？",
+      "options": [
+        {
+          "id": "A",
+          "text": "2,5-二甲基-2,4-己二烯（共轭二烯）"
+        },
+        {
+          "id": "B",
+          "text": "2,5-二甲基-3-己炔（对称内炔）"
+        },
+        {
+          "id": "C",
+          "text": "2,5-二甲基己烷"
+        },
+        {
+          "id": "D",
+          "text": "2,5-二甲基-3-己酮"
+        }
+      ],
+      "answer": "A",
+      "explanation": "M⁺ = 110 对应 C₈H₁₄（不饱和度 2）。若为对称内炔 2,5-二甲基-3-己炔，则不应存在 >3000 cm⁻¹ 的 =C–H 峰与 ~1650 cm⁻¹ 的 C=C 峰；向叔 β-H 消除得到的共轭二烯 2,5-二甲基-2,4-己二烯同时解释了 IR 烯烃峰和 MS 中极强的 M−15（m/z 95）共轭阳离子峰。"
+    }
+  ]
+}

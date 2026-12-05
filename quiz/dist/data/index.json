@@ -1883,7 +1883,7 @@
     {
       "id": "INORG-L06",
       "title": "酸碱与给体—受体化学",
-      "description": "按本周上传课件整理的概念、机理与应用练习。",
+      "description": "围绕本章核心机理与结构的概念、机理与应用练习。",
       "subject": "inorganic-chemistry",
       "type": "lesson",
       "lessonNumber": 6,
@@ -2107,7 +2107,7 @@
     {
       "id": "INORG-L08",
       "title": "主族元素化学",
-      "description": "按本周上传课件整理的概念、机理与应用练习。",
+      "description": "围绕本章核心机理与结构的概念、机理与应用练习。",
       "subject": "inorganic-chemistry",
       "type": "lesson",
       "lessonNumber": 8,
@@ -2311,6 +2311,42 @@
         "/organic/dist/lesson-26.html"
       ],
       "path": "org-l26.json",
+      "mode": "fixed"
+    },
+    {
+      "id": "INORG-L10",
+      "title": "配位化学（二）：成键理论、晶体场与磁性",
+      "description": "围绕价键内外轨杂化、晶体场 Oh/Td/D4h 分裂与 CFSE、Jahn–Teller 畸变、配体场 σ/π 分子轨道、角重叠模型（AOM）以及磁化率与自旋交叉机理的15题进阶测验。",
+      "subject": "inorganic-chemistry",
+      "type": "lesson",
+      "lessonNumber": 10,
+      "topicNumber": null,
+      "examNumber": null,
+      "chapter": "Website Lesson 10",
+      "lesson": "配位化学（二） · 成键、晶体场与磁性",
+      "questionCount": 15,
+      "difficulty": "intermediate",
+      "tags": [
+        "INORG-L10",
+        "CFT",
+        "LFT",
+        "CFSE",
+        "Jahn-Teller",
+        "magnetism"
+      ],
+      "knowledgePoints": [
+        "价键理论内外轨杂化与局限性",
+        "晶体场分裂、光谱化学序列与 CFSE 核算",
+        "四面体与平面正方形能级及 Jahn–Teller 畸变",
+        "配体场 σ/π MO 理论与角重叠模型 AOM",
+        "仅自旋磁矩、自旋交叉 SCO 与合作磁性"
+      ],
+      "createdAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "relatedNotes": [
+        "/inorganic/dist/lesson-10.html"
+      ],
+      "path": "inorg-l10.json",
       "mode": "fixed"
     }
   ]

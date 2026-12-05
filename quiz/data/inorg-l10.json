@@ -1,0 +1,471 @@
+{
+  "id": "INORG-L10",
+  "title": "配位化学（二）：成键理论、晶体场与磁性",
+  "description": "检验价键内外轨杂化、晶体场 O_h/T_d/D_4h 分裂与 CFSE、Jahn–Teller 畸变、配体场 σ/π 分子轨道、角重叠模型（AOM）以及磁化率与自旋交叉机理。",
+  "subject": "inorganic-chemistry",
+  "chapter": "Website Lesson 10",
+  "version": "1.0.0",
+  "totalPoints": 15,
+  "selection": {
+    "mode": "fixed"
+  },
+  "sources": [
+    {
+      "title": "10 配位化学（二）",
+      "url": "https://inorganic.chemistryatlas.xyz/lesson-10.html",
+      "role": "系统配套测验题库"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "type": "single-choice",
+      "difficulty": "easy",
+      "points": 1,
+      "tags": [
+        "INORG-L10"
+      ],
+      "question": "在价键理论（VBT）描述下，顺磁性的外轨配合物 [FeF₆]³⁻ 与抗低自旋的 [Fe(CN)₆]³⁻ 分别采用的金属中心杂化类型及未成对电子数是：",
+      "options": [
+        {
+          "id": "A",
+          "text": "d²sp³（1个单电子）与 sp³d²（5个单电子）"
+        },
+        {
+          "id": "B",
+          "text": "sp³d²（5个单电子）与 d²sp³（1个单电子）"
+        },
+        {
+          "id": "C",
+          "text": "sp³d²（4个单电子）与 d²sp³（0个单电子）"
+        },
+        {
+          "id": "D",
+          "text": "dsp²（1个单电子）与 d²sp³（3个单电子）"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Fe³⁺ 为 d⁵ 构型：弱场 [FeF₆]³⁻ 保留 5 个未成对 3d 电子并调用外层 4d 进行 sp³d² 杂化；强场 [Fe(CN)₆]³⁻ 迫使电子挤入三条 t2g，空出两条 3d 作 d²sp³ 内轨杂化（留 1 个单电子）。"
+    },
+    {
+      "id": "q002",
+      "type": "single-choice",
+      "difficulty": "easy",
+      "points": 1,
+      "tags": [
+        "INORG-L10"
+      ],
+      "question": "关于八面体晶体场能级分裂，下列描述准确无误的是：",
+      "options": [
+        {
+          "id": "A",
+          "text": "dxy, dxz, dyz 沿着坐标轴直指配体负电荷，能量升高 +0.6Δo"
+        },
+        {
+          "id": "B",
+          "text": "dz² 与 dx²−y² 位于 eg 组（+0.6Δo），dxy, dxz, dyz 位于 t2g 组（−0.4Δo），总能量偏移严格守恒"
+        },
+        {
+          "id": "C",
+          "text": "两条 eg 轨道相对球形场升高 +0.4Δo，三条 t2g 轨道降低 −0.6Δo"
+        },
+        {
+          "id": "D",
+          "text": "只要保持配位数为 6，不论配体或金属为何，Δo 的数值恒定不变"
+        }
+      ],
+      "answer": "B",
+      "explanation": "重心守恒要求 2×(+0.6) + 3×(−0.4) = 0，沿轴向的 eg（dz², dx²−y²）能量升高 +0.6Δo，轴间的 t2g 能量降低 −0.4Δo。"
+    },
+    {
+      "id": "q003",
+      "type": "single-choice",
+      "difficulty": "easy",
+      "points": 1,
+      "tags": [
+        "INORG-L10"
+      ],
+      "question": "实验测得 d¹ 构型 [Ti(H₂O)₆]³⁺ 的可见光吸收峰中心位于 20,300 cm⁻¹，则其 Δo 约为（1 cm⁻¹ ≈ 11.96×10⁻³ kJ·mol⁻¹）：",
+      "options": [
+        {
+          "id": "A",
+          "text": "24.3 kJ·mol⁻¹"
+        },
+        {
+          "id": "B",
+          "text": "121 kJ·mol⁻¹"
+        },
+        {
+          "id": "C",
+          "text": "243 kJ·mol⁻¹"
+        },
+        {
+          "id": "D",
+          "text": "486 kJ·mol⁻¹"
+        }
+      ],
+      "answer": "C",
+      "explanation": "d¹ 基态 t2g¹eg⁰ 跃迁至 t2g⁰eg¹ 吸收的单光子能量直接等于 Δo ≈ 20300 × 0.01196 ≈ 243 kJ·mol⁻¹。"
+    },
+    {
+      "id": "q004",
+      "type": "single-choice",
+      "difficulty": "medium",
+      "points": 1,
+      "tags": [
+        "INORG-L10"
+      ],
+      "question": "沿着第 9 族 +3 价八面体配合物从 Co(III) → Rh(III) → Ir(III) 向下推进时，分裂能 Δo 显著增大且后两者几乎一律呈低自旋的根本原因在于：",
+      "options": [
+        {
+          "id": "A",
+          "text": "4d 与 5d 金属离子半径变小导致静电点电荷距离缩短"
+        },
+        {
+          "id": "B",
+          "text": "4d 与 5d 价层 d 轨道在空间上更加伸展弥散，与配体轨道重叠明显强于紧凑的 3d 轨道，同时自身配对能 P 相对降低"
+        },
+        {
+          "id": "C",
+          "text": "Rh³⁺ 与 Ir³⁺ 不再具备任何 d 电子排斥"
+        },
+        {
+          "id": "D",
+          "text": "高周期元素只能形成四面体而不能形成八面体"
+        }
+      ],
+      "answer": "B",
+      "explanation": "同族向下 4d、5d 轨道半径大且弥散伸展度远胜紧凑 3d 轨道，因而与配体形成更强的 σ/π 重叠并把分裂能 Δo 推升 30%–50%。"
+    },
+    {
+      "id": "q005",
+      "type": "single-choice",
+      "difficulty": "medium",
+      "points": 1,
+      "tags": [
+        "INORG-L10"
+      ],
+      "question": "对于八面体低自旋 d⁶ 配合物（如 [Co(NH₃)₆]³⁺ 与 [Fe(CN)₆]⁴⁻），以自由球对称参考态（本身已有 1 对电子）为基准，其完整的 CFSE 表达为：",
+      "options": [
+        {
+          "id": "A",
+          "text": "−0.4Δo"
+        },
+        {
+          "id": "B",
+          "text": "−2.4Δo + 3P"
+        },
+        {
+          "id": "C",
+          "text": "−2.4Δo + 2P"
+        },
+        {
+          "id": "D",
+          "text": "−1.8Δo + P"
+        }
+      ],
+      "answer": "C",
+      "explanation": "低自旋 d⁶ 为 t2g⁶：轨道能量降低 6 × (−0.4Δo) = −2.4Δo；总成对数为 3 对，减去球对称 5 轨道里原本就有的 1 对，净额外配对能代价为 +2P。"
+    },
+    {
+      "id": "q006",
+      "type": "single-choice",
+      "difficulty": "medium",
+      "points": 1,
+      "tags": [
+        "INORG-L10"
+      ],
+      "question": "同为 d⁸ 构型的 Ni(II) 配离子，实验上 [NiCl₄]²⁻ 为顺磁性（2 个未成对电子）而 [Ni(CN)₄]²⁻ 为抗磁性，两者的几何构型分别是：",
+      "options": [
+        {
+          "id": "A",
+          "text": "两者皆为平面正方形"
+        },
+        {
+          "id": "B",
+          "text": "[NiCl₄]²⁻ 为四面体（e⁴t₂⁴），[Ni(CN)₄]²⁻ 为平面正方形"
+        },
+        {
+          "id": "C",
+          "text": "[NiCl₄]²⁻ 为八面体，[Ni(CN)₄]²⁻ 为四面体"
+        },
+        {
+          "id": "D",
+          "text": "[NiCl₄]²⁻ 为平面正方形，[Ni(CN)₄]²⁻ 为四面体"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Cl⁻ 为弱场配体使 [NiCl₄]²⁻ 采取高自旋四面体（e⁴t₂⁴, n=2）；强场 CN⁻ 在平面正方形场制造巨大的 dx²−y² 能隙，迫使 8 电子全部成对留在下方四个轨道（n=0）。"
+    },
+    {
+      "id": "q007",
+      "type": "single-choice",
+      "difficulty": "medium",
+      "points": 1,
+      "tags": [
+        "INORG-L10"
+      ],
+      "question": "为什么自然界中的四面体过渡金属配合物（如第一过渡系 [MCl₄]²⁻）几乎全部是高自旋态，且轨道对称符号不写下标 g？",
+      "options": [
+        {
+          "id": "A",
+          "text": "因为四面体有反演中心导致 t2 与 e 能量彻底简并"
+        },
+        {
+          "id": "B",
+          "text": "因为仅有 4 个配体且没有任何 d 轨道正面迎向配体，使 ΔT ≈ (4/9)Δo ≪ P；同时 Td 群缺少反演对称操作 i 故去掉下标 g"
+        },
+        {
+          "id": "C",
+          "text": "因为 ΔT = 1.3 Δo 且电子自动跃迁到 4s"
+        },
+        {
+          "id": "D",
+          "text": "因为四面体只能容纳 d10 金属"
+        }
+      ],
+      "answer": "B",
+      "explanation": "4 个配体且角投影弱（两因素相乘得 2/3 × 2/3 = 4/9）导致分裂远低于配对能；无反演中心 i 故称 e 与 t2。"
+    },
+    {
+      "id": "q008",
+      "type": "single-choice",
+      "difficulty": "medium",
+      "points": 1,
+      "tags": [
+        "INORG-L10"
+      ],
+      "question": "以下哪一组八面体第一过渡系配离子的构型均会表现出明显的强 Jahn–Teller 四方伸长畸变？",
+      "options": [
+        {
+          "id": "A",
+          "text": "d³（[Cr(H₂O)₆]³⁺）与低自旋 d⁶（[Co(NH₃)₆]³⁺）"
+        },
+        {
+          "id": "B",
+          "text": "高自旋 d⁵（[Mn(H₂O)₆]²⁺）与 d⁸（[Ni(H₂O)₆]²⁺）"
+        },
+        {
+          "id": "C",
+          "text": "d⁹（[Cu(H₂O)₆]²⁺）与高自旋 d⁴（[Cr(H₂O)₆]²⁺）"
+        },
+        {
+          "id": "D",
+          "text": "d⁰ 与 d¹⁰"
+        }
+      ],
+      "answer": "C",
+      "explanation": "强 Jahn–Teller 畸变发生在直接指向配体的 eg 轨道组存在不等占据之时，包括 d⁹（eg³）、高自旋 d⁴（eg¹）以及低自旋 d⁷（eg¹）。"
+    },
+    {
+      "id": "q009",
+      "type": "single-choice",
+      "difficulty": "hard",
+      "points": 1,
+      "tags": [
+        "INORG-L10"
+      ],
+      "question": "若忽略成对能，某第一过渡系二价水合离子 [M(H₂O)₆]²⁺ 的 CFSE 恰等于 −(3/5)Δo（即 −0.6Δo），则该金属 M 可能是：",
+      "options": [
+        {
+          "id": "A",
+          "text": "仅 Fe 或 Co"
+        },
+        {
+          "id": "B",
+          "text": "Cr（高自旋 d⁴）或 Cu（d⁹）"
+        },
+        {
+          "id": "C",
+          "text": "仅 Mn 或 Zn"
+        },
+        {
+          "id": "D",
+          "text": "Ti 或 Ni"
+        }
+      ],
+      "answer": "B",
+      "explanation": "水合 +2 价多为高自旋：高自旋 d⁴（t2g³eg¹ → −1.2+0.6 = −0.6Δo）与 d⁹（t2g⁶eg³ → −2.4+1.8 = −0.6Δo）均满足，分别对应 Cr²⁺ 与 Cu²⁺。"
+    },
+    {
+      "id": "q010",
+      "type": "single-choice",
+      "difficulty": "medium",
+      "points": 1,
+      "tags": [
+        "INORG-L10"
+      ],
+      "question": "在八面体配体场分子轨道（LFT）模型中，6 个配体 σ 给体轨道经 Oh 群投影给出的不可约表示为 A1g + T1u + Eg，而金属的 dxy, dxz, dyz 轨道属于：",
+      "options": [
+        {
+          "id": "A",
+          "text": "Eg，参与强 σ 成键形成成键与反键轨道"
+        },
+        {
+          "id": "B",
+          "text": "T2g，在纯 σ 近似下因无配体 σ 对称性匹配而保持非键"
+        },
+        {
+          "id": "C",
+          "text": "A1g，与金属 4s 混合"
+        },
+        {
+          "id": "D",
+          "text": "T1u，形成三根 δ 键"
+        }
+      ],
+      "answer": "B",
+      "explanation": "6 个 σ 配体群轨道中不含 T2g 分量，因此纯 σ 模型中金属 t2g 轨道保持非键；金属 eg 与配体 Eg 结合形成σ成键与更高的 σ-反键 eg*。"
+    },
+    {
+      "id": "q011",
+      "type": "single-choice",
+      "difficulty": "hard",
+      "points": 1,
+      "tags": [
+        "INORG-L10"
+      ],
+      "question": "配体场分子轨道理论如何从根本上纠正纯静电晶体场模型，解释清光谱化学序列中“CO 远强于 F⁻”的难题？",
+      "options": [
+        {
+          "id": "A",
+          "text": "CO 带 −2 电荷所以静电排斥强"
+        },
+        {
+          "id": "B",
+          "text": "CO 的高能空 π* 轨道与金属 t2g 发生 π 反馈成键，下拉降低金属 t2g 能级从而增大 Δo；而 F⁻ 用低能满填 p 轨道向 t2g 作 π 给电子，反将金属型 t2g* 推高从而缩小 Δo"
+        },
+        {
+          "id": "C",
+          "text": "F⁻ 根本不具备 p 轨道"
+        },
+        {
+          "id": "D",
+          "text": "CO 只与金属 4s 作用而完全不碰 d 轨道"
+        }
+      ],
+      "answer": "B",
+      "explanation": "π 受体（M→L 反馈）降低 t2g 扩大能隙 Δo；π 给体（L→M 给电子）让配体占据低能 π 成键并把金属 d 电子推入升高了的 t2g*，压缩 Δo。"
+    },
+    {
+      "id": "q012",
+      "type": "single-choice",
+      "difficulty": "hard",
+      "points": 1,
+      "tags": [
+        "INORG-L10"
+      ],
+      "question": "在八面体配合物的角重叠模型（AOM）中，若配体既是 σ 给体又是 π 受体，则八面体能级裂距 Δo 可写成：",
+      "options": [
+        {
+          "id": "A",
+          "text": "Δo = 3eσ − 4eπ"
+        },
+        {
+          "id": "B",
+          "text": "Δo = 3eσ + 4eπ"
+        },
+        {
+          "id": "C",
+          "text": "Δo = 4eσ + 3eπ"
+        },
+        {
+          "id": "D",
+          "text": "Δo = 2eσ"
+        }
+      ],
+      "answer": "B",
+      "explanation": "纯 σ 作用把 eg 推高 +3eσ；4 个赤道共面配体与各条 t2g 的 π 受体稳定作用使其下拉 −4eπ，故总能隙 Δo = 3eσ + 4eπ（π 给体则为 3eσ − 4eπ）。"
+    },
+    {
+      "id": "q013",
+      "type": "single-choice",
+      "difficulty": "easy",
+      "points": 1,
+      "tags": [
+        "INORG-L10"
+      ],
+      "question": "利用 Gouy 磁天平测定某第一过渡系配合物的磁化率后，算得仅自旋有效磁矩约为 4.90 μB，该中心离子最可能拥有的未成对电子数 n 是：",
+      "options": [
+        {
+          "id": "A",
+          "text": "n = 2"
+        },
+        {
+          "id": "B",
+          "text": "n = 3"
+        },
+        {
+          "id": "C",
+          "text": "n = 4"
+        },
+        {
+          "id": "D",
+          "text": "n = 5"
+        }
+      ],
+      "answer": "C",
+      "explanation": "代入仅自旋公式 μs = √(n(n+2))：n=4 时 √(4×6) = √24 ≈ 4.90 μB（对应高自旋 d⁴ 或高自旋 d⁶）。"
+    },
+    {
+      "id": "q014",
+      "type": "single-choice",
+      "difficulty": "medium",
+      "points": 1,
+      "tags": [
+        "INORG-L10"
+      ],
+      "question": "下列关于 Fe(II) 配合物自旋交叉（SCO，如 [Fe(phen)₂(NCS)₂]）受外界压力与温度调控方向的判断，正确的是：",
+      "options": [
+        {
+          "id": "A",
+          "text": "加压延长 M–L 键从而偏向高自旋；降温偏向高自旋"
+        },
+        {
+          "id": "B",
+          "text": "加压缩短 M–L 键、增大 Δo，一律偏向低自旋态；降低温度因收缩键长与熵效应减弱同样偏向低自旋态"
+        },
+        {
+          "id": "C",
+          "text": "高温与高压都稳定抗磁低自旋态"
+        },
+        {
+          "id": "D",
+          "text": "SCO 只能在 514 nm 激光下发生，与温度压力无关"
+        }
+      ],
+      "answer": "B",
+      "explanation": "低自旋态 t2g⁶ 无反键 eg* 电子，M–L 键更短、分子体积更小，故加压（ΔV < 0）和降温（低焓有利，−TΔS 减弱）均稳定低自旋态；升温则因高自旋多出振转与自旋熵而转向高自旋。"
+    },
+    {
+      "id": "q015",
+      "type": "single-choice",
+      "difficulty": "easy",
+      "points": 1,
+      "tags": [
+        "INORG-L10"
+      ],
+      "question": "固体材料中若相邻磁性离子的自旋呈现“严格反平行锁定，但两套亚晶格单个自旋磁矩大小不相等而未能完全抵消”，从而保留显著宏观净磁矩（如 Fe₃O₄），这种磁学行为称为：",
+      "options": [
+        {
+          "id": "A",
+          "text": "顺磁性 (Paramagnetism)"
+        },
+        {
+          "id": "B",
+          "text": "反铁磁性 (Antiferromagnetism)"
+        },
+        {
+          "id": "C",
+          "text": "亚铁磁性 (Ferrimagnetism)"
+        },
+        {
+          "id": "D",
+          "text": "硬铁磁性 (Hard Ferromagnetism)"
+        }
+      ],
+      "answer": "C",
+      "explanation": "等值反平行抵消为反铁磁性；不等值反平行留有净磁矩为亚铁磁性（Ferrimagnetism）；平行对齐为铁磁性。"
+    }
+  ]
+}

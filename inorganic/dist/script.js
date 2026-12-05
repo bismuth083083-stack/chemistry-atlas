@@ -31,15 +31,15 @@ async function loadTerms(){
     list.innerHTML=shown.length?shown.map(termRow).join(''):'<b>没有匹配词条</b><p>可继续查看下方的笔记搜索结果。</p>';
     noteResults.replaceChildren();
     if(!q)return;
-    const matches=notes.filter(n=>(n.title+' '+n.text).toLowerCase().includes(q));
+    const matches=notes.filter(n=>(n.title+' '+(n.text||n.keywords||'')).toLowerCase().includes(q));
     const heading=document.createElement('h2');heading.textContent='笔记搜索 · '+matches.length+' 个结果';noteResults.append(heading);
     for(const n of matches){
       const a=document.createElement('a');a.href=n.href;a.className='chapter-card';
       const content=document.createElement('div');
       const title=document.createElement('h3');title.textContent=n.title;
       const excerpt=document.createElement('p');
-      const hit=n.text.toLowerCase().indexOf(q);const start=Math.max(0,hit-36);
-      excerpt.textContent=(start?'…':'')+n.text.slice(start,start+160)+'…';
+      const bodyText=(n.text||n.keywords||'');const hit=bodyText.toLowerCase().indexOf(q);const start=Math.max(0,hit-36);
+      excerpt.textContent=(start?'…':'')+bodyText.slice(start,start+160)+'…';
       content.append(title,excerpt);a.append(content);a.style.gridTemplateColumns='1fr';noteResults.append(a);
     }
   };

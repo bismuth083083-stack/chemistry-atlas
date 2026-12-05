@@ -1728,5 +1728,113 @@
     "related": [],
     "source": "08.1 Redox Chemistry of the Main Group Elements(1).pdf",
     "updated": "2026-11-19"
+  },
+  {
+    "slug": "crystal-field-theory",
+    "zh": "晶体场理论",
+    "en": "crystal field theory (CFT)",
+    "category": "配位键与电子结构",
+    "definition": "将配体近似为点负电荷（或偶极负端），纯粹从静电排斥角度解释过渡金属 d 轨道简并度解除及能级分裂的模型。",
+    "expanded": "在八面体场中沿轴向分布的 dz² 与 dx²−y² 受到更强排斥上升至 +0.6Δo（eg），轴间分布的 dxy、dxz、dyz 相对稳定至 −0.4Δo（t2g）。模型不考虑共价重叠，因而难以直接解释光谱化学序列。",
+    "properties": [
+      "保持五条 d 轨道相对于等效球形场的能量重心守恒",
+      "直观衔接电子光谱 Δo、CFSE、高/低自旋与 Jahn–Teller 畸变"
+    ],
+    "confusions": "不可认为配体与金属真无共价成键；精确理解 CO、CN⁻ 强场与卤素弱场必须引入配体场分子轨道理论。",
+    "related": [
+      "ligand",
+      "coordination-number"
+    ],
+    "source": "Lesson 10 · Coordination Chemistry II"
+  },
+  {
+    "slug": "crystal-field-stabilization-energy",
+    "zh": "晶体场稳定化能",
+    "en": "crystal field stabilization energy (CFSE)",
+    "category": "配位键与电子结构",
+    "definition": "过渡金属配合物的 d 电子在分裂后晶体场能级上的能量总和与处于假设球对称平均能级时相比产生的能量降低（按热力学稳定记为负值，必要时加计额外成对能 P）。",
+    "expanded": "在八面体场中 CFSE = [−0.4 n(t2g) + 0.6 n(eg)]Δo + (Δn_pair)P。低自旋 d6 构型具有最负的轨道稳定化项（−2.4Δo），直接关联其显著的热力学稳定性与动力学惰性。",
+    "properties": [
+      "d0、高自旋 d5 与 d10 构型的 CFSE 等于零",
+      "比较高/低自旋稳定性时必须扣除参考球对称场原本已有的成对数"
+    ],
+    "confusions": "不可漏掉计算额外电子成对能代价 Δn_pair·P，也不可把符号正负混用。",
+    "related": [
+      "crystal-field-theory",
+      "spectrochemical-series"
+    ],
+    "source": "Lesson 10 · Coordination Chemistry II"
+  },
+  {
+    "slug": "spectrochemical-series",
+    "zh": "光谱化学序列",
+    "en": "spectrochemical series",
+    "category": "配位键与电子结构",
+    "definition": "按电子吸收光谱实测配体引起中心金属 d 轨道分裂能 Δo 从小到大排列的配体经验序列。",
+    "expanded": "经典顺序为 I⁻ < Br⁻ < Cl⁻ < F⁻ < OH⁻ < H₂O < NH₃ < en < bpy < phen < NO₂⁻ < PPh₃ < CN⁻ < CO。从 LFT 角度看，强 π 受体降低 t2g 而增大 Δo；π 给体推高 t2g* 而减小 Δo。",
+    "properties": [
+      "卤素与氧给体多属弱场（倾向高自旋）",
+      "CO、CN⁻、膦类多属强场（倾向低自旋与反馈键）"
+    ],
+    "confusions": "同为强场或弱场仍随金属中心氧化态及 3d/4d/5d 周期变化而移动自旋切换临界点。",
+    "related": [
+      "crystal-field-theory",
+      "crystal-field-stabilization-energy"
+    ],
+    "source": "Lesson 10 · Coordination Chemistry II"
+  },
+  {
+    "slug": "angular-overlap-model",
+    "zh": "角重叠模型",
+    "en": "angular overlap model (AOM)",
+    "category": "配位键与电子结构",
+    "definition": "将金属—配体轨道作用分解为每个配体沿着其球坐标方向对各条 d 轨道的局域 σ 与 π 角重叠能量项（eσ, eπ）并逐个代数累加的半定量成键模型。",
+    "expanded": "在正八面体中直接加和得出 eg = +3eσ，而在 π 受体与 π 给体存在时分裂能可简明写成 Δo = 3eσ ± 4eπ；适用于低对称与杂配体系而无需重新构建全群 SALC。",
+    "properties": [
+      "天然保持中心金属与不同方向配体的可加性",
+      "直接把分子轨道作用参数化为 eσ 与 eπ"
+    ],
+    "confusions": "eσ 表征反键推高；π 受体对应使 t2g 降低稳定，从而扩大总分裂能。",
+    "related": [
+      "crystal-field-theory",
+      "spectrochemical-series"
+    ],
+    "source": "Lesson 10 · Coordination Chemistry II"
+  },
+  {
+    "slug": "spin-crossover",
+    "zh": "自旋交叉",
+    "en": "spin crossover (SCO)",
+    "category": "配位磁学与功能材料",
+    "definition": "处于中等配体场临界区（Δo ≈ P）的过渡金属配合物在温度、压力或特定波长光照微扰下在高自旋与低自旋电子态之间发生可逆切换的现象。",
+    "expanded": "典型体系集中于 Fe(II) d6 配合物（如 [Fe(phen)₂(NCS)₂]），低温/高压缩短金属—配体键增大 Δo 从而偏好低自旋；光致激发态捕获（LIESST）可通过绿/红双波长实现 0/1 分子双稳态存储切换。",
+    "properties": [
+      "伴随磁矩（S=0 vs S=2）、颜色与金属—配体键长的协同突变",
+      "高压普遍稳定体积更小的低自旋态"
+    ],
+    "confusions": "不可把所有金属都当成可观测自旋交叉；八面体 d1–d3 与 d8–d10 并无高/低自旋分支。",
+    "related": [
+      "crystal-field-stabilization-energy",
+      "gouy-balance"
+    ],
+    "source": "Lesson 10 · Coordination Chemistry II"
+  },
+  {
+    "slug": "gouy-balance",
+    "zh": "Gouy 磁天平",
+    "en": "Gouy balance",
+    "category": "物理表征技术",
+    "definition": "利用样品管在开启与关闭非均匀强磁场前后所受磁力产生的表观质量变化，测定配合物摩尔磁化率及未成对电子数的经典实验仪器。",
+    "expanded": "顺磁样品被拉向高磁场区导致表观增重；测得的净顺磁磁化率结合仅自旋公式 μs = √(n(n+2)) μB 即可确定配合物的自旋状态（高自旋或低自旋）。",
+    "properties": [
+      "数据需扣除配体及成对内层电子的抗磁校正（Pascal 常数）",
+      "适用于固态粉末或浓溶液体相测量"
+    ],
+    "confusions": "第一过渡系轨道角动量多被淬灭可近似用仅自旋公式，但强自旋—轨道耦合体系（如 Co(II), 4d/5d, 镧系）实测值会显著偏离仅自旋预测。",
+    "related": [
+      "spin-crossover",
+      "crystal-field-theory"
+    ],
+    "source": "Lesson 10 · Coordination Chemistry II"
   }
 ]

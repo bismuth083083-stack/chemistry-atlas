@@ -1,7 +1,7 @@
 {
   "id": "INORG-L08",
   "title": "主族元素化学",
-  "description": "按本周上传课件整理的概念、机理与应用练习。",
+  "description": "围绕本章核心机理、结构与定量分析的概念、机理与应用练习。",
   "subject": "inorganic-chemistry",
   "chapter": "Website Lesson 8",
   "version": "1.0.0",
@@ -13,7 +13,7 @@
     {
       "title": "主族元素化学",
       "url": "https://inorganic.chemistryatlas.xyz/lesson-08.html",
-      "role": "依据本周课件及校订笔记编题"
+      "role": "系统配套测验题库"
     }
   ],
   "questions": [

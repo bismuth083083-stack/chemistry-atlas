@@ -1,0 +1,626 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="第10课 配位化学（二）：价键理论、晶体场理论、CFSE、四面体与平面正方形、Jahn–Teller 畸变、配体场分子轨道（σ 与 π 反馈）、角重叠模型与磁学性质及自旋交叉。">
+<title>10 配位化学（二） · 成键、晶体场与磁性 · 无机化学知识库</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="content.css">
+<link rel="stylesheet" href="lesson.css">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#171b1d">
+<link rel="stylesheet" href="classroom-notes.css">
+<link rel="stylesheet" href="nov19-notes.css">
+<style>
+.cft-lab{margin:24px 0;padding:18px 20px;border:1px solid var(--line,#334155);border-radius:14px;background:var(--surface,#151c24)}
+.cft-controls{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:14px}
+.cft-group{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.cft-btn{padding:5px 11px;border-radius:8px;border:1px solid var(--line,#334155);background:transparent;color:inherit;font-size:13px;cursor:pointer}
+.cft-btn.is-active{background:var(--accent,#6bb5ff);color:#0b1219;border-color:var(--accent,#6bb5ff);font-weight:700}
+.cft-grid{display:grid;grid-template-columns:minmax(260px,1.1fr) minmax(260px,1fr);gap:16px;align-items:stretch}
+@media(max-width:760px){.cft-grid{grid-template-columns:1fr}}
+.cft-panel{padding:14px 16px;border:1px solid var(--line,#334155);border-radius:10px;background:rgba(128,128,128,.05)}
+.cft-metrics p{margin:.45em 0;font-size:14px;line-height:1.65}
+.cft-orbitals svg{width:100%;height:auto;max-height:260px;display:block}
+</style>
+</head>
+<body>
+<header class="topbar">
+<a class="brand" href="index.html"><span class="mark">无</span><span>无机化学知识库</span></a>
+<label class="search"><span>⌕</span><input id="global-search" placeholder="搜索笔记、中文名或英文名…" aria-label="搜索知识库"><kbd>⌘ K</kbd></label>
+<button id="theme" class="icon-button" aria-label="切换明暗主题">◐</button>
+</header>
+<aside class="sidebar"><nav>
+<p class="nav-label">知识库</p>
+<a href="index.html"><span>◫</span>课程笔记</a>
+<a href="terms.html"><span>Aa</span>双语词条库</a>
+<p class="nav-label">无机化学 I</p>
+<a href="lesson-01.html"><span>01</span>课程导论</a>
+<a href="lesson-02.html"><span>02</span>原子结构</a>
+<a href="lesson-03.html"><span>03</span>简单成键理论</a>
+<a href="lesson-04.html"><span>04</span>对称性与点群</a>
+<a href="lesson-04-matrices.html"><span>04+</span>操作矩阵专题</a>
+<a href="lesson-05.html"><span>05</span>分子轨道理论</a>
+<a href="lesson-05-1.html"><span>05.1</span>配体场理论的分子轨道解释</a>
+<a href="lesson-06.html"><span>06</span>酸碱与给体—受体化学</a>
+<a href="lesson-07.html"><span>07</span>晶态固体：堆积、结构、晶格能与能带</a>
+<a href="lesson-08.html"><span>08</span>主族元素化学</a>
+<a href="lesson-08-1.html"><span>08.1</span>主族氧化还原：Latimer 与 Frost 图</a>
+<a href="lesson-09.html"><span>09</span>配位化学（一） · 结构与异构</a>
+<a class="active" href="lesson-10.html"><span>10</span>配位化学（二） · 成键、晶体场与磁性</a>
+<div class="lesson-outline nov19-outline" aria-label="本课章节">
+<a href="#vbt"><span>10.1</span>价键理论与内外轨杂化</a>
+<a href="#cft-octahedral"><span>10.2</span>晶体场理论与八面体分裂</a>
+<a href="#spectrochemical"><span>10.3</span>光谱化学序列与分裂能规律</a>
+<a href="#cfse-spin"><span>10.4</span>CFSE、成对能与高低自旋</a>
+<a href="#td-square-planar"><span>10.5</span>四面体与平面正方形晶体场</a>
+<a href="#jahn-teller"><span>10.6</span>Jahn–Teller 畸变与定量例题</a>
+<a href="#lft-mo"><span>10.7</span>配体场分子轨道与 π 反馈作用</a>
+<a href="#aom"><span>10.8</span>角重叠模型（AOM）与分裂本质</a>
+<a href="#magnetism-sco"><span>10.9</span>磁化率、自旋交叉与合作磁性</a>
+<a href="#interactive-cft"><span>10.10</span>互动实验台与全章总表</a>
+</div>
+</nav><div class="privacy"><span>●</span><div><b>私人知识库</b><small>仅所有者可访问</small></div></div></aside>
+<main class="workspace">
+<article class="article lesson import-lesson classroom-notes nov19 nov25">
+<a class="back" href="index.html">← 返回课程笔记</a>
+<header class="article-head">
+<p class="eyebrow">LECTURE 10 · COORDINATION CHEMISTRY PART II · BONDING, CFT, LFT &amp; MAGNETISM</p>
+<h1>配位化学（二） · 成键理论、晶体场与磁性</h1>
+<p>从价键理论的内外轨杂化，经晶体场理论的 d 轨道能级分裂与 CFSE，深入到包含共价性与 π 反馈的配体场分子轨道理论、角重叠模型（AOM），并最终连接电子光谱、磁性测量与自旋交叉分子开关。</p>
+<div><span>三大成键理论演进</span><span>18 幅机理与轨道图解</span><span>互动晶体场能级器</span><span>全章总结总表与测验</span></div>
+</header>
+
+<nav class="import-jump" aria-label="本课目录">
+<a href="#vbt">10.1 价键理论与内外轨杂化</a>
+<a href="#cft-octahedral">10.2 晶体场理论与八面体分裂</a>
+<a href="#spectrochemical">10.3 光谱化学序列与分裂能规律</a>
+<a href="#cfse-spin">10.4 CFSE、成对能与高低自旋</a>
+<a href="#td-square-planar">10.5 四面体与平面正方形晶体场</a>
+<a href="#jahn-teller">10.6 Jahn–Teller 畸变与定量例题</a>
+<a href="#lft-mo">10.7 配体场分子轨道与 π 反馈作用</a>
+<a href="#aom">10.8 角重叠模型（AOM）与分裂本质</a>
+<a href="#magnetism-sco">10.9 磁化率、自旋交叉与合作磁性</a>
+<a href="#interactive-cft">10.10 互动实验台与全章总表</a>
+</nav>
+
+<section id="vbt">
+<p class="section-kicker">10.1 · VALENCE BOND THEORY</p>
+<h2>为什么需要三种配位成键理论：价键理论的出发点与边界</h2>
+<p>上一章确立了配位化合物的配位数、立体几何与异构现象，但光靠几何骨架无法回答化学家面对过渡金属配合物时最直观的三个实验问题：<strong>第一，为什么过渡金属配合物常具有极为鲜艳的特征颜色（电子吸收光谱）？第二，为什么同一种金属离子换成不同配体后，未成对电子数和顺磁性会剧烈突变？第三，为什么如 [Co(NH<sub>3</sub>)<sub>6</sub>]<sup>3+</sup> 等特定体系具有极高的动力学惰性？</strong> 20 世纪 30 至 60 年代间，化学键理论逐步将配合物电子结构描绘为三层递进模型：<strong>价键理论（Valence Bond Theory, VBT）</strong>、<strong>晶体场理论（Crystal Field Theory, CFT）</strong>与<strong>配体场理论（Ligand Field Theory, LFT）</strong>。</p>
+<p>在现代过渡金属化学中，价键理论已不再作为定量分析电子光谱与能级的主力工具，但它的轨道杂化概念依然是理解配位几何与化学计数的重要基础。在 Linus Pauling 发展的配位价键图像里，中心金属阳离子提供一组<strong>空杂化轨道</strong>（empty hybrid orbitals），而每个路易斯碱配体提供一对孤对电子填入这些空杂化轨道，从而形成定域的金属—配体 σ 配位键（coordinate covalent σ-bond）。不同配位数与几何构型对应特定的杂化组合：</p>
+<ul>
+<li><strong>二配位直线型</strong>（常见于 d<sup>10</sup> 的 Cu<sup>+</sup>、Ag<sup>+</sup>、Au<sup>+</sup>）：利用金属 s 与一个 p 轨道进行 <strong>sp 杂化</strong>，五个 d 轨道全部由 10 个 d 电子填满。</li>
+<li><strong>三配位平面三角形</strong>（d<sup>10</sup>）：金属采用 <strong>sp<sup>2</sup> 杂化</strong>（s, p<sub>x</sub>, p<sub>y</sub>）。</li>
+<li><strong>四配位四面体 vs 平面正方形</strong>：全满 d<sup>10</sup> 体系（如 Pt(0)、[ZnCl<sub>4</sub>]<sup>2−</sup>）没有空出的内层 d 轨道，只能使用外层 s 和三个 p 轨道作 <strong>sp<sup>3</sup> 四面体杂化</strong>；而许多 d<sup>8</sup> 离子（如 Pt(II)、Pd(II)、Au(III) 或强场下的 Ni(II)）可以把 d<sub>x<sup>2</sup>−y<sup>2</sup></sub> 轨道中的单电子赶入其它 d 轨道配对，腾出 d<sub>x<sup>2</sup>−y<sup>2</sup></sub> 与 s、p<sub>x</sub>、p<sub>y</sub> 组成 <strong>dsp<sup>2</sup> 平面正方形杂化</strong>。</li>
+<li><strong>六配位八面体</strong>：可采用 <strong>d<sup>2</sup>sp<sup>3</sup>（内轨型）</strong> 或 <strong>sp<sup>3</sup>d<sup>2</sup>（外轨型）</strong>，参与杂化的两个 d 轨道指向坐标轴（d<sub>z<sup>2</sup></sub> 与 d<sub>x<sup>2</sup>−y<sup>2</sup></sub>）。</li>
+</ul>
+<p>以 d<sup>3</sup> 构型的 Cr<sup>3+</sup> 八面体配合物为例，三个 d 电子依据 Hund 规则分占非键的 3d<sub>xy</sub>、3d<sub>xz</sub>、3d<sub>yz</sub>，恰好空出 3d<sub>z<sup>2</sup></sub> 和 3d<sub>x<sup>2</sup>−y<sup>2</sup></sub> 与 4s、4p 杂化形成 d<sup>2</sup>sp<sup>3</sup> 内轨配合物（3 个未成对电子，强顺磁性）。但当金属拥有 4 至 7 个 d 电子（如 Fe<sup>3+</sup> 为 d<sup>5</sup>、Co<sup>2+</sup> 为 d<sup>7</sup>）时，两个指向坐标轴的 3d 轨道原本就可能被占。以铁(III)八面体为例：在弱场配体 [FeF<sub>6</sub>]<sup>3−</sup> 中，配体作用不足以迫使 3d 电子重排配对，五个未成对电子继续分占全部五个 3d 轨道，杂化被迫调用能量极高的外层 4d 轨道组成 <strong>sp<sup>3</sup>d<sup>2</sup> 外轨/高自旋（离子型）配合物</strong>；而在强场配体 [Fe(CN)<sub>6</sub>]<sup>3−</sup> 中，金属原有的 3d 电子被迫挤进三个非轴向 3d 轨道完成配对（仅留 1 个未成对电子），从而空出两个低能 3d 轨道形成 <strong>d<sup>2</sup>sp<sup>3</sup> 内轨/低自旋（共价型）配合物</strong>。</p>
+<figure class="ppt-figure ppt-figure-light"><img src="assets/lecture-10/vbt-fe-cn6-inner.webp" alt="八面体 Fe(III) 低自旋 d2sp3 内轨杂化示意" loading="lazy" decoding="async"><figcaption>[Fe(CN)₆]³⁻（d⁵）通过迫使 3d 电子配对，空出两个 3d 轨道与 4s、4p 组成 d²sp³ 内轨杂化（保留 1 个未成对电子）。<small>图源：配位化学成键、晶体场与磁性图解</small></figcaption></figure>
+<p>类似地，对于 d<sup>7</sup> 的 Co(II) 八面体：高自旋态保留 3 个未成对电子并占用 4d 形成 sp<sup>3</sup>d<sup>2</sup> 外轨结构；低自旋态中六个电子先成对占满三个 3d 轨道（d<sub>xy</sub>, d<sub>xz</sub>, d<sub>yz</sub>），剩下 1 个电子竟不得不被激发推入更高能的 4d 或 5s 轨道（极易失去，因此低自旋 Co(II) 是极强还原剂）。对于 d<sup>8</sup> 的 Ni(II)，自由离子在 3d 有 2 个未成对电子，因此顺磁性四面体用 sp<sup>3</sup>、顺磁性八面体用 sp<sup>3</sup>d<sup>2</sup>，而抗磁性平面正方形（如 [Ni(CN)<sub>4</sub>]<sup>2−</sup>）则采用 dsp<sup>2</sup>。</p>
+<figure class="ppt-figure ppt-figure-light"><img src="assets/lecture-10/vbt-ni-square-planar.webp" alt="平面正方形 d8 配合物的 dsp2 杂化与价键理论局限" loading="lazy" decoding="async"><figcaption>抗磁性平面正方形 d⁸ 配合物利用空出的 3d<sub>x²−y²</sub> 与 4s、4p 杂化；图底总结了价键理论无法解释光谱、动力学惰性与配体强弱来源三大根本不足。<small>图源：配位化学成键、晶体场与磁性图解</small></figcaption></figure>
+<div class="note">
+<h3>批判性审视：价键理论的三处硬伤</h3>
+<p><strong>1. 外层 4d 能量假设失真：</strong> 3d 与 4d 轨道能隙巨大，认为六氟合铁(III)能把 4d 轨道拉来与 4s/4p 杂化在能量上极不真实。<br>
+<strong>2. 无法解释电子光谱（颜色）：</strong> 定域成键模型里找不到未占据的 d—d 跃迁低能态。<br>
+<strong>3. 无法预报配体与动力学规律：</strong> VBT 只能靠实验磁矩“倒推”它是内轨还是外轨，完全不能提前预言为何 CN<sup>−</sup> 迫使电子配对而 F<sup>−</sup> 不能，也无法解释低自旋 d<sup>6</sup> 配合物异常突出的动力学惰性（kinetic inertness）。</p>
+</div>
+</section>
+
+<section id="cft-octahedral">
+<p class="section-kicker">10.2 · CRYSTAL FIELD THEORY IN OCTAHEDRAL FIELDS</p>
+<h2>晶体场理论（CFT）：纯静电点电荷如何撕裂五条简并 d 轨道</h2>
+<p>为打破僵局，物理学家 Hans Bethe 与 John Hasbrouck Van Vleck 提出<strong>晶体场理论（Crystal Field Theory, CFT）</strong>。最初它研究离子晶体中金属阳离子在周围阴离子电场中的能级变化，把配位体上的孤对电子极端抽象为一个<strong>纯负点电荷（point negative charge）</strong>——这里<strong>彻底忽略金属与配体之间的任何共价轨道重叠</strong>。尽管这种纯静电假设“简单到几乎难以置信”，但它极其精准地把 d 轨道空间取向差异转化为能级分裂图，直接打通了光谱、热力学稳定性与磁性的定量关联。</p>
+<p>在孤立气态金属离子中，五条 3d 轨道能量完全相等（五重简并）。想象六个负电荷配体从无穷远靠近金属。如果这六个负电荷均匀涂抹成一个包围金属的<strong>球对称负电场（spherical field）</strong>，由于球对称性，金属 d 电子受到均匀的静电排斥，五条 d 轨道能量将<strong>同步等量抬高</strong>，依然保持五重简并。</p>
+<p>现在将这六个负点电荷收拢并定位于笛卡尔坐标系的 ±x、±y、±z 轴顶点，形成理想正八面体（O<sub>h</sub>）晶体场。五个 d 轨道的空间波瓣排布立即产生巨大分歧：</p>
+<ul>
+<li><strong>轴向指向组 e<sub>g</sub>（d<sub>z<sup>2</sup></sub> 与 d<sub>x<sup>2</sup>−y<sup>2</sup></sub>）</strong>：电子云极大值恰好沿着 x、y、z 轴<strong>迎头顶向配体负电荷</strong>，受到比球对称场更剧烈的静电排斥，因此能量大幅<strong>升高</strong>（在 O<sub>h</sub> 群论中记为双重简并偶宇称 <strong>e<sub>g</sub></strong>）。</li>
+<li><strong>轴间穿插组 t<sub>2g</sub>（d<sub>xy</sub>、d<sub>xz</sub>、d<sub>yz</sub>）</strong>：三组轨道的四叶花瓣全部指向坐标轴夹角 45° 的象限平分线，恰好<strong>巧妙避开配体正锋而穿插于配体空隙之间</strong>，排斥力明显小于球对称平均场，因此能量相对球形场<strong>降低</strong>（三重简并偶宇称 <strong>t<sub>2g</sub></strong>）。</li>
+</ul>
+<figure class="ppt-figure ppt-figure-light"><img src="assets/lecture-10/cft-oh-splitting.webp" alt="八面体晶体场下 d 轨道相对于球对称场的能级分裂与重心守恒" loading="lazy" decoding="async"><figcaption>在正八面体场中，轴向 e<sub>g</sub> 轨道被抬高 +0.6Δ<sub>O</sub>（+6Dq），轴间 t<sub>2g</sub> 轨道被压低 −0.4Δ<sub>O</sub>（−4Dq），二者相对球对称场的能量总偏移严格为零。<small>图源：配位化学成键、晶体场与磁性图解</small></figcaption></figure>
+<p>将这两组轨道之间的总能量裂距定义为<strong>八面体晶体场分裂能 Δ<sub>O</sub></strong>（或写为 Δ<sub>oct</sub>、10Dq）。由于静电总能量相对于等效球对称场必须保持“能量重心（barycenter）”不变，三条 t<sub>2g</sub> 轨道降低的总和必须恰好抵消两条 e<sub>g</sub> 轨道升高的总和。设每条 e<sub>g</sub> 升高 +x，每条 t<sub>2g</sub> 降低 −y，由重心守恒与全裂距条件得：</p>
+<div class="formula"><span>2(+x) + 3(−y) = 0；且 x + y = Δ<sub>O</sub> ⇒ x = +0.6Δ<sub>O</sub> = +6Dq，y = −0.4Δ<sub>O</sub> = −4Dq</span></div>
+<p>于是两条 e<sub>g</sub> 轨道各升能 <strong>+0.6Δ<sub>O</sub></strong>（总失稳 2 × (+0.6Δ<sub>O</sub>) = +1.2Δ<sub>O</sub>），三条 t<sub>2g</sub> 轨道各降能 <strong>−0.4Δ<sub>O</sub></strong>（总稳定 3 × (−0.4Δ<sub>O</sub>) = −1.2Δ<sub>O</sub>）。值得注意的是，尽管理论出发点极其朴素，<strong>Δ<sub>O</sub> 本身是一个可直接通过紫外—可见电子吸收光谱测出的实验物理量</strong>！</p>
+<p>以最简单的 d<sup>1</sup> 配离子 <strong>[Ti(H<sub>2</sub>O)<sub>6</sub>]<sup>3+</sup></strong> 为例，其基态构型为 t<sub>2g</sub><sup>1</sup> e<sub>g</sub><sup>0</sup>。当一束可见光照射该水溶液时，唯一的 d 电子吸收光能从 t<sub>2g</sub> 跃迁至 e<sub>g</sub>（激发态 t<sub>2g</sub><sup>0</sup> e<sub>g</sub><sup>1</sup>），实验测得一个以波数 20,300 cm<sup>−1</sup>（约 493 nm，吸收蓝绿光而使溶液呈紫红色）为中心的宽吸收带。利用换算系数 1 cm<sup>−1</sup> ≈ 11.96 × 10<sup>−3</sup> kJ·mol<sup>−1</sup>，立刻求出该配合物的实验分裂能：<strong>Δ<sub>O</sub> ≈ 243 kJ·mol<sup>−1</sup></strong>（这一数值已接近甚至相当于普通化学键能的量级！）。</p>
+<figure class="ppt-figure ppt-figure-light"><img src="assets/lecture-10/ti-h2o-6-spectrum.webp" alt="[Ti(H2O)6]3+ 电子吸收光谱测定八面体分裂能 Δo" loading="lazy" decoding="async"><figcaption>d¹ 水合钛(III)离子因唯一的 d 电子从 t<sub>2g</sub> 跃迁至 e<sub>g</sub>，在 20,300 cm⁻¹ 处呈现特征吸收峰，直接标定出 Δ<sub>O</sub> = 243 kJ·mol⁻¹。<small>图源：配位化学成键、晶体场与磁性图解</small></figcaption></figure>
+</section>
+
+<section id="spectrochemical">
+<p class="section-kicker">10.3 · SPECTROCHEMICAL SERIES &amp; PERIODIC TRENDS</p>
+<h2>哪些因素支配分裂能 Δ<sub>O</sub> 的大小：光谱化学序列与中心金属规律</h2>
+<p>既然实验可以精确测定各种配合物的吸收峰波数（即 Δ<sub>O</sub>），系统对比不同配体和金属离子后便浮现出一条跨化学体系的普适规律。先看配体一端：保持中心金属 [CoX(NH<sub>3</sub>)<sub>5</sub>]<sup>n+</sup> 不变，仅更换第六位配体 X = I<sup>−</sup>, Br<sup>−</sup>, Cl<sup>−</sup>, H<sub>2</sub>O, NH<sub>3</sub>，溶液颜色依次从紫色、粉红渐变为鲜黄色——吸收波长一路蓝移，对应 Δ<sub>O</sub> 单调增大。把所有配体按实测 Δ<sub>O</sub> 从小到大排列，即得著名的<strong>光谱化学序列（Spectrochemical Series）</strong>：</p>
+<div class="reaction-text" role="note"><strong>弱场（低自旋不利 / Δ<sub>O</sub> 小）→ 强场（Δ<sub>O</sub> 大）：</strong><br>I<sup>−</sup> &lt; Br<sup>−</sup> &lt; S<sup>2−</sup> &lt; SCN<sup>−</sup>（S-端）&lt; Cl<sup>−</sup> &lt; NO<sub>3</sub><sup>−</sup> &lt; N<sub>3</sub><sup>−</sup> &lt; F<sup>−</sup> &lt; OH<sup>−</sup> ≈ RCO<sub>2</sub><sup>−</sup> &lt; C<sub>2</sub>O<sub>4</sub><sup>2−</sup> &lt; O<sup>2−</sup> &lt; H<sub>2</sub>O &lt; NCS<sup>−</sup>（N-端）&lt; CH<sub>3</sub>CN &lt; py &lt; NH<sub>3</sub> &lt; en &lt; bpy &lt; phen &lt; NO<sub>2</sub><sup>−</sup> &lt; PPh<sub>3</sub> &lt; CN<sup>−</sup> &lt; CO</div>
+<p>细读这条序列会发现纯静电晶体场模型立即陷入困惑：带 −1 电荷、电负性极强的小半径 F<sup>−</sup> 居然排在中性的 NH<sub>3</sub> 和 CO 后面，而几乎不带电荷、偶极矩微小的 CO 却是整个序列里分裂能力最强的“王牌强场配体”！要真正破解“为什么碘负离子靠后而一氧化碳居首”，我们必须先记住一条实用经验规律：<strong>配位原子相同的配体在序列中彼此相邻（如卤素 I &lt; Br &lt; Cl &lt; F，或氧给体、氮给体、碳/磷给体各自聚类）</strong>，而其更深层的物理原因将在第 10.7 节的<strong>配体场 π 成键理论</strong>中彻底揭晓。</p>
+<p>再看中心金属一端：固定同一配体，实验测得的金属离子对 Δ<sub>O</sub> 的贡献大致呈以下递增序列：</p>
+<div class="reaction-text" role="note">Mn<sup>2+</sup> &lt; Ni<sup>2+</sup> &lt; Co<sup>2+</sup> &lt; Fe<sup>2+</sup> &lt; V<sup>2+</sup> &lt; Fe<sup>3+</sup> &lt; Co<sup>3+</sup> &lt; Mo<sup>3+</sup> &lt; Rh<sup>3+</sup> &lt; Ru<sup>3+</sup> &lt; Pd<sup>4+</sup> &lt; Ir<sup>3+</sup> &lt; Pt<sup>4+</sup></div>
+<p>这一长串排列其实浓缩为两条极清晰的结构规律，而且两者之间<strong>并不矛盾</strong>：</p>
+<ul>
+<li><strong>规律 I · 同周期/同元素随金属氧化态升高而大幅增大：</strong>例如 Fe<sup>2+</sup> &lt; Fe<sup>3+</sup>、Co<sup>2+</sup> &lt; Co<sup>3+</sup>（以氨配合物或水合离子衡量常可跃增 40%–70%）。原因是高氧化态金属阳离子半径更小、表面正电荷密度更大，能把负电荷/孤对配体拽得更近，金属—配体距离缩短使相互作用急剧加强。</li>
+<li><strong>规律 II · 同族自上而下（3d → 4d → 5d）单调显著增大：</strong>每向下移动一个周期（如 Co<sup>3+</sup> → Rh<sup>3+</sup> → Ir<sup>3+</sup>），Δ<sub>O</sub> 大约逐级跃升 <strong>30%–50%</strong>。很多学习者疑问：下面周期离子半径明明变大了，为何分裂反而更强？答案在于轨道物理图像：3d 轨道紧凑而收缩在原子核附近，与配体轨道的空间重叠较小；而 4d、5d 轨道空间分布更加伸展弥散（体积更大），能像“伸长手臂”一样与配体电子云发生更深度的共价交叠，因此分裂能激增——<strong>绝大多数 4d 与 5d 过渡金属配合物一律表现为低自旋态</strong>！</li>
+</ul>
+</section>
+
+<section id="cfse-spin">
+<p class="section-kicker">10.4 · CRYSTAL FIELD STABILIZATION ENERGY &amp; SPIN STATES</p>
+<h2>晶体场稳定化能（CFSE）与成对能 P：高自旋与低自旋的定量博弈</h2>
+<p>当 d 电子逐个填入已经分裂的 t<sub>2g</sub> 与 e<sub>g</sub> 轨道时，相比于“五条轨道简并处于球对称平均能量”的假想基准态，体系所获得的净能量降低（此处按反应热力学习惯：负值表示额外稳定化；若同时计入迫使电子成对所需的库仑排斥代价，则加计成对能 <i>P</i>）称为<strong>晶体场稳定化能（Crystal Field Stabilization Energy, CFSE）</strong>。</p>
+<div class="formula"><span>CFSE = [−0.4 <i>n</i>(t<sub>2g</sub>) + 0.6 <i>n</i>(e<sub>g</sub>)] Δ<sub>O</sub> + (Δ<i>n</i><sub>pair</sub>) <i>P</i></span></div>
+<p>其中 <i>n</i>(t<sub>2g</sub>) 和 <i>n</i>(e<sub>g</sub>) 分别为两能级组上的电子数；<strong>成对能 P（Pairing Energy）</strong>是将两个原本处于不同简并轨道、自旋平行的电子强行压入同一空间轨道并翻转自旋所需克服的平均库仑排斥与交换能损失，通常在 <strong>15,000–30,000 cm<sup>−1</sup></strong>（约 180–360 kJ·mol<sup>−1</sup>）之间。注意此处计算 Δ<i>n</i><sub>pair</sub> 时一定要<strong>扣除自由球对称参考态本身就已经被迫配对的电子对数</strong>（例如 d<sup>6</sup> 在球对称 5 轨道里原本就必有 1 对成对电子，d<sup>7</sup> 原本已有 2 对，d<sup>8</sup>–d<sup>10</sup> 在球场与八面体场中的成对数完全一致，故额外配对代价 Δ<i>n</i><sub>pair</sub> = 0）！</p>
+<ul>
+<li><strong>d<sup>1</sup>、d<sup>2</sup>、d<sup>3</sup> 构型：</strong>所有电子优先依 Hund 规则分占三条低能 t<sub>2g</sub> 轨道（t<sub>2g</sub><sup>1</sup>、t<sub>2g</sub><sup>2</sup>、t<sub>2g</sub><sup>3</sup>），既吃满稳定化又不必支付任何配对能，没有高/低自旋之分，CFSE 依次为 <strong>−0.4Δ<sub>O</sub>、−0.8Δ<sub>O</sub>、−1.2Δ<sub>O</sub></strong>。</li>
+<li><strong>d<sup>4</sup> 至 d<sup>7</sup> 构型：两条竞争路径出现！</strong>
+  <ul>
+  <li>以 <strong>d<sup>4</sup></strong> 为例：若把第 4 个电子送入高能 e<sub>g</sub>（<strong>高自旋</strong> t<sub>2g</sub><sup>3</sup>e<sub>g</sub><sup>1</sup>），电子保留 4 个未成对、少付 1 个 P 但损失 Δ<sub>O</sub>，净 CFSE = [3(−0.4) + 1(0.6)]Δ<sub>O</sub> = <strong>−0.6Δ<sub>O</sub></strong>；若压入 t<sub>2g</sub> 配对（<strong>低自旋</strong> t<sub>2g</sub><sup>4</sup>），多赚了稳定化但额外产生 1 对新电子，CFSE = <strong>−1.6Δ<sub>O</sub> + P</strong>。</li>
+  <li>以 <strong>d<sup>5</sup></strong> 为例：高自旋 t<sub>2g</sub><sup>3</sup>e<sub>g</sub><sup>2</sup> 半满结构完全对称，<strong>CFSE = 0</strong>（稳定与失稳完美抵消！因此高自旋 Mn<sup>2+</sup>、Fe<sup>3+</sup> 无晶体场稳定优势，反应往往较快）；低自旋 t<sub>2g</sub><sup>5</sup> 额外配对 2 对，CFSE = <strong>−2.0Δ<sub>O</sub> + 2P</strong>。</li>
+  <li>以 <strong>d<sup>6</sup></strong> 为例：高自旋 t<sub>2g</sub><sup>4</sup>e<sub>g</sub><sup>2</sup> 已有一个原本的球场电子对，净 CFSE = <strong>−0.4Δ<sub>O</sub></strong>；低自旋 t<sub>2g</sub><sup>6</sup> 三个电子对中有两个是额外迫使配对的，CFSE = <strong>−2.4Δ<sub>O</sub> + 2P</strong>（全系列负值最大，这直接解释了 Co(III)、Fe(II)、Rh(III) 低自旋 d<sup>6</sup> 配合物超常的热力学稳定与动力学取代惰性！）。</li>
+  <li>以 <strong>d<sup>7</sup></strong> 为例：高自旋 t<sub>2g</sub><sup>5</sup>e<sub>g</sub><sup>2</sup> 净 CFSE = <strong>−0.8Δ<sub>O</sub></strong>；低自旋 t<sub>2g</sub><sup>6</sup>e<sub>g</sub><sup>1</sup> 比球对称态多出一对额外电子对，CFSE = <strong>−1.8Δ<sub>O</sub> + P</strong>。</li>
+  </ul>
+</li>
+<li><strong>d<sup>8</sup>、d<sup>9</sup>、d<sup>10</sup> 构型：</strong>t<sub>2g</sub> 全满（6 个电子）无论场强如何别无他选，只能占据 e<sub>g</sub>，也没有高低自旋区分，额外成对数为零，CFSE 分别为 <strong>−1.2Δ<sub>O</sub>、−0.6Δ<sub>O</sub>、0</strong>。</li>
+</ul>
+<figure class="ppt-figure ppt-figure-light"><img src="assets/lecture-10/cfse-d4-d6-comparison.webp" alt="d4 与 d6 八面体配合物在弱场 (P &gt; Δo) 与强场 (P &lt; Δo) 下的自旋决策图" loading="lazy" decoding="async"><figcaption>对 d⁴（左）与 d⁶（右）配合物，高自旋与低自旋的切换完全受 Δ<sub>O</sub> 与成对能 P 的相对大小控制：Δ<sub>O</sub> &lt; P 取高自旋，Δ<sub>O</sub> &gt; P 取低自旋。<small>图源：配位化学成键、晶体场与磁性图解</small></figcaption></figure>
+<p>在实际做题中，如果不查精确光谱 Δ<sub>O</sub> 与 Racah 参数估算出准确的 <i>P</i>，不能凭空武断猜测边缘中间态配合物的自旋；但借助光谱化学序列和参照基准可以进行严密的<strong>对比推理</strong>：既然磁矩实验测出 [Co(H<sub>2</sub>O)<sub>6</sub>]<sup>3+</sup>（高氧化态 +3 使 Δ<sub>O</sub> 足够大）已是低自旋，而序列中 CN<sup>−</sup> 远强于 H<sub>2</sub>O，那么 [Co(CN)<sub>6</sub>]<sup>3−</sup> 就必然也是低自旋；相反，若知 [Fe(H<sub>2</sub>O)<sub>6</sub>]<sup>3+</sup> 为高自旋、而 [Fe(CN)<sub>6</sub>]<sup>3−</sup> 为低自旋，也完美印证了弱场卤素/水 vs 强场氰根的对照规律。</p>
+</section>
+
+<section id="td-square-planar">
+<p class="section-kicker">10.5 · TETRAHEDRAL &amp; SQUARE PLANAR FIELDS</p>
+<h2>改变配位几何：四面体场倒置与平面正方形场的 d<sup>8</sup> 统治力</h2>
+<p>当配位数从 6 降为 4，晶体场不仅裂距改变，各轨道的能量上下顺序也会彻底颠覆或再次劈裂。</p>
+<h3>一、四面体晶体场（T<sub>d</sub>）：上下颠倒且分裂剧减</h3>
+<p>将正四面体嵌入一个正方体中：金属离子坐在正方体体心，四个配体占据不相邻的四个角（例如 (+1,+1,+1)、(−1,−1,+1)、(+1,−1,−1)、(−1,+1,−1)），而 x、y、z 轴从六个正方体面的中心穿过。仔细检查轨道方向会发现：<strong>没有任何一条金属 d 轨道正对着四面体配体！</strong> 但两者相比仍有亲疏之分：</p>
+<ul>
+<li>处于体心轴上的 <strong>e 组（d<sub>z<sup>2</sup></sub>、d<sub>x<sup>2</sup>−y<sup>2</sup></sub>）</strong> 指向面心，完全避开正方体角上的配体（最远夹角约 54.7°），排斥较小而能量<strong>降低（−0.6Δ<sub>T</sub>）</strong>。</li>
+<li>处于象限角平分面的 <strong>t<sub>2</sub> 组（d<sub>xy</sub>、d<sub>xz</sub>、d<sub>yz</sup>）</strong> 朝向正方体棱边中点，空间上更贴近正方体顶点处的配体，排斥较大而能量<strong>升高（+0.4Δ<sub>T</sub>）</strong>。同时因四面体无反演中心（<i>i</i>），对称符号 <strong>绝对不带下标 g</strong>！</li>
+</ul>
+<p>为什么四面体分裂能 Δ<sub>T</sub> 比八面体 Δ<sub>O</sub> 小得多？两重负面叠加：第一，配体数由 6 减为 4（静电斥力降为 2/3）；第二，这 4 个配体全部未直接正面迎击轨道波瓣，几何投影进一步折减为 2/3。两项相乘便得到静电近似中的经典比例关系：<strong>Δ<sub>T</sub> ≈ <span class="math-frac"><span class="num">4</span><span class="den">9</span></span> Δ<sub>O</sub> ≈ 0.44 Δ<sub>O</sub></strong>。由于分裂实在太微弱，正常情况下 <strong>Δ<sub>T</sub> 几乎总是远小于成对能 P，因此四面体配合物几乎全部呈现高自旋</strong>（在第一过渡系尚未发现确定的低自旋简单 T<sub>d</sub> 配合物）。</p>
+<figure class="ppt-figure ppt-figure-light"><img src="assets/lecture-10/cft-tetrahedral-1.webp" alt="四面体配体空间位置与 d 轨道的相对取向及无反演对称标记" loading="lazy" decoding="async"><figcaption>四面体场中四配体位于立方体间隔顶点，t<sub>2</sub>（d<sub>xy</sub>, d<sub>xz</sub>, d<sub>yz</sub>）比 e（d<sub>z²</sub>, d<sub>x²−y²</sub>）更靠近配体，且对称标签去掉下标 g。<small>图源：配位化学成键、晶体场与磁性图解</small></figcaption></figure>
+<figure class="ppt-figure ppt-figure-light"><img src="assets/lecture-10/cft-tetrahedral-2.webp" alt="四面体分裂能 ΔT = (4/9) Δo 与普遍呈现高自旋的原因" loading="lazy" decoding="async"><figcaption>仅 4 个配体且均不沿轨道极大值正面相撞，导致 Δ<sub>T</sub> ≈ 4/9 Δ<sub>O</sub> &lt; P，从而使四面体配合物只出现高自旋排布。<small>图源：配位化学成键、晶体场与磁性图解</small></figcaption></figure>
+<h3>二、平面正方形晶体场（D<sub>4h</sub>）：为什么 d<sup>8</sup> 与 4d/5d 金属偏爱平面四配位？</h3>
+<p>形象地把八面体沿 ±z 轴的两个轴向配体缓慢拉开直至完全移走，就由八面体演变为位于 xy 平面的<strong>平面正方形配合物（D<sub>4h</sub>）</strong>。随着 z 轴上的负电荷撤离，凡是含 z 分量的 d 轨道所受排斥大幅锐减、能量骤降，而完全位于 xy 平面内的轨道受剩余四个配体挤压能量相对走高：</p>
+<ul>
+<li><strong>d<sub>z<sup>2</sup></sub></strong> 失去正对配体，能量从顶部剧烈跌落；<strong>d<sub>xz</sub>、d<sub>yz</sub></strong> 也显著稳定下沉至最低位。</li>
+<li><strong>d<sub>x<sup>2</sup>−y<sup>2</sup></sub></strong> 四瓣依然死死顶住 xy 平面内的 4 个配体，保持全组<strong>最高孤立能级</strong>；其正下方的 <strong>d<sub>xy</sub></strong> 亦居于平面内但错开轴线 45°。若以 d<sub>xy</sub> 到 d<sub>x<sup>2</sup>−y<sup>2</sup></sub>（或总体有效分裂）定义 Δ<sub>SP</sub>，对于相同金属与配体在等同 M–L 键长下，<strong>Δ<sub>SP</sub> ≈ 1.3 Δ<sub>O</sub></strong>，通常足以压倒成对能 P！</li>
+</ul>
+<figure class="ppt-figure ppt-figure-light"><img src="assets/lecture-10/cft-square-planar.webp" alt="从八面体移除轴向配体演化为平面正方形晶体场能级图" loading="lazy" decoding="async"><figcaption>随着 ±z 轴配体远离，d<sub>z²</sub>、d<sub>xz</sub>、d<sub>yz</sub> 能量剧降，而 d<sub>x²−y²</sub> 高高孤立在最顶端（Δ<sub>SP</sub> ≈ 1.3Δ<sub>O</sub>），构筑出 d⁸ 专属的高稳定能隙。<small>图源：配位化学成键、晶体场与磁性图解</small></figcaption></figure>
+<p>这就极其透彻地解释了立体化学中一个经典难题：为什么 Ni(II)、Pd(II)、Pt(II)、Rh(I)、Ir(I)、Au(III) 等 <strong>d<sup>8</sup> 离子在强场配体或 4d/5d 金属体系下压倒性地偏爱平面正方形，且必定表现为抗磁性低自旋？</strong> 因为 8 个 d 电子恰好将底下四个低能轨道 (d<sub>xz</sub>, d<sub>yz</sub>)<sup>4</sup>(d<sub>z<sup>2</sup></sub>)<sup>2</sup>(d<sub>xy</sub>)<sup>2</sup> 全部两两成对填满，而把能量极高、反键极强的顶层 d<sub>x<sup>2</sup>−y<sup>2</sup></sub> 轨道彻底空出！所省下的巨大电子稳定化能足以补偿平面 90° 配体间的不利空间排斥。</p>
+<p><strong>极佳的对比实验例证：</strong>同为 d<sup>8</sup> 的 Ni(II) 配离子，<strong>[NiCl<sub>4</sub>]<sup>2−</sup></strong> 因 Cl<sup>−</sup> 为弱场 π 给体且体积较大，无法补偿配对能，采取 <strong>高自旋四面体构型（e<sup>4</sup>t<sub>2</sub><sup>4</sup>，含 2 个未成对电子，顺磁性）</strong>；而换成强场配体 CN<sup>−</sup> 的 <strong>[Ni(CN)<sub>4</sub>]<sup>2−</sup></strong> 时，巨大分裂能驱动 8 个电子全部在下方四个轨道成对，形成 <strong>低自旋平面正方形构型（0 个未成对电子，抗磁性）</strong>。至于 4d<sup>8</sup> 和 5d<sup>8</sup> 金属（如 Pt<sup>2+</sup>、Pd<sup>2+</sup>），由于轨道伸展使分裂能先天极大且配对能 P 更小，<strong>即便是面对弱场 Cl<sup>−</sup>（如顺铂 Pt(NH<sub>3</sub>)<sub>2</sub>Cl<sub>2</sub> 或 [PtCl<sub>4</sub>]<sup>2−</sup>）也一律采用平面正方形</strong>。</p>
+<figure class="ppt-figure ppt-figure-light"><img src="assets/lecture-10/ni-cn4-cl4.webp" alt="同为 d8 的 [NiCl4]2-（顺磁四面体）与 [Ni(CN)4]2-（抗磁平面正方形）对照" loading="lazy" decoding="async"><figcaption>利用氯离子弱场高自旋四面体（2 个单电子）与氰根强场低自旋平面正方形（全配对）直接对照 d⁸ 几何与磁性的强关联。<small>图源：配位化学成键、晶体场与磁性图解</small></figcaption></figure>
+</section>
+
+<section id="jahn-teller">
+<p class="section-kicker">10.6 · JAHN–TELLER DISTORTIONS &amp; WORKED PROBLEMS</p>
+<h2>Jahn–Teller 定理：为什么 Cu(II) 的八面体总是“上下拉长”？</h2>
+<p>实验测定六水合铜(II) [Cu(H<sub>2</sub>O)<sub>6</sub>]<sup>2+</sup>（d<sup>9</sup>）和六水合铬(II) [Cr(H<sub>2</sub>O)<sub>6</sub>]<sup>2+</sup>（高自旋 d<sup>4</sup>）的晶体结构时发现，它们并非正八面体，而是四根赤道平面（equatorial）M–O 键较短、两根轴向（axial）M–O 键明显较长的<strong>拉长四方八面体（elongated octahedron）</strong>。这一结构扭曲源于 1937 年提出的 <strong>Jahn–Teller 定理</strong>：</p>
+<div class="reaction-text" role="note"><strong>Jahn–Teller 定理：</strong>如果一个非线性分子（或配合物）的<strong>电子基态在轨道上是简并的（不对称填充于简并轨道组）</strong>，分子就会自发发生降低对称性的几何畸变，从而解除轨道简并度并使体系总能量进一步降低。</div>
+<p>其微观驱动力极为直白：在理想正八面体中，d<sup>9</sup> 构型为 t<sub>2g</sub><sup>6</sup>e<sub>g</sub><sup>3</sup>。处于 e<sub>g</sub> 的 3 个电子可以排成 (d<sub>z<sup>2</sup></sub>)<sup>2</sup>(d<sub>x<sup>2</sup>−y<sup>2</sup></sub>)<sup>1</sup> 或反过来，这两种态能量简并。如果配合物选择<strong>沿 z 轴拉长两个轴向键、同时微幅收缩赤道平面四个键（z-out 轴向伸长）</strong>，那么配体对 d<sub>z<sup>2</sup></sub> 轨道的静电排斥减弱（d<sub>z<sup>2</sup></sub> 降低 −δ<sub>1</sub>/2），而平面四个配体对 d<sub>x<sup>2</sup>−y<sup>2</sup></sub> 的排斥增强（d<sub>x<sup>2</sup>−y<sup>2</sup></sub> 升高 +δ<sub>1</sub>/2）。现在把 <strong>2 个电子放入能量降低的 d<sub>z<sup>2</sup></sub>、仅留 1 个电子在升高的 d<sub>x<sup>2</sup>−y<sup>2</sup></sub></strong>，体系立即额外获得 2(−δ<sub>1</sub>/2) + 1(+δ<sub>1</sub>/2) = <strong>−δ<sub>1</sub>/2 的净稳定化能</strong>！（尽管 t<sub>2g</sub> 也相应劈裂为较低的 d<sub>xz</sub>, d<sub>yz</sub> 与较高的 d<sub>xy</sub>，但 t<sub>2g</sub> 全满 6 电子时升降恰好总和抵消。）</p>
+<p><strong>关键思考题：既然对称破缺有两条路——轴向拉长（2 根轴向键变长变弱）与轴向压缩（4 根赤道键变长变弱）——理论上都能净赚 −δ<sub>1</sub>/2 的电子能量，为何实验上观察到的绝大多数畸变都是“轴向伸长（elongation）”而非“轴向压缩（compression）”？</strong><br>
+答案在键能与空间排斥权衡：轴向拉长仅削弱 <strong>2 根</strong> 金属—配体键而加强 4 根；相反，轴向压缩要拉长削弱 <strong>4 根</strong> 赤道键并加剧赤道配体紧缩时的位阻排斥。因此绝大多数 Cu(II)（d<sup>9</sup>）、高自旋 Cr(II)/Mn(III)（d<sup>4</sup>）及低自旋 Co(II)/Ni(III)（d<sup>7</sup>）表现为显著的<strong>轴向伸长畸变</strong>（注：当 t<sub>2g</sub> 不等占据如 d<sup>1</sup>, d<sup>2</sup>, 高自旋 d<sup>6</sup> 时，由于 t<sub>2g</sub> 轨道并不正对着配体，畸变幅度极其微弱、通常称为<strong>弱 Jahn–Teller 效应</strong>，远不如 e<sub>g</sub> 不等占据那样戏剧化）。</p>
+<figure class="ppt-figure ppt-figure-light"><img src="assets/lecture-10/jahn-teller-d9.webp" alt="八面体 d9 配合物发生轴向拉长与轴向压缩畸变的 d 轨道分裂图" loading="lazy" decoding="async"><figcaption>Jahn–Teller 四方畸变使简并的 e<sub>g</sub> 分裂并把 2 个电子放入较低能轨道（总能量降低 −δ₁/2）；因仅削弱两根键，轴向拉长远比压缩常见。<small>图源：配位化学成键、晶体场与磁性图解</small></figcaption></figure>
+<div class="note">
+<h3>典型综合计算精讲（Problem 10.2）</h3>
+<p>试确定满足下列条件的<strong>第一过渡系金属 M</strong>（答案可能不止一个，忽略成对能差异）：<br>
+<strong>(a) [M(H<sub>2</sub>O)<sub>6</sub>]<sup>3+</sup> 恰好只有 1 个 d 电子：</strong>配体 H<sub>2</sub>O 为中性，故金属处于 +3 价且为 d<sup>1</sup> 构型。钛（Ti: [Ar]3d<sup>2</sup>4s<sup>2</sup>）失 3 电子后正好为 3d<sup>1</sup>，故 <strong>M = Ti</strong>（Ti<sup>3+</sup>）。<br>
+<strong>(b) [MBr<sub>4</sub>]<sup>−</sup> 拥有最多数量的未成对电子：</strong>四个 Br<sup>−</sup> 总电荷 −4，整体 −1 价，说明金属为 +3 价；且四面体只呈高自旋，最多未成对电子数为 <strong>5 个（d<sup>5</sup>）</strong>。铁（Fe: [Ar]3d<sup>6</sup>4s<sup>2</sup>）成 Fe<sup>3+</sup> 后为 3d<sup>5</sup>，故 <strong>M = Fe</strong>。<br>
+<strong>(c) 抗磁性的 [M(CN)<sub>6</sub>]<sup>3−</sup>：</strong>整体 −3 价且 6 个 CN<sup>−</sup> 共 −6 价，中心为 +3 价。CN<sup>−</sup> 是超强场配体（低自旋），抗磁性要求所有电子全配对（0 个单电子），且能满填 t<sub>2g</sub><sup>6</sup> 最常见为低自旋 <strong>d<sup>6</sup></strong>，对应 <strong>M = Co</strong>（Co: [Ar]3d<sup>7</sup>4s<sup>2</sup> → Co<sup>3+</sup> 为 3d<sup>6</sup>，t<sub>2g</sub><sup>6</sup> 抗磁）。<br>
+<strong>(d) [M(H<sub>2</sub>O)<sub>6</sub>]<sup>2+</sup> 具有 CFSE = −(3/5)Δ<sub>O</sub> = −0.6Δ<sub>O</sub>（忽略成对能）：</strong>注意水为中等偏弱场配体，+2 价第一过渡金属水合离子多为<strong>高自旋</strong>。对照 CFSE 数值，等于 −0.6Δ<sub>O</sub> 的高自旋构型有两例：<strong>高自旋 d<sup>4</sup></strong>（t<sub>2g</sub><sup>3</sup>e<sub>g</sub><sup>1</sup> → −1.2 + 0.6 = −0.6Δ<sub>O</sub>）与 <strong>d<sup>9</sup></strong>（t<sub>2g</sub><sup>6</sup>e<sub>g</sub><sup>3</sup> → −2.4 + 1.8 = −0.6Δ<sub>O</sub>）！它们对应的 +2 价第一过渡金属分别为 <strong>Cr</strong>（Cr<sup>2+</sup> 为 3d<sup>4</sup>）和 <strong>Cu</strong>（Cu<sup>2+</sup> 为 3d<sup>9</sup>）。</p>
+</div>
+</section>
+
+<section id="lft-mo">
+<p class="section-kicker">10.7 · LIGAND FIELD THEORY (MO + GROUP THEORY)</p>
+<h2>配体场理论（LFT）：用群论分子轨道揭开“π 反馈与光谱化学序列”的真相</h2>
+<p>前面已经指出晶体场理论最大的“硬伤”：它假设金属与配体零共价、纯靠点电荷排斥，因此完全解释不了为何电中性的 CO 远强于带负电的 F<sup>−</sup>。<strong>配体场理论（Ligand Field Theory, LFT）</strong>本质上就是将第 04 课学过的<strong>群论特征标投影（SALC）</strong>与第 05 课的<strong>分子轨道（MO）共价重叠</strong>系统移植到配合物中，同时囊括了共价性与晶体场的对称分裂优点（更多对称投影细节可互参 <a href="lesson-05-1.html">05.1 专题</a>）。</p>
+<h3>一、仅考虑 σ 成键的八面体分子轨道全图</h3>
+<p>把六个单齿 σ 给体配体置于 ±x、±y、±z 轴，构成 6 个沿轴指向中心的配体 σ 轨道基组。经由 O<sub>h</sub> 点群约化，这 6 个配体 σ 轨道展开为三个对称匹配的配体群轨道（LGOs / SALCs）：</p>
+<div class="formula"><span>Γ<sub>σ</sub> = A<sub>1g</sub> + T<sub>1u</sub> + E<sub>g</sub></span></div>
+<p>检视中心金属的 9 个价层原子轨道：ns（A<sub>1g</sub>）、三支 np（T<sub>1u</sub>）、两支 (n−1)d<sub>z<sup>2</sup>,x<sup>2</sup>−y<sup>2</sup></sub>（E<sub>g</sub>）正好与配体 SALCs 对称性完全吻合，各自成对组合成 <strong>6 条低能成键 MO（a<sub>1g</sub>, t<sub>1u</sub>, e<sub>g</sub>）</strong> 与 <strong>6 条高能反键 MO（e<sub>g</sub>*, a<sub>1g</sub>*, t<sub>1u</sub>*）</strong>；而剩下的三支金属 d 轨道 d<sub>xy</sub>, d<sub>xz</sub>, d<sub>yz</sub> 归属 <strong>T<sub>2g</sub></strong>，由于在 6 个 σ 群轨道里根本找不到任何 T<sub>2g</sub> 分量，因此在<strong>纯 σ 近似下保持严格非键</strong>。总计 9 + 6 = 15 条 MO。六个配体带来的 12 个给体电子将 6 条成键 MO 填得严严实实——正是这 6 对电子把配合物稳稳粘合在一起！</p>
+<p>紧接着，中心金属离子自己的 d<sup>n</sup> 电子必须填入居中的前线轨道：<strong>非键的 t<sub>2g</sub></strong> 与 <strong>σ-反键的 e<sub>g</sub>*</strong>。两者的能量差正是配体场观点下的 <strong>Δ<sub>O</sub> = ε(e<sub>g</sub>*) − ε(t<sub>2g</sub>)</strong>！强 σ 给体与金属 e<sub>g</sub> 重叠强烈，把 e<sub>g</sub>* 剧烈推高，使 Δ<sub>O</sub> 变大。</p>
+<figure class="ppt-figure ppt-figure-light"><img src="assets/lecture-10/lft-oh-sigma-mo.webp" alt="八面体 ML6 仅含 σ 成键的完整分子轨道能级相关图" loading="lazy" decoding="async"><figcaption>6 条配体 σ 群轨道（A<sub>1g</sub> + T<sub>1u</sub> + E<sub>g</sub>）与金属相应 AO 构成 6 成键与 6 反键 MO；金属 t<sub>2g</sub> 在纯 σ 模型下保持非键，金属 d 电子填在 t<sub>2g</sub> 与 e<sub>g</sub>* 之间。<small>图源：配位化学成键、晶体场与磁性图解</small></figcaption></figure>
+<h3>二、引入 π 成键：终于解释清了 CO 为何强、卤素为何弱！</h3>
+<p>许多配体并不只有一根指向金属的 σ 孤对——它们还带有垂直于 M–L 连线的 p 轨道或分子 π/π* 轨道（如 CO、CN<sup>−</sup>、PR<sub>3</sub>、F<sup>−</sup>、Cl<sup>−</sup>）。每个轴向配体提供两支相互正交的 π 轨道，六个配体共有 12 条基函数，在 O<sub>h</sub> 中约化分解为：</p>
+<div class="formula"><span>Γ<sub>π</sub> = T<sub>1g</sub> + T<sub>2g</sub> + T<sub>1u</sub> + T<sub>2u</sub></span></div>
+<p>对照金属轨道表：T<sub>1g</sub> 与 T<sub>2u</sub> 在金属 s/p/d 价轨道里毫无对应；T<sub>1u</sub> 虽与金属 p 轨道同属一种不可约表示，但 p 轨道已被强 σ 成键征用且尺寸交叠差，主要影响仍旧落在唯一空出且形状契合的<strong>金属 T<sub>2g</sub>（d<sub>xy</sub>, d<sub>xz</sub>, d<sub>yz</sub>）</strong>身上！由于配体 π 轨道原本能级高于还是低于金属 d 轨道截然不同，产生了正反两种决定性的调控方向：</p>
+<ul>
+<li><strong>情景 A · π 受体配体（π-acceptor，如 CO、CN<sup>−</sup>、PPh<sub>3</sub>、phen 等）：增大 Δ<sub>O</sub>（强场低自旋）！</strong><br>
+以金属羰基物 W(CO)<sub>6</sub> 为例：CO 一端用 5σ（HOMO）向金属提供 σ 孤对电子，缓解甚至堆积了过量负电荷在低价金属上；与此同时，CO 拥有一对能量略高于金属 t<sub>2g</sub> 的<strong>空 π* 反键轨道（LUMO）</strong>，对称性正好与金属 t<sub>2g</sub> 同属 T<sub>2g</sub> 匹配。两者混合后生成 3 条能量<strong>显著低于原金属轨道</strong>的新 t<sub>2g</sub> 成键轨道（主要由金属成分主导，容纳原本的金属 d 电子）和 3 条高能 t<sub>2g</sub>* 空轨道。结果一箭双雕：<strong>t<sub>2g</sub> 被下拉降低，而上方的 e<sub>g</sub>* 不动，导致裂距 Δ<sub>O</sub> 急剧扩大</strong>，同时通过<strong>金属→配体 π 反馈键（M → L π back-bonding）</strong>把金属上富余电荷分散回 CO，形成协同增效（synergistic effect），所以 CO 与 CN<sup>−</sup> 雄踞光谱化学序列榜首！</li>
+</ul>
+<figure class="ppt-figure ppt-figure-light"><img src="assets/lecture-10/lft-pi-acceptor-co.webp" alt="一氧化碳作为 σ 给体与 π 受体对金属 t2g 能级的下拉稳化效应" loading="lazy" decoding="async"><figcaption>CO 利用较高能空 π* 轨道接受金属 t<sub>2g</sub> 电子反馈，生成新降低的 t<sub>2g</sub> 成键 MO，将 Δ<sub>O</sub> 显著拉宽，造就极强场与低自旋稳定性。<small>图源：配位化学成键、晶体场与磁性图解</small></figcaption></figure>
+<ul>
+<li><strong>情景 B · π 给体配体（π-donor，如 F<sup>−</sup>, Cl<sup>−</sup>, Br<sup>−</sup>, I<sup>−</sup>, OH<sup>−</sup>, O<sup>2−</sup>）：减小 Δ<sub>O</sub>（弱场高自旋）！</strong><br>
+以 F<sup>−</sup> 或 Cl<sup>−</sup> 为例：卤素离子没有低能空 π* 轨道，却拥有几对能量<strong>远低于金属 d 轨道</strong>的填满价层 p 孤对电子（与金属 t<sub>2g</sub> 形成配体→金属 L → M π-给电子相互作用）。当 6 对满电子低能配体 π 群轨道与金属 t<sub>2g</sub> 混合时，形成的较低能 3 条 t<sub>2g</sub> 成键 MO 全部被配体自身电子占满；而本属于金属的 d 电子被迫装进较高能的<strong>反键 t<sub>2g</sub>*</strong>！于是原本的 t<sub>2g</sub> 被整体<strong>推高升高</strong>，离上方的 e<sub>g</sub>* 变得更近，导致<strong>分裂能 Δ<sub>O</sub> 大幅缩水减小</strong>！这就完美回答了“为何电荷极集中的 F<sup>−</sup> 和满孤对的 OH<sup>−</sup> 在光谱化学序列中落后于不带电的 H<sub>2</sub>O 与 NH<sub>3</sub>”。</li>
+</ul>
+<figure class="ppt-figure ppt-figure-light"><img src="assets/lecture-10/lft-pi-donor-f.webp" alt="卤素 F- 作为 π 给体抬高金属 t2g* 能级并缩小 Δo 的分子轨道机制" loading="lazy" decoding="async"><figcaption>填满电子的低能 F⁻ p 轨道与金属 t<sub>2g</sub> 作用后，配体占据低能成键轨道，迫使金属 d 电子居于被推高的 t<sub>2g</sub>* 反键轨道中，导致 Δ<sub>O</sub> 显著萎缩。<small>图源：配位化学成键、晶体场与磁性图解</small></figcaption></figure>
+<p><strong>光谱化学序列的终极规律汇总：</strong>综合 σ 与 π 双重作用（其中纯 σ 强给体如 CH<sub>3</sub><sup>−</sup> 和 H<sup>−</sup> 虽无 π 轨道却凭极强 σ 效应推高 e<sub>g</sub>* 而排在高位；NH<sub>3</sub>、en 为几乎无 π 效应的纯 σ 基准），整个序列可以凝练为一条清晰的总纲：</p>
+<div class="reaction-text" role="note"><strong>Δ<sub>O</sub> 递减总顺序：</strong>强 π 受体 / 极强 σ 给体（CO, CN<sup>−</sup>, PR<sub>3</sub>, H<sup>−</sup>, CH<sub>3</sub><sup>−</sup>）&gt; 纯 σ 给体（NH<sub>3</sub>, en）&gt; 弱 π 给体（H<sub>2</sub>O）&gt; 强 π 给体（OH<sup>−</sup>, F<sup>−</sup>, Cl<sup>−</sup>, Br<sup>−</sup>, I<sup>−</sup>）</div>
+</section>
+
+<section id="aom">
+<p class="section-kicker">10.8 · ANGULAR OVERLAP MODEL (AOM)</p>
+<h2>角重叠模型（AOM）：用逐个配体的角度相加替代复杂全群推导</h2>
+<p>配体场分子轨道理论虽然深刻，但面对混配配合物（如 [MA<sub>4</sub>B<sub>2</sub>] 或 [MA<sub>2</sub>BC]）或者五配位三角双锥、低对称畸变多面体时，每次都重新套用特征标投影构造 SALC 非常繁琐。为此科学家发展出半定量的<strong>角重叠模型（Angular Overlap Model, AOM）</strong>：它不再整体构造对称群轨道，而是假设每个配体单独沿着某个球坐标方向 (θ, φ) 与中心金属的 5 条 d 轨道发生局域二体叠加作用，能量偏移正比于轨道角波函数重叠的平方 <i>S</i><sup>2</sup>，最终<strong>只需将所有 N 个配体的单配体贡献直接代数累加</strong>即可！</p>
+<p>规定单个金属—配体键处于标准 +z 轴正向时，d<sub>z<sup>2</sup></sub> 与配体 σ 孤对的正碰重叠最强，将对应的反键能级抬高记为基准单元 <strong>+e<sub>σ</sub></strong>（配体成键侧同步降低 −e<sub>σ</sub>）；配体 π 重叠较弱，记单组正碰能量变化为 <strong>e<sub>π</sub></strong>（一般 0 &lt; e<sub>π</sub> &lt; e<sub>σ</sub>）。对于任意方位角上的六个八面体配体（#1,+z；#6,−z；#2..5 位于 ±x, ±y 平面内），查表加和每个配体对各条 d 轨道的作用权重：</p>
+<ul>
+<li><strong>以纯 σ 配合物 [M(NH<sub>3</sub>)<sub>6</sub>]<sup>3+</sup> 为例：</strong>六个配体仅存在 σ 作用。对 d<sub>z<sup>2</sup></sub>：轴向 #1,#6 各贡献 1，赤道 #2..#5 各贡献 1/4，总升高为 (2 × 1 + 4 × 1/4) e<sub>σ</sub> = <strong>3 e<sub>σ</sub></strong>；对 d<sub>x<sup>2</sup>−y<sup>2</sup></sub>：轴向 #1,#6 位于其节面故贡献 0，赤道 #2..#5 各贡献 3/4，总升高为 (0 + 4 × 3/4) e<sub>σ</sub> = <strong>3 e<sub>σ</sub></strong>！其余三条 d<sub>xy</sub>, d<sub>xz</sub>, d<sub>yz</sub> 为 0，6 条配体 σ 轨道各降 1 e<sub>σ</sub>（总降 6 × 2e = 12 e<sub>σ</sub> 严格平衡 3+3 对电子空轨道或反键偏移）。因此 <strong>Δ<sub>O</sub>（纯 σ）= 3 e<sub>σ</sub></strong>！</li>
+<li><strong>加入 π 作用后的优雅闭合公式：</strong>在八面体中，每条 t<sub>2g</sub> 轨道恰好与四方平面上的 4 个配体各自发生一次 π 作用。若为 <strong>π 受体</strong>（e<sub>π</sub> &lt; 0 的稳定化，或按符号约定使 t<sub>2g</sub> 下降 −4 e<sub>π</sub>），则 <strong>Δ<sub>O</sub> = 3 e<sub>σ</sub> + 4 e<sub>π</sub></strong>（变大！）；若为 <strong>π 给体</strong>，t<sub>2g</sub> 被推高 +4 e<sub>π</sub>，而 e<sub>g</sub> 仍停在 +3 e<sub>σ</sub>，于是直接写出 <strong>Δ<sub>O</sub> = 3 e<sub>σ</sub> − 4 e<sub>π</sub></strong>（变小！）。</li>
+</ul>
+<figure class="ppt-figure ppt-figure-light"><img src="assets/lecture-10/aom-sigma-overlap.webp" alt="八面体配合物 [M(NH3)6]3+ 的角重叠模型 σ 作用权重量表与加和结果" loading="lazy" decoding="async"><figcaption>AOM 把复杂空间匹配分解为逐个配体与各 d 轨道的角度加权累加：z² 总得 3e<sub>σ</sub>、x²−y² 同得 3e<sub>σ</sub>，简明重现八面体 2:3 简并格局。<small>图源：配位化学成键、晶体场与磁性图解</small></figcaption></figure>
+<p>AOM 最强大的威力在于能够无痛推广到<strong>任意低对称性、混配或五配位几何</strong>（例如只需给轴向氟配体换成不同参数 e<sub>σ</sub>(F), e<sub>π</sub>(F) 就能精确预测四方畸变中 e<sub>g</sub> 与 t<sub>2g</sub> 各自拆开的细微能距），完美衔接现代计算配位化学。</p>
+</section>
+
+<section id="magnetism-sco">
+<p class="section-kicker">10.9 · MAGNETISM, SPIN CROSSOVER &amp; COLLECTIVE ORDERING</p>
+<h2>磁化率测量、自旋交叉（SCO）分子开关与固体合作磁性</h2>
+<p>配合物的电子排布不仅决定光学吸收颜色，还直接在磁场中暴露无遗——因此磁性测量是判断高/低自旋以及未成对电子数的黄金实验判据。</p>
+<h3>一、磁化率与仅自旋磁矩（Spin-Only Magnetic Moment）</h3>
+<p>不含未成对电子的物质置入磁场会微弱排斥磁力线，称为<strong>抗磁性（diamagnetism）</strong>；含有一个或多个未成对电子的配合物则被磁力线强烈吸入，称为<strong>顺磁性（paramagnetism）</strong>。经典测量采用 <strong>Gouy 磁天平（Gouy balance）</strong>：将细管装填的待测样品悬挂于均匀磁场边缘的非均匀梯度区，分别在开启与关闭电磁铁时精确读取天平的“表观质量变化 Δm”（被吸入越强，表观重量增加越多），换算得到摩尔磁化率 χ<sub>M</sub>，扣除所有成对电子与配体骨架的抗磁修正后得出顺磁磁矩 μ<sub>eff</sub>。</p>
+<figure class="ppt-figure ppt-figure-light"><img src="assets/lecture-10/gouy-balance.webp" alt="Gouy 磁天平测量样品表观重量变化以测定磁化率的原理示意图" loading="lazy" decoding="async"><figcaption>开合电磁铁产生向下的磁吸引力或微弱排斥力，由表观质量差即可推算摩尔磁化率 χ<sub>M</sub> 与有效磁矩。<small>图源：配位化学成键、晶体场与磁性图解</small></figcaption></figure>
+<p>对于第一过渡系绝大多数中心（轨道角动量在低对称配体场下大部被“淬灭”），有效磁矩几乎全部源自未成对电子的自旋角动量，遵守著名的<strong>仅自旋公式（spin-only formula）</strong>，单位为玻尔磁子 μ<sub>B</sub>：</p>
+<div class="formula"><span><i>μ</i><sub>s</sub> = 2<span style="border-top:1px solid currentColor;padding:0 3px"><i>S</i>(<i>S</i> + 1)</span><sup>1/2</sup> = <span style="border-top:1px solid currentColor;padding:0 3px"><i>n</i>(<i>n</i> + 2)</span><sup>1/2</sup> μ<sub>B</sub></span></div>
+<p>其中总自旋量子数 <i>S</i> = <i>n</i>/2，<i>n</i> 是未成对电子数。代入几个整数立刻心算记忆：<i>n</i> = 1 时 <i>μ</i><sub>s</sub> ≈ 1.73 μ<sub>B</sub>；<i>n</i> = 2 → 2.83 μ<sub>B</sub>；<i>n</i> = 3 → 3.87 μ<sub>B</sub>；<i>n</i> = 4 → 4.90 μ<sub>B</sub>；<i>n</i> = 5 → 5.92 μ<sub>B</sub>。实验测得 [Fe(H<sub>2</sub>O)<sub>6</sub>]<sup>3+</sup> 磁矩约 5.9 μ<sub>B</sub> 而 [Fe(CN)<sub>6</sub>]<sup>3−</sup> 约 2.3 μ<sub>B</sub>（含少量轨道贡献），立即可定性定出前者 5 个未成对电子（高自旋）、后者仅 1 个未成对电子（低自旋）。</p>
+<figure class="ppt-figure ppt-figure-light"><img src="assets/lecture-10/spin-only-moment.webp" alt="从 Gouy 磁化率推导仅自旋磁矩 μs 与未成对电子数 n 的换算步骤" loading="lazy" decoding="async"><figcaption>仅自旋公式将宏观磁天平读数直接映射到微观配合物中心保留的未成对 d 电子数目 n。<small>图源：配位化学成键、晶体场与磁性图解</small></figcaption></figure>
+<h3>二、自旋交叉（Spin Crossover, SCO）：受光、热、压调控的双稳态开关</h3>
+<p>通常配合物要么稳居高自旋（Δ<sub>O</sub> ≪ P），要么稳居低自旋（Δ<sub>O</sub> ≫ P）。但如果经过精巧配体设计，让配合物的 <strong>Δ<sub>O</sub> 恰好落到与成对能 P 非常接近的“中等场临界区”</strong>，使高低自旋态之间的吉布斯自由能差仅在热能 k<sub>B</sub>T 量级附近波动，体系便能响应微弱外界微扰发生可逆的自旋态翻转，这一现象称为<strong>自旋交叉（Spin Crossover, SCO / Spin Transition）</strong>！全文献中约 90% 以上的经典 SCO 体系集中在 <strong>Fe(II)（d<sup>6</sup>，S = 0 抗磁低自旋 ↔ S = 2 强顺磁高自旋）</strong> 配合物：</p>
+<ul>
+<li><strong>压力诱导（Pressure effect）：</strong>加压会压缩金属—配体键长（r<sub>M–L</sub> 缩短），急剧增大轨道重叠与 Δ<sub>O</sub>（晶体场中 Δ<sub>O</sub> ∝ r<sup>−5</sup>），因此<strong>高压一律偏向稳定体积极小、键更短的低自旋（LS）态</strong>（例如高压驱动 [Fe(CN)<sub>5</sub>(NH<sub>3</sub>)]<sup>3−</sup> 转向 LS）。</li>
+<li><strong>温度诱导（Temperature effect）：</strong>以史上首个温致自旋转变铁配合物 <strong>[Fe(phen)<sub>2</sub>(NCS)<sub>2</sub>]</strong> 为例，<strong>室温（298 K）呈现高自旋（HS），降温至 185 K 以下骤然转变为低自旋（LS）</strong>！原因是低温热收缩缩短 M–L 键（焓上偏爱强键 LS），而高温因 HS 具备更大的自旋多重度与振动熵（ΔS &gt; 0，故 −TΔS 驱动高温走向 HS）。</li>
+<li><strong>光诱导激发态自旋捕获（LIESST）：</strong>在低温将 LS 态（<sup>1</sup>A<sub>1</sub> 基态）用<strong>514 nm 绿光</strong>照射激发至高能电子态后经系间窜越弛豫落入亚稳态 HS 势阱（<sup>5</sup>T<sub>2</sub>）并长期冻结；换用 <strong>820 nm 红光</strong>照射又能把体系泵回 LS 基态！由于 LS 与 HS 伴随显著的颜色剧变、磁信号突变与介电性质跃迁，SCO 材料正被开发为分子级数据存储（0/1 双稳态）、光控分子开关与远程压力/温度颜色传感器。</li>
+</ul>
+<figure class="ppt-figure ppt-figure-light"><img src="assets/lecture-10/sco-liesst-diagram.webp" alt="Fe(II) 配合物光致自旋交叉开关（LIESST 514 nm / 820 nm）的位能曲线与能级跳转机制" loading="lazy" decoding="async"><figcaption>514 nm 绿光将稳定的低自旋 ¹A₁ 泵浦捕获进亚稳的高自旋 ⁵T₂ 势阱，820 nm 红光则逆转实现可控双稳态光开关（0 与 1 状态）。<small>图源：配位化学成键、晶体场与磁性图解</small></figcaption></figure>
+<h3>三、固体中的合作磁性：铁磁、反铁磁、亚铁磁与磁滞回线</h3>
+<p>上述孤立顺磁配合物中各金属中心自旋相互独立。但当磁性离子在块体金属或金属氧化物中距离足够近（或经桥联氧/配体实现超交换耦合）时，相邻自旋无需外磁场也会自发发生长程协同排列：</p>
+<ul>
+<li><strong>铁磁性（Ferromagnetism）：</strong>相邻自旋磁矩彼此<strong>严格平行排列</strong>并自发锁死（如 Fe、Co、Ni 单质及镧系合金），撤掉外磁场后宏观剩余磁化强依然保留。</li>
+<li><strong>反铁磁性（Antiferromagnetism）：</strong>相邻磁性中心自旋<strong>大小相等、方向严格反平行（antiparallel）</strong>锁定，宏观上净磁矩几乎完全抵消（如 Cr 金属、大量过渡金属氧化物 MnO, NiO）。</li>
+<li><strong>亚铁磁性（Ferrimagnetism）：</strong>相邻离子自旋依然呈<strong>反平行</strong>排列，但两套亚晶格所带的磁矩大小不等（例如离子种类或氧化态不同，如 Fe<sub>3</sub>O<sub>4</sub> 中 Fe<sup>2+</sup> 与 Fe<sup>3+</sup>），不能完全抵消而保留了可观的宏观净磁矩。</li>
+</ul>
+<p>铁磁体对外加磁场 H 的磁化响应 M(H) 并非线性可逆，而是绘制出著名的<strong>磁滞回线（hysteresis loop）</strong>：撤回磁场至 H = 0 时磁化不回零（保留剩磁 M<sub>r</sub>），需要反向施加矫顽力（coercive field）才可清零。根据回线宽窄可分为两类核心工程材料：<strong>硬磁体（hard ferromagnet，宽滞回线）</strong>矫顽力大、难以退磁，用作永磁体；<strong>软磁体（soft ferromagnet，窄滞回线）</strong>磁滞损耗极小、极易随高频交变磁场快速反转，专门用于变压器铁芯与电机磁轭。</p>
+<figure class="ppt-figure ppt-figure-light"><img src="assets/lecture-10/ferro-antiferro-hysteresis.webp" alt="硬铁磁体（蓝色宽回线）与软铁磁体（红色窄回线）的磁滞回线行为对照" loading="lazy" decoding="async"><figcaption>硬铁磁体在零场下保留巨大剩磁与高矫顽力，适合制造永磁体；软铁磁体回线窄且极易响应交变磁场，专用于高频变压器。<small>图源：配位化学成键、晶体场与磁性图解</small></figcaption></figure>
+</section>
+
+<section id="interactive-cft">
+<p class="section-kicker">10.10 · INTERACTIVE CFT LAB &amp; CHAPTER MASTER SUMMARY</p>
+<h2>互动晶体场能级器与全章成键理论、分裂、磁性总结总表</h2>
+
+<div class="cft-lab" id="cft-explorer">
+  <h3 style="margin-top:0">互动实验台：d 电子排布、CFSE、Jahn–Teller 畸变与仅自旋磁矩预测器</h3>
+  <div class="cft-controls">
+    <div class="cft-group" aria-label="配位几何">
+      <strong style="font-size:13px">几何：</strong>
+      <button type="button" class="cft-btn is-active" data-geom="oh">八面体 (O<sub>h</sub>)</button>
+      <button type="button" class="cft-btn" data-geom="td">四面体 (T<sub>d</sub>)</button>
+      <button type="button" class="cft-btn" data-geom="sp">平面正方形 (D<sub>4h</sub>)</button>
+    </div>
+    <div class="cft-group" aria-label="配体场强弱">
+      <strong style="font-size:13px">场强：</strong>
+      <button type="button" class="cft-btn is-active" data-spin="hs">弱场 / 高自旋 (Δ &lt; P)</button>
+      <button type="button" class="cft-btn" data-spin="ls">强场 / 低自旋 (Δ &gt; P)</button>
+    </div>
+    <div class="cft-group" aria-label="d 电子数" id="cft-dn-btns">
+      <strong style="font-size:13px">d<sup>n</sup>：</strong>
+    </div>
+  </div>
+  <div class="cft-grid">
+    <div class="cft-panel cft-orbitals">
+      <svg id="cft-svg" viewBox="0 0 380 230" role="img" aria-label="晶体场 d 轨道分裂与电子占据动态图示"></svg>
+    </div>
+    <div class="cft-panel cft-metrics" id="cft-readout"></div>
+  </div>
+</div>
+
+<h3>表 10-1：配位化合物三大成键理论与角重叠模型横向对照总表</h3>
+<div class="table-scroll" tabindex="0" role="region" aria-label="配位成键理论对比总表">
+<table>
+<colgroup>
+<col style="width:16%">
+<col style="width:24%">
+<col style="width:28%">
+<col style="width:32%">
+</colgroup>
+<thead>
+<tr>
+<th>理论模型</th>
+<th>核心物理假设与轨道处理</th>
+<th>最擅长解释的实验现象</th>
+<th>主要理论局限 / 注意边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>价键理论 (VBT)</strong></td>
+<td>金属空杂化轨道（d²sp³, sp³d², dsp², sp³）接受配体 σ 电子对形成定域共价键</td>
+<td>直观分类立体几何与自由离子 vs 低自旋内轨/外轨磁性对比</td>
+<td>不能解释 d–d 电子光谱颜色、低自旋 d⁶ 惰性、或配体强弱序列；“外层 4d 杂化”能量失真</td>
+</tr>
+<tr>
+<td><strong>晶体场理论 (CFT)</strong></td>
+<td>彻底忽略共价重叠，把配体孤对看作纯负点电荷，计算五条 d 轨道的静电排斥裂距 Δ</td>
+<td>精准预言 O<sub>h</sub> / T<sub>d</sub> / D<sub>4h</sub> 轨道劈裂、CFSE 与晶格能/水合热双峰曲线、高/低自旋磁性与 Jahn–Teller 畸变</td>
+<td>无法解释纯静电图像倒置的<strong>光谱化学序列</strong>（为何中性 CO 远强于 F⁻）</td>
+</tr>
+<tr>
+<td><strong>配体场理论 (LFT / MO)</strong></td>
+<td>用群论投影构造配体 σ 与 π SALC 群轨道，与金属 s/p/d 组合成成键/非键/反键分子轨道</td>
+<td>完整揭示 Δ<sub>O</sub> 的共价本质：解释 <strong>π 受体反馈增大 Δ<sub>O</sub>、π 给体推高 t<sub>2g</sub>* 减小 Δ<sub>O</sub></strong> 及电荷转移带</td>
+<td>面对杂配、低对称或大分子骨架时手工构造全群 SALC 较为繁琐</td>
+</tr>
+<tr>
+<td><strong>角重叠模型 (AOM)</strong></td>
+<td>把成键劈裂分解为每个单独配体在 (θ, φ) 方向上 e<sub>σ</sub>、e<sub>π</sub> 重叠平方作用的线性累加</td>
+<td>无需整体点群投影即可定量对比混配体、五配位与低对称畸变配合物能级（如 Δ<sub>O</sub> = 3e<sub>σ</sub> ± 4e<sub>π</sub>）</td>
+<td>属半经验参数化模型，依赖 e<sub>σ</sub>、e<sub>π</sub> 经验标定</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<h3>表 10-2：八面体 d<sup>1</sup>–d<sup>10</sup> 配合物电子排布、CFSE、未成对电子、仅自旋磁矩及 Jahn–Teller 效应速查表</h3>
+<div class="table-scroll" tabindex="0" role="region" aria-label="八面体晶体场参数全表">
+<table>
+<colgroup>
+<col style="width:8%">
+<col style="width:14%">
+<col style="width:16%">
+<col style="width:16%">
+<col style="width:15%">
+<col style="width:14%">
+<col style="width:17%">
+</colgroup>
+<thead>
+<tr>
+<th>d<sup>n</sup></th>
+<th>弱场（高自旋）排布</th>
+<th>弱场 CFSE / <i>n</i> / <i>μ</i><sub>s</sub></th>
+<th>强场（低自旋）排布</th>
+<th>强场 CFSE（含额外 <i>P</i>）</th>
+<th>强场 <i>n</i> / <i>μ</i><sub>s</sub></th>
+<th>Jahn–Teller 畸变倾向</th>
+</tr>
+</thead>
+<tbody>
+<tr><td><strong>d<sup>1</sup></strong></td><td>t<sub>2g</sub><sup>1</sup></td><td>−0.4Δ<sub>O</sub> / 1 / 1.73</td><td>同左</td><td>−0.4Δ<sub>O</sub></td><td>1 / 1.73 μ<sub>B</sub></td><td>弱（t<sub>2g</sub> 不等占）</td></tr>
+<tr><td><strong>d<sup>2</sup></strong></td><td>t<sub>2g</sub><sup>2</sup></td><td>−0.8Δ<sub>O</sub> / 2 / 2.83</td><td>同左</td><td>−0.8Δ<sub>O</sub></td><td>2 / 2.83 μ<sub>B</sub></td><td>弱（t<sub>2g</sub> 不等占）</td></tr>
+<tr><td><strong>d<sup>3</sup></strong></td><td>t<sub>2g</sub><sup>3</sup></td><td>−1.2Δ<sub>O</sub> / 3 / 3.87</td><td>同左</td><td>−1.2Δ<sub>O</sub></td><td>3 / 3.87 μ<sub>B</sub></td><td>无（对称半满）</td></tr>
+<tr><td><strong>d<sup>4</sup></strong></td><td>t<sub>2g</sub><sup>3</sup>e<sub>g</sub><sup>1</sup></td><td>−0.6Δ<sub>O</sub> / 4 / 4.90</td><td>t<sub>2g</sub><sup>4</sup></td><td>−1.6Δ<sub>O</sub> + <i>P</i></td><td>2 / 2.83 μ<sub>B</sub></td><td><strong>HS 极强（e<sub>g</sub><sup>1</sup>）</strong>；LS 弱</td></tr>
+<tr><td><strong>d<sup>5</sup></strong></td><td>t<sub>2g</sub><sup>3</sup>e<sub>g</sub><sup>2</sup></td><td>0 / 5 / 5.92</td><td>t<sub>2g</sub><sup>5</sup></td><td>−2.0Δ<sub>O</sub> + 2<i>P</i></td><td>1 / 1.73 μ<sub>B</sub></td><td>HS 无；LS 弱</td></tr>
+<tr><td><strong>d<sup>6</sup></strong></td><td>t<sub>2g</sub><sup>4</sup>e<sub>g</sub><sup>2</sup></td><td>−0.4Δ<sub>O</sub> / 4 / 4.90</td><td>t<sub>2g</sub><sup>6</sup></td><td><strong>−2.4Δ<sub>O</sub> + 2<i>P</i></strong></td><td>0 / 0（抗磁）</td><td>HS 弱；<strong>LS 无</strong></td></tr>
+<tr><td><strong>d<sup>7</sup></strong></td><td>t<sub>2g</sub><sup>5</sup>e<sub>g</sub><sup>2</sup></td><td>−0.8Δ<sub>O</sub> / 3 / 3.87</td><td>t<sub>2g</sub><sup>6</sup>e<sub>g</sub><sup>1</sup></td><td>−1.8Δ<sub>O</sub> + <i>P</i></td><td>1 / 1.73 μ<sub>B</sub></td><td>HS 弱；<strong>LS 极强（e<sub>g</sub><sup>1</sup>）</strong></td></tr>
+<tr><td><strong>d<sup>8</sup></strong></td><td>t<sub>2g</sub><sup>6</sup>e<sub>g</sub><sup>2</sup></td><td>−1.2Δ<sub>O</sub> / 2 / 2.83</td><td>同左（常转 D<sub>4h</sub> 抗磁）</td><td>−1.2Δ<sub>O</sub> (O<sub>h</sub>)</td><td>2 / 2.83 μ<sub>B</sub></td><td>无（O<sub>h</sub> 对称）</td></tr>
+<tr><td><strong>d<sup>9</sup></strong></td><td>t<sub>2g</sub><sup>6</sup>e<sub>g</sub><sup>3</sup></td><td>−0.6Δ<sub>O</sub> / 1 / 1.73</td><td>同左</td><td>−0.6Δ<sub>O</sub></td><td>1 / 1.73 μ<sub>B</sub></td><td><strong>极强（典型 z 轴拉长）</strong></td></tr>
+<tr><td><strong>d<sup>10</sup></strong></td><td>t<sub>2g</sub><sup>6</sup>e<sub>g</sub><sup>4</sup></td><td>0 / 0 / 0</td><td>同左</td><td>0</td><td>0 / 0（抗磁）</td><td>无（全满）</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3>表 10-3：固体材料五类磁学行为核心判据对比总表</h3>
+<div class="table-scroll" tabindex="0" role="region" aria-label="固体磁学行为对比表">
+<table>
+<colgroup>
+<col style="width:18%">
+<col style="width:22%">
+<col style="width:20%">
+<col style="width:20%">
+<col style="width:20%">
+</colgroup>
+<thead>
+<tr>
+<th>磁学分类</th>
+<th>微观自旋排列方式</th>
+<th>摩尔磁化率 χ 与温度 T</th>
+<th>是否需要外场 / 有无磁滞</th>
+<th>典型代表与物理实例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>抗磁性 (Diamagnetic)</strong></td>
+<td>所有电子自旋全成对，感生反方向微弱磁矩</td>
+<td>约 −10<sup>−5</sup> 数量级；<strong>基本不随 T 变</strong></td>
+<td>仅外场诱发；无剩磁</td>
+<td>[Co(NH<sub>3</sub>)<sub>6</sub>]<sup>3+</sup>, [Ni(CN)<sub>4</sub>]<sup>2−</sup>, Cu 单质</td>
+</tr>
+<tr>
+<td><strong>顺磁性 (Paramagnetic)</strong></td>
+<td>存在独立未成对电子，孤立自旋无协同耦合</td>
+<td>约 +10<sup>−3</sup>–10<sup>−5</sup>；<strong>随 T 升高而减小</strong>（Curie 定律 χ ∝ 1/T）</td>
+<td>撤外场立即散乱归零</td>
+<td>[Fe(H<sub>2</sub>O)<sub>6</sub>]<sup>3+</sup>, [Mn(H<sub>2</sub>O)<sub>6</sub>]<sup>2+</sup>, O<sub>2</sub></td>
+</tr>
+<tr>
+<td><strong>铁磁性 (Ferromagnetic)</strong></td>
+<td>相邻中心强相互作用下自旋<strong>平行对齐并锁死</strong></td>
+<td>高达 10<sup>2</sup>–10<sup>6</sup>；Curie 温度 T<sub>C</sub> 以上退化为顺磁</td>
+<td>自发磁化；存在<strong>明显磁滞回线</strong></td>
+<td>Fe, Co, Ni（硬磁作永磁体；软磁作变压器）</td>
+</tr>
+<tr>
+<td><strong>反铁磁性 (Antiferromagnetic)</strong></td>
+<td>相邻等值自旋<strong>反平行交替锁定</strong>，相互抵消</td>
+<td>弱正值 ~ 10<sup>−3</sup>；高于 Néel 温度 T<sub>N</sub> 前随 T 升高而<strong>上升</strong></td>
+<td>净自发磁矩 ≈ 0</td>
+<td>Cr 金属，MnO，NiO，众多金属氧化物</td>
+</tr>
+<tr>
+<td><strong>亚铁磁性 (Ferrimagnetic)</strong></td>
+<td>两套亚晶格自旋<strong>反平行但大小不等</strong>，未完全抵消</td>
+<td>类似铁磁呈现极大宏观响应；T<sub>C</sub> 以上呈顺磁</td>
+<td>保留较大净自发磁矩与磁滞</td>
+<td>Fe<sub>3</sub>O<sub>4</sub>（磁铁矿），铁氧体陶瓷</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section id="chapter-quiz">
+<p class="section-kicker">PRACTICE · 15 QUESTIONS</p>
+<h2>章节测验</h2>
+<p>配套 15 道精选练习，系统检验 VBT 内外轨判断、CFT 分裂与 CFSE 精确核算、四面体/平面正方形场切换、Jahn–Teller 畸变机理、LFT π 反馈作用以及磁性与 SCO 条件分析。</p>
+<p><a class="ghost-button" href="https://quiz.chemistryatlas.xyz/index.html?quiz=INORG-L10">进入第 10 课配套测验（15 题，含逐题解析）→</a></p>
+</section>
+
+<footer class="lesson-footer"><a href="lesson-09.html">← 上一课：配位化学（一）</a><a href="index.html">课程目录 →</a></footer>
+</article>
+</main>
+<script src="script.js"></script>
+<script>
+(function(){
+  const root = document.getElementById('cft-explorer');
+  if (!root) return;
+  const dnWrap = document.getElementById('cft-dn-btns');
+  const svg = document.getElementById('cft-svg');
+  const readout = document.getElementById('cft-readout');
+  let geom = 'oh', spin = 'hs', dn = 6;
+
+  for (let i = 1; i <= 10; i++) {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'cft-btn' + (i === dn ? ' is-active' : '');
+    b.dataset.dn = String(i);
+    b.innerHTML = 'd<sup>' + i + '</sup>';
+    dnWrap.appendChild(b);
+  }
+
+  function calcState(g, sp, n) {
+    if (g === 'oh') {
+      const isLS = (sp === 'ls' && n >= 4 && n <= 7);
+      let t2g = 0, eg = 0, extraP = 0;
+      if (!isLS) {
+        if (n <= 3) t2g = n;
+        else if (n <= 5) { t2g = 3; eg = n - 3; }
+        else if (n <= 8) { t2g = n - 2; eg = 2; }
+        else { t2g = 6; eg = n - 6; }
+      } else {
+        t2g = Math.min(n, 6);
+        eg = Math.max(0, n - 6);
+        extraP = (n === 4 || n === 7) ? 1 : 2;
+      }
+      const unp = (t2g <= 3 ? t2g : 6 - t2g) + (eg <= 2 ? eg : 4 - eg);
+      const cfseVal = +( -0.4 * t2g + 0.6 * eg ).toFixed(2);
+      const jt = (eg === 1 || eg === 3) ? '强 Jahn–Teller 畸变（e<sub>g</sub> 不等占，典型 z 轴拉长）'
+        : ((t2g > 0 && t2g !== 3 && t2g !== 6) ? '弱 Jahn–Teller 效应（t<sub>2g</sub> 不等占）' : '无 Jahn–Teller 畸变（对称占据）');
+      const orbs = [
+        {name:'dxy', cap:2, y:165, x:55, e: Math.min(t2g,3) > 0 ? (t2g > 3 ? 2 : 1) : 0},
+        {name:'dxz', cap:2, y:165, x:125, e: t2g >= 2 ? (t2g >= 5 ? 2 : 1) : 0},
+        {name:'dyz', cap:2, y:165, x:195, e: t2g >= 3 ? (t2g === 6 ? 2 : 1) : 0},
+        {name:'dz²', cap:2, y:62, x:100, e: eg >= 1 ? (eg >= 3 ? 2 : 1) : 0},
+        {name:'dx²−y²', cap:2, y:62, x:190, e: eg >= 2 ? (eg === 4 ? 2 : 1) : 0},
+      ];
+      return {
+        config: `t<sub>2g</sub><sup>${t2g}</sup> e<sub>g</sub><sup>${eg}</sup>` + (n>=4 && n<=7 ? (isLS ? '（低自旋 LS）' : '（高自旋 HS）') : '（唯一基态）'),
+        cfse: `${cfseVal} Δ<sub>O</sub>` + (extraP ? ` + ${extraP}<i>P</i>` : ''),
+        unpaired: unp,
+        mu: Math.sqrt(unp * (unp + 2)).toFixed(2),
+        jt: jt,
+        note: (n>=4 && n<=7) ? (isLS ? 'Δ<sub>O</sub> &gt; <i>P</i>：电子优先压入 t<sub>2g</sub> 配对。' : 'Δ<sub>O</sub> &lt; <i>P</i>：电子优先跨过能隙保持自旋平行。') : '此 d 电子数在八面体场下无高/低自旋区分。',
+        orbs: orbs
+      };
+    }
+    if (g === 'td') {
+      // Always HS in Td: e (bottom, -0.6 ΔT) then t2 (top, +0.4 ΔT)
+      let eCnt = 0, t2Cnt = 0;
+      if (n <= 2) eCnt = n;
+      else if (n <= 5) { eCnt = 2; t2Cnt = n - 2; }
+      else if (n <= 7) { eCnt = n - 3; t2Cnt = 3; }
+      else { eCnt = 4; t2Cnt = n - 4; }
+      const unp = (eCnt <= 2 ? eCnt : 4 - eCnt) + (t2Cnt <= 3 ? t2Cnt : 6 - t2Cnt);
+      const cfseVal = +( -0.6 * eCnt + 0.4 * t2Cnt ).toFixed(2);
+      const orbs = [
+        {name:'dz²', y:168, x:95, e: eCnt >= 1 ? (eCnt >= 3 ? 2 : 1) : 0},
+        {name:'dx²−y²', y:168, x:185, e: eCnt >= 2 ? (eCnt === 4 ? 2 : 1) : 0},
+        {name:'dxy', y:66, x:55, e: t2Cnt >= 1 ? (t2Cnt >= 4 ? 2 : 1) : 0},
+        {name:'dxz', y:66, x:130, e: t2Cnt >= 2 ? (t2Cnt >= 5 ? 2 : 1) : 0},
+        {name:'dyz', y:66, x:205, e: t2Cnt >= 3 ? (t2Cnt === 6 ? 2 : 1) : 0},
+      ];
+      return {
+        config: `e<sup>${eCnt}</sup> t<sub>2</sub><sup>${t2Cnt}</sup>（T<sub>d</sub> 恒高自旋）`,
+        cfse: `${cfseVal} Δ<sub>T</sub>（≈ ${(cfseVal*4/9).toFixed(2)} Δ<sub>O</sub>）`,
+        unpaired: unp,
+        mu: Math.sqrt(unp * (unp + 2)).toFixed(2),
+        jt: (t2Cnt===1||t2Cnt===2||t2Cnt===4||t2Cnt===5) ? '可能伴随四面体扁平/拉长畸变' : '对称填充，无显著畸变',
+        note: '四面体 Δ<sub>T</sub> ≈ 4/9 Δ<sub>O</sub> &lt; <i>P</i>，故第一过渡系 T<sub>d</sub> 配合物均呈高自旋；注意符号无 g 下标。',
+        orbs: orbs
+      };
+    }
+    // Square Planar D4h: xz/yz (bottom) < z2 < xy << x2-y2 (top)
+    // Strong Δsp favors pairing in lower 4 levels before occupying x2-y2
+    let rem = n;
+    let xz=0, yz=0, z2=0, xy=0, x2y2=0;
+    if (sp === 'ls' || n === 8) {
+      const fill4 = Math.min(rem, 8);
+      xz = fill4 >= 1 ? (fill4 >= 3 ? 2 : 1) : 0;
+      yz = fill4 >= 2 ? (fill4 >= 4 ? 2 : 1) : 0;
+      z2 = Math.min(Math.max(0, fill4 - 4), 2);
+      xy = Math.min(Math.max(0, fill4 - 6), 2);
+      x2y2 = Math.max(0, n - 8);
+    } else {
+      const order = [1,1,1,1,1,1,1,1,1,1];
+      let arr = [0,0,0,0,0];
+      for (let k = 0; k < rem; k++) arr[k % 5]++;
+      xz=arr[0]; yz=arr[1]; z2=arr[2]; xy=arr[3]; x2y2=arr[4];
+    }
+    const vals = [xz, yz, z2, xy, x2y2];
+    const unp = vals.reduce((a,v)=> a + (v===1?1:0), 0);
+    const orbs = [
+      {name:'dxz', y:186, x:68, e:xz},
+      {name:'dyz', y:186, x:138, e:yz},
+      {name:'dz²', y:142, x:198, e:z2},
+      {name:'dxy', y:98, x:198, e:xy},
+      {name:'dx²−y²', y:34, x:130, e:x2y2},
+    ];
+    return {
+      config: `(d<sub>xz</sub>,d<sub>yz</sub>)<sup>${xz+yz}</sup> (d<sub>z²</sub>)<sup>${z2}</sup> (d<sub>xy</sub>)<sup>${xy}</sup> (d<sub>x²−y²</sub>)<sup>${x2y2}</sup>`,
+      cfse: 'Δ<sub>SP</sub> ≈ 1.3 Δ<sub>O</sub>（以 d<sub>xy</sub>–d<sub>x²−y²</sub> 能隙主导）',
+      unpaired: unp,
+      mu: Math.sqrt(unp * (unp + 2)).toFixed(2),
+      jt: n === 8 ? 'd⁸ 低自旋已完全避开高能 d<sub>x²−y²</sub>，典型抗磁平面正方形' : '非均占平面四配位轨道按 D<sub>4h</sub> 分裂排布',
+      note: '移走 ±z 配体令 d<sub>x²−y²</sub> 高高孤立；d⁸（Ni(II)强场、Pd(II)、Pt(II)）全占下方 4 轨道而成抗磁体。',
+      orbs: orbs
+    };
+  }
+
+  function render() {
+    const st = calcState(geom, spin, dn);
+    let h = '<line x1="25" y1="115" x2="355" y2="115" stroke="#64748b" stroke-dasharray="4 4" stroke-width="1"/>';
+    h += '<text x="275" y="110" fill="#94a3b8" font-size="11">能量重心 (0)</text>';
+    st.orbs.forEach(o => {
+      h += `<line x1="${o.x}" y1="${o.y}" x2="${o.x+46}" y2="${o.y}" stroke="currentColor" stroke-width="2.5"/>`;
+      h += `<text x="${o.x+23}" y="${o.y+15}" text-anchor="middle" fill="currentColor" font-size="11">${o.name}</text>`;
+      if (o.e >= 1) {
+        h += `<text x="${o.x+14}" y="${o.y-5}" text-anchor="middle" fill="#38bdf8" font-size="17" font-weight="bold">↑</text>`;
+      }
+      if (o.e >= 2) {
+        h += `<text x="${o.x+32}" y="${o.y-5}" text-anchor="middle" fill="#f472b6" font-size="17" font-weight="bold">↓</text>`;
+      }
+    });
+    svg.innerHTML = h;
+    readout.innerHTML = `
+      <p><strong>电子构型：</strong>${st.config}</p>
+      <p><strong>CFSE 能量：</strong>${st.cfse}</p>
+      <p><strong>未成对电子数 <i>n</i>：</strong>${st.unpaired} 个（${st.unpaired === 0 ? '抗磁性 Diamagnetic' : '顺磁性 Paramagnetic'}）</p>
+      <p><strong>仅自旋磁矩 <i>μ</i><sub>s</sub>：</strong>${st.mu} μ<sub>B</sub></p>
+      <p><strong>畸变判断：</strong>${st.jt}</p>
+      <p style="font-size:13px;opacity:.88">${st.note}</p>
+    `;
+  }
+
+  root.addEventListener('click', (ev) => {
+    const b = ev.target.closest('.cft-btn');
+    if (!b) return;
+    if (b.dataset.geom) {
+      geom = b.dataset.geom;
+      root.querySelectorAll('[data-geom]').forEach(x => x.classList.toggle('is-active', x === b));
+    } else if (b.dataset.spin) {
+      spin = b.dataset.spin;
+      root.querySelectorAll('[data-spin]').forEach(x => x.classList.toggle('is-active', x === b));
+    } else if (b.dataset.dn) {
+      dn = Number(b.dataset.dn);
+      root.querySelectorAll('[data-dn]').forEach(x => x.classList.toggle('is-active', x === b));
+    }
+    render();
+  });
+  render();
+})();
+</script>
+</body>
+</html>

@@ -6,6 +6,7 @@
 <title>第3章 蛋白质的结构 · 生物化学</title>
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="content.css">
+<link rel="stylesheet" href="biochem-labs.css">
 </head>
 <body>
 <header class="topbar">
@@ -22,7 +23,7 @@
 <nav>
 <p class="nav-label">自学空间</p>
 <a href="index.html">◫　学习总览</a>
-<a class="active" href="lesson-01.html">01　章节学习</a>
+<a href="lesson-01.html">01　章节学习</a>
 <a href="recall.html">↻　主动回忆</a>
 <a href="practice.html">✓　练习中心</a>
 <a href="terms.html">Aa　双语词条库</a>
@@ -33,11 +34,19 @@
 <a href="chapter-05.html">05　性质与研究方法</a>
 <a href="chapter-06.html">06　核苷酸</a>
 <a href="chapter-07.html">07　核酸的结构与功能</a>
+<a href="chapter-08.html">08　核酸的性质与研究方法</a>
+<a href="chapter-09.html">09　酶学概论</a>
+<a href="chapter-10.html">10　酶动力学</a>
+<a href="chapter-11.html">11　酶的催化机制</a>
+<a href="chapter-12.html">12　核酶</a>
+<a href="chapter-13.html">13　酶活性的调节机制</a>
+<a href="chapter-14.html">14　维生素与辅酶</a>
+<a href="chapter-15.html">15　酶的应用及研究方法</a>
+<a href="chapter-16.html">16　糖类</a>
+<a href="chapter-17.html">17　脂质与生物膜</a>
+<a href="chapter-18.html">18　激素与信号转导</a>
 </nav>
-<div class="privacy">
-<b>●　私人知识库</b>
-<small>仅所有者可访问</small>
-</div>
+<div class="privacy"><b>●　私人知识库</b><small>仅所有者可访问</small></div>
 </aside>
 <main class="workspace article">
 <a class="back" href="lesson-01.html">← 返回章节学习</a>
@@ -54,6 +63,9 @@
 <section>
 <h2 id="peptide-plane">1. 肽键让主链既受限又可塑</h2>
 <p>肽是 α-羧基与 α-氨基缩合形成的聚合物，书写方向为 N 端到 C 端。肽键本质是酰胺键；N 的孤对电子与羰基 π 系共轭，使 C–N 键具有部分双键性质。于是肽单元近似共面，ω 二面角通常接近 180°（trans）。</p>
+<div class="figure-card"><img src="assets/03-hierarchy.webp" alt="蛋白质一级至四级结构层次示意"><p>蛋白质四级结构层次总览：从线性的氨基酸序列（1°），经主链氢键形成局部 α 螺旋/β 折叠（2°），再到侧链介导的三维折叠（3°）及多亚基寡聚装配（4°）。</p></div>
+<div class="figure-card"><img src="assets/03-peptide-resonance.webp" alt="肽键的部分双键共振结构与顺反异构"><p>肽键中酰胺氮孤对电子与羰基 π 轨道共轭，赋予 C–N 键约 40% 双键特征并抑制自由旋转；X–Pro 肽键因五元环位阻使 cis/trans 能量差缩小，需要 PPIase 催化其缓慢异构。</p></div>
+<div class="figure-card"><img src="assets/03-peptide-geometry.webp" alt="肽平面中各共价键的键长与键角参数"><p>Pauling 与 Corey 测定的标准肽单元几何参数：肽键 C–N 键长 0.133 nm 明显短于 Cα–N 单键（0.145 nm），六个相关原子基本共面。</p></div>
 <div class="note">
 <b>关于“肽平面完全没有柔性吗？”</b>
 <p>不是。共振使转动势垒很高，故肽键在常规构象采样中近似刚性平面；但键长、键角与 ω 都会热涨落，X–Pro 的 cis 构象比例明显更高。cis/trans 转换慢，肽酰脯氨酸异构酶可催化它。真正承担多数构象自由度的是相邻的 φ（N–Cα）和 ψ（Cα–C）单键。</p>
@@ -78,12 +90,17 @@
 <h2 id="secondary">3. Ramachandran 图：空间排斥先划掉大部分可能性</h2>
 <div class="figure-card">
 <img src="assets/ramachandran-map.png" alt="Ramachandran 图，显示允许的 φ 和 ψ 二面角区域">
-<p>图源：第3章《蛋白质的结构》PPT，第20页。</p>
+<p>第20页。</p>
 </div>
+<div class="figure-card"><img src="assets/03-phi-psi-planes.webp" alt="相邻两个肽平面绕φ和ψ二面角旋转的几何定义"><p>多肽链主链柔性几乎完全由围绕 N–Cα（φ）和 Cα–C（ψ）的两个单键旋转角承担，两块刚性肽平面绕 Cα 枢轴调整相对取向。</p></div>
 <p>如果 φ、ψ 可以任意取值，主链原子会彼此重叠。Ramachandran 图把空间允许区域画出来：右手 α 螺旋、β 折叠等稳定二级结构各自占据特定区域。它不是“死记角度图”，而是位阻对构象空间的第一道筛选。Gly 侧链小，允许区域更大；Pro 的环状侧链使 φ 受限。</p>
 </section>
 <section>
 <h2 id="tertiary">4. 二级结构由主链氢键编排</h2>
+<div class="figure-card"><img src="assets/03-alpha-helix-hbonds.webp" alt="α螺旋内第n位羰基氧与第n+4位酰胺氢形成氢键"><p>右手 α 螺旋（3.6₁₃ 螺旋）中，第 n 个残基的 C=O 沿螺旋轴方向与第 n+4 个残基的 N–H 形成几乎直线的链内氢键，闭合环含 13 个原子。</p></div>
+<div class="figure-card"><img src="assets/03-helical-wheel.webp" alt="用螺旋轮投影判断亲水、疏水与两亲α螺旋"><p>螺旋轮投影（每残基旋转 100°）可直观揭示两亲性 α 螺旋：极性残基与疏水残基分别聚集在圆柱两侧界面，常见于膜蛋白跨膜区或卷曲螺旋接触面。</p></div>
+<div class="figure-card"><img src="assets/03-beta-sheet-compare.webp" alt="平行与反平行β折叠的链方向与氢键几何对比"><p>反平行 β 折叠相邻肽链走向相反（N→C 与 C←N），链间 N–H···O=C 氢键呈近似 180° 直线排列，因而比斜向氢键的平行 β 折叠更稳定。</p></div>
+<div class="figure-card"><img src="assets/03-beta-turn.webp" alt="β转角由4个残基组成并以n到n+3氢键促成180度回折"><p>β 转角通过第 1 与第 4 位残基之间的链内氢键迫使主链完成 180° 急转折，第 2、3 位常见极小或刚性的 Gly 与 Pro。</p></div>
 <div class="property-grid">
 <article>
 <b>α 螺旋</b>
@@ -105,6 +122,7 @@
 <p>二级结构的“规则”指主链反复的局部几何，而不是蛋白质整体固定不动。R 基团虽不直接构成 α 螺旋的 n→n+4 主链氢键，却强烈影响能否形成与是否稳定。</p>
 </section>
 <section>
+<div class="figure-card"><img src="assets/03-motifs.webp" alt="β发夹环、βαβ、卷曲螺旋与四螺旋束超二级结构模体"><p>常见超二级结构（结构模体）：β 发夹连接反平行 β 股，βαβ 构成许多核苷酸结合结构域的骨架，卷曲螺旋与四螺旋束则通过疏水界面组装。</p></div>
 <h2 id="domain">5. 拓展：为什么 N–H 氢键很重要，却常显得“不明显”？</h2>
 <p>肽链中的 N–H 是氢键供体，C=O 是受体。它们在 α 螺旋和 β 折叠中大量成对出现，但“存在氢键”不等于“一条氢键就贡献巨大稳定能”。未折叠肽链在水中时，N–H 和 C=O 本来就能与水形成氢键；折叠时形成链内氢键，往往同时失去与水的相互作用。因此净稳定作用取决于新旧相互作用的差额，而不是只数结构图里的虚线。</p>
 <div class="note"><b>氢键的核心贡献：满足被埋藏的极性基团</b><p>疏水效应把主链推入蛋白质内部后，若某个 N–H 或 C=O 没有得到配对，它在低介电环境中会付出很高代价。规则二级结构能系统性地“结清”主链氢键，因此氢键更像决定可接受构象的几何约束，而不是孤立的万能胶。</p></div>
@@ -152,15 +170,32 @@
 <article><b>预测要看置信度</b><p>低置信度不一定代表模型失败，可能提示内在无序或多构象区域；高置信度静态结构也不自动给出运动、配体效应和反应过渡态。</p></article>
 </div>
 </section>
+<section>
+<h2 id="folding-landscape">6. 折叠能量景观、分子伴侣与构象病机制</h2>
+<p>面对天文数字级别的可能构象（Levinthal 悖论指出一条 100 残基多肽不可能靠随机穷举折叠），天然蛋白质沿着漏斗状的<strong>自由能折叠景观（folding funnel）</strong>迅速发生疏水塌陷并经熔球态（molten globule）收敛到最低自由能天然态。在拥挤的细胞质中，HSP70 与桶状 GroEL/GroES 伴侣蛋白隔绝暴露的疏水表面以防止错配聚集；PDI（蛋白质二硫化物异构酶）催化二硫键重排，PPIase 则加速 X–Pro 顺反异构。</p>
+<div class="figure-card"><img src="assets/03-anfinsen-rnase.webp" alt="Anfinsen牛胰核糖核酸酶A变性与复性实验"><p>Anfinsen 实验：8 M 尿素和 β-巯基乙醇完全破坏 RNase A 空间构象与二硫键；透析去除还原剂与变性剂后，酶可自发重新折叠并恢复近 100% 活性，证明一级序列蕴含折叠所需全部热力学信息。</p></div>
+<div class="figure-card"><img src="assets/03-folding-funnel.webp" alt="蛋白质折叠漏斗与滑雪能量景观模型"><p>折叠漏斗模型：构象熵（漏斗宽度）随天然接触数增加迅速减小，引导肽链跨过粗糙小势垒到达全局自由能极小态 N，而动力学陷阱则对应错误折叠中间体。</p></div>
+<div class="figure-card"><img src="assets/03-groel-groes.webp" alt="细菌GroEL/GroES伴侣蛋白桶状复合体三维结构"><p>GroEL/GroES 伴侣蛋白桶状复合体为未折叠多肽提供受保护的微腔室，利用 ATP 水解周期切换亲水/疏水腔壁，协助困难蛋白完成折叠。</p></div>
+<div class="figure-card"><img src="assets/03-pdi-mechanism.webp" alt="蛋白质二硫化物异构酶PDI催化非天然二硫键重排机制"><p>PDI 利用活性中心游离巯基对错配二硫键发动亲核交换，经混合二硫键中间体把非天然交联洗牌回热力学最稳定的天然二硫键配对。</p></div>
+<div class="figure-card"><img src="assets/03-prion-prpc-prpsc.webp" alt="正常朊蛋白PrPc与致病朊蛋白PrPsc构象转换"><p>海绵状脑病（朊蛋白病）根源在于相同一级序列发生致病性构象重折叠：富含 α 螺旋的可溶性单体 PrPᶜ 转化为富含 β 折叠、抗蛋白酶降解并自催化聚集的淀粉样纤维 PrPˢᶜ。</p></div>
+<div class="compare-table-wrap"><table class="compare-table">
+<thead><tr><th>结构/折叠层次</th><th>主导作用力与键合</th><th>典型几何/动力学特征</th><th>核心功能意义</th></tr></thead>
+<tbody>
+<tr><td><b>一级结构</b><small>Primary</small></td><td>共价肽键（ω≈180° trans）与二硫键</td><td>C–N 键长 0.133 nm（约 40% 双键性）</td><td>编码折叠所需全部热力学信息（Anfinsen 法则）</td></tr>
+<tr><td><b>二级结构</b><small>Secondary</small></td><td>主链 C=O···H–N 规则氢键</td><td>α 螺旋（3.6₁₃，n→n+4）；β 折叠（反平行更线性）</td><td>消除主链极性基团埋入疏水核心的脱水惩罚</td></tr>
+<tr><td><b>模体与结构域</b><small>Motif &amp; Domain</small></td><td>超二级紧密堆积与独立折叠核</td><td>EF 手（Ca²⁺）、HTH（DNA）、Rossmann（NAD⁺/NADP⁺）</td><td>进化中的模块化功能单元与独立折叠模块</td></tr>
+<tr><td><b>三级与四级结构</b><small>Tertiary / Quaternary</small></td><td>疏水效应主导，辅以盐桥、氢键、vdW</td><td>通过折叠漏斗与伴侣蛋白跨过动力学聚集陷阱</td><td>营造活性中心精确几何微环境与亚基协同变构</td></tr>
+</tbody></table></div>
+</section>
 <section class="next-step">
 <p class="eyebrow">RECALL BEFORE REVIEW</p>
 <h2>把两章连起来</h2>
 <p>从 His、Cys、Pro、Gly 四个侧链出发，分别说明它们如何影响电荷 / 催化、二硫键、肽链构象和折叠路径。</p>
 <a class="primary" href="recall.html">进入主动回忆 →</a>
 </section>
-<footer class="source">来源：第3章《蛋白质的结构》PPT；杨荣武《生物化学原理》第四版（按需核对与补充）。</footer>
+
 </main>
-<script src="script.js">
-</script>
+<script src="script.js"></script>
+<script src="biochem-labs.js"></script>
 </body>
 </html>

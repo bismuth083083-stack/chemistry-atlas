@@ -1,0 +1,632 @@
+{
+  "id": "BIOC-L18",
+  "title": "激素与信号转导",
+  "description": "对应第18章笔记的22题练习：RIA 测定、胞内 vs GPCR/RTK/NO/JAK-STAT 信号级联、细菌毒素机制与反馈整合。",
+  "subject": "biochemistry",
+  "chapter": "Chapter 18 · 激素与信号转导",
+  "version": "1.0.0",
+  "totalPoints": 28,
+  "selection": {
+    "mode": "fixed"
+  },
+  "sources": [
+    {
+      "title": "激素与信号转导 · Chemistry Atlas 笔记",
+      "url": "https://biochem.chemistryatlas.xyz/chapter-18.html",
+      "role": "章节知识体系"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "type": "single-choice",
+      "question": "用于精准定量皮克（pg）级极微量血浆激素浓度的“放射免疫分析（RIA）”原理基于？",
+      "points": 1,
+      "explanation": "未标记激素含量越高，挤落越多放射性标记激素，结合态/游离态比值依标准曲线下降。",
+      "difficulty": "easy",
+      "tags": [
+        "RIA定量"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "质谱直接称量激素绝对质量"
+        },
+        {
+          "id": "B",
+          "text": "未标记待测激素与恒定放射性标记标准激素竞争结合有限量高特异性抗体"
+        },
+        {
+          "id": "C",
+          "text": "抗体直接催化激素水解发光"
+        },
+        {
+          "id": "D",
+          "text": "激素必须先共价连接到琼脂糖凝胶上"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q002",
+      "type": "single-choice",
+      "question": "比较脂溶性（甾体/甲状腺素）与水溶性（多肽/儿茶酚胺）激素在体内的动力学特征，下列哪项叙述正确？",
+      "points": 1,
+      "explanation": "疏水激素靠结合蛋白避开肾滤过与降解而长寿，且主要借核受体直接控制转录。",
+      "difficulty": "easy",
+      "tags": [
+        "激素比较"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "脂溶性激素半衰期极短，仅数分钟"
+        },
+        {
+          "id": "B",
+          "text": "脂溶性激素在血液中通常依赖专属结合蛋白运载、半衰期长达数小时至数天，多通过胞内受体缓慢改写基因转录"
+        },
+        {
+          "id": "C",
+          "text": "水溶性激素总能顺畅自由扩散穿越质膜结合细胞核内受体"
+        },
+        {
+          "id": "D",
+          "text": "所有肽类激素从不预先贮存分泌囊泡中"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q003",
+      "type": "single-choice",
+      "question": "具有典型“七次跨膜 α 螺旋（7TM）”拓扑、人类基因组第四大超家族且包揽临床约 40% 现代药物靶点的受体是？",
+      "points": 1,
+      "explanation": "GPCR 连接海量胞外信号至异三聚体 G 蛋白。",
+      "difficulty": "easy",
+      "tags": [
+        "GPCR"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "离子通道型受体"
+        },
+        {
+          "id": "B",
+          "text": "G 蛋白偶联受体（GPCR）"
+        },
+        {
+          "id": "C",
+          "text": "受体酪氨酸激酶（RTK）"
+        },
+        {
+          "id": "D",
+          "text": "胞质核受体"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q004",
+      "type": "single-choice",
+      "question": "异三聚体 G 蛋白分子中，激活配体-GPCR 扮演着哪一角色促进“OFF”切换为“ON”？",
+      "points": 1,
+      "explanation": "兴奋态 GPCR 撬开 Gα 口袋踢走 GDP，由于胞内 [GTP]≫[GDP] 随即顺势卡入激活 Gα·GTP。",
+      "difficulty": "medium",
+      "tags": [
+        "G蛋白循环"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "GTPase 激活蛋白（GAP）"
+        },
+        {
+          "id": "B",
+          "text": "鸟苷酸交换因子（GEF），促使 Gα 释放 GDP 并结合胞内 GTP"
+        },
+        {
+          "id": "C",
+          "text": "蛋白磷酸酶"
+        },
+        {
+          "id": "D",
+          "text": "腺苷酸环化酶抑制剂"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q005",
+      "type": "single-choice",
+      "question": "cAMP 分子是如何把无活性的蛋白激酶 A 四聚体（PKA R₂C₂）瞬间打开释放活性的？",
+      "points": 1,
+      "explanation": "R 亚基依靠一段 Arg-Arg-Gly-Ala-Ile 假底物序列封锁 C 亚基，结合 cAMP 后脱扣释放。",
+      "difficulty": "medium",
+      "tags": [
+        "PKA系统"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "cAMP 磷酸化催化亚基 C"
+        },
+        {
+          "id": "B",
+          "text": "4 分子 cAMP 结合调节亚基 R₂ 引起变构，把插入 C 亚基活性沟的假底物环拔出，放出游离活性 C 亚基"
+        },
+        {
+          "id": "C",
+          "text": "cAMP 水解破坏 C 亚基肽链"
+        },
+        {
+          "id": "D",
+          "text": "PKA 发生细胞核内吞"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q006",
+      "type": "single-choice",
+      "question": "霍乱毒素引起爆发性水泻的根本分子开关故障在于它对 Gαs 蛋白催化了哪一种不可逆共价修饰？",
+      "points": 1,
+      "explanation": "永久锁死激活态 Gαs → 连续爆产 cAMP → 肠道离子水分疯狂泵出。",
+      "difficulty": "medium",
+      "tags": [
+        "细菌毒素"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "在 C 端 Cys 上甲基化锁死失活"
+        },
+        {
+          "id": "B",
+          "text": "在 Gαs 的精氨酸（Arg）残基上发生 ADP-核糖基化，彻底丧失内源 GTPase 水解能力而永久卡死在激活态"
+        },
+        {
+          "id": "C",
+          "text": "切除了 7TM 受体的跨膜螺旋"
+        },
+        {
+          "id": "D",
+          "text": "直接磷酸化关闭 CFTR 通道"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q007",
+      "type": "single-choice",
+      "question": "百日咳毒素与霍乱毒素截然相反，它修饰哪类 G 蛋白从而锁死通路阻断响应？",
+      "points": 1,
+      "explanation": "失去 Cys 偶联功能的 Gi/Gt 无法接受 GPCR 的 GEF 唤醒指令。",
+      "difficulty": "medium",
+      "tags": [
+        "细菌毒素"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "ADP-核糖基化 Gαi/Go/Gt 的 C 端半胱氨酸（Cys），切断与受体交互并将其锁死在 GDP 无活性态"
+        },
+        {
+          "id": "B",
+          "text": "永久激活 Gs"
+        },
+        {
+          "id": "C",
+          "text": "抑制 PKA 催化亚基"
+        },
+        {
+          "id": "D",
+          "text": "直接裂解磷脂 PIP₂"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "q008",
+      "type": "single-choice",
+      "question": "常喝咖啡和浓茶能够消除困倦并放大心脑肾上腺素效应，因为咖啡因在分子层面抑制了？",
+      "points": 1,
+      "explanation": "减缓 cAMP 灭活降解使其高浓度信号留存更久。",
+      "difficulty": "easy",
+      "tags": [
+        "PDE抑制剂"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "腺苷酸环化酶 (AC)"
+        },
+        {
+          "id": "B",
+          "text": "水解降解 cAMP 为 5′-AMP 的磷酸二酯酶（PDE）"
+        },
+        {
+          "id": "C",
+          "text": "蛋白激酶 A (PKA)"
+        },
+        {
+          "id": "D",
+          "text": "G 蛋白的 GTP 结合能力"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q009",
+      "type": "single-choice",
+      "question": "磷脂酶 C-β（PLC-β）被激活型 Gq 水解质膜磷脂 PIP₂ 后同时释放出哪两位截然不同定位的第二信使？",
+      "points": 1,
+      "explanation": "IP₃ 与 DAG 协同放大钙离子与蛋白激酶 C 双臂反应。",
+      "difficulty": "easy",
+      "tags": [
+        "PI系统"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "cAMP 与 cGMP"
+        },
+        {
+          "id": "B",
+          "text": "水溶性的 IP₃（奔向内质网促释放 Ca²⁺）与膜留存疏水的 DAG（协同激活 PKC）"
+        },
+        {
+          "id": "C",
+          "text": "NO 与花生四烯酸"
+        },
+        {
+          "id": "D",
+          "text": "ATP 与 AMP"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q010",
+      "type": "single-choice",
+      "question": "临床利用锂离子（Li⁺）治疗躁狂症及双相情感障碍，在信号转导生化层面上它阻断了哪一个关键再生步骤？",
+      "points": 2,
+      "explanation": "卡断肌醇再循环使神经元过度亢奋消耗的 PIP₂ 信号池逐渐枯竭平复。",
+      "difficulty": "hard",
+      "tags": [
+        "PI系统"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "直接阻断 Na⁺ 通道"
+        },
+        {
+          "id": "B",
+          "text": "抑制肌醇单磷酸酶，从而卡死 IP₃ → 游离肌醇 → PIP₂ 的膜前体再生循环"
+        },
+        {
+          "id": "C",
+          "text": "刺激腺苷酸环化酶"
+        },
+        {
+          "id": "D",
+          "text": "抑制一氧化氮合酶"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q011",
+      "type": "single-choice",
+      "question": "当一束光子撞击视网膜视杆细胞引起暗电流熄灭和神经感知时，细胞内部顺次发生的物理化学翻转是？",
+      "points": 2,
+      "explanation": "视觉依赖暗电流基础与光致 [cGMP] 陡降引发超级敏捷的“超极化”信号输出。",
+      "difficulty": "hard",
+      "tags": [
+        "视觉转导"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "全反式视黄醛→11-顺，cGMP 暴增打开 Na⁺ 通道去极化"
+        },
+        {
+          "id": "B",
+          "text": "11-顺视黄醛→全反式异构；激活 Gt 与 cGMP-PDE 迅速降解耗空 cGMP，Na⁺/Ca²⁺ 通道啪地关闭导致膜超极化"
+        },
+        {
+          "id": "C",
+          "text": "Golf 激活腺苷酸环化酶开启 Cl⁻ 通道"
+        },
+        {
+          "id": "D",
+          "text": "Ca²⁺ 大量涌入触发肌肉收缩"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q012",
+      "type": "single-choice",
+      "question": "血管内皮释放的强效局部舒张信使一氧化氮（NO）是由一氧化氮合酶（NOS）以哪一种氨基酸为原料催化生成，且为何西地那非（Viagra）能强力辅助血管持续扩张？",
+      "points": 1,
+      "explanation": "NOS 转化 Arg → Citrulline + NO；NO 促 sGC 产 cGMP 舒张肌纤维；西地那非守住 cGMP 不被 PDE5 水解。",
+      "difficulty": "medium",
+      "tags": [
+        "NO与cGMP"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "由甘氨酸生成；西地那非激活 AC"
+        },
+        {
+          "id": "B",
+          "text": "由 L-精氨酸氧化生成，NO 扩散进平滑肌激活可溶性 GC 产 cGMP；西地那非专一抑制降解 cGMP 的 PDE5"
+        },
+        {
+          "id": "C",
+          "text": "由色氨酸脱羧生成；西地那非阻断 Ca²⁺ 泵"
+        },
+        {
+          "id": "D",
+          "text": "由谷氨酸生成；西地那非是 NO 前药"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q013",
+      "type": "single-choice",
+      "question": "表皮生长因子（EGF）与其单次跨膜 RTK 受体结合并引爆细胞分裂转录程序的正宗分子排序是？",
+      "points": 1,
+      "explanation": "Grb2 把 pTyr 对接给 Ras-GEF (SOS)，点燃三层激酶瀑布。",
+      "difficulty": "medium",
+      "tags": [
+        "RTK-MAPK"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "GPCR → Gs → PKA → CREB"
+        },
+        {
+          "id": "B",
+          "text": "受体二聚化并交叉自磷酸化 pTyr → 招募接头 Grb2(SH2/SH3) + SOS → 激活 Ras·GTP → Raf → MEK → MAPK 入核磷酸化 Fos/Jun"
+        },
+        {
+          "id": "C",
+          "text": "JAK1 → STAT 二聚体直入细胞核"
+        },
+        {
+          "id": "D",
+          "text": "PLC-β → IP₃ → PKC"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q014",
+      "type": "single-choice",
+      "question": "胰岛素与肌肉脂肪细胞受体结合后快速降低血糖的关键一条信号分支路径（促使葡萄糖转运蛋白 GLUT4 上质膜）是？",
+      "points": 1,
+      "explanation": "胰岛素经 IRS–PI3K–PKB 分支直接控制囊泡运输上膜摄糖兼促糖原合酶脱磷激活。",
+      "difficulty": "medium",
+      "tags": [
+        "胰岛素信号"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "胰岛素 → 受体进入核结合 HRE"
+        },
+        {
+          "id": "B",
+          "text": "受体自磷酸化招募 IRS → 激活 PI3K → PDK1 → PKB (Akt) → 驱动含 GLUT4 囊泡融合上膜"
+        },
+        {
+          "id": "C",
+          "text": "Gs → AC → cAMP 加速糖原分解"
+        },
+        {
+          "id": "D",
+          "text": "NOS → NO → 血管收缩"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q015",
+      "type": "single-choice",
+      "question": "为什么细胞因子（如瘦素 Leptin、干扰素）受体既不跨 7 次膜也不自带激酶活性结构域，却依然极速把胞外命令送入细胞核？",
+      "points": 1,
+      "explanation": "JAK–STAT 通路越过了所有小分子第二信使与多层激酶放大级联，一步极简入核。",
+      "difficulty": "medium",
+      "tags": [
+        "JAK-STAT"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "它直接从质膜裂解下来游进细胞核"
+        },
+        {
+          "id": "B",
+          "text": "结合配体诱发受体二聚化令预先挂靠在胞内的 JAK1/JAK2 激酶互磷活化，随即招募磷酸化 STAT 二聚化直接充当核转录因子"
+        },
+        {
+          "id": "C",
+          "text": "释放 IP₃ 打开内质网"
+        },
+        {
+          "id": "D",
+          "text": "靠 Ca²⁺ 钙调蛋白磷酸化组蛋白"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q016",
+      "type": "multiple-choice",
+      "question": "下列关于胞内脂溶性激素受体及信号通路的正确表述有？",
+      "points": 2,
+      "explanation": "核受体超家族成员共用模块化锌指与配体域逻辑统筹长期基因表达。",
+      "difficulty": "easy",
+      "tags": [
+        "胞内受体"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "未结合激素前，胞质型核受体常与 HSP90/HSP70 等热休克伴侣蛋白组装以遮蔽核定位信号"
+        },
+        {
+          "id": "B",
+          "text": "DNA 结合结构域依赖保守的双锌指（Zinc-finger）模体辨识靶基因 HRE 序列"
+        },
+        {
+          "id": "C",
+          "text": "结合 HRE 后可招募组蛋白乙酰转移酶（HAT）疏松染色质激活转录"
+        },
+        {
+          "id": "D",
+          "text": "糖皮质激素和甲状腺素由于通过转录调控，作用起效通常比肾上腺素慢但维持极久"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "q017",
+      "type": "multiple-choice",
+      "question": "钙调蛋白（Calmodulin, CaM）在 Gq/Ca²⁺ 信号级联中发挥核心信号桥梁的作用特征有？",
+      "points": 2,
+      "explanation": "CaM 是绝大多数真核细胞广泛通用的 Ca²⁺ 二手信号传感器。",
+      "difficulty": "medium",
+      "tags": [
+        "钙信号"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "是一条仅约 148 个氨基酸、耐热强酸且高度保守的泛在钙离子传感器"
+        },
+        {
+          "id": "B",
+          "text": "含有 4 个典型结合 Ca²⁺ 的 EF-手相（螺旋–环–螺旋）模体"
+        },
+        {
+          "id": "C",
+          "text": "自身虽无酶催化结构域，但与 Ca²⁺ 结合暴露疏水面后能直接激活 CaM 依赖性蛋白激酶及充当糖原磷酸化酶激酶 δ 亚基"
+        },
+        {
+          "id": "D",
+          "text": "仅在神经元内存在而平滑肌完全缺乏"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q018",
+      "type": "multiple-choice",
+      "question": "以下关于信号终止（Termination）与失敏机制保证细胞不至因持续过度刺激衰竭的做法有？",
+      "points": 2,
+      "explanation": "所有高质量信号网络在按下发射键同时早已设计完备多道撤火刹闸。",
+      "difficulty": "medium",
+      "tags": [
+        "信号终止"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Gα 内在 GTPase 将 GTP 水解还原 GDP，且受 RGS（GAP）极大提速"
+        },
+        {
+          "id": "B",
+          "text": "磷酸二酯酶（PDE）水解 cAMP/cGMP，磷蛋白磷酸酶去磷酸化还原靶酶"
+        },
+        {
+          "id": "C",
+          "text": "胞内 Ca²⁺-ATP 酶泵快速将钙离子抽回内质网腔或泵出胞外"
+        },
+        {
+          "id": "D",
+          "text": "受体磷酸化阻遏（如 GRK/β-arrestin 脱敏）及受体内吞下调数目"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "q019",
+      "type": "true-false",
+      "question": "在植物体和动物体内，“神经内分泌、旁分泌、自分泌”概念表明并非所有激素都必须历经血浆长距离运送才算行使激素信号职能。",
+      "points": 1,
+      "explanation": "现代宽泛定义将微摩尔以下非营养性细胞间化学调节信使皆纳入激素体系。",
+      "difficulty": "easy",
+      "tags": [
+        "激素定义"
+      ],
+      "answer": true
+    },
+    {
+      "id": "q020",
+      "type": "true-false",
+      "question": "临床上使用强不可水解的 GTP 类似物（如 GTPγS）注入实验细胞后，异三聚体 G 蛋白信号系统会立刻永久停机失灵。",
+      "points": 1,
+      "explanation": "恰恰相反，由于 GTPγS 不能被 GTPase 水解回到 GDP 关机态，它把效应系统强制锁死在长期开启的亢奋状态！",
+      "difficulty": "medium",
+      "tags": [
+        "G蛋白循环"
+      ],
+      "answer": false
+    },
+    {
+      "id": "q021",
+      "type": "fill-in-the-blank",
+      "question": "人体内若长期严重缺碘导致甲状腺素 T₃/T₄ 合成枯竭，失去对下丘脑与腺垂体的____反馈刹车，垂体分泌过量 TSH 不断催生滤泡细胞引起地方性甲状腺肿。",
+      "points": 1,
+      "explanation": "内分泌轴主要受长/短/超短负反馈严密平抑在稳态区间。",
+      "difficulty": "easy",
+      "tags": [
+        "内分泌反馈"
+      ],
+      "answer": "负",
+      "acceptableAnswers": [
+        "负",
+        "负反馈",
+        "negative"
+      ]
+    },
+    {
+      "id": "q022",
+      "type": "fill-in-the-blank",
+      "question": "在 RTK–Ras–MAPK 生长因子通路中，接头蛋白 Grb2 利用 ____ 结构域结合受体尾部的磷酸化酪氨酸（pTyr），并同时把鸟苷酸交换因子 SOS 牵引到质膜附近激活 Ras。",
+      "points": 2,
+      "explanation": "SH2 专认 pTyr 序列，SH3 专认 SOS 上富含 Pro 的模体，共同架桥完成时空招募。",
+      "difficulty": "hard",
+      "tags": [
+        "RTK通路"
+      ],
+      "answer": "SH2",
+      "acceptableAnswers": [
+        "SH2",
+        "SH2结构域"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,634 @@
+{
+  "id": "BIOC-L12",
+  "title": "核酶",
+  "description": "对应第12章笔记的22题练习：小核酶与大核酶分类、2′-OH vs 双金属水分子催化、RNA 世界假说及工程核酶。",
+  "subject": "biochemistry",
+  "chapter": "Chapter 12 · 核酶",
+  "version": "1.0.0",
+  "totalPoints": 29,
+  "selection": {
+    "mode": "fixed"
+  },
+  "sources": [
+    {
+      "title": "核酶 · Chemistry Atlas 笔记",
+      "url": "https://biochem.chemistryatlas.xyz/chapter-12.html",
+      "role": "章节知识体系"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "type": "single-choice",
+      "question": "下列属于“小核酶”（40–154 nt）的是？",
+      "points": 1,
+      "explanation": "小核酶包括锤头状、发夹状、HDV、VS 核酶与 GlmS 核开关。",
+      "difficulty": "easy",
+      "tags": [
+        "核酶分类"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "核糖体"
+        },
+        {
+          "id": "B",
+          "text": "剪接体"
+        },
+        {
+          "id": "C",
+          "text": "锤头状（hammerhead）核酶"
+        },
+        {
+          "id": "D",
+          "text": "I 组内含子"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "q002",
+      "type": "single-choice",
+      "question": "锤头状等四种典型小核酶在自我切割磷酸二酯键时，直接发动亲核进攻的基团是？",
+      "points": 1,
+      "explanation": "小核酶激活内部 2′-OH 攻击磷酸二酯键，生成 2′,3′-环磷酸和游离 5′-OH。",
+      "difficulty": "easy",
+      "tags": [
+        "小核酶机制"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "外部水分子"
+        },
+        {
+          "id": "B",
+          "text": "紧邻剪切点上游核苷酸的内部核糖 2′-OH"
+        },
+        {
+          "id": "C",
+          "text": "鸟苷辅助因子的 3′-OH"
+        },
+        {
+          "id": "D",
+          "text": "碱基上的氨基"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q003",
+      "type": "single-choice",
+      "question": "小核酶切割 RNA 磷酸二酯键后，5′ 端与 3′ 端产物各自带有的末端基团分别是？",
+      "points": 1,
+      "explanation": "注意与 RNase P 恰好相反：内部 2′-OH 亲核攻磷产生 2′,3′-环磷酸及游离 5′-OH。",
+      "difficulty": "medium",
+      "tags": [
+        "小核酶机制"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "5′片段带 3′-OH，3′片段带 5′-P"
+        },
+        {
+          "id": "B",
+          "text": "5′片段带 2′,3′-环磷酸二酯，3′片段带游离 5′-OH"
+        },
+        {
+          "id": "C",
+          "text": "两端皆带三磷酸"
+        },
+        {
+          "id": "D",
+          "text": "仅生成 3′-P"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q004",
+      "type": "single-choice",
+      "question": "下列哪种小核酶在体外最典型地可不依赖外源二价金属离子，而借助精微折叠的自身碱基完成广义酸碱催化？",
+      "points": 1,
+      "explanation": "除了发夹状核酶等少数外，绝大多数天然核酶严格依赖 Mg²⁺/Mn²⁺。",
+      "difficulty": "medium",
+      "tags": [
+        "核酶机制"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "锤头状核酶"
+        },
+        {
+          "id": "B",
+          "text": "发夹状（hairpin）核酶"
+        },
+        {
+          "id": "C",
+          "text": "I 组内含子"
+        },
+        {
+          "id": "D",
+          "text": "RNase P"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q005",
+      "type": "single-choice",
+      "question": "几乎存在于所有细胞、专门负责加工 tRNA 前体（pre-tRNA）5′ 前导序列的大核酶全酶是？",
+      "points": 1,
+      "explanation": "RNase P 含催化性 RNA 与辅助蛋白，体外高镁条件下纯 RNA 即可独自切割 pre-tRNA。",
+      "difficulty": "easy",
+      "tags": [
+        "RNase P"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "剪接体"
+        },
+        {
+          "id": "B",
+          "text": "核糖核酸酶 P（RNase P）"
+        },
+        {
+          "id": "C",
+          "text": "锤头状核酶"
+        },
+        {
+          "id": "D",
+          "text": "核酸外切酶 III"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q006",
+      "type": "single-choice",
+      "question": "RNase P 在切割 tRNA 前体磷酸二酯键时，最终产物的末端结构特征为？",
+      "points": 1,
+      "explanation": "RNase P 使用外部水分子作亲核试剂，故产生含 5′-磷酸的成熟 tRNA 和含 3′-OH 的前导序列。",
+      "difficulty": "medium",
+      "tags": [
+        "RNase P"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "2′,3′-环磷酸和 5′-OH"
+        },
+        {
+          "id": "B",
+          "text": "5′-磷酸和 3′-OH"
+        },
+        {
+          "id": "C",
+          "text": "5′-帽结构"
+        },
+        {
+          "id": "D",
+          "text": "腺苷酸化末端"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q007",
+      "type": "single-choice",
+      "question": "RNase P 活性中心直接驱动催化并激活水分子及稳定离去氧原子的化学核心依赖于？",
+      "points": 1,
+      "explanation": "双 Mg²⁺ 体系：一个激活亲核水/OH⁻，另一个稳定五价磷过渡态与离去 3′-O。",
+      "difficulty": "medium",
+      "tags": [
+        "双金属催化"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Ser–His–Asp 催化三联体"
+        },
+        {
+          "id": "B",
+          "text": "两个精确定位的 Mg²⁺ 双金属离子催化机制"
+        },
+        {
+          "id": "C",
+          "text": "血红素 Fe²⁺"
+        },
+        {
+          "id": "D",
+          "text": "NAD⁺ 氢负离子转移"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q008",
+      "type": "single-choice",
+      "question": "核糖体（Ribosome）在翻译过程中被归类为大核酶，它真正由 rRNA 催化完成的核心反应是？",
+      "points": 1,
+      "explanation": "高分辨晶体结构证明核糖体肽酰转移酶中心周围全由 rRNA 筑成，蛋白仅居外围起支架作用。",
+      "difficulty": "easy",
+      "tags": [
+        "大核酶"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "tRNA 5′ 端剪切"
+        },
+        {
+          "id": "B",
+          "text": "肽键形成（转肽反应）"
+        },
+        {
+          "id": "C",
+          "text": "DNA 解链"
+        },
+        {
+          "id": "D",
+          "text": "磷酸戊糖异构"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q009",
+      "type": "single-choice",
+      "question": "为什么天然核酶所催化的化学反应远不如蛋白酶丰富多彩，且往往高度依赖 Mg²⁺？",
+      "points": 1,
+      "explanation": "A/C/G/U 碱基缺少像组氨酸咪唑那样完美的生理 pH 质子中继器，因此须引入二价金属离子辅佐。",
+      "difficulty": "medium",
+      "tags": [
+        "化学比较"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "RNA 无法折叠成三维结构"
+        },
+        {
+          "id": "B",
+          "text": "四种核苷酸侧链碱基在中性 pH 下几乎无近似 7 的 pKa 基团，难以高效担任广义酸碱催化"
+        },
+        {
+          "id": "C",
+          "text": "RNA 比蛋白质更容易热变性"
+        },
+        {
+          "id": "D",
+          "text": "RNA 骨架不带电"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q010",
+      "type": "single-choice",
+      "question": "在植物卫星 RNA 的“滚环复制”周期中，小核酶扮演的关键生物学角色是？",
+      "points": 1,
+      "explanation": "滚环复制产生多拷贝线性前体，内含锤头/发夹序列自折叠完成单位切割。",
+      "difficulty": "medium",
+      "tags": [
+        "病毒复制"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "合成 DNA 引物"
+        },
+        {
+          "id": "B",
+          "text": "将连续滚环转录出的串联多聚体长链 RNA 定点自我剪切并成环为成熟单体"
+        },
+        {
+          "id": "C",
+          "text": "翻译外壳蛋白"
+        },
+        {
+          "id": "D",
+          "text": "降解宿主 mRNA"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q011",
+      "type": "single-choice",
+      "question": "关于海栖热袍菌 RNase P 复合体三维结构中的 S-结构域与 C-结构域分工，下列正确的是？",
+      "points": 2,
+      "explanation": "S（Specificity）域决定底物尺码与识别，C（Catalytic）域承担双镁催化。",
+      "difficulty": "hard",
+      "tags": [
+        "RNase P"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "S-结构域负责催化反应，C-结构域负责结合细胞膜"
+        },
+        {
+          "id": "B",
+          "text": "S-结构域特异识别结合 tRNA 的 TψC 环等结构，C-结构域构成双金属活性催化中心"
+        },
+        {
+          "id": "C",
+          "text": "两者全由蛋白质构成"
+        },
+        {
+          "id": "D",
+          "text": "C-结构域不含任何 Mg²⁺"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q012",
+      "type": "single-choice",
+      "question": "将天然顺式自切割锤头核酶改造成可靶向抗 HIV（如剪切 CXCR4 mRNA）的基因治疗工具，关键在于？",
+      "points": 1,
+      "explanation": "通过碱基配对设计反式识别臂即可使原本自切的单周转 RNA 转变为定向基因剪刀。",
+      "difficulty": "medium",
+      "tags": [
+        "核酶应用"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "把核酶蛋白化"
+        },
+        {
+          "id": "B",
+          "text": "保留催化核心，将两端结合臂设计为与靶 mRNA（含 GUC 位点）互补，转化为反式切割酶"
+        },
+        {
+          "id": "C",
+          "text": "删除全部茎环结构"
+        },
+        {
+          "id": "D",
+          "text": "引入逆转录酶活性"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q013",
+      "type": "single-choice",
+      "question": "下列哪项“不是”支持“RNA 世界（RNA world）”假说的演化证据？",
+      "points": 1,
+      "explanation": "现代细胞遗传物质已被化学更稳定的双链 DNA 接管。",
+      "difficulty": "easy",
+      "tags": [
+        "RNA世界"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "现存核酶证实 RNA 既能储信息又能催化反应"
+        },
+        {
+          "id": "B",
+          "text": "生物合成核苷酸时，先合成核糖核苷酸（NDP），再还原为脱氧核糖核苷酸（dNDP）"
+        },
+        {
+          "id": "C",
+          "text": "许多核心蛋白酶的辅酶（如 FAD、NAD⁺、CoA）均残留腺苷（AMP）分子把手"
+        },
+        {
+          "id": "D",
+          "text": "现今地球上所有细胞的染色体主要以双链 RNA 储存遗传信息"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "q014",
+      "type": "single-choice",
+      "question": "大肠杆菌细胞先合成尿嘧啶（U）核苷酸，再经胸苷酸合酶转化为胸腺嘧啶（T）脱氧核苷酸，这一代谢顺序支持？",
+      "points": 1,
+      "explanation": "RNA 独有元件 U 和核糖全部位于生物合成上游，DNA 特有元件 dT 则是后续演化改装产物。",
+      "difficulty": "medium",
+      "tags": [
+        "RNA世界"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "蛋白质优先于核酸起源"
+        },
+        {
+          "id": "B",
+          "text": "RNA 代谢路径古老于 DNA"
+        },
+        {
+          "id": "C",
+          "text": "DNA 是最原始的催化剂"
+        },
+        {
+          "id": "D",
+          "text": "病毒起源早于一切化学进化"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q015",
+      "type": "single-choice",
+      "question": "小核酶利用内部 2′-OH 进攻磷酸二酯键的磷原子时，形成的短寿命高能过渡态具有什么配位几何，结果磷原子发生什么变化？",
+      "points": 2,
+      "explanation": "典型的 SN2(P) 在线背面亲核取代经过五价磷过渡态导致磷手性翻转。",
+      "difficulty": "hard",
+      "tags": [
+        "小核酶机制"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "四面体过渡态，构型保持"
+        },
+        {
+          "id": "B",
+          "text": "五价三角双锥过渡态，磷原子立体化学构型发生翻转"
+        },
+        {
+          "id": "C",
+          "text": "平面三角形碳正离子"
+        },
+        {
+          "id": "D",
+          "text": "自由基中间体"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q016",
+      "type": "multiple-choice",
+      "question": "核酶与蛋白质酶共同遵循下列哪些催化基本规律？",
+      "points": 2,
+      "explanation": "尽管化学材质不同，核酶与蛋白酶遵守同一套催化剂热力学与动力学公理。",
+      "difficulty": "easy",
+      "tags": [
+        "共性规律"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "显著降低活化能，加快到达平衡速率但不改变平衡常数"
+        },
+        {
+          "id": "B",
+          "text": "活性依赖于精确折叠的三维空间构象"
+        },
+        {
+          "id": "C",
+          "text": "可结合辅助因子（尤其是二价金属离子或小分子配体）"
+        },
+        {
+          "id": "D",
+          "text": "催化反应受到温度、pH 影响并可被调节/抑制"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "q017",
+      "type": "multiple-choice",
+      "question": "下列属于“大核酶”成员的有？",
+      "points": 2,
+      "explanation": "这四者链长数百至数千核苷酸，且是细胞核心 RNA 加工与蛋白合成机器。",
+      "difficulty": "easy",
+      "tags": [
+        "核酶分类"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "第一类（I 组）自我剪接内含子"
+        },
+        {
+          "id": "B",
+          "text": "真核生物细胞核剪接体（Spliceosome）"
+        },
+        {
+          "id": "C",
+          "text": "核糖核酸酶 P（RNase P）"
+        },
+        {
+          "id": "D",
+          "text": "核糖体（Ribosome）"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "q018",
+      "type": "multiple-choice",
+      "question": "下列关于 RNase P 双金属离子催化机理中两个 Mg²⁺ 分工的叙述正确的有？",
+      "points": 2,
+      "explanation": "Mg²⁺ 通过非共价配位完成催化与电荷屏蔽。",
+      "difficulty": "hard",
+      "tags": [
+        "双金属催化"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "一个 Mg²⁺ 激活充当亲核试剂的水分子羟基促进对磷的攻击"
+        },
+        {
+          "id": "B",
+          "text": "另一个 Mg²⁺ 配位水分子协助向离去的 3′-切割氧原子传递质子促使其脱落"
+        },
+        {
+          "id": "C",
+          "text": "两个 Mg²⁺ 均协同稳定五价磷过渡态负电荷"
+        },
+        {
+          "id": "D",
+          "text": "两个 Mg²⁺ 共价取代了核糖骨架上的磷酸根"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q019",
+      "type": "true-false",
+      "question": "大核酶与蛋白酶复合物——RNase P 在高盐体外条件下仅靠单独的蛋白质亚基即可独立切割 pre-tRNA。",
+      "points": 1,
+      "explanation": "真正承担催化核心的是其中的 RNA 亚基而非蛋白质亚基。",
+      "difficulty": "easy",
+      "tags": [
+        "RNase P"
+      ],
+      "answer": false
+    },
+    {
+      "id": "q020",
+      "type": "true-false",
+      "question": "所有天然小核酶都催化磷酸二酯键的断裂且产物必定带有 5′-磷酸与 3′-OH。",
+      "points": 1,
+      "explanation": "大多数小核酶利用自身 2′-OH 转酯，产物恒为 2′,3′-环磷酸与 5′-OH。",
+      "difficulty": "medium",
+      "tags": [
+        "小核酶机制"
+      ],
+      "answer": false
+    },
+    {
+      "id": "q021",
+      "type": "fill-in-the-blank",
+      "question": "在核糖体和剪接体等大型核糖核蛋白复合体中，真正执行催化磷酸转移或转肽化学步骤的分子成分是____。",
+      "points": 2,
+      "explanation": "它们都属于核糖核蛋白大核酶，核心催化中心由 RNA 组成。",
+      "difficulty": "medium",
+      "tags": [
+        "大核酶"
+      ],
+      "answer": "RNA",
+      "acceptableAnswers": [
+        "RNA",
+        "rRNA/snRNA",
+        "核糖核酸"
+      ]
+    },
+    {
+      "id": "q022",
+      "type": "fill-in-the-blank",
+      "question": "为弥补核酸碱基在生理 pH 下缺乏有效质子传递残基的缺陷，几乎所有天然核酶都绝对需要二价金属离子____或 Mn²⁺ 协同催化。",
+      "points": 2,
+      "explanation": "水合 Mg²⁺ 既屏蔽骨架负电帮助折叠，又在活性中心担当 Lewis 酸与双金属催化。",
+      "difficulty": "hard",
+      "tags": [
+        "核酶机制"
+      ],
+      "answer": "Mg2+",
+      "acceptableAnswers": [
+        "Mg2+",
+        "Mg²⁺",
+        "镁离子",
+        "Mg"
+      ]
+    }
+  ]
+}

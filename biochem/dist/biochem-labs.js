@@ -1,0 +1,419 @@
+/* Interactive labs for Chemistry Atlas Biochemistry */
+(function () {
+  function el(tag, attrs, html) {
+    const n = document.createElement(tag);
+    if (attrs) Object.entries(attrs).forEach(([k, v]) => (k === 'class' ? (n.className = v) : n.setAttribute(k, v)));
+    if (html !== undefined) n.innerHTML = html;
+    return n;
+  }
+
+  // 1. Chapter 02: Amino Acid Titration & pI Simulator
+  function mountAATitration(host) {
+    const AA_DATA = {
+      Gly: { name: '甘氨酸 Gly', pka1: 2.34, pka2: 9.60, pkr: null, type: 'neutral', note: '无手性中心；无可电离侧链，pI = (2.34 + 9.60)/2 = 5.97。' },
+      Ala: { name: '丙氨酸 Ala', pka1: 2.34, pka2: 9.69, pkr: null, type: 'neutral', note: '中性非极性侧链；等电点 pI = 6.02，生理 pH 7.4 时净电荷接近 0。' },
+      Cys: { name: '半胱氨酸 Cys', pka1: 1.96, pka2: 10.28, pkr: 8.18, type: 'acid', note: '巯基 pKa≈8.18，低于 α-NH₃⁺；等电点夹在中性两性离子两侧（pKa1 与 pKaR）：pI = 5.07。' },
+      Tyr: { name: '酪氨酸 Tyr', pka1: 2.20, pka2: 9.11, pkr: 10.07, type: 'acid', note: '酚羟基 pKa≈10.07 高于 α-NH₃⁺；生理 pH 下仍保持质子化，pI = (2.20+9.11)/2 = 5.66。' },
+      Asp: { name: '天冬氨酸 Asp', pka1: 1.88, pka2: 9.60, pkr: 3.65, type: 'acid', note: '两个羧基夹住净电荷 0 的单阴-两性态：pI = (1.88 + 3.65)/2 = 2.77，pH 7 时带 -1 电荷。' },
+      Glu: { name: '谷氨酸 Glu', pka1: 2.19, pka2: 9.67, pkr: 4.25, type: 'acid', note: '侧链 γ-羧基比 Asp 多一个 –CH₂–，去质子化稍弱（pKaR 4.25），pI = 3.22。' },
+      His: { name: '组氨酸 His', pka1: 1.82, pka2: 9.17, pkr: 6.00, type: 'base', note: '咪唑环 pKaR = 6.00 最接近生理 pH，可在 pH 6–7.4 之间快速在 +1 与 0 之间切换，充当质子中继。' },
+      Lys: { name: '赖氨酸 Lys', pka1: 2.18, pka2: 8.95, pkr: 10.53, type: 'base', note: 'ε-氨基（pKaR 10.53）与 α-氨基（8.95）夹住净电荷 0 状态：pI = (8.95 + 10.53)/2 = 9.74。' },
+      Arg: { name: '精氨酸 Arg', pka1: 2.17, pka2: 9.04, pkr: 12.48, type: 'base', note: '胍基（pKaR 12.48）共轭稳定，几乎在一切生理条件下都稳定带 +1 电荷，pI = 10.76。' }
+    };
+    function netZ(aa, pH) {
+      const f1 = 1 / (1 + Math.pow(10, pH - aa.pka1)); // fraction protonated COOH (0 vs -1) -> - (1 - f1)
+      const f2 = 1 / (1 + Math.pow(10, pH - aa.pka2)); // fraction NH3+ (+1)
+      let z = -(1 - f1) + f2;
+      if (aa.pkr !== null) {
+        const fr = 1 / (1 + Math.pow(10, pH - aa.pkr));
+        z += aa.type === 'acid' ? -(1 - fr) : fr;
+      }
+      return z;
+    }
+    function calcPI(aa) {
+      if (aa.pkr === null) return (aa.pka1 + aa.pka2) / 2;
+      if (aa.type === 'acid') return (Math.min(aa.pka1, aa.pka2, aa.pkr) + [aa.pka1, aa.pka2, aa.pkr].sort((a, b) => a - b)[1]) / 2;
+      const s = [aa.pka1, aa.pka2, aa.pkr].sort((a, b) => a - b);
+      return (s[1] + s[2]) / 2;
+    }
+    host.innerHTML = `<div class="lab-head"><h3>交互滴定台：氨基酸 pKa、净电荷与等电点 pI</h3><span>HENDERSON–HASSELBALCH</span></div>
+      <div class="lab-controls">
+        <div class="lab-ctrl"><label>选择氨基酸</label><select data-aa>${Object.entries(AA_DATA).map(([k, v]) => `<option value="${k}" ${k === 'His' ? 'selected' : ''}>${v.name}</option>`).join('')}</select></div>
+        <div class="lab-ctrl"><label>溶液 pH <b data-ph-val>7.0</b></label><input type="range" min="0" max="14" step="0.1" value="7.0" data-ph></div>
+      </div>
+      <div class="lab-readout" data-out></div>
+      <div class="lab-svg-wrap" data-svg></div>
+      <div class="lab-note" data-note></div>`;
+    const sel = host.querySelector('[data-aa]');
+    const rng = host.querySelector('[data-ph]');
+    const phVal = host.querySelector('[data-ph-val]');
+    const out = host.querySelector('[data-out]');
+    const svgWrap = host.querySelector('[data-svg]');
+    const noteEl = host.querySelector('[data-note]');
+    function draw() {
+      const aa = AA_DATA[sel.value];
+      const pH = parseFloat(rng.value);
+      phVal.textContent = pH.toFixed(1);
+      const z = netZ(aa, pH);
+      const pI = calcPI(aa);
+      const mig = Math.abs(z) < 0.05 ? '静止 (≈ pI)' : (z > 0 ? '向负极 (Cathode −)' : '向正极 (Anode +)');
+      out.innerHTML = `
+        <div class="lab-stat"><small>等电点 pI</small><strong>${pI.toFixed(2)}</strong></div>
+        <div class="lab-stat"><small>净电荷 Z(pH)</small><strong>${z >= 0 ? '+' : ''}${z.toFixed(2)}</strong></div>
+        <div class="lab-stat"><small>电场迁移方向</small><strong>${mig}</strong></div>
+        <div class="lab-stat"><small>pKa 集合</small><strong>${aa.pka1} / ${aa.pka2}${aa.pkr !== null ? ' / R:' + aa.pkr : ''}</strong></div>`;
+      noteEl.textContent = aa.note;
+      const W = 560, H = 200, px = 46, py = 20, pw = 490, ph = 150;
+      const pts = [];
+      for (let x = 0; x <= 14.01; x += 0.25) {
+        const zz = netZ(aa, x);
+        const sx = px + (x / 14) * pw;
+        const sy = py + ((2 - zz) / 4) * ph;
+        pts.push(`${sx.toFixed(1)},${sy.toFixed(1)}`);
+      }
+      const cx = px + (pH / 14) * pw;
+      const cy = py + ((2 - z) / 4) * ph;
+      const ix = px + (pI / 14) * pw;
+      const y0 = py + (2 / 4) * ph;
+      svgWrap.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg">
+        <rect x="0" y="0" width="${W}" height="${H}" fill="#fff"/>
+        <line x1="${px}" y1="${y0}" x2="${px + pw}" y2="${y0}" stroke="#cbd5e1" stroke-dasharray="4 3"/>
+        <line x1="${px}" y1="${py}" x2="${px}" y2="${py + ph}" stroke="#475569" stroke-width="1.4"/>
+        <line x1="${px}" y1="${py + ph}" x2="${px + pw}" y2="${py + ph}" stroke="#475569" stroke-width="1.4"/>
+        <polyline fill="none" stroke="#1d4ed8" stroke-width="2.6" points="${pts.join(' ')}"/>
+        <circle cx="${ix.toFixed(1)}" cy="${y0.toFixed(1)}" r="4.5" fill="#16a34a"/>
+        <text x="${ix.toFixed(1)}" y="${(y0 - 10).toFixed(1)}" font-size="11" fill="#15803d" text-anchor="middle">pI=${pI.toFixed(2)}</text>
+        <circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="6" fill="#d97706" stroke="#fff" stroke-width="1.5"/>
+        <text x="${cx.toFixed(1)}" y="${Math.max(14, cy - 10).toFixed(1)}" font-size="11" font-weight="bold" fill="#b45309" text-anchor="middle">Z=${z >= 0 ? '+' : ''}${z.toFixed(2)}</text>
+        <text x="12" y="${py + 10}" font-size="11" fill="#475569">+2</text>
+        <text x="12" y="${y0 + 4}" font-size="11" fill="#475569">0</text>
+        <text x="12" y="${py + ph}" font-size="11" fill="#475569">-2</text>
+        ${[0, 2, 4, 6, 7, 8, 10, 12, 14].map(t => `<text x="${(px + (t / 14) * pw).toFixed(1)}" y="${H - 8}" font-size="10" fill="#475569" text-anchor="middle">${t}</text>`).join('')}
+        <text x="${px + pw / 2}" y="${H - 22}" font-size="10" fill="#64748b" text-anchor="middle">溶液 pH</text>
+      </svg>`;
+    }
+    sel.addEventListener('change', draw);
+    rng.addEventListener('input', draw);
+    draw();
+  }
+
+  // 2. Chapter 04: Myoglobin vs Hemoglobin O2 Binding + Bohr & 2,3-BPG
+  function mountHbOxygen(host) {
+    host.innerHTML = `<div class="lab-head"><h3>交互氧合实验室：Mb 与 Hb 的协同效应、Bohr 效应及 2,3-BPG 调节</h3><span>HILL &amp; ALLOSTERIC SHIFT</span></div>
+      <div class="lab-controls">
+        <div class="lab-ctrl"><label>组织 pH（Bohr 效应）<b data-vph>7.4</b></label><input type="range" min="6.8" max="7.6" step="0.1" value="7.4" data-ph></div>
+        <div class="lab-ctrl"><label>红细胞 2,3-BPG (mmol/L) <b data-vbpg>5.0</b></label><input type="range" min="0" max="10" step="0.5" value="5.0" data-bpg></div>
+        <div class="lab-ctrl"><label>Hb 协同系数 n_H <b data-vnh>2.8</b></label><input type="range" min="1.0" max="3.4" step="0.2" value="2.8" data-nh></div>
+      </div>
+      <div class="lab-readout" data-out></div>
+      <div class="lab-svg-wrap" data-svg></div>
+      <div class="lab-note" data-note></div>`;
+    const rPh = host.querySelector('[data-ph]');
+    const rBpg = host.querySelector('[data-bpg]');
+    const rNh = host.querySelector('[data-nh]');
+    function draw() {
+      const pH = parseFloat(rPh.value), bpg = parseFloat(rBpg.value), nh = parseFloat(rNh.value);
+      host.querySelector('[data-vph]').textContent = pH.toFixed(1);
+      host.querySelector('[data-vbpg]').textContent = bpg.toFixed(1);
+      host.querySelector('[data-vnh]').textContent = nh.toFixed(1);
+      // Baseline HbA at pH 7.4, BPG 5 mM has P50 ~ 3.5 kPa (~26 torr)
+      const p50_hb = 3.5 * Math.pow(10, -0.48 * (pH - 7.4)) * (0.25 + 0.15 * bpg);
+      const p50_mb = 0.37; // kPa (~2.8 torr)
+      const yFn = (p, p50, n) => Math.pow(p, n) / (Math.pow(p, n) + Math.pow(p50, n));
+      const yLung = yFn(13.3, p50_hb, nh) * 100;
+      const yTis = yFn(4.0, p50_hb, nh) * 100;
+      const deliv = Math.max(0, yLung - yTis);
+      const yTisMb = yFn(4.0, p50_mb, 1) * 100;
+      host.querySelector('[data-out]').innerHTML = `
+        <div class="lab-stat"><small>Hb 表观 P₅₀</small><strong>${p50_hb.toFixed(2)} kPa</strong></div>
+        <div class="lab-stat"><small>肺泡 (13.3 kPa) 饱和度</small><strong>${yLung.toFixed(1)}%</strong></div>
+        <div class="lab-stat"><small>静息组织 (4.0 kPa) 饱和度</small><strong>${yTis.toFixed(1)}%</strong></div>
+        <div class="lab-stat"><small>净卸氧率 (ΔY)</small><strong>${deliv.toFixed(1)}%</strong></div>`;
+      host.querySelector('[data-note]').textContent = `对比肌红蛋白（P₅₀≈0.37 kPa，在 4.0 kPa 组织中仍保留 ${yTisMb.toFixed(1)}% 饱和度，几乎不释放 O₂），Hb 的 S 形曲线与 ${pH < 7.3 ? '低 pH 引起的 Bohr 右移' : '生理 pH'} / ${bpg.toFixed(1)} mM 2,3-BPG 使其可在肺与组织间高效卸载约 ${deliv.toFixed(1)}% 的载氧量。`;
+      const W = 560, H = 210, px = 46, py = 18, pw = 490, ph = 155;
+      const ptsMb = [], ptsHb = [];
+      for (let p = 0; p <= 16.01; p += 0.25) {
+        const sx = px + (p / 16) * pw;
+        ptsMb.push(`${sx.toFixed(1)},${(py + (1 - yFn(p, p50_mb, 1)) * ph).toFixed(1)}`);
+        ptsHb.push(`${sx.toFixed(1)},${(py + (1 - yFn(p, p50_hb, nh)) * ph).toFixed(1)}`);
+      }
+      const xTis = px + (4.0 / 16) * pw, xLung = px + (13.3 / 16) * pw;
+      host.querySelector('[data-svg]').innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg">
+        <rect x="0" y="0" width="${W}" height="${H}" fill="#fff"/>
+        <rect x="${(px + (2.5 / 16) * pw).toFixed(1)}" y="${py}" width="${((2.5 / 16) * pw).toFixed(1)}" height="${ph}" fill="#fef3c7" opacity="0.65"/>
+        <line x1="${xTis.toFixed(1)}" y1="${py}" x2="${xTis.toFixed(1)}" y2="${py + ph}" stroke="#d97706" stroke-dasharray="4 3"/>
+        <line x1="${xLung.toFixed(1)}" y1="${py}" x2="${xLung.toFixed(1)}" y2="${py + ph}" stroke="#0ea5e9" stroke-dasharray="4 3"/>
+        <line x1="${px}" y1="${py}" x2="${px}" y2="${py + ph}" stroke="#334155" stroke-width="1.3"/>
+        <line x1="${px}" y1="${py + ph}" x2="${px + pw}" y2="${py + ph}" stroke="#334155" stroke-width="1.3"/>
+        <polyline fill="none" stroke="#2563eb" stroke-width="2.4" points="${ptsMb.join(' ')}"/>
+        <polyline fill="none" stroke="#b91c1c" stroke-width="2.8" points="${ptsHb.join(' ')}"/>
+        <text x="${xTis + 4}" y="${py + 14}" font-size="10" fill="#b45309">外周组织 4 kPa</text>
+        <text x="${xLung - 4}" y="${py + 14}" font-size="10" fill="#0284c7" text-anchor="end">肺 13.3 kPa</text>
+        <text x="${px + 12}" y="${py + 28}" font-size="11" font-weight="bold" fill="#2563eb">Mb（双曲线）</text>
+        <text x="${px + 155}" y="${py + 64}" font-size="11" font-weight="bold" fill="#b91c1c">Hb（S 形，P₅₀=${p50_hb.toFixed(2)} kPa）</text>
+        ${[0, 4, 8, 12, 16].map(t => `<text x="${(px + (t / 16) * pw).toFixed(1)}" y="${H - 8}" font-size="10" fill="#475569" text-anchor="middle">${t} kPa</text>`).join('')}
+      </svg>`;
+    }
+    [rPh, rBpg, rNh].forEach(r => r.addEventListener('input', draw));
+    draw();
+  }
+
+  // 3. Chapter 11: Serine Protease Cycle & Lysozyme Dual-Residue pH Bell Curve
+  function mountProteaseLysozyme(host) {
+    const STEPS = [
+      { title: '1. 底物结合与 S1 特异识别', detail: 'P1 侧链嵌入 S1 口袋（胰蛋白酶底端 Asp189 抓 Lys/Arg；糜蛋白酶疏水口袋抓 Phe/Tyr/Trp；弹性蛋白酶 Val/Thr 浅袋限 Ala/Gly）。His57 与 Asp102 形成低屏障氢键极化 Ser195 羟基。' },
+      { title: '2. 第一次亲核进攻 → 四面体中间体 I', detail: 'His57 作为广义碱夺取 Ser195 质子；烷氧负离子亲核进攻肽键羰基碳，形成共价四面体过渡态。主链 Gly193 和 Ser195 的 –NH 组成氧阴离子穴（oxyanion hole），通过氢键稳定羰基氧负离子。' },
+      { title: '3. 肽键断裂 → 酰基–酶共价中间体', detail: '质子化的 His57 充当广义酸向离去酰胺氮提供质子，C 端片段（R′–NH₂）离去，留下稳定的酯化酰基–酶中间体。' },
+      { title: '4. 水分子进入与去酰化进攻', detail: '一分子 H₂O 取代离去肽段位置，His57 再次作为广义碱夺取水分子的质子，激活 OH⁻ 亲核进攻酰基–酶的酯键羰基碳。' },
+      { title: '5. 第二次四面体中间体 II 与氧阴离子穴稳定', detail: '第二次四面体中间体的负电荷同样由 Gly193/Ser195 –NH 氧阴离子穴稳定，证明正逆两个四面体过渡态共享同一个静电稳定结构。' },
+      { title: '6. 酶复原与 N 端羧酸产物释放', detail: 'His57 把质子交还给 Ser195，酯键断裂释放 N 端肽段（R–COOH），Ser195–His57–Asp102 恢复静息状态并进入下一轮催化循环。' }
+    ];
+    host.innerHTML = `<div class="lab-head"><h3>交互催化机制台：丝氨酸蛋白酶六步循环 &amp; 溶菌酶 pH 钟形曲线</h3><span>CATALYTIC TRIAD &amp; pH OPTIMUM</span></div>
+      <div class="lab-tabs">
+        <button class="lab-btn active" data-step="0">Step 1 结合</button>
+        <button class="lab-btn" data-step="1">Step 2 四面体 I</button>
+        <button class="lab-btn" data-step="2">Step 3 酰基酶</button>
+        <button class="lab-btn" data-step="3">Step 4 水进攻</button>
+        <button class="lab-btn" data-step="4">Step 5 四面体 II</button>
+        <button class="lab-btn" data-step="5">Step 6 释放</button>
+      </div>
+      <div class="lab-note" data-step-text></div>
+      <div class="lab-controls" style="margin-top:14px">
+        <div class="lab-ctrl"><label>溶菌酶活性中心环境 pH <b data-vph>5.2</b></label><input type="range" min="2" max="10" step="0.1" value="5.2" data-ph></div>
+      </div>
+      <div class="lab-readout" data-lyso-out></div>
+      <div class="lab-svg-wrap" data-lyso-svg></div>`;
+    const stepNote = host.querySelector('[data-step-text]');
+    const btns = host.querySelectorAll('[data-step]');
+    function showStep(idx) {
+      btns.forEach((b, j) => b.classList.toggle('active', j === idx));
+      stepNote.innerHTML = `<strong>${STEPS[idx].title}：</strong>${STEPS[idx].detail}`;
+    }
+    btns.forEach(b => b.addEventListener('click', () => showStep(+b.dataset.step)));
+    showStep(0);
+
+    const rng = host.querySelector('[data-ph]');
+    const pKaD52 = 4.5, pKaE35 = 5.9;
+    function fActive(pH) {
+      const f_d52_deprot = 1 / (1 + Math.pow(10, pKaD52 - pH));
+      const f_e35_prot = 1 / (1 + Math.pow(10, pH - pKaE35));
+      return { f_d52_deprot, f_e35_prot, act: f_d52_deprot * f_e35_prot };
+    }
+    function drawLyso() {
+      const pH = parseFloat(rng.value);
+      host.querySelector('[data-vph]').textContent = pH.toFixed(1);
+      const { f_d52_deprot, f_e35_prot, act } = fActive(pH);
+      const maxAct = fActive(5.2).act;
+      host.querySelector('[data-lyso-out]').innerHTML = `
+        <div class="lab-stat"><small>Asp52–COO⁻ (静电/共价稳定)</small><strong>${(f_d52_deprot * 100).toFixed(1)}%</strong></div>
+        <div class="lab-stat"><small>Glu35–COOH (广义酸供体)</small><strong>${(f_e35_prot * 100).toFixed(1)}%</strong></div>
+        <div class="lab-stat"><small>协同双功能活性分数</small><strong>${((act / maxAct) * 100).toFixed(1)}%</strong></div>`;
+      const W = 560, H = 180, px = 44, py = 18, pw = 492, ph = 132;
+      const pts = [];
+      for (let x = 2; x <= 10.01; x += 0.15) {
+        const y = fActive(x).act / maxAct;
+        pts.push(`${(px + ((x - 2) / 8) * pw).toFixed(1)},${(py + (1 - y) * ph).toFixed(1)}`);
+      }
+      const cx = px + ((pH - 2) / 8) * pw;
+      const cy = py + (1 - act / maxAct) * ph;
+      host.querySelector('[data-lyso-svg]').innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg">
+        <rect x="0" y="0" width="${W}" height="${H}" fill="#fff"/>
+        <line x1="${px}" y1="${py}" x2="${px}" y2="${py + ph}" stroke="#334155" stroke-width="1.2"/>
+        <line x1="${px}" y1="${py + ph}" x2="${px + pw}" y2="${py + ph}" stroke="#334155" stroke-width="1.2"/>
+        <polyline fill="none" stroke="#7c3aed" stroke-width="2.8" points="${pts.join(' ')}"/>
+        <circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="5.5" fill="#d97706" stroke="#fff" stroke-width="1.5"/>
+        <text x="${px + ((5.2 - 2) / 8) * pw}" y="${py + 12}" font-size="10.5" fill="#6d28d9" text-anchor="middle">最适 pH ≈ 5.2 (Asp52 pKa 4.5, Glu35 疏水口袋 pKa 5.9)</text>
+        ${[2, 3, 4, 5, 6, 7, 8, 9, 10].map(t => `<text x="${(px + ((t - 2) / 8) * pw).toFixed(1)}" y="${H - 8}" font-size="10" fill="#475569" text-anchor="middle">pH ${t}</text>`).join('')}
+      </svg>`;
+    }
+    rng.addEventListener('input', drawLyso);
+    drawLyso();
+  }
+
+  // 4. Chapter 13: MWC Allosteric Regulation Simulator
+  function mountAllosteryMWC(host) {
+    host.innerHTML = `<div class="lab-head"><h3>交互别构模拟台：MWC 齐变模型 (T₄ ⇌ R₄) 与激活剂/抑制剂偏移</h3><span>MONOD–WYMAN–CHANGEUX</span></div>
+      <div class="lab-controls">
+        <div class="lab-ctrl"><label>别构平衡常数 L₀ = [T₀]/[R₀] <b data-vl>100</b></label><input type="range" min="1" max="500" step="5" value="100" data-l></div>
+        <div class="lab-ctrl"><label>异促效应调节（负← 0 →正）<b data-veff>0</b></label><input type="range" min="-2.0" max="2.0" step="0.2" value="0" data-eff></div>
+        <div class="lab-ctrl"><label>亲和力比 c = K_R / K_T <b data-vc>0.05</b></label><input type="range" min="0.01" max="0.50" step="0.01" value="0.05" data-c></div>
+      </div>
+      <div class="lab-readout" data-out></div>
+      <div class="lab-svg-wrap" data-svg></div>
+      <div class="lab-note" data-note></div>`;
+    const rL = host.querySelector('[data-l]'), rE = host.querySelector('[data-eff]'), rC = host.querySelector('[data-c]');
+    function mwcY(alpha, L, c, n) {
+      const num = L * c * alpha * Math.pow(1 + c * alpha, n - 1) + alpha * Math.pow(1 + alpha, n - 1);
+      const den = L * Math.pow(1 + c * alpha, n) + Math.pow(1 + alpha, n);
+      return num / den;
+    }
+    function draw() {
+      const L0 = parseFloat(rL.value), eff = parseFloat(rE.value), c = parseFloat(rC.value);
+      // positive effector lowers effective L; negative inhibitor raises effective L
+      const Leff = L0 * Math.pow(4, -eff);
+      host.querySelector('[data-vl]').textContent = L0.toFixed(0);
+      host.querySelector('[data-veff]').textContent = (eff > 0 ? '+' : '') + eff.toFixed(1);
+      host.querySelector('[data-vc]').textContent = c.toFixed(2);
+      // find K0.5 (alpha where Y=0.5)
+      let k05 = 10;
+      for (let a = 0.05; a <= 30; a += 0.05) {
+        if (mwcY(a, Leff, c, 4) >= 0.5) { k05 = a; break; }
+      }
+      const regime = eff > 0.3 ? '别构激活剂（R 态稳定，S 形减弱、K₀.₅ 左移）' : eff < -0.3 ? '别构抑制剂（T 态稳定，S 形增强、K₀.₅ 右移）' : '静息态基准曲线';
+      host.querySelector('[data-out]').innerHTML = `
+        <div class="lab-stat"><small>表观 L_eff = [T]/[R]</small><strong>${Leff.toFixed(1)}</strong></div>
+        <div class="lab-stat"><small>半饱和 K₀.₅ / K_R</small><strong>${k05.toFixed(2)}</strong></div>
+        <div class="lab-stat"><small>调控状态</small><strong>${eff > 0.3 ? '激活左移' : eff < -0.3 ? '抑制右移' : '基础平衡'}</strong></div>`;
+      host.querySelector('[data-note]').textContent = `${regime}：改变 L_eff 不改动任何亚基与底物的本征亲和力 K_R 或 K_T，而是整体拨动 T₄ ⇌ R₄ 构象分布，使 [S] 处于同一生理区间时的催化输出发生几十倍切换。`;
+      const W = 560, H = 195, px = 44, py = 18, pw = 492, ph = 146;
+      const ptsBase = [], ptsEff = [];
+      for (let a = 0; a <= 15.01; a += 0.25) {
+        const sx = px + (a / 15) * pw;
+        ptsBase.push(`${sx.toFixed(1)},${(py + (1 - mwcY(a, L0, c, 4)) * ph).toFixed(1)}`);
+        ptsEff.push(`${sx.toFixed(1)},${(py + (1 - mwcY(a, Leff, c, 4)) * ph).toFixed(1)}`);
+      }
+      host.querySelector('[data-svg]').innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg">
+        <rect x="0" y="0" width="${W}" height="${H}" fill="#fff"/>
+        <line x1="${px}" y1="${py + ph / 2}" x2="${px + pw}" y2="${py + ph / 2}" stroke="#cbd5e1" stroke-dasharray="4 3"/>
+        <line x1="${px}" y1="${py}" x2="${px}" y2="${py + ph}" stroke="#334155" stroke-width="1.2"/>
+        <line x1="${px}" y1="${py + ph}" x2="${px + pw}" y2="${py + ph}" stroke="#334155" stroke-width="1.2"/>
+        <polyline fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5 4" points="${ptsBase.join(' ')}"/>
+        <polyline fill="none" stroke="${eff > 0.3 ? '#2563eb' : eff < -0.3 ? '#dc2626' : '#0f172a'}" stroke-width="2.8" points="${ptsEff.join(' ')}"/>
+        <text x="${px + pw - 8}" y="${py + 22}" font-size="10.5" fill="#64748b" text-anchor="end">虚线：无效应物基准 · 实线：当前调控态</text>
+        ${[0, 3, 6, 9, 12, 15].map(t => `<text x="${(px + (t / 15) * pw).toFixed(1)}" y="${H - 8}" font-size="10" fill="#475569" text-anchor="middle">${t} K_R</text>`).join('')}
+      </svg>`;
+    }
+    [rL, rE, rC].forEach(r => r.addEventListener('input', draw));
+    draw();
+  }
+
+  // 5. Chapter 15: Live Enzyme Purification Table Simulator
+  function mountPurificationCalc(host) {
+    const INIT = [
+      { step: '1. 粗细胞提取物', vol: 1400, prot: 10.0, act: 7.14 },
+      { step: '2. 硫酸铵分级沉淀', vol: 280, prot: 10.7, act: 32.1 },
+      { step: '3. 离子交换层析', vol: 90, prot: 4.44, act: 88.9 },
+      { step: '4. 亲和层析精制', vol: 20, prot: 0.25, act: 350.0 }
+    ];
+    host.innerHTML = `<div class="lab-head"><h3>交互纯化表计算器：比活力、得率与纯化倍数实时核算</h3><span>PURIFICATION TABLE</span></div>
+      <div class="compare-table-wrap"><table class="lab-table">
+        <thead><tr><th>纯化步骤</th><th>体积 (mL)</th><th>蛋白浓度 (mg/mL)</th><th>酶活力 (U/mL)</th><th>总蛋白 (mg)</th><th>总活力 (U)</th><th>比活力 (U/mg)</th><th>纯化倍数</th><th>得率 (%)</th></tr></thead>
+        <tbody data-rows></tbody>
+      </table></div>
+      <div class="lab-note">修改任意一步的体积、蛋白浓度或酶活力即可观察：总蛋白下降而比活力成倍飙升；纯化倍数 = 当前比活力 / 粗提物比活力；得率 = 当前总活力 / 粗提物总活力 × 100%。</div>`;
+    const tbody = host.querySelector('[data-rows]');
+    function render() {
+      const inputs = tbody.querySelectorAll('tr');
+      const rows = INIT.map((d, i) => {
+        if (!inputs.length) return d;
+        const tr = inputs[i];
+        return {
+          step: d.step,
+          vol: parseFloat(tr.querySelector('[data-f="vol"]').value) || 0,
+          prot: parseFloat(tr.querySelector('[data-f="prot"]').value) || 0,
+          act: parseFloat(tr.querySelector('[data-f="act"]').value) || 0
+        };
+      });
+      const baseTotProt = rows[0].vol * rows[0].prot || 1;
+      const baseTotAct = rows[0].vol * rows[0].act || 1;
+      const baseSpec = baseTotAct / baseTotProt || 1;
+      tbody.innerHTML = rows.map((r, i) => {
+        const tp = r.vol * r.prot;
+        const ta = r.vol * r.act;
+        const sp = tp > 0 ? ta / tp : 0;
+        const pf = sp / baseSpec;
+        const yld = (ta / baseTotAct) * 100;
+        return `<tr>
+          <td><b>${r.step}</b></td>
+          <td><input type="number" step="1" value="${r.vol}" data-f="vol" data-i="${i}"></td>
+          <td><input type="number" step="0.1" value="${r.prot}" data-f="prot" data-i="${i}"></td>
+          <td><input type="number" step="0.5" value="${r.act}" data-f="act" data-i="${i}"></td>
+          <td>${tp.toFixed(1)}</td>
+          <td>${ta.toFixed(0)}</td>
+          <td><b style="color:var(--gold)">${sp.toFixed(1)}</b></td>
+          <td>${pf.toFixed(1)}×</td>
+          <td>${yld.toFixed(1)}%</td>
+        </tr>`;
+      }).join('');
+      tbody.querySelectorAll('input').forEach(inp => inp.addEventListener('change', render));
+    }
+    render();
+  }
+
+  // 6. Chapter 18: Hormone Signal Transduction & Drug/Toxin Perturbation Simulator
+  function mountSignalCascade(host) {
+    const PATHWAYS = {
+      gs: {
+        name: 'Gs–腺苷酸环化酶–cAMP–PKA 通路（肾上腺素/胰高血糖素）',
+        chain: ['第一信使（肾上腺素/胰高血糖素）', '7TM GPCR（β-肾上腺素受体）', '异三聚体 Gαs·GTP（GEF 激活）', '腺苷酸环化酶（AC）↑ cAMP', 'PKA 调节亚基 R₂ 解离出 C 亚基', '磷酸化糖原磷酸化酶激酶 / CREB'],
+        drugs: {
+          none: '生理静息与刺激循环：Gαs 内在 GTPase 水解 GTP→GDP（RGS/GAP 加速），磷酸二酯酶（PDE）水解 cAMP→5′-AMP，蛋白磷酸酶 1 去磷酸化恢复静息。',
+          cholera: '霍乱毒素（Cholera toxin）对 Gαs 的 Arg 残基进行 ADP-核糖基化 → 彻底丧失 GTPase 活性 → Gαs 永久锁死在 GTP 激活态 → cAMP 持续高企 → 肠道 CFTR Cl⁻ 通道持续开放导致剧烈水泻。',
+          caffeine: '咖啡因 / 茶碱抑制磷酸二酯酶（PDE） → 阻断 cAMP 降解为 5′-AMP → 延长并放大肾上腺素的“战或逃”与心率/糖原分解效应。'
+        }
+      },
+      gq: {
+        name: 'Gq–PLCβ–IP₃/DAG–Ca²⁺–PKC 通路（GnRH / α1-肾上腺素能）',
+        chain: ['第一信使（GnRH / 加压素等）', '7TM GPCR', 'Gαq·GTP 激活磷脂酶 C-β (PLC-β)', '水解膜磷脂 PIP₂ → IP₃ + DAG', 'IP₃ 结合内质网通道↑胞质 Ca²⁺；DAG+Ca²⁺激活 PKC', 'Ca²⁺–钙调蛋白（CaM）与 PKC 磷酸化靶蛋白'],
+        drugs: {
+          none: '信号终止依赖 Gαq GTPase、细胞膜/内质网 Ca²⁺-ATP 酶泵回钙，以及磷酸酶逐级把 IP₃ → IP₂ → IP → 肌醇再合成 PIP₂。',
+          lithium: '锂离子（Li⁺）抑制肌醇单磷酸酶（IP→肌醇） → 阻断 PIP₂ 再生池，选择性钝化过度活跃的神经元 PI 信号（临床治疗躁狂症/双相情感障碍的生化机制之一）。',
+          phorbol: '佛波酯（Phorbol ester）模拟 DAG 不可降解地强力激活 PKC → 持续驱动细胞增殖信号（强促癌剂）。'
+        }
+      },
+      vision: {
+        name: '视觉信号转导级联（视紫红质–Gt–cGMP PDE）',
+        chain: ['光子（hv）打击视杆细胞外段', '11-顺视黄醛异构化为全反式视黄醛 → 视紫红质激活', '转导素 Gt（Gαt·GTP）激活 cGMP 磷酸二酯酶（PDE）', 'cGMP 水解为 5′-GMP，胞质 [cGMP]↓', 'cGMP 门控 Na⁺/Ca²⁺ 通道关闭（暗电流终止）', '视杆细胞膜超极化，抑制谷氨酸释放并传出视觉信号'],
+        drugs: {
+          none: '注意黑暗时反而保持较高 cGMP 与内向阳离子电流（去极化）；见光后通过极高倍率的级联放大（1 分子活性视紫红质每秒可催化数百 Gt），在毫秒级迅速压低 cGMP 实现超极化。',
+          pertussis: '百日咳毒素（Pertussis toxin）对 Gi/Go/Gt 类 Gα 的 C 端 Cys 残基进行 ADP-核糖基化 → 阻断 Gα 与受体偶联 → Gα 被锁死在无活性 GDP 状态，失去跨膜信号传递。'
+        }
+      },
+      no: {
+        name: 'NO–可溶性鸟苷酸环化酶 (sGC)–cGMP 血管舒张通路',
+        chain: ['乙酰胆碱 / 缓激肽作用于血管内皮细胞 → ↑Ca²⁺', 'Ca²⁺/CaM 激活一氧化氮合酶（NOS）：Arg → Citrulline + NO', '气体 NO（t₁/₂ ≈ 1–5 s）扩散入邻近血管平滑肌细胞', 'NO 结合并激活胞质 sGC 血红素辅基：GTP → cGMP', 'cGMP 激活 PKG → 降低胞内 [Ca²⁺]', '平滑肌舒张，血管扩张、血流增加'],
+        drugs: {
+          none: '硝酸甘油（TNT 原料之一）在体内释放 NO，成为治疗心绞痛的速效扩血管药物。',
+          viagra: '西地那非（Viagra）选择性抑制海绵体平滑肌内的 cGMP 特异性磷酸二酯酶（PDE5） → 阻止 cGMP 降解 → 持续维持血管平滑肌舒张与充血。'
+        }
+      },
+      rtk: {
+        name: 'RTK–Grb2–SOS–Ras–MAPK 与胰岛素 PI3K/PKB 通路',
+        chain: ['生长因子（EGF）或胰岛素结合单体受体', '受体二聚化并交叉自磷酸化胞内 Tyr 残基', 'Grb2（含 SH2/SH3）对接 pTyr 并招募 GEF 蛋白 SOS', 'SOS 催化小 G 蛋白 Ras 释放 GDP 并结合 GTP', '激酶级联：Raf (MAPKKK) → MEK (MAPKK) → MAPK/ERK', '磷酸化 Fos/Jun/Myc 等转录因子；胰岛素另有 IRS→PI3K→PKB→GLUT4 上膜'],
+        drugs: {
+          none: '胰岛素信号具备明显分叉：一路走 IRS→PI3K→PDK1→PKB（Akt）驱动 GLUT4 囊泡转位至质膜促进吸糖及糖原合酶激活；另一路经 Grb2/SOS/Ras/MAPK 调控生长分化基因。'
+        }
+      }
+    };
+    const DRUG_LABELS = { none: '正常生理调控/终止', cholera: '霍乱毒素（ADP-核糖基化 Gαs）', pertussis: '百日咳毒素（锁死 Gi/Gt）', caffeine: '咖啡因（抑制 PDE）', lithium: 'Li⁺（阻断肌醇再生）', phorbol: '佛波酯（模拟 DAG）', viagra: '西地那非（抑制 PDE5）' };
+    host.innerHTML = `<div class="lab-head"><h3>交互信号转导与药物/毒素干扰模拟器</h3><span>SIGNAL TRANSDUCTION</span></div>
+      <div class="lab-tabs" data-ptabs>${Object.entries(PATHWAYS).map(([k, v], i) => `<button class="lab-btn ${i === 0 ? 'active' : ''}" data-p="${k}">${v.name.split('（')[0]}</button>`).join('')}</div>
+      <div class="pathway-flow" data-flow></div>
+      <div class="lab-tabs" data-dtabs></div>
+      <div class="lab-note" data-dnote></div>`;
+    let curP = 'gs', curD = 'none';
+    const ptabs = host.querySelector('[data-ptabs]'), flow = host.querySelector('[data-flow]'), dtabs = host.querySelector('[data-dtabs]'), dnote = host.querySelector('[data-dnote]');
+    function draw() {
+      const P = PATHWAYS[curP];
+      ptabs.querySelectorAll('button').forEach(b => b.classList.toggle('active', b.dataset.p === curP));
+      flow.innerHTML = P.chain.map((txt, idx) => `<div class="pf-step ${idx === 2 || idx === 3 ? 'pf-reg' : ''}"><small>STEP ${idx + 1}</small><b>${txt}</b></div>`).join('');
+      const dKeys = Object.keys(P.drugs);
+      if (!P.drugs[curD]) curD = dKeys[0];
+      dtabs.innerHTML = dKeys.map(k => `<button class="lab-btn ${k === curD ? 'active' : ''}" data-d="${k}">${DRUG_LABELS[k]}</button>`).join('');
+      dtabs.querySelectorAll('button').forEach(b => b.addEventListener('click', () => { curD = b.dataset.d; draw(); }));
+      dnote.innerHTML = `<strong>机制解析：</strong>${P.drugs[curD]}`;
+    }
+    ptabs.querySelectorAll('button').forEach(b => b.addEventListener('click', () => { curP = b.dataset.p; curD = 'none'; draw(); }));
+    draw();
+  }
+
+  document.querySelectorAll('[data-biochem-lab]').forEach(host => {
+    const kind = host.getAttribute('data-biochem-lab');
+    if (kind === 'aa-titration') mountAATitration(host);
+    else if (kind === 'hb-oxygen') mountHbOxygen(host);
+    else if (kind === 'protease-lysozyme') mountProteaseLysozyme(host);
+    else if (kind === 'allostery-mwc') mountAllosteryMWC(host);
+    else if (kind === 'purification-calc') mountPurificationCalc(host);
+    else if (kind === 'signal-cascade') mountSignalCascade(host);
+  });
+})();

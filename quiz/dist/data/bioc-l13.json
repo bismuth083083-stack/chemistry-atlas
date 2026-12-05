@@ -1,0 +1,632 @@
+{
+  "id": "BIOC-L13",
+  "title": "酶活性的调节机制",
+  "description": "对应第13章笔记的22题练习：酶量 vs 酶活调节、别构 MWC/KNF、可逆磷酸化、酶原激活与相分离凝聚物。",
+  "subject": "biochemistry",
+  "chapter": "Chapter 13 · 酶活性的调节机制",
+  "version": "1.0.0",
+  "totalPoints": 29,
+  "selection": {
+    "mode": "fixed"
+  },
+  "sources": [
+    {
+      "title": "酶活性的调节机制 · Chemistry Atlas 笔记",
+      "url": "https://biochem.chemistryatlas.xyz/chapter-13.html",
+      "role": "章节知识体系"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "type": "single-choice",
+      "question": "下列调节机制中属于酶活性快速“质变”调节且在生理条件下彻底不可逆的是？",
+      "points": 1,
+      "explanation": "酶原切去前肽后不能在胞内被反向拼接复原，故属于不可逆的全或无激活。",
+      "difficulty": "easy",
+      "tags": [
+        "水解激活"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "别构激活"
+        },
+        {
+          "id": "B",
+          "text": "可逆磷酸化"
+        },
+        {
+          "id": "C",
+          "text": "酶原的水解激活"
+        },
+        {
+          "id": "D",
+          "text": "同工酶基因转录切换"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "q002",
+      "type": "single-choice",
+      "question": "线性合成代谢途径 A → B → C → D 中，终产物 D 作为抑制剂回头抑制入口限速酶 E₁ 的现象称为？",
+      "points": 1,
+      "explanation": "反馈抑制阻止在不需要终产物时白白浪费中间原料与能量。",
+      "difficulty": "easy",
+      "tags": [
+        "别构调节"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "前馈激活"
+        },
+        {
+          "id": "B",
+          "text": "反馈抑制（终产物抑制）"
+        },
+        {
+          "id": "C",
+          "text": "同促正协同"
+        },
+        {
+          "id": "D",
+          "text": "酶原激活"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q003",
+      "type": "single-choice",
+      "question": "由酶的底物分子本身结合别构位点从而提高其余亚基结合亲和力的效应称为？",
+      "points": 1,
+      "explanation": "相同配体分子（底物）引起的亚基间影响为同促效应。",
+      "difficulty": "easy",
+      "tags": [
+        "别构调节"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "异促别构激活"
+        },
+        {
+          "id": "B",
+          "text": "同促正协同效应"
+        },
+        {
+          "id": "C",
+          "text": "非竞争性抑制"
+        },
+        {
+          "id": "D",
+          "text": "共价磷酸化"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q004",
+      "type": "single-choice",
+      "question": "对比 MWC 齐变模型与 KNF 序变模型，能够包容 R₃T₁、R₂T₂ 等“亚基混合中间构象态”并能解释负协同的是？",
+      "points": 1,
+      "explanation": "MWC 强制四聚体全 T₄ 或全 R₄ 对称翻折；KNF 允许逐个亚基按序切换诱导邻近亚基。",
+      "difficulty": "medium",
+      "tags": [
+        "MWC与KNF"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "仅 MWC 模型"
+        },
+        {
+          "id": "B",
+          "text": "仅 KNF 模型"
+        },
+        {
+          "id": "C",
+          "text": "两者都不允许"
+        },
+        {
+          "id": "D",
+          "text": "只有固定化酶模型"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q005",
+      "type": "single-choice",
+      "question": "酶活性共价修饰在真核细胞内最常见、消耗 ATP 充当分子开关的形式是？",
+      "points": 1,
+      "explanation": "蛋白激酶消耗 ATP 加磷酸、蛋白磷酸酶水解去磷酸是真核主导调控枢纽。",
+      "difficulty": "easy",
+      "tags": [
+        "共价修饰"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "尿苷酸化"
+        },
+        {
+          "id": "B",
+          "text": "可逆磷酸化（Ser/Thr/Tyr 羟基）"
+        },
+        {
+          "id": "C",
+          "text": "甲基化"
+        },
+        {
+          "id": "D",
+          "text": "水合作用"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q006",
+      "type": "single-choice",
+      "question": "消化道中触发胰蛋白酶原、进而连锁激活胰凝乳蛋白酶原与弹性蛋白酶原的“总开关”膜酶是？",
+      "points": 1,
+      "explanation": "小肠黏膜刷状缘的肠肽酶切除胰蛋白酶原 N 端寡肽生成微量胰蛋白酶，随后放大全部级联。",
+      "difficulty": "medium",
+      "tags": [
+        "酶原激活"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "胃蛋白酶"
+        },
+        {
+          "id": "B",
+          "text": "肠肽酶（Enteropeptidase）"
+        },
+        {
+          "id": "C",
+          "text": "羧肽酶 A"
+        },
+        {
+          "id": "D",
+          "text": "凝血酶"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q007",
+      "type": "single-choice",
+      "question": "吸烟者高发肺气肿的一个重要分子生化机制是烟雾氧化损伤了哪一种蛋白酶抑制剂的活性中心关键残基？",
+      "points": 1,
+      "explanation": "Met358 氧化为亚砜后无法再捕获中性粒细胞弹性蛋白酶，导致肺泡弹性纤维持续降解。",
+      "difficulty": "medium",
+      "tags": [
+        "调节蛋白"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "丝氨酸蛋白酶抑制剂 α₁-抗胰蛋白酶的 Met358"
+        },
+        {
+          "id": "B",
+          "text": "凝血酶的 Ser195"
+        },
+        {
+          "id": "C",
+          "text": "胰蛋白酶的 Asp189"
+        },
+        {
+          "id": "D",
+          "text": "细胞色素 c 的 His"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "q008",
+      "type": "single-choice",
+      "question": "关于细胞内液–液相分离（LLPS）调控乙酰 CoA 羧化酶 1（ACC1）活性的叙述，正确的是？",
+      "points": 1,
+      "explanation": "ACC1 通过无膜凝聚物局部富集与构象锁定动态调控脂肪酸从头合成起始步。",
+      "difficulty": "medium",
+      "tags": [
+        "生物凝聚物"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "无活性二聚体是相分离丝状体"
+        },
+        {
+          "id": "B",
+          "text": "柠檬酸促使 ACC1 二聚体聚合成有活性的生物凝聚物多聚丝；脂酰 CoA 促使多聚体解离"
+        },
+        {
+          "id": "C",
+          "text": "聚合形成凝聚物是彻底不可逆的"
+        },
+        {
+          "id": "D",
+          "text": "该过程需要蛋白激酶不断水解 ATP 维系"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q009",
+      "type": "single-choice",
+      "question": "对于具有正协同效应的 S 形曲线别构酶，加入别构激活剂后其动力学曲线会发生什么改变？",
+      "points": 1,
+      "explanation": "激活剂将平衡推向高亲和力 R 态，使得在较低 [S] 下酶迅速满血激活。",
+      "difficulty": "medium",
+      "tags": [
+        "别构调节"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Vmax 永远下降一半"
+        },
+        {
+          "id": "B",
+          "text": "曲线向左上方移动，K₀.₅ 降低、S 形减弱趋向双曲线"
+        },
+        {
+          "id": "C",
+          "text": "K₀.₅ 显著右移且需要极大底物方能启动"
+        },
+        {
+          "id": "D",
+          "text": "变成水平平行线"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q010",
+      "type": "single-choice",
+      "question": "胰凝乳蛋白酶原（245 aa）被胰蛋白酶切开 Arg15–Ile16 肽键首先生成的有活性形态及其二步成熟产物分别是？",
+      "points": 2,
+      "explanation": "Arg15↓Ile16 使 Ile16 N端形成内部盐桥定位氧阴离子穴，先为高活性的 π 型，自切四处后再成三链交联的 α 型。",
+      "difficulty": "hard",
+      "tags": [
+        "酶原激活"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "先成 α-胰凝乳蛋白酶，再成 π-型"
+        },
+        {
+          "id": "B",
+          "text": "先成 π-胰凝乳蛋白酶，随后自我切割掉两段二肽转化为最稳定的 α-胰凝乳蛋白酶"
+        },
+        {
+          "id": "C",
+          "text": "直接变成胰蛋白酶原"
+        },
+        {
+          "id": "D",
+          "text": "形成无二硫键连接的单链"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q011",
+      "type": "single-choice",
+      "question": "为什么细胞处理急性应急信号首选“别构与共价修饰”，而不采用“临时合成更多该酶 mRNA 与蛋白”？",
+      "points": 1,
+      "explanation": "应急代谢流改道等不及基因表达，必须靠既成酶池的别构/磷酸化瞬时切换。",
+      "difficulty": "easy",
+      "tags": [
+        "量变与质变"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "新合成蛋白一定无活性"
+        },
+        {
+          "id": "B",
+          "text": "酶的合成与降解（量变）耗时数小时且极耗 ATP，而质变可在数秒内低成本瞬间响应"
+        },
+        {
+          "id": "C",
+          "text": "真核细胞不能调控转录"
+        },
+        {
+          "id": "D",
+          "text": "共价修饰比基因转录更慢"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q012",
+      "type": "single-choice",
+      "question": "当一条代谢途径遇到分支点并分别通往两种不同终产物 F 和 Y 时，理想的反馈抑制逻辑设计是？",
+      "points": 2,
+      "explanation": "只有各自扼住专职分支酶并用多价/协同/同工酶控制入口 E₁，才能避免过量 F 把必需另一产物 Y 活活饿死。",
+      "difficulty": "hard",
+      "tags": [
+        "反馈抑制"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "F 单独将共同入口酶 E₁ 彻底锁死 100%"
+        },
+        {
+          "id": "B",
+          "text": "F 和 Y 各自反馈抑制分支后的专职限速酶 E₄、E₅，且联合协同（或各自适度比例）反馈抑制入口酶 E₁"
+        },
+        {
+          "id": "C",
+          "text": "E₁ 完全不受任何产物调节"
+        },
+        {
+          "id": "D",
+          "text": "F 专门前馈抑制 E₅"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q013",
+      "type": "single-choice",
+      "question": "真核细胞周期进程依赖不同阶段特定的周期蛋白（Cyclin）与 CDK 结合激活，例如驱动细胞跨入 M 期的搭档是？",
+      "points": 1,
+      "explanation": "Cyclin B 周期性合成积累并与 Cdk1（Cdc2）组装成 MPF 触发有丝分裂 M 期。",
+      "difficulty": "medium",
+      "tags": [
+        "调节蛋白"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Cdk2–Cyclin E"
+        },
+        {
+          "id": "B",
+          "text": "Cdk1–Cyclin B"
+        },
+        {
+          "id": "C",
+          "text": "Cdk4–Cyclin D"
+        },
+        {
+          "id": "D",
+          "text": "Cdk5–p35"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q014",
+      "type": "single-choice",
+      "question": "下列关于大肠杆菌中“腺苷酸化/尿苷酸化”共价修饰谷氨酰胺合成酶的叙述正确的是？",
+      "points": 2,
+      "explanation": "谷氨酰胺合成酶的活性和其调节级联 P_II 蛋白广泛采用 Tyr-AMP/UMP 共价修饰。",
+      "difficulty": "hard",
+      "tags": [
+        "共价修饰"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "发生于 Lys 氨基"
+        },
+        {
+          "id": "B",
+          "text": "将 ATP 的 AMP 或 UTP 的 UMP 基团转移接枝到特定 Tyr 酚羟基上"
+        },
+        {
+          "id": "C",
+          "text": "仅在植物叶绿体发生"
+        },
+        {
+          "id": "D",
+          "text": "不可逆转"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q015",
+      "type": "single-choice",
+      "question": "关于血液凝固瀑布和细胞凋亡 Caspases 级联的共同调节逻辑是？",
+      "points": 1,
+      "explanation": "生死抉择与堵漏凝血需要极强放大倍数与决定性单向推进，不可逆酶原串联级联是最优解。",
+      "difficulty": "medium",
+      "tags": [
+        "酶原激活"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "都依靠可逆别构抑制完成"
+        },
+        {
+          "id": "B",
+          "text": "都以无活性酶原前体批量储藏，一旦微小信号触发便逐级不可逆水解引爆放大的链式反应"
+        },
+        {
+          "id": "C",
+          "text": "均由肾上腺素直接磷酸化激活"
+        },
+        {
+          "id": "D",
+          "text": "激活后全部靠柠檬酸解离关闭"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q016",
+      "type": "multiple-choice",
+      "question": "对比酶的“量变”与“质变”调节特征，下列表述正确的有？",
+      "points": 2,
+      "explanation": "量变与质变构成短期急性开关与长期慢速重塑的完美互补。",
+      "difficulty": "easy",
+      "tags": [
+        "量变与质变"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "量变依赖基因合成与蛋白降解的相对速率"
+        },
+        {
+          "id": "B",
+          "text": "质变不改变细胞内已有酶分子的摩尔浓度"
+        },
+        {
+          "id": "C",
+          "text": "别构与共价修饰同属质变但共价修饰通常需消耗高能基团供体（如 ATP）"
+        },
+        {
+          "id": "D",
+          "text": "质变的调节持续时间通常短于或更敏捷于量变"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "q017",
+      "type": "multiple-choice",
+      "question": "已知下列酶调节事件：A. 霍乱毒素修饰 Gαs；B. 光合植物硫氧还蛋白还原酶系；C. 糖原磷酸化酶被激酶激活；D. 白喉毒素灭活 EF-2。其中属于“ADP-核糖基化”共价修饰的有？",
+      "points": 2,
+      "explanation": "霍乱、百日咳与白喉毒素均利用 NAD⁺ 为供体将 ADP-核糖转移至靶蛋白完成修饰；B 为二硫键转换，C 为磷酸化。",
+      "difficulty": "hard",
+      "tags": [
+        "共价修饰"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "A"
+        },
+        {
+          "id": "B",
+          "text": "B"
+        },
+        {
+          "id": "C",
+          "text": "C"
+        },
+        {
+          "id": "D",
+          "text": "D"
+        }
+      ],
+      "answers": [
+        "A",
+        "D"
+      ]
+    },
+    {
+      "id": "q018",
+      "type": "multiple-choice",
+      "question": "以下属于保护机体防止激活蛋白酶反噬自身的生理调控防御机制的有？",
+      "points": 2,
+      "explanation": "酶原区室隔离加上抑制蛋白精确围堵双保险保障组织安全。",
+      "difficulty": "medium",
+      "tags": [
+        "调节蛋白"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "胃肠道消化酶均以无活性酶原合成并定向于安全部位再水解"
+        },
+        {
+          "id": "B",
+          "text": "血液与组织液富含高亲和 Serpins（如 α₁-抗胰蛋白酶与抗凝血酶 III）及时捕获游离蛋白酶"
+        },
+        {
+          "id": "C",
+          "text": "将激活信号局限在局部创面/囊泡区室"
+        },
+        {
+          "id": "D",
+          "text": "酶蛋白一旦折叠后永不降解"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q019",
+      "type": "true-false",
+      "question": "凡是酶分子发生可逆磷酸化修饰后，其催化活性必定升高而绝不会降低。",
+      "points": 1,
+      "explanation": "可逆磷酸化是双向开关：例如磷酸化激活糖原磷酸化酶，却同时抑制糖原合酶。",
+      "difficulty": "easy",
+      "tags": [
+        "共价修饰"
+      ],
+      "answer": false
+    },
+    {
+      "id": "q020",
+      "type": "true-false",
+      "question": "无协同效应的双曲线别构酶同样可以存在独立于活性中心之外的别构位点，并受激活剂/抑制剂调控。",
+      "points": 1,
+      "explanation": "存在别构位点不必然等同于多个亚基之间必有强同促协同。",
+      "difficulty": "medium",
+      "tags": [
+        "别构调节"
+      ],
+      "answer": true
+    },
+    {
+      "id": "q021",
+      "type": "fill-in-the-blank",
+      "question": "在大肠杆菌及其他细胞中，除了最常见的磷酸化，某些细菌蛋白酶和细胞核 PARP 还采用以 NAD⁺ 作为基团供体的____共价修饰。",
+      "points": 2,
+      "explanation": "NAD⁺ 在此处不是作氧化还原电子载体，而是被裂解捐出 ADP-核糖基团。",
+      "difficulty": "medium",
+      "tags": [
+        "共价修饰"
+      ],
+      "answer": "ADP-核糖基化",
+      "acceptableAnswers": [
+        "ADP-核糖基化",
+        "ADP核糖基化",
+        "ADP-ribosylation"
+      ]
+    },
+    {
+      "id": "q022",
+      "type": "fill-in-the-blank",
+      "question": "解释别构协同效应的两个理论框架中，假设四聚体所有亚基要么全是 T 态要么全是 R 态的模型通常简称为____模型。",
+      "points": 1,
+      "explanation": "Monod-Wyman-Changeux 对称齐变模型（Concerted model）。",
+      "difficulty": "easy",
+      "tags": [
+        "MWC与KNF"
+      ],
+      "answer": "齐变",
+      "acceptableAnswers": [
+        "齐变",
+        "MWC",
+        "对称",
+        "齐变模型"
+      ]
+    }
+  ]
+}

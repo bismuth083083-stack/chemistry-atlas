@@ -2454,6 +2454,254 @@
       ],
       "path": "pchem-l24.json",
       "mode": "fixed"
+    },
+    {
+      "id": "BIOC-L11",
+      "title": "酶的催化机制",
+      "description": "对应第11章笔记的22题练习：过渡态稳定学说、六大催化机制、蛋白酶催化三联体与溶菌酶机制。",
+      "subject": "biochemistry",
+      "type": "lesson",
+      "lessonNumber": 11,
+      "topicNumber": null,
+      "examNumber": null,
+      "chapter": "Chapter 11 · Catalytic Mechanisms",
+      "lesson": "酶的催化机制",
+      "questionCount": 22,
+      "difficulty": "intermediate",
+      "tags": [
+        "氧阴离子穴",
+        "研究方法",
+        "蛋白酶",
+        "金属离子催化",
+        "广义酸碱催化"
+      ],
+      "knowledgePoints": [
+        "酶的催化机制"
+      ],
+      "createdAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "relatedNotes": [
+        "/biochem/dist/chapter-11.html"
+      ],
+      "path": "bioc-l11.json",
+      "mode": "fixed"
+    },
+    {
+      "id": "BIOC-L12",
+      "title": "核酶",
+      "description": "对应第12章笔记的22题练习：小核酶与大核酶分类、2′-OH vs 双金属水分子催化、RNA 世界假说及工程核酶。",
+      "subject": "biochemistry",
+      "type": "lesson",
+      "lessonNumber": 12,
+      "topicNumber": null,
+      "examNumber": null,
+      "chapter": "Chapter 12 · Ribozymes & RNA World",
+      "lesson": "核酶",
+      "questionCount": 22,
+      "difficulty": "intermediate",
+      "tags": [
+        "RNA世界",
+        "大核酶",
+        "小核酶机制",
+        "化学比较",
+        "核酶应用"
+      ],
+      "knowledgePoints": [
+        "核酶"
+      ],
+      "createdAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "relatedNotes": [
+        "/biochem/dist/chapter-12.html"
+      ],
+      "path": "bioc-l12.json",
+      "mode": "fixed"
+    },
+    {
+      "id": "BIOC-L13",
+      "title": "酶活性的调节机制",
+      "description": "对应第13章笔记的22题练习：酶量 vs 酶活调节、别构 MWC/KNF、可逆磷酸化、酶原激活与相分离凝聚物。",
+      "subject": "biochemistry",
+      "type": "lesson",
+      "lessonNumber": 13,
+      "topicNumber": null,
+      "examNumber": null,
+      "chapter": "Chapter 13 · Enzyme Regulation",
+      "lesson": "酶活性的调节机制",
+      "questionCount": 22,
+      "difficulty": "intermediate",
+      "tags": [
+        "生物凝聚物",
+        "MWC与KNF",
+        "共价修饰",
+        "水解激活",
+        "量变与质变"
+      ],
+      "knowledgePoints": [
+        "酶活性的调节机制"
+      ],
+      "createdAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "relatedNotes": [
+        "/biochem/dist/chapter-13.html"
+      ],
+      "path": "bioc-l13.json",
+      "mode": "fixed"
+    },
+    {
+      "id": "BIOC-L14",
+      "title": "维生素与辅酶",
+      "description": "对应第14章笔记的22题练习：水溶vs脂溶比较、13种维生素活性辅酶形式、传递化学基团机制与缺乏病。",
+      "subject": "biochemistry",
+      "type": "lesson",
+      "lessonNumber": 14,
+      "topicNumber": null,
+      "examNumber": null,
+      "chapter": "Chapter 14 · Vitamins & Coenzymes",
+      "lesson": "维生素与辅酶",
+      "questionCount": 22,
+      "difficulty": "intermediate",
+      "tags": [
+        "辅酶A",
+        "维生素B1",
+        "维生素A",
+        "分类对比",
+        "叶酸"
+      ],
+      "knowledgePoints": [
+        "维生素与辅酶"
+      ],
+      "createdAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "relatedNotes": [
+        "/biochem/dist/chapter-14.html"
+      ],
+      "path": "bioc-l14.json",
+      "mode": "fixed"
+    },
+    {
+      "id": "BIOC-L15",
+      "title": "酶的应用及研究方法",
+      "description": "对应第15章笔记的22题练习：活力单位换算、直接/间接/偶联测活原则、纯化表计算与现代酶工程。",
+      "subject": "biochemistry",
+      "type": "lesson",
+      "lessonNumber": 15,
+      "topicNumber": null,
+      "examNumber": null,
+      "chapter": "Chapter 15 · Enzyme Assays & Engineering",
+      "lesson": "酶的应用及研究方法",
+      "questionCount": 22,
+      "difficulty": "intermediate",
+      "tags": [
+        "计算机设计",
+        "酶纯化",
+        "活力单位",
+        "直接测活",
+        "纯化表计算"
+      ],
+      "knowledgePoints": [
+        "酶的应用及研究方法"
+      ],
+      "createdAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "relatedNotes": [
+        "/biochem/dist/chapter-15.html"
+      ],
+      "path": "bioc-l15.json",
+      "mode": "fixed"
+    },
+    {
+      "id": "BIOC-L16",
+      "title": "糖类",
+      "description": "对应第16章笔记的22题练习：单糖 D/L 与差向异构、Haworth 环化、变旋与还原糖、蔗糖性质与多糖对比。",
+      "subject": "biochemistry",
+      "type": "lesson",
+      "lessonNumber": 16,
+      "topicNumber": null,
+      "examNumber": null,
+      "chapter": "Chapter 16 · Carbohydrates",
+      "lesson": "糖类",
+      "questionCount": 22,
+      "difficulty": "intermediate",
+      "tags": [
+        "双糖",
+        "淀粉",
+        "右旋糖酐",
+        "差向异构",
+        "几丁质"
+      ],
+      "knowledgePoints": [
+        "糖类"
+      ],
+      "createdAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "relatedNotes": [
+        "/biochem/dist/chapter-16.html"
+      ],
+      "path": "bioc-l16.json",
+      "mode": "fixed"
+    },
+    {
+      "id": "BIOC-L17",
+      "title": "脂质与生物膜",
+      "description": "对应第17章笔记的22题练习：脂肪酸顺式弯折、甘油磷脂与古菌醚脂、鞘脂分类、甾体与流动镶嵌双层膜。",
+      "subject": "biochemistry",
+      "type": "lesson",
+      "lessonNumber": 17,
+      "topicNumber": null,
+      "examNumber": null,
+      "chapter": "Chapter 17 · Lipids & Biological Membranes",
+      "lesson": "脂质与生物膜",
+      "questionCount": 22,
+      "difficulty": "intermediate",
+      "tags": [
+        "必需脂肪酸",
+        "鞘糖脂",
+        "膜不对称性",
+        "跨膜运输",
+        "膜动力学"
+      ],
+      "knowledgePoints": [
+        "脂质与生物膜"
+      ],
+      "createdAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "relatedNotes": [
+        "/biochem/dist/chapter-17.html"
+      ],
+      "path": "bioc-l17.json",
+      "mode": "fixed"
+    },
+    {
+      "id": "BIOC-L18",
+      "title": "激素与信号转导",
+      "description": "对应第18章笔记的22题练习：RIA 测定、胞内 vs GPCR/RTK/NO/JAK-STAT 信号级联、细菌毒素机制与反馈整合。",
+      "subject": "biochemistry",
+      "type": "lesson",
+      "lessonNumber": 18,
+      "topicNumber": null,
+      "examNumber": null,
+      "chapter": "Chapter 18 · Hormones & Signal Transduction",
+      "lesson": "激素与信号转导",
+      "questionCount": 22,
+      "difficulty": "intermediate",
+      "tags": [
+        "钙信号",
+        "PI系统",
+        "视觉转导",
+        "RIA定量",
+        "NO与cGMP"
+      ],
+      "knowledgePoints": [
+        "激素与信号转导"
+      ],
+      "createdAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "relatedNotes": [
+        "/biochem/dist/chapter-18.html"
+      ],
+      "path": "bioc-l18.json",
+      "mode": "fixed"
     }
   ]
 }

@@ -15,7 +15,7 @@
    "zwitterion",
    "peptide-bond"
   ],
-  "source": "第2章PPT"
+  "source": "第2章"
  },
  {
   "slug": "zwitterion",
@@ -33,7 +33,7 @@
    "isoelectric-point",
    "pka"
   ],
-  "source": "第2章PPT"
+  "source": "第2章"
  },
  {
   "slug": "isoelectric-point",
@@ -51,7 +51,7 @@
    "zwitterion",
    "pka"
   ],
-  "source": "第2章PPT"
+  "source": "第2章"
  },
  {
   "slug": "pka",
@@ -68,7 +68,7 @@
    "isoelectric-point",
    "histidine"
   ],
-  "source": "第2章PPT"
+  "source": "第2章"
  },
  {
   "slug": "cysteine",
@@ -86,7 +86,7 @@
    "disulfide-bond",
    "protein-folding"
   ],
-  "source": "第2章PPT"
+  "source": "第2章"
  },
  {
   "slug": "histidine",
@@ -104,7 +104,7 @@
    "pka",
    "active-site"
   ],
-  "source": "第2章PPT"
+  "source": "第2章"
  },
  {
   "slug": "peptide-bond",
@@ -122,7 +122,7 @@
    "peptide-plane",
    "phi-psi"
   ],
-  "source": "第3章PPT"
+  "source": "第3章"
  },
  {
   "slug": "peptide-plane",
@@ -140,7 +140,7 @@
    "peptide-bond",
    "phi-psi"
   ],
-  "source": "第3章PPT"
+  "source": "第3章"
  },
  {
   "slug": "phi-psi",
@@ -158,7 +158,7 @@
    "ramachandran-plot",
    "alpha-helix"
   ],
-  "source": "第3章PPT"
+  "source": "第3章"
  },
  {
   "slug": "ramachandran-plot",
@@ -176,7 +176,7 @@
    "phi-psi",
    "alpha-helix"
   ],
-  "source": "第3章PPT"
+  "source": "第3章"
  },
  {
   "slug": "alpha-helix",
@@ -194,7 +194,7 @@
    "beta-sheet",
    "ramachandran-plot"
   ],
-  "source": "第3章PPT"
+  "source": "第3章"
  },
  {
   "slug": "beta-sheet",
@@ -212,7 +212,7 @@
    "beta-turn",
    "alpha-helix"
   ],
-  "source": "第3章PPT"
+  "source": "第3章"
  },
  {
   "slug": "tertiary-structure",
@@ -230,7 +230,7 @@
    "domain",
    "protein-folding"
   ],
-  "source": "第3章PPT"
+  "source": "第3章"
  },
  {
   "slug": "quaternary-structure",
@@ -247,7 +247,7 @@
    "tertiary-structure",
    "protein-protein-interaction"
   ],
-  "source": "第3章PPT"
+  "source": "第3章"
  },
  {
   "slug": "motif",
@@ -265,7 +265,7 @@
    "domain",
    "tertiary-structure"
   ],
-  "source": "第3章PPT"
+  "source": "第3章"
  },
  {
   "slug": "domain",
@@ -283,7 +283,7 @@
    "motif",
    "tertiary-structure"
   ],
-  "source": "第3章PPT"
+  "source": "第3章"
  },
  {
   "slug": "protein-folding",
@@ -301,7 +301,7 @@
    "molecular-chaperone",
    "intrinsically-disordered-region"
   ],
-  "source": "第3章PPT"
+  "source": "第3章"
  },
  {
   "slug": "molecular-chaperone",
@@ -319,7 +319,7 @@
    "protein-folding",
    "disulfide-bond"
   ],
-  "source": "第3章PPT"
+  "source": "第3章"
  },
  {
   "slug": "disulfide-bond",
@@ -337,7 +337,7 @@
    "cysteine",
    "protein-folding"
   ],
-  "source": "第2章PPT；第3章PPT"
+  "source": "第2章；第3章"
  },
  {
   "slug": "active-site",
@@ -355,7 +355,7 @@
    "histidine",
    "tertiary-structure"
   ],
-  "source": "第2章PPT；第3章PPT"
+  "source": "第2章；第3章"
  },
  {
   "slug": "intrinsically-disordered-region",
@@ -373,7 +373,7 @@
    "protein-folding",
    "protein-protein-interaction"
   ],
-  "source": "第3章PPT"
+  "source": "第3章"
  },
  {
   "slug": "protein-protein-interaction",
@@ -391,7 +391,7 @@
    "quaternary-structure",
    "intrinsically-disordered-region"
   ],
-  "source": "第3章PPT"
+  "source": "第3章"
  },
  {
   "slug": "moonlighting-protein",
@@ -409,7 +409,7 @@
    "protein-protein-interaction",
    "intrinsically-disordered-protein"
   ],
-  "source": "第4章PPT"
+  "source": "第4章"
  },
  {
   "slug": "homolog",
@@ -427,7 +427,7 @@
    "ortholog",
    "paralog"
   ],
-  "source": "第4章PPT"
+  "source": "第4章"
  },
  {
   "slug": "ortholog",
@@ -445,7 +445,7 @@
    "homolog",
    "paralog"
   ],
-  "source": "第4章PPT"
+  "source": "第4章"
  },
  {
   "slug": "paralog",
@@ -463,7 +463,7 @@
    "homolog",
    "ortholog"
   ],
-  "source": "第4章PPT"
+  "source": "第4章"
  },
  {
   "slug": "collagen",
@@ -481,7 +481,7 @@
    "protein-folding",
    "disulfide-bond"
   ],
-  "source": "第4章PPT"
+  "source": "第4章"
  },
  {
   "slug": "heme",
@@ -499,7 +499,7 @@
    "myoglobin",
    "hemoglobin"
   ],
-  "source": "第4章PPT"
+  "source": "第4章"
  },
  {
   "slug": "myoglobin",
@@ -517,7 +517,7 @@
    "heme",
    "hemoglobin"
   ],
-  "source": "第4章PPT"
+  "source": "第4章"
  },
  {
   "slug": "hemoglobin",
@@ -536,7 +536,7 @@
    "allostery",
    "bohr-effect"
   ],
-  "source": "第4章PPT"
+  "source": "第4章"
  },
  {
   "slug": "cooperativity",
@@ -554,7 +554,7 @@
    "hemoglobin",
    "allostery"
   ],
-  "source": "第4章PPT"
+  "source": "第4章"
  },
  {
   "slug": "allostery",
@@ -572,7 +572,7 @@
    "cooperativity",
    "2-3-bpg"
   ],
-  "source": "第4章PPT"
+  "source": "第4章"
  },
  {
   "slug": "bohr-effect",
@@ -590,7 +590,7 @@
    "hemoglobin",
    "allostery"
   ],
-  "source": "第4章PPT"
+  "source": "第4章"
  },
  {
   "slug": "2-3-bpg",
@@ -608,7 +608,7 @@
    "hemoglobin",
    "allostery"
   ],
-  "source": "第4章PPT"
+  "source": "第4章"
  },
  {
   "slug": "sickle-cell-hemoglobin",
@@ -626,7 +626,7 @@
    "hemoglobin",
    "protein-protein-interaction"
   ],
-  "source": "第4章PPT"
+  "source": "第4章"
  },
  {
   "slug": "intrinsically-disordered-protein",
@@ -644,7 +644,7 @@
    "intrinsically-disordered-region",
    "moonlighting-protein"
   ],
-  "source": "第4章PPT"
+  "source": "第4章"
  },
  {
   "slug": "analog",
@@ -662,7 +662,7 @@
    "homolog",
    "ortholog"
   ],
-  "source": "第4章PPT"
+  "source": "第4章"
  },
  {
   "slug": "beta-turn",
@@ -680,7 +680,7 @@
    "beta-sheet",
    "phi-psi"
   ],
-  "source": "第3章PPT"
+  "source": "第3章"
  },
  {
   "slug": "protein-denaturation",
@@ -701,7 +701,7 @@
    "protein-hydrolysis",
    "protein-pi"
   ],
-  "source": "第5章《蛋白质的性质及研究方法》PPT，第4页",
+  "source": "第5章 · 蛋白质的性质及研究方法",
   "updated": "2026-09-30"
  },
  {
@@ -710,7 +710,7 @@
   "en": "Renaturation",
   "category": "蛋白质性质",
   "definition": "变性因素去除后，蛋白质恢复天然构象与生物活性的现象。",
-  "expanded": "复性的可能性取决于变性程度与蛋白质本身。温和变性（如短暂加热、低浓度尿素）后许多蛋白质可以自行复性，说明<strong>一级结构决定了高级结构</strong>——这是 Anfinsen 实验的核心结论。变性严重或共价键被破坏（如二硫键错配、肽键断裂）后则难以复性。课件举了 Weiss（2015）用尿素加涡流剪切使熟鸡蛋蛋白部分恢复活性的例子，被媒体称为“煮熟的鸡蛋变生”。",
+  "expanded": "复性的可能性取决于变性程度与蛋白质本身。温和变性（如短暂加热、低浓度尿素）后许多蛋白质可以自行复性，说明<strong>一级结构决定了高级结构</strong>——这是 Anfinsen 实验的核心结论。变性严重或共价键被破坏（如二硫键错配、肽键断裂）后则难以复性。被媒体称为“煮熟的鸡蛋变生”。",
   "properties": [
    "一级结构决定高级结构的重要证据",
    "温和变性后较易复性",
@@ -722,7 +722,7 @@
    "protein-folding",
    "molecular-chaperone"
   ],
-  "source": "第5章《蛋白质的性质及研究方法》PPT，第4页",
+  "source": "第5章 · 蛋白质的性质及研究方法",
   "updated": "2026-09-30"
  },
  {
@@ -742,7 +742,7 @@
    "protein-denaturation",
    "edman-degradation"
   ],
-  "source": "第5章《蛋白质的性质及研究方法》PPT，第6页",
+  "source": "第5章 · 蛋白质的性质及研究方法",
   "updated": "2026-09-30"
  },
  {
@@ -763,7 +763,7 @@
    "isoelectric-focusing",
    "zwitterion"
   ],
-  "source": "第5章《蛋白质的性质及研究方法》PPT，第2、11页",
+  "source": "第5章 · 蛋白质的性质及研究方法",
   "updated": "2026-09-30"
  },
  {
@@ -785,7 +785,7 @@
    "protein-precipitation",
    "protein-pi"
   ],
-  "source": "第5章《蛋白质的性质及研究方法》PPT，第2页",
+  "source": "第5章 · 蛋白质的性质及研究方法",
   "updated": "2026-09-30"
  },
  {
@@ -807,7 +807,7 @@
    "protein-colloid",
    "ammonium-sulfate"
   ],
-  "source": "第5章《蛋白质的性质及研究方法》PPT，第2页",
+  "source": "第5章 · 蛋白质的性质及研究方法",
   "updated": "2026-09-30"
  },
  {
@@ -829,7 +829,7 @@
    "protein-colloid",
    "protein-denaturation"
   ],
-  "source": "第5章《蛋白质的性质及研究方法》PPT，第2页",
+  "source": "第5章 · 蛋白质的性质及研究方法",
   "updated": "2026-09-30"
  },
  {
@@ -851,7 +851,7 @@
    "isoelectric-focusing",
    "protein-pi"
   ],
-  "source": "第5章《蛋白质的性质及研究方法》PPT，第10页",
+  "source": "第5章 · 蛋白质的性质及研究方法",
   "updated": "2026-09-30"
  },
  {
@@ -874,7 +874,7 @@
    "two-dimensional-electrophoresis",
    "sds-page"
   ],
-  "source": "第5章《蛋白质的性质及研究方法》PPT，第11页",
+  "source": "第5章 · 蛋白质的性质及研究方法",
   "updated": "2026-09-30"
  },
  {
@@ -896,7 +896,7 @@
    "sds-page",
    "protein-pi"
   ],
-  "source": "第5章《蛋白质的性质及研究方法》PPT，第12页",
+  "source": "第5章 · 蛋白质的性质及研究方法",
   "updated": "2026-09-30"
  },
  {
@@ -918,7 +918,7 @@
    "lowry-assay",
    "peptide-bond"
   ],
-  "source": "第5章《蛋白质的性质及研究方法》PPT，第7页",
+  "source": "第5章 · 蛋白质的性质及研究方法",
   "updated": "2026-09-30"
  },
  {
@@ -939,7 +939,7 @@
    "biuret-reaction",
    "lowry-assay"
   ],
-  "source": "第5章《蛋白质的性质及研究方法》PPT，第7页",
+  "source": "第5章 · 蛋白质的性质及研究方法",
   "updated": "2026-09-30"
  },
  {
@@ -955,13 +955,13 @@
    "灵敏度高",
    "受芳香族氨基酸组成影响，有系统误差"
   ],
-  "confusions": "不要把福林-酚法与双缩脲法混用同一套标准曲线；福林-酚法的响应强烈依赖 Tyr 和 Trp 含量，这正是课件标注“鉴定含有 Tyr 残基的蛋白质”的原因。",
+  "confusions": "不要把福林-酚法与双缩脲法混用同一套标准曲线；福林-酚法的响应强烈依赖 Tyr 和 Trp 含量，这正是。",
   "related": [
    "biuret-reaction",
    "bradford-assay",
    "uv-absorbance-280"
   ],
-  "source": "第5章《蛋白质的性质及研究方法》PPT，第7页",
+  "source": "第5章 · 蛋白质的性质及研究方法",
   "updated": "2026-09-30"
  },
  {
@@ -982,7 +982,7 @@
    "lowry-assay",
    "uv-absorbance-260"
   ],
-  "source": "第5章《蛋白质的性质及研究方法》PPT，第2页",
+  "source": "第5章 · 蛋白质的性质及研究方法",
   "updated": "2026-09-30"
  },
  {
@@ -1003,7 +1003,7 @@
    "protein-hydrolysis",
    "sanger-reagent"
   ],
-  "source": "第5章《蛋白质的性质及研究方法》PPT，第16页",
+  "source": "第5章 · 蛋白质的性质及研究方法",
   "updated": "2026-09-30"
  },
  {
@@ -1024,7 +1024,7 @@
    "edman-degradation",
    "sanger-sequencing"
   ],
-  "source": "第5章《蛋白质的性质及研究方法》PPT，第16页",
+  "source": "第5章 · 蛋白质的性质及研究方法",
   "updated": "2026-09-30"
  },
  {
@@ -1046,7 +1046,7 @@
    "base",
    "amp-adp-atp"
   ],
-  "source": "第6章《核苷酸》PPT，第2页",
+  "source": "第6章 · 核苷酸",
   "updated": "2026-09-30"
  },
  {
@@ -1069,7 +1069,7 @@
    "glycosidic-bond",
    "ribose"
   ],
-  "source": "第6章《核苷酸》PPT，第5页",
+  "source": "第6章 · 核苷酸",
   "updated": "2026-09-30"
  },
  {
@@ -1092,7 +1092,7 @@
    "tautomerism",
    "uv-absorbance-260"
   ],
-  "source": "第6章《核苷酸》PPT，第2页",
+  "source": "第6章 · 核苷酸",
   "updated": "2026-09-30"
  },
  {
@@ -1101,7 +1101,7 @@
   "en": "Base tautomerism",
   "category": "核苷酸",
   "definition": "碱基在酮式与烯醇式、氨基式与亚氨基式之间互变的现象，平衡强烈偏向酮式与氨基式。",
-  "expanded": "含氮杂环上的羰基与羟基、氨基与亚氨基可以互变。课件给出的比例很说明问题：<strong>酮式占 99.99%，烯醇式仅 0.01%；氨基式占 99.99%，亚氨基式仅 0.01%</strong>。这个数字的意义在于：正因平衡几乎完全偏在一侧，碱基配对才具有确定性。如果烯醇式占比可观，A 就有可能和 G 配对，遗传信息无法忠实传递。",
+  "expanded": "含氮杂环上的羰基与羟基、氨基与亚氨基可以互变。热力学平衡常数揭示了互变异构的稳定偏好：<strong>酮式占 99.99%，烯醇式仅 0.01%；氨基式占 99.99%，亚氨基式仅 0.01%</strong>。这个数字的意义在于：正因平衡几乎完全偏在一侧，碱基配对才具有确定性。如果烯醇式占比可观，A 就有可能和 G 配对，遗传信息无法忠实传递。",
   "properties": [
    "酮式与烯醇式互变，平衡偏向酮式",
    "氨基式与亚氨基式互变，平衡偏向氨基式",
@@ -1114,7 +1114,7 @@
    "base-pairing",
    "chargaff-rules"
   ],
-  "source": "第6章《核苷酸》PPT，第4页",
+  "source": "第6章 · 核苷酸",
   "updated": "2026-09-30"
  },
  {
@@ -1136,7 +1136,7 @@
    "base",
    "ribose"
   ],
-  "source": "第6章《核苷酸》PPT，第5页",
+  "source": "第6章 · 核苷酸",
   "updated": "2026-09-30"
  },
  {
@@ -1158,7 +1158,7 @@
    "rna-vs-dna",
    "nucleotide"
   ],
-  "source": "第6章《核苷酸》PPT，第5页；第7章 PPT，第3页",
+  "source": "第6章 · 核苷酸",
   "updated": "2026-09-30"
  },
  {
@@ -1180,7 +1180,7 @@
    "cyclic-nucleotide",
    "phosphoanhydride-bond"
   ],
-  "source": "第6章《核苷酸》PPT，第9页",
+  "source": "第6章 · 核苷酸",
   "updated": "2026-09-30"
  },
  {
@@ -1202,7 +1202,7 @@
    "nucleotide",
    "amp-adp-atp"
   ],
-  "source": "第6章《核苷酸》PPT，第10页",
+  "source": "第6章 · 核苷酸",
   "updated": "2026-09-30"
  },
  {
@@ -1223,7 +1223,7 @@
    "cyclic-nucleotide",
    "amp-adp-atp"
   ],
-  "source": "第6章《核苷酸》PPT，第10页",
+  "source": "第6章 · 核苷酸",
   "updated": "2026-09-30"
  },
  {
@@ -1244,7 +1244,7 @@
    "base",
    "uv-absorbance-280"
   ],
-  "source": "第6章《核苷酸》PPT，第2页",
+  "source": "第6章 · 核苷酸",
   "updated": "2026-09-30"
  },
  {
@@ -1253,7 +1253,7 @@
   "en": "Biological functions of nucleotides",
   "category": "核苷酸",
   "definition": "核苷酸除作为核酸结构单元外，还承担能量转移、信号传递、辅酶组分、代谢调节等至少七类功能。",
-  "expanded": "课件归纳的七类功能：① <strong>核酸的结构单元</strong>；② <strong>能量货币</strong>（多数用 ATP，糖原合成用 UTP，磷脂合成用 CTP，蛋白质合成用 GTP）；③ <strong>信号转导</strong>（cAMP、cGMP 作为第二信使，核苷酸通过 G 蛋白调控）；④ <strong>辅酶与辅基的组分</strong>（辅酶 Ⅰ、Ⅱ 中都含 ADP）；⑤ <strong>活性中间产物的前体</strong>（SAM 作为甲基供体，UDP-糖参与糖基转移）；⑥ <strong>代谢调节的别构效应物</strong>（ATP 抑制磷酸果糖激酶-1，AMP 激活糖原磷酸化酶）；⑦ <strong>基因表达调控</strong>（ppGpp、pppGpp 参与原核生物的严紧反应）。",
+  "expanded": "核苷酸在细胞内行使七类相互衔接的核心功能：① <strong>核酸的结构单元</strong>；② <strong>能量货币</strong>（多数用 ATP，糖原合成用 UTP，磷脂合成用 CTP，蛋白质合成用 GTP）；③ <strong>信号转导</strong>（cAMP、cGMP 作为第二信使，核苷酸通过 G 蛋白调控）；④ <strong>辅酶与辅基的组分</strong>（辅酶 Ⅰ、Ⅱ 中都含 ADP）；⑤ <strong>活性中间产物的前体</strong>（SAM 作为甲基供体，UDP-糖参与糖基转移）；⑥ <strong>代谢调节的别构效应物</strong>（ATP 抑制磷酸果糖激酶-1，AMP 激活糖原磷酸化酶）；⑦ <strong>基因表达调控</strong>（ppGpp、pppGpp 参与原核生物的严紧反应）。",
   "properties": [
    "结构单元、能量、信号、辅酶、前体、别构、基因表达七大方面",
    "ATP 是通用能量货币但非唯一",
@@ -1266,7 +1266,7 @@
    "amp-adp-atp",
    "cyclic-nucleotide"
   ],
-  "source": "第6章《核苷酸》PPT，第12~16页",
+  "source": "第6章 · 核苷酸",
   "updated": "2026-09-30"
  },
  {
@@ -1288,7 +1288,7 @@
    "rna-vs-dna",
    "base"
   ],
-  "source": "第7章《核酸的结构与功能》PPT，第2~3页",
+  "source": "第7章 · 核酸的结构与功能",
   "updated": "2026-09-30"
  },
  {
@@ -1309,7 +1309,7 @@
    "dna-double-helix",
    "supercoiling"
   ],
-  "source": "第7章《核酸的结构与功能》PPT，第2~5页",
+  "source": "第7章 · 核酸的结构与功能",
   "updated": "2026-09-30"
  },
  {
@@ -1331,7 +1331,7 @@
    "primary-structure-nucleic-acid",
    "ribonucleotide-vs-deoxyribonucleotide"
   ],
-  "source": "第7章《核酸的结构与功能》PPT，第6页",
+  "source": "第7章 · 核酸的结构与功能",
   "updated": "2026-09-30"
  },
  {
@@ -1353,7 +1353,7 @@
    "primary-structure-nucleic-acid",
    "dna-double-helix"
   ],
-  "source": "第7章《核酸的结构与功能》PPT，第6页",
+  "source": "第7章 · 核酸的结构与功能",
   "updated": "2026-09-30"
  },
  {
@@ -1376,7 +1376,7 @@
    "dna-double-helix",
    "chargaff-rules"
   ],
-  "source": "第7章《核酸的结构与功能》PPT，第6页",
+  "source": "第7章 · 核酸的结构与功能",
   "updated": "2026-09-30"
  },
  {
@@ -1401,7 +1401,7 @@
    "dna-abc-form",
    "base-pairing"
   ],
-  "source": "第7章《核酸的结构与功能》PPT，第7页",
+  "source": "第7章 · 核酸的结构与功能",
   "updated": "2026-09-30"
  },
  {
@@ -1424,7 +1424,7 @@
    "chargaff-rules",
    "tautomerism"
   ],
-  "source": "第7章《核酸的结构与功能》PPT，第7页",
+  "source": "第7章 · 核酸的结构与功能",
   "updated": "2026-09-30"
  },
  {
@@ -1446,7 +1446,7 @@
    "base-pairing",
    "major-minor-groove"
   ],
-  "source": "第7章《核酸的结构与功能》PPT，第7页",
+  "source": "第7章 · 核酸的结构与功能",
   "updated": "2026-09-30"
  },
  {
@@ -1455,7 +1455,7 @@
   "en": "Chargaff's rules",
   "category": "核酸结构",
   "definition": "同一物种的 DNA 中 A=T、G=C，但 (A+T)/(G+C) 比值随物种不同而变化。",
-  "expanded": "规则包含两个层次：① 同一物种内 <strong>A:T 和 G:C 都接近 1</strong>，反映碱基配对的结构约束；② <strong>A:G 比值随物种大幅变化</strong>（大肠杆菌 1.05，酵母 1.67，粘质沙雷菌 0.70），反映不同物种基因组的碱基组成偏好。课件数据：人 1.00/1.00/1.56；大麻哈鱼 1.02/1.02/1.43；小麦 1.00/0.97/1.22；酵母 1.03/1.02/1.67；大肠杆菌 1.09/0.99/1.05；粘质沙雷菌 0.95/0.86/0.70。",
+  "expanded": "规则包含两个层次：① 同一物种内 <strong>A:T 和 G:C 都接近 1</strong>，反映碱基配对的结构约束；② <strong>A:G 比值随物种大幅变化</strong>（大肠杆菌 1.05，酵母 1.67，粘质沙雷菌 0.70），反映不同物种基因组的碱基组成偏好。；大麻哈鱼 1.02/1.02/1.43；小麦 1.00/0.97/1.22；酵母 1.03/1.02/1.67；大肠杆菌 1.09/0.99/1.05；粘质沙雷菌 0.95/0.86/0.70。",
   "properties": [
    "同一物种 A=T、G=C",
    "比值随物种变化（A:T 和 G:C 约为 1）",
@@ -1467,7 +1467,7 @@
    "dna-double-helix",
    "base-pairing"
   ],
-  "source": "第7章《核酸的结构与功能》PPT，第8页",
+  "source": "第7章 · 核酸的结构与功能",
   "updated": "2026-09-30"
  },
  {
@@ -1488,7 +1488,7 @@
    "dna-double-helix",
    "dna-abc-form"
   ],
-  "source": "第7章《核酸的结构与功能》PPT，第7页",
+  "source": "第7章 · 核酸的结构与功能",
   "updated": "2026-09-30"
  },
  {
@@ -1510,7 +1510,7 @@
    "z-dna",
    "major-minor-groove"
   ],
-  "source": "第7章《核酸的结构与功能》PPT，第9页",
+  "source": "第7章 · 核酸的结构与功能",
   "updated": "2026-09-30"
  },
  {
@@ -1532,7 +1532,7 @@
    "dna-abc-form",
    "dna-double-helix"
   ],
-  "source": "第7章《核酸的结构与功能》PPT，第10页",
+  "source": "第7章 · 核酸的结构与功能",
   "updated": "2026-09-30"
  },
  {
@@ -1554,7 +1554,7 @@
    "base-pairing",
    "dna-double-helix"
   ],
-  "source": "第7章《核酸的结构与功能》PPT，第13页",
+  "source": "第7章 · 核酸的结构与功能",
   "updated": "2026-09-30"
  },
  {
@@ -1576,7 +1576,7 @@
    "g-quadruplex",
    "dna-abc-form"
   ],
-  "source": "第7章《核酸的结构与功能》PPT，第12~13页",
+  "source": "第7章 · 核酸的结构与功能",
   "updated": "2026-09-30"
  },
  {
@@ -1598,7 +1598,7 @@
    "hoogsteen-pairing",
    "dna-abc-form"
   ],
-  "source": "第7章《核酸的结构与功能》PPT，第14页",
+  "source": "第7章 · 核酸的结构与功能",
   "updated": "2026-09-30"
  },
  {
@@ -1621,7 +1621,7 @@
    "topoisomerase",
    "relaxed-dna"
   ],
-  "source": "第7章《核酸的结构与功能》PPT，第15页",
+  "source": "第7章 · 核酸的结构与功能",
   "updated": "2026-09-30"
  },
  {
@@ -1643,7 +1643,7 @@
    "topoisomerase",
    "dna-double-helix"
   ],
-  "source": "第7章《核酸的结构与功能》PPT，第15页",
+  "source": "第7章 · 核酸的结构与功能",
   "updated": "2026-09-30"
  },
  {
@@ -1664,7 +1664,7 @@
    "supercoiling",
    "relaxed-dna"
   ],
-  "source": "第7章《核酸的结构与功能》PPT，第15页；补充自教材",
+  "source": "第7章 · 核酸的结构与功能",
   "updated": "2026-09-30"
  },
  {
@@ -1687,7 +1687,7 @@
    "base-pairing",
    "dna-abc-form"
   ],
-  "source": "第7章《核酸的结构与功能》PPT，第16页",
+  "source": "第7章 · 核酸的结构与功能",
   "updated": "2026-09-30"
  },
  {
@@ -1710,7 +1710,7 @@
    "rna-chaperone",
    "tRNA"
   ],
-  "source": "第7章《核酸的结构与功能》PPT，第17页",
+  "source": "第7章 · 核酸的结构与功能",
   "updated": "2026-09-30"
  },
  {
@@ -1732,7 +1732,7 @@
    "rna-secondary-structure",
    "ribozyme"
   ],
-  "source": "第7章《核酸的结构与功能》PPT，第17页",
+  "source": "第7章 · 核酸的结构与功能",
   "updated": "2026-09-30"
  },
  {
@@ -1754,7 +1754,7 @@
    "molecular-chaperone",
    "pseudoknot"
   ],
-  "source": "第7章《核酸的结构与功能》PPT，第17页",
+  "source": "第7章 · 核酸的结构与功能",
   "updated": "2026-09-30"
  },
  {
@@ -1777,7 +1777,7 @@
    "rna-secondary-structure",
    "ribozyme"
   ],
-  "source": "第7章《核酸的结构与功能》PPT，第18页",
+  "source": "第7章 · 核酸的结构与功能",
   "updated": "2026-09-30"
  },
  {
@@ -1798,7 +1798,7 @@
    "ribozyme",
    "rna-secondary-structure"
   ],
-  "source": "第7章《核酸的结构与功能》PPT，第19页",
+  "source": "第7章 · 核酸的结构与功能",
   "updated": "2026-09-30"
  },
  {
@@ -1820,7 +1820,7 @@
    "tRNA",
    "rna-secondary-structure"
   ],
-  "source": "第7章《核酸的结构与功能》PPT，第20页",
+  "source": "第7章 · 核酸的结构与功能",
   "updated": "2026-09-30"
  },
  {
@@ -1841,7 +1841,7 @@
    "dna-double-helix",
    "supercoiling"
   ],
-  "source": "第7章《核酸的结构与功能》PPT，第21页",
+  "source": "第7章 · 核酸的结构与功能",
   "updated": "2026-09-30"
  },
  {
@@ -1863,7 +1863,7 @@
    "rna-tertiary-structure",
    "pseudoknot"
   ],
-  "source": "第7章《核酸的结构与功能》PPT，第19页",
+  "source": "第7章 · 核酸的结构与功能",
   "updated": "2026-09-30"
  },
  {
@@ -1884,7 +1884,7 @@
    "protein-hydrolysis",
    "protein-denaturation"
   ],
-  "source": "第5章《蛋白质的性质及研究方法》PPT，第6页",
+  "source": "第5章 · 蛋白质的性质及研究方法",
   "updated": "2026-09-30"
  },
  {
@@ -1905,7 +1905,7 @@
    "protein-denaturation",
    "renaturation"
   ],
-  "source": "第5章《蛋白质的性质及研究方法》PPT，第4页",
+  "source": "第5章 · 蛋白质的性质及研究方法",
   "updated": "2026-09-30"
  },
  {
@@ -1927,7 +1927,7 @@
    "protein-precipitation",
    "protein-colloid"
   ],
-  "source": "第5章《蛋白质的性质及研究方法》PPT，第2页",
+  "source": "第5章 · 蛋白质的性质及研究方法",
   "updated": "2026-09-30"
  },
  {
@@ -1957,7 +1957,7 @@
   "en": "Phosphoanhydride bond",
   "category": "核苷酸",
   "definition": "两个磷酸基团之间脱水缩合形成的键，水解时释放较多自由能。",
-  "expanded": "磷酸酐键（P–O–P）通过两个磷酸基团脱水缩合形成。ATP 中连接 β 和 γ 磷酸的磷酸酐键水解时释放较多自由能，因此 ATP 被称为高能化合物。课件特别标出“磷酸酐”这个结构名称，用意在于说明<strong>高能性来自结构本身</strong>，不是来自某个神秘的标记。NMP → NDP → NTP 的过程就是逐步形成磷酸酐键的过程。",
+  "expanded": "磷酸酐键（P–O–P）通过两个磷酸基团脱水缩合形成。ATP 中连接 β 和 γ 磷酸的磷酸酐键水解时释放较多自由能，因此 ATP 被称为高能化合物。命名中特意强调“磷酸酐”键，意在阐明<strong>高能性来自结构本身</strong>，不是来自某个神秘的标记。NMP → NDP → NTP 的过程就是逐步形成磷酸酐键的过程。",
   "properties": [
    "P–O–P 结构，由两分子磷酸脱水缩合",
    "水解释放较多自由能",
@@ -1969,7 +1969,7 @@
    "amp-adp-atp",
    "nucleotide"
   ],
-  "source": "第6章《核苷酸》PPT，第9页",
+  "source": "第6章 · 核苷酸",
   "updated": "2026-09-30"
  },
  {
@@ -1992,7 +1992,7 @@
    "ribozyme",
    "enzyme-classification"
   ],
-  "source": "第9章《酶学概论》PPT"
+  "source": "第9章 · 酶学概论"
  },
  {
   "slug": "ribozyme-large-small",
@@ -2011,7 +2011,7 @@
    "ribozyme",
    "enzyme"
   ],
-  "source": "第9章《酶学概论》PPT，第5页"
+  "source": "第9章 · 酶学概论"
  },
  {
   "slug": "enzyme-specificity",
@@ -2032,7 +2032,7 @@
    "induced-fit",
    "three-point-attachment"
   ],
-  "source": "第9章《酶学概论》PPT，第11页"
+  "source": "第9章 · 酶学概论"
  },
  {
   "slug": "cofactor",
@@ -2052,7 +2052,7 @@
    "prosthetic-group",
    "enzyme"
   ],
-  "source": "第9章《酶学概论》PPT，第22页"
+  "source": "第9章 · 酶学概论"
  },
  {
   "slug": "coenzyme",
@@ -2071,7 +2071,7 @@
    "cofactor",
    "prosthetic-group"
   ],
-  "source": "第9章《酶学概论》PPT，第22页"
+  "source": "第9章 · 酶学概论"
  },
  {
   "slug": "prosthetic-group",
@@ -2090,7 +2090,7 @@
    "cofactor",
    "coenzyme"
   ],
-  "source": "第9章《酶学概论》PPT，第22页"
+  "source": "第9章 · 酶学概论"
  },
  {
   "slug": "holoenzyme",
@@ -2110,7 +2110,7 @@
    "coenzyme",
    "prosthetic-group"
   ],
-  "source": "第9章《酶学概论》PPT，第22页"
+  "source": "第9章 · 酶学概论"
  },
  {
   "slug": "enzyme-classification",
@@ -2129,7 +2129,7 @@
    "enzyme",
    "enzyme-specificity"
   ],
-  "source": "第9章《酶学概论》PPT，第24页"
+  "source": "第9章 · 酶学概论"
  },
  {
   "slug": "turnover-number",
@@ -2149,7 +2149,7 @@
    "km-value",
    "catalytic-efficiency"
   ],
-  "source": "第10章《酶动力学》PPT"
+  "source": "第10章 · 酶动力学"
  },
  {
   "slug": "michaelis-menten-equation",
@@ -2170,7 +2170,7 @@
    "lineweaver-burk-plot",
    "steady-state-approximation"
   ],
-  "source": "第10章《酶动力学》PPT，第9–13页"
+  "source": "第10章 · 酶动力学"
  },
  {
   "slug": "km-value",
@@ -2191,7 +2191,7 @@
    "catalytic-efficiency",
    "lineweaver-burk-plot"
   ],
-  "source": "第10章《酶动力学》PPT，第11页"
+  "source": "第10章 · 酶动力学"
  },
  {
   "slug": "vmax",
@@ -2211,7 +2211,7 @@
    "km-value",
    "turnover-number"
   ],
-  "source": "第10章《酶动力学》PPT，第11页"
+  "source": "第10章 · 酶动力学"
  },
  {
   "slug": "catalytic-efficiency",
@@ -2231,7 +2231,7 @@
    "km-value",
    "michaelis-menten-equation"
   ],
-  "source": "第10章《酶动力学》PPT，第11页"
+  "source": "第10章 · 酶动力学"
  },
  {
   "slug": "lineweaver-burk-plot",
@@ -2252,7 +2252,7 @@
    "noncompetitive-inhibition",
    "uncompetitive-inhibition"
   ],
-  "source": "第10章《酶动力学》PPT，第15页"
+  "source": "第10章 · 酶动力学"
  },
  {
   "slug": "reversible-inhibition",
@@ -2273,7 +2273,7 @@
    "uncompetitive-inhibition",
    "irreversible-inhibition"
   ],
-  "source": "第10章《酶动力学》PPT，第18–22页"
+  "source": "第10章 · 酶动力学"
  },
  {
   "slug": "competitive-inhibition",
@@ -2294,7 +2294,7 @@
    "vmax",
    "lineweaver-burk-plot"
   ],
-  "source": "第10章《酶动力学》PPT，第19–20页"
+  "source": "第10章 · 酶动力学"
  },
  {
   "slug": "noncompetitive-inhibition",
@@ -2314,7 +2314,7 @@
    "competitive-inhibition",
    "uncompetitive-inhibition"
   ],
-  "source": "第10章《酶动力学》PPT，第21页"
+  "source": "第10章 · 酶动力学"
  },
  {
   "slug": "uncompetitive-inhibition",
@@ -2334,7 +2334,7 @@
    "competitive-inhibition",
    "noncompetitive-inhibition"
   ],
-  "source": "第10章《酶动力学》PPT，第22页"
+  "source": "第10章 · 酶动力学"
  },
  {
   "slug": "irreversible-inhibition",
@@ -2354,7 +2354,7 @@
    "suicide-inhibitor",
    "active-site"
   ],
-  "source": "第10章《酶动力学》PPT，第23–26页"
+  "source": "第10章 · 酶动力学"
  },
  {
   "slug": "suicide-inhibitor",
@@ -2362,7 +2362,7 @@
   "en": "Suicide inhibitor",
   "category": "酶动力学",
   "definition": "本身不具反应性的不可逆抑制剂，与酶结合后受酶的催化发生几步反应，不形成产物而是变成高度反应性化合物，转而修饰酶必需基团导致失活。",
-  "expanded": "课件用<strong>「农夫与蛇」</strong>形容这类抑制剂，抓住了机制要害：<strong>酶把抑制剂当成底物结合并催化它，结果催化产物反过头来灭活了酶</strong>。它的选择性因此极高——只有真正能催化这个反应的酶才会被灭活，其他酶即使结合了抑制剂也不会把它转化成活性形式，所以亦称<strong>机制基础性抑制剂</strong>。",
+  "expanded": "自杀型抑制剂常被形象地比喻为<strong>「农夫与蛇」</strong>，原因在于：<strong>酶把抑制剂当成底物结合并催化它，结果催化产物反过头来灭活了酶</strong>。它的选择性因此极高——只有真正能催化这个反应的酶才会被灭活，其他酶即使结合了抑制剂也不会把它转化成活性形式，所以亦称<strong>机制基础性抑制剂</strong>。",
   "properties": [
    "本身不具反应性，被酶激活",
    "选择性极高，副作用小",
@@ -2373,7 +2373,7 @@
    "irreversible-inhibition",
    "active-site"
   ],
-  "source": "第10章《酶动力学》PPT，第26页"
+  "source": "第10章 · 酶动力学"
  },
  {
   "slug": "allosteric-enzyme",
@@ -2395,7 +2395,7 @@
    "cooperativity",
    "allostery"
   ],
-  "source": "第10章《酶动力学》PPT，第27–29页"
+  "source": "第10章 · 酶动力学"
  },
  {
   "slug": "hill-equation",
@@ -2415,7 +2415,7 @@
    "hill-coefficient",
    "km-value"
   ],
-  "source": "第10章《酶动力学》PPT，第30–33页"
+  "source": "第10章 · 酶动力学"
  },
  {
   "slug": "hill-coefficient",
@@ -2435,7 +2435,7 @@
    "allosteric-enzyme",
    "cooperativity"
   ],
-  "source": "第10章《酶动力学》PPT，第30–34页"
+  "source": "第10章 · 酶动力学"
  },
  {
   "slug": "induced-fit",
@@ -2456,7 +2456,7 @@
    "three-point-attachment",
    "active-site"
   ],
-  "source": "第9章《酶学概论》PPT，第17–18页"
+  "source": "第9章 · 酶学概论"
  },
  {
   "slug": "lock-and-key",
@@ -2476,7 +2476,7 @@
    "enzyme-specificity",
    "three-point-attachment"
   ],
-  "source": "第9章《酶学概论》PPT，第16页"
+  "source": "第9章 · 酶学概论"
  },
  {
   "slug": "three-point-attachment",
@@ -2496,7 +2496,7 @@
    "induced-fit",
    "lock-and-key"
   ],
-  "source": "第9章《酶学概论》PPT，第19页"
+  "source": "第9章 · 酶学概论"
  },
  {
   "slug": "steady-state-approximation",
@@ -2515,6 +2515,623 @@
    "michaelis-menten-equation",
    "km-value"
   ],
-  "source": "第10章《酶动力学》PPT，第9–10页"
+  "source": "第10章 · 酶动力学"
+ },
+ {
+  "slug": "transition-state-stabilization",
+  "zh": "过渡态稳定学说",
+  "en": "Transition state stabilization",
+  "category": "酶催化机制",
+  "definition": "Pauling 提出的高效催化核心机制：酶活性中心与高能过渡态在几何和静电上最互补，因而利用结合能显著降低活化能垒。",
+  "expanded": "相比基态底物，酶对过渡态的亲和力高出 10⁸–10¹⁵ 倍。过度互补基态会加深 ES 势阱反而抑制催化（铁丝酶模型）。",
+  "properties": [
+   "并非与基态最互补",
+   "释放结合自由能 ΔG_B 压低 ΔG‡",
+   "受过渡态类似物与抗体酶验证"
+  ],
+  "confusions": "切勿以为酶“把基态抓得越死越快”，抓死基态只会提高活化爬坡。",
+  "related": [
+   "proline-racemase",
+   "oxyanion-hole"
+  ],
+  "source": "第11章 · 酶的催化机制"
+ },
+ {
+  "slug": "proline-racemase",
+  "zh": "脯氨酸消旋酶",
+  "en": "Proline racemase",
+  "category": "酶催化机制",
+  "definition": "催化 L-Pro 与 D-Pro 经由平面状碳负离子过渡态相互转化的酶，被平面 sp² 类似物 2-羧酸吡咯强力竞争抑制。",
+  "expanded": "2-羧酸吡咯精准模仿了消旋过程中的平面过渡态几何构型，成为验证 Pauling 学说的经典过渡态类似物证据。",
+  "properties": [
+   "经历平面碳负离子过渡态",
+   "被 2-羧酸吡咯强效抑制"
+  ],
+  "confusions": "高亲和力抑制源于结构仿生过渡态而非共价灭活。",
+  "related": [
+   "transition-state-stabilization"
+  ],
+  "source": "第11章 · 酶的催化机制"
+ },
+ {
+  "slug": "general-acid-base-catalysis",
+  "zh": "广义酸碱催化",
+  "en": "General acid-base catalysis",
+  "category": "酶催化机制",
+  "definition": "由水分子以外的酶侧链或辅助因子（尤其是 pKa≈6 的组氨酸咪唑基）充当质子供体或受体以加速反应。",
+  "expanded": "如溶菌酶 Glu35 向糖苷氧供质子，或核糖核酸酶 A 中 His12 与 His119 在两步间互换酸碱角色。",
+  "properties": [
+   "克服中性水溶液 H⁺/OH⁻ 浓度过低的局限",
+   "His 最适合作生理 pH 质子穿梭"
+  ],
+  "confusions": "不要与只依赖溶液游离 H₃O⁺/OH⁻ 的特殊酸碱催化混淆。",
+  "related": [
+   "catalytic-triad",
+   "transition-state-stabilization"
+  ],
+  "source": "第11章 · 酶的催化机制"
+ },
+ {
+  "slug": "catalytic-triad",
+  "zh": "催化三联体",
+  "en": "Catalytic triad",
+  "category": "酶催化机制",
+  "definition": "丝氨酸蛋白酶活性中心由 Ser195、His57 和 Asp102 组成的氢键质子接力催化网络。",
+  "expanded": "Asp102 极化并定向 His57 提高其碱度；His57 夺取 Ser195 质子激活其氧亲核攻击肽键生成共价酰基酶中间体。",
+  "properties": [
+   "Ser195 作亲核体",
+   "His57 作广义碱/酸",
+   "Asp102 静电定向固定 His57"
+  ],
+  "confusions": "Asp102 不直接接触底物，却是通过静电极化赋予 Ser195 超强亲核性的基石。",
+  "related": [
+   "oxyanion-hole",
+   "general-acid-base-catalysis"
+  ],
+  "source": "第11章 · 酶的催化机制"
+ },
+ {
+  "slug": "oxyanion-hole",
+  "zh": "氧阴离子穴",
+  "en": "Oxyanion hole",
+  "category": "酶催化机制",
+  "definition": "蛋白酶活性中心内由主链酰胺 N–H（如胰凝乳蛋白酶 Gly193 和 Ser195）构成的正电偶极口袋，专一稳定四面体中间体上的羰基氧负离子。",
+  "expanded": "平面基态羰基偏离氢键对齐角度，唯独变为四面体过渡态时负电荷氧恰好深嵌穴内获得双氢键静电稳定。",
+  "properties": [
+   "专一稳定四面体过渡态 I 与 II",
+   "使用主链 N–H 而非侧链"
+  ],
+  "confusions": "它不以同等力度稳定基态底物，而是专门奖励几何变形后的过渡态。",
+  "related": [
+   "catalytic-triad",
+   "transition-state-stabilization"
+  ],
+  "source": "第11章 · 酶的催化机制"
+ },
+ {
+  "slug": "rnase-p",
+  "zh": "核糖核酸酶 P",
+  "en": "Ribonuclease P (RNase P)",
+  "category": "核酶与 RNA",
+  "definition": "负责在 5′ 端精准剪切 tRNA 前体前导序列的大核酶全酶，体外高盐条件下仅其 RNA 亚基即可独自发挥催化功能。",
+  "expanded": "RNase P 借助外部水分子发动攻击，因而切下产物的成熟 tRNA 5′ 端带有磷酸基团而非 2′,3′-环磷酸。",
+  "properties": [
+   "细菌内含 M1 RNA（催化）与 C5 蛋白",
+   "产物为 5′-P 成熟 tRNA 与 3′-OH 前导链"
+  ],
+  "confusions": "注意与小核酶区分：RNase P 产出 5′-磷酸而非环磷酸。",
+  "related": [
+   "ribozyme",
+   "two-metal-ion-catalysis"
+  ],
+  "source": "第12章 · 核酶"
+ },
+ {
+  "slug": "two-metal-ion-catalysis",
+  "zh": "双金属离子催化",
+  "en": "Two-metal-ion catalysis",
+  "category": "核酶与 RNA",
+  "definition": "活性中心利用一对间距约 0.4 nm 的二价金属离子（常为 Mg²⁺）同时激活亲核基团并稳定过渡态与离去氧原子。",
+  "expanded": "一个 Mg²⁺ 极化水分子羟基激活进攻；另一个配位并质子化离去的 3′-氧，广泛存在大核酶与核酸聚合酶中。",
+  "properties": [
+   "大核酶、DNA/RNA 聚合酶通用机制",
+   "协同屏蔽五价磷过渡态负电"
+  ],
+  "confusions": "两颗金属离子功能各司其职且严格协同。",
+  "related": [
+   "rnase-p",
+   "ribozyme"
+  ],
+  "source": "第12章 · 核酶"
+ },
+ {
+  "slug": "allosteric-regulation",
+  "zh": "别构调节",
+  "en": "Allosteric regulation",
+  "category": "酶活性调节",
+  "definition": "小分子别构效应物可逆结合于酶活性中心以外的别构部位，引发亚基构象重排从而调节底物亲和力或催化效率。",
+  "expanded": "包含同促与异促效应，典型模式为代谢途经终产物抑制入口限速酶的反馈抑制，以及 MWC 齐变 / KNF 序变模型。",
+  "properties": [
+   "秒级甚至毫秒级可逆调节",
+   "常表现为 S 形动力学曲线"
+  ],
+  "confusions": "并非所有别构酶都必呈 S 形曲线；无协同效应的别构酶仍遵循双曲线动力学。",
+  "related": [
+   "mwc-model",
+   "feedback-inhibition"
+  ],
+  "source": "第13章 · 酶活性的调节机制"
+ },
+ {
+  "slug": "feedback-inhibition",
+  "zh": "反馈抑制",
+  "en": "Feedback inhibition",
+  "category": "酶活性调节",
+  "definition": "代谢途径的终产物充当别构抑制剂回过头来抑制该途径前段（常为第一个不可逆限速步骤）的酶活性。",
+  "expanded": "有效防止细胞过度合成或积累无用中间代谢物浪费 ATP 与碳氮骨架。",
+  "properties": [
+   "分支途径需靠分支后专职限速酶分别反馈",
+   "调节迅捷且完全可逆"
+  ],
+  "confusions": "区别于“基因阻遏”（减少酶蛋白合成量），反馈抑制直接拨慢现有酶活性。",
+  "related": [
+   "allosteric-regulation"
+  ],
+  "source": "第13章 · 酶活性的调节机制"
+ },
+ {
+  "slug": "mwc-model",
+  "zh": "齐变模型",
+  "en": "MWC / Concerted model",
+  "category": "酶活性调节",
+  "definition": "解释别构协同性的对称模型：寡聚酶的所有亚基必须同期保持同一种构象态（全 T₄ 或全 R₄），绝不允许混合态。",
+  "expanded": "配体与激活剂高亲和绑定 R 态拉动动态平衡向 R₄ 偏移，抑制剂反向拉向 T₄。",
+  "properties": [
+   "无混合中间态 R3T1",
+   "只能解释正协同（h>1）"
+  ],
+  "confusions": "不同于允许混合态且能解释负协同的 KNF 序变模型。",
+  "related": [
+   "allosteric-regulation",
+   "knf-model"
+  ],
+  "source": "第13章 · 酶活性的调节机制"
+ },
+ {
+  "slug": "knf-model",
+  "zh": "序变模型",
+  "en": "KNF / Sequential model",
+  "category": "酶活性调节",
+  "definition": "解释别构协同性的诱导契合模型：单个底物诱导所结合亚基转向 R 态并经界面逐级改变邻近亚基构象，允许 R/T 混合四聚体存在。",
+  "expanded": "若诱导使邻近亚基更难结合，可自洽解释负协同效应（Hill 系数 h<1）。",
+  "properties": [
+   "允许混合中间态 R3T1、R2T2",
+   "兼容正协同与负协同"
+  ],
+  "confusions": "真实多亚基蛋白的变构往往兼有 MWC 与 KNF 特点。",
+  "related": [
+   "allosteric-regulation",
+   "mwc-model"
+  ],
+  "source": "第13章 · 酶活性的调节机制"
+ },
+ {
+  "slug": "zymogen-activation",
+  "zh": "酶原激活",
+  "en": "Zymogen activation",
+  "category": "酶活性调节",
+  "definition": "无活性的酶前体（酶原）在特定分泌部位被蛋白酶专一性切除一段前肽后，活性中心折叠就位而转为全活性状态。",
+  "expanded": "消化道胰蛋白酶原被肠肽酶切开引发消化级联，血浆凝血瀑布与凋亡 Caspase 均属此类；体内彻底不可逆。",
+  "properties": [
+   "彻底不可逆的全或无激活",
+   "防止强破坏力水解酶提前消化合成细胞"
+  ],
+  "confusions": "别构和可逆磷酸化是可逆的，唯酶原激活只能靠抑制蛋白封堵或降解来终止。",
+  "related": [
+   "allosteric-regulation"
+  ],
+  "source": "第13章 · 酶活性的调节机制"
+ },
+ {
+  "slug": "biological-condensates",
+  "zh": "生物凝聚物（液相分离）",
+  "en": "Biological condensates (LLPS)",
+  "category": "酶活性调节",
+  "definition": "细胞质内酶通过局部浓缩触发液–液相分离可逆聚合形成的无膜分隔区室或纤维聚集体，从而骤然提升或抑制酶活。",
+  "expanded": "例如乙酰 CoA 羧化酶 1（ACC1）受柠檬酸促进由无活性二聚体聚合成有活性凝聚物细丝，受脂酰 CoA 促进解聚。",
+  "properties": [
+   "无膜细胞器式动态组装",
+   "低成本放大反应速率"
+  ],
+  "confusions": "液相分离凝聚物高度可逆，与不可逆淀粉样沉淀（如 PrPsc）截然有别。",
+  "related": [
+   "allosteric-regulation"
+  ],
+  "source": "第13章 · 酶活性的调节机制"
+ },
+ {
+  "slug": "thiamine-pyrophosphate",
+  "zh": "焦磷酸硫胺素（TPP）",
+  "en": "Thiamine pyrophosphate",
+  "category": "维生素与辅酶",
+  "definition": "维生素 B₁（硫胺素）的活性辅酶形式，核心噻唑环 C2 可生成碳负离子进攻 α-酮酸羰基参与脱羧与转酮。",
+  "expanded": "缺少 B₁ 阻碍丙酮酸/α-酮戊二酸氧化供能，诱发损伤神经和心脏的脚气病。",
+  "properties": [
+   "催化 α-酮酸氧化脱羧（PDH / α-KGDH）",
+   "磷酸戊糖途径转酮酶辅酶"
+  ],
+  "confusions": "核心碳负离子源于噻唑环 C2，并非氨基嘧啶环。",
+  "related": [
+   "coenzyme-a",
+   "pyridoxal-phosphate"
+  ],
+  "source": "第14章 · 维生素与辅酶"
+ },
+ {
+  "slug": "pyridoxal-phosphate",
+  "zh": "磷酸吡哆醛（PLP）",
+  "en": "Pyridoxal phosphate",
+  "category": "维生素与辅酶",
+  "definition": "维生素 B₆ 衍生辅酶，借助醛基与氨基酸形成质子化席夫碱并充当电子沉井催化转氨、脱羧、消旋与糖原磷酸化。",
+  "expanded": "糖原磷酸化酶上结合着体内相当大部分的 PLP，但在此反应中它作为广义酸碱质子中继而非形成席夫碱。",
+  "properties": [
+   "氨基酸转氨基与 α-脱羧总管",
+   "参与神经递质（GABA/5-HT）与血红素合成"
+  ],
+  "confusions": "注意其在糖原磷酸化酶中依靠磷酸基扮演质子中继，角色异于氨基酸席夫碱。",
+  "related": [
+   "thiamine-pyrophosphate",
+   "tetrahydrofolate"
+  ],
+  "source": "第14章 · 维生素与辅酶"
+ },
+ {
+  "slug": "tetrahydrofolate",
+  "zh": "四氢叶酸（THF）",
+  "en": "Tetrahydrofolate",
+  "category": "维生素与辅酶",
+  "definition": "叶酸经二氢叶酸还原酶催化得到的活性形式，利用 N⁵ 与 N¹⁰ 原子携载除 CO₂ 外的各氧化态一碳单位。",
+  "expanded": "供给嘌呤环与 dTMP 胸苷酸合成，缺乏直接造成 DNA 合成受阻的巨幼红细胞性贫血。",
+  "properties": [
+   "携带甲基、亚甲基、甲酰基等一碳单位",
+   "依赖 B12 解除 N5-甲基叶酸陷阱"
+  ],
+  "confusions": "不携带 CO₂——活泼羧基（CO₂）的专门载体是生物素。",
+  "related": [
+   "vitamin-b12",
+   "biotin-coenzyme"
+  ],
+  "source": "第14章 · 维生素与辅酶"
+ },
+ {
+  "slug": "biotin-coenzyme",
+  "zh": "生物素（维生素 B₇ / H）",
+  "en": "Biotin",
+  "category": "维生素与辅酶",
+  "definition": "通过戊酸侧链共价嫁接于羧化酶赖氨酸 ε-氨基形成 ~1.5 nm 柔性摆臂，耗 ATP 激活 HCO₃⁻ 并转运羧基。",
+  "expanded": "丙酮酸羧化酶和乙酰 CoA 羧化酶均依赖生物素固定 CO₂；生蛋清抗生物素蛋白会强烈锁定并诱发缺乏症。",
+  "properties": [
+   "专职催化 ATP 依赖的羧化反应",
+   "长臂在双催化口袋间物理摆渡"
+  ],
+  "confusions": "固定游离 HCO₃⁻/CO₂ 是生物素的专利；普通一碳单位才归 THF。",
+  "related": [
+   "tetrahydrofolate"
+  ],
+  "source": "第14章 · 维生素与辅酶"
+ },
+ {
+  "slug": "vitamin-b12",
+  "zh": "维生素 B₁₂（钴胺素）",
+  "en": "Vitamin B12 (Cobalamin)",
+  "category": "维生素与辅酶",
+  "definition": "含有中心钴离子与咕啉环的最复杂辅酶母体，吸收依赖胃壁细胞分泌的内在因子，形成甲钴胺和脱氧腺苷钴胺素两类辅酶。",
+  "expanded": "缺乏引起“叶酸陷阱”导致恶性巨幼红细胞贫血及不可逆脊髓脱髓鞘神经损伤。",
+  "properties": [
+   "动物仅有的两类 B12 依赖酶：甲硫氨酸合酶与甲基丙二酰 CoA 变位酶",
+   "含唯一有机金属 Co–C 键"
+  ],
+  "confusions": "严格注意单纯素食多年耗尽肝储备可缺 B12；缺内在因子引起恶性贫血。",
+  "related": [
+   "tetrahydrofolate"
+  ],
+  "source": "第14章 · 维生素与辅酶"
+ },
+ {
+  "slug": "coenzyme-a",
+  "zh": "辅酶 A（CoA）",
+  "en": "Coenzyme A",
+  "category": "维生素与辅酶",
+  "definition": "由泛酸（Vit B₅）、β-巯基乙胺与 3′-磷酸-ADP 组装而成的酰基载体，末端 –SH 通过高能硫酯键活化酰基。",
+  "expanded": "因硫的 3p 与碳 2p 共轭效率极差，乙酰 CoA 水解负自由能极大，驱动柠檬酸循环与脂肪酸代谢。",
+  "properties": [
+   "泛酸模块居中、腺苷酸作锚点、–SH 作高能战头",
+   "活化羧酸及其 α-碳"
+  ],
+  "confusions": "不仅只运乙酰基，所有长短链脂肪酰基在氧化前后均由 CoA 押运。",
+  "related": [
+   "thiamine-pyrophosphate"
+  ],
+  "source": "第14章 · 维生素与辅酶"
+ },
+ {
+  "slug": "specific-activity",
+  "zh": "比活力",
+  "en": "Specific activity",
+  "category": "酶研究方法",
+  "definition": "每毫克总蛋白质所含有的酶活力单位数（U/mg），是跟踪酶纯化进度与鉴定制品均一度最可靠的尺度。",
+  "expanded": "纯化步骤弃杂蛋白而保留酶活力，故比活力稳步抬升并在达到均质纯品后趋于平台定值。",
+  "properties": [
+   "纯化倍数 = 当前比活力 / 粗提物比活力",
+   "对单纯水稀释保持恒定"
+  ],
+  "confusions": "单纯加水稀释降低了 U/mL 却不降低比活力，唯有去杂或失活才改写比活力。",
+  "related": [
+   "coupled-enzyme-assay",
+   "immobilized-enzyme"
+  ],
+  "source": "第15章 · 酶的应用及研究方法"
+ },
+ {
+  "slug": "coupled-enzyme-assay",
+  "zh": "偶联酶测活法",
+  "en": "Coupled enzyme assay",
+  "category": "酶研究方法",
+  "definition": "当待测酶反应缺乏直接光谱信号变化时，加入远远过量的辅助指示酶把产物定量推入伴随 NADH/NADPH（340 nm）变化的反应进行监测。",
+  "expanded": "经典实例：己糖激酶测定加入过量 G6PDH 与 NADP⁺ 实时监测 340 nm 吸光度升高速率。",
+  "properties": [
+   "指示酶活力须远大于待测酶",
+   "保证待测酶牢控整条通道的决速步"
+  ],
+  "confusions": "若指示酶加入量不足，则测定速率失真甚至出现漫长滞后期。",
+  "related": [
+   "specific-activity"
+  ],
+  "source": "第15章 · 酶的应用及研究方法"
+ },
+ {
+  "slug": "immobilized-enzyme",
+  "zh": "固定化酶",
+  "en": "Immobilized enzyme",
+  "category": "酶工程",
+  "definition": "把水溶性酶物理吸附/共价嫁接于载体、用双功能试剂交联或包埋在凝胶膜内，形成可反复回收且耐受苛刻工业条件的稳定固体催化剂。",
+  "expanded": "工业大规模生产果葡糖浆的葡萄糖异构酶柱即是固定化酶的典范应用。",
+  "properties": [
+   "易与产物分离回收、反复循环运行",
+   "明显提高抗热和有机溶剂耐力"
+  ],
+  "confusions": "高聚物或载体空间位阻有时对超大分子底物表观催化速率造成轻微限速。",
+  "related": [
+   "specific-activity"
+  ],
+  "source": "第15章 · 酶的应用及研究方法"
+ },
+ {
+  "slug": "epimers",
+  "zh": "差向异构体",
+  "en": "Epimers",
+  "category": "糖类结构",
+  "definition": "在分子内多个手性中心中“仅有唯一一个手性碳构型相反”的一对非对映异构单糖。",
+  "expanded": "D-甘露糖（C2 翻转）与 D-半乳糖（C4 翻转）均是 D-葡萄糖的差向异构体。",
+  "properties": [
+   "仅单个手性中心差异",
+   "性质与生物酶识别截然不同"
+  ],
+  "confusions": "D-甘露糖和 D-半乳糖彼此间在 C2、C4 两处同时相异，故互不为差向异构体。",
+  "related": [
+   "anomers",
+   "mutarotation"
+  ],
+  "source": "第16章 · 糖类"
+ },
+ {
+  "slug": "anomers",
+  "zh": "异头物（α / β 异构体）",
+  "en": "Anomers",
+  "category": "糖类结构",
+  "definition": "单糖经分子内半缩醛/半缩酮环化而在原羰基碳（C1/C2 异头碳）上新生成的一对非对映异构体。",
+  "expanded": "在标准 D-糖 Haworth 投影中，C1 异头羟基朝下（与 C6 异侧）为 α 型，朝上（同侧）为 β 型。",
+  "properties": [
+   "异头碳即原来开链时的醛/酮羰基碳",
+   "β-D-吡喃葡萄糖所有大取代基全居平伏键"
+  ],
+  "confusions": "异头物是仅在异头碳构型相反的非对映体，而非镜象对映体。",
+  "related": [
+   "mutarotation",
+   "reducing-sugar"
+  ],
+  "source": "第16章 · 糖类"
+ },
+ {
+  "slug": "mutarotation",
+  "zh": "变旋现象",
+  "en": "Mutarotation",
+  "category": "糖类结构",
+  "definition": "具有自由半缩醛的纯 α 或 β 单糖溶于水后，通过瞬时微弱开链结构自发可逆转换直至比旋光度收敛到同一平衡值（葡萄糖为 +52.7°）的现象。",
+  "expanded": "一旦异头碳参与缩合成全缩醛糖苷（如甲基糖苷或蔗糖），变旋即告终止。",
+  "properties": [
+   "所有还原糖水溶液中天然发生的平衡现象",
+   "证明环化开闭处于动态可逆平衡"
+  ],
+  "confusions": "L/D 构型并未反转，仅是 C1 异头碳上的 α/β 比例走向平衡。",
+  "related": [
+   "anomers",
+   "reducing-sugar"
+  ],
+  "source": "第16章 · 糖类"
+ },
+ {
+  "slug": "reducing-sugar",
+  "zh": "还原糖",
+  "en": "Reducing sugar",
+  "category": "糖类结构",
+  "definition": "含有至少一个游离异头碳（自由半缩醛/半缩酮羟基）、因而能在水相瞬间打开暴露醛基还原 Cu²⁺/Ag⁺ 等温和氧化剂的糖类。",
+  "expanded": "包含全部单糖（酮糖经烯二醇互变）及麦芽糖、乳糖、纤维二糖；唯独蔗糖因 Glc α1↔2β Fru 锁住双异头碳成为非还原糖。",
+  "properties": [
+   "判断标准是是否保留自由未成苷的异头碳",
+   "血糖试纸利用葡萄糖氧化酶提供更特异检测"
+  ],
+  "confusions": "果糖虽无游离醛基，但碱性下经烯二醇互变为醛糖，因此也是强还原糖。",
+  "related": [
+   "anomers",
+   "mutarotation"
+  ],
+  "source": "第16章 · 糖类"
+ },
+ {
+  "slug": "cellulose-vs-starch",
+  "zh": "淀粉与纤维素结构分野",
+  "en": "Starch vs Cellulose",
+  "category": "糖类结构",
+  "definition": "同由 D-葡萄糖聚合而成，仅因 α(1→4)（伴 α1→6 分枝）与 β(1→4) 的键角取向天壤之别，分裂成柔性螺旋储能微粒与平直刚性结晶纤维。",
+  "expanded": "淀粉及动物糖原通过丰富分支制造大量非还原端供磷酸化酶急调；纤维素则翻转 180° 拉平并借致密氢键抗拉伸防酶解。",
+  "properties": [
+   "键的 α/β 立体构型决定高级螺旋 vs 刚带",
+   "支链越多非还原端爆发供能潜力越大"
+  ],
+  "confusions": "纤维素的不溶性并非因为单体疏水，而是分子链间排列极严密的分子间氢键排挤掉水合层。",
+  "related": [
+   "reducing-sugar"
+  ],
+  "source": "第16章 · 糖类"
+ },
+ {
+  "slug": "glycerophospholipids",
+  "zh": "甘油磷脂",
+  "en": "Glycerophospholipids",
+  "category": "脂质与生物膜",
+  "definition": "以 1,2-二酰基-sn-甘油-3-磷酸为母核、C3 磷酸酯化极性头基（PC/PE/PS/PI/心磷脂）构成的双尾圆柱两亲膜脂主干。",
+  "expanded": "PS 通常偏居质膜内叶并在细胞凋亡时外翻；心磷脂具四条疏水尾专驻线粒体内膜；古菌将其改用耐酸醚键。",
+  "properties": [
+   "典型圆柱几何自发闭合为脂双层",
+   "不饱和脂肪酸 cis 双键弯折提升流动性"
+  ],
+  "confusions": "鞘磷脂含有磷酸胆碱，但骨架是鞘氨醇而非甘油，不属于甘油磷脂。",
+  "related": [
+   "sphingolipids",
+   "fluid-mosaic-model"
+  ],
+  "source": "第17章 · 脂质与生物膜"
+ },
+ {
+  "slug": "sphingolipids",
+  "zh": "鞘脂",
+  "en": "Sphingolipids",
+  "category": "脂质与生物膜",
+  "definition": "不采用甘油而以长链氨基醇“鞘氨醇”为骨架、C2 酰胺键结合脂肪酸形成神经酰胺，再于 C1 接入不同头基构成的复合脂类。",
+  "expanded": "依次衍生出神经髓鞘富含的鞘磷脂、仅含单糖的脑苷脂以及携负电唾液酸寡糖链的神经节苷脂。",
+  "properties": [
+   "鞘磷脂含磷酸却非甘油酯",
+   "神经节苷脂携带唾液酸主导细胞识别与毒素结合"
+  ],
+  "confusions": "并非所有鞘脂都是磷脂——脑苷脂和神经节苷脂不含磷酸，属于鞘糖脂。",
+  "related": [
+   "glycerophospholipids"
+  ],
+  "source": "第17章 · 脂质与生物膜"
+ },
+ {
+  "slug": "fluid-mosaic-model",
+  "zh": "流动镶嵌模型",
+  "en": "Fluid mosaic model",
+  "category": "生物膜结构",
+  "definition": "由 Singer 与 Nicolson 于 1972 年确立的经典生物膜物理图景：两亲脂双层构成二维液晶流体基底，蛋白以外周或跨膜形式镶嵌漂浮其间且组分高度内外不对称。",
+  "expanded": "脂分子及膜蛋白极易快速进行二维侧向移动，却极少能自发跨膜翻滚（flip-flop），需消耗 ATP 依赖翻转酶维护不对称分布。",
+  "properties": [
+   "膜具有二维流动性、跨膜镶嵌性与内外高度不对称性",
+   "胆固醇双向调节凝胶态/液晶态相变 Tm"
+  ],
+  "confusions": "“流动”绝不意味着蛋白可以在脂双层内外自由翻跟头倒置——糖链永远朝外。",
+  "related": [
+   "glycerophospholipids",
+   "sphingolipids"
+  ],
+  "source": "第17章 · 脂质与生物膜"
+ },
+ {
+  "slug": "gpcr-g-protein-cycle",
+  "zh": "GPCR 与 G 蛋白分子开关",
+  "en": "GPCR & Heterotrimeric G-protein cycle",
+  "category": "信号转导",
+  "definition": "七次跨膜 GPCR 接纳胞外第一信使后扮演 GEF 撬开 Gα 释放 GDP 并装入 GTP，由此分离出活化态 Gα·GTP 与 Gβγ 双双驱动下游效应器，再借内在 GTPase+GAP 水解关机。",
+  "expanded": "人类基因第四大超家族且占临床药物靶标约 40%，主宰肾上腺素 Gs/PKA、Gq/PLC-β 与视觉 Gt 等高速级联。",
+  "properties": [
+   "结合 GTP 为 ON，结合 GDP 为 OFF",
+   "霍乱毒素锁死 Gαs 活性；百日咳毒素锁死 Gαi 失活"
+  ],
+  "confusions": "GPCR 不是直接的酶或离子通道，而是靠变构推动 G 蛋白交换核苷酸的高效接头。",
+  "related": [
+   "camp-pka-pathway",
+   "pi-ip3-dag-pathway"
+  ],
+  "source": "第18章 · 激素与信号转导"
+ },
+ {
+  "slug": "camp-pka-pathway",
+  "zh": "cAMP – PKA 信号通路",
+  "en": "cAMP–PKA pathway",
+  "category": "信号转导",
+  "definition": "Gs·GTP 激活腺苷酸环化酶将 ATP 环化为第二信使 cAMP；4 分子 cAMP 结合蛋白激酶 A 调节亚基 R₂ 解除假底物阻遏，释放游离催化亚基 C。",
+  "expanded": "急性效应同步加速肝糖原分解与关闭合成；持续高 cAMP 令 C 亚基入核磷酸化 CREB 转录因子，咖啡因抑 PDE 延长该信号。",
+  "properties": [
+   "cAMP 解锁四聚体 R₂C₂ 释放游离 C 亚基",
+   "同时兼容毫秒代谢切换与核内转录"
+  ],
+  "confusions": "PKA 并非在有 cAMP 时由单链变大聚体——恰好相反，它是通过大四聚体拆解才放出游离活性 C 亚基。",
+  "related": [
+   "gpcr-g-protein-cycle"
+  ],
+  "source": "第18章 · 激素与信号转导"
+ },
+ {
+  "slug": "pi-ip3-dag-pathway",
+  "zh": "磷脂酰肌醇（IP₃ / DAG）系统",
+  "en": "Phosphoinositide (IP₃/DAG) signaling",
+  "category": "信号转导",
+  "definition": "Gq 激活磷脂酶 C-β 水解膜内 PIP₂ 同步生成水溶性 IP₃（促内质网放 Ca²⁺ 激活钙调蛋白 CaM）和膜留存 DAG（激活蛋白激酶 C, PKC）。",
+  "expanded": "钙调蛋白利用 4 个 EF 手相模体感应 Ca²⁺；锂离子通过卡死肌醇再合成循环被临床用于平抑狂躁症过度信号。",
+  "properties": [
+   "一刀劈开产生水相 Ca²⁺ 浪潮与膜相 PKC 双臂",
+   "磷酸酶链式降解并再合成 PIP₂ 终止信号"
+  ],
+  "confusions": "PKC 与 CaM 共同放大下游磷酸化，并非只有一个蛋白激酶响应。",
+  "related": [
+   "gpcr-g-protein-cycle"
+  ],
+  "source": "第18章 · 激素与信号转导"
+ },
+ {
+  "slug": "nitric-oxide-cgmp",
+  "zh": "NO – 鸟苷酸环化酶 – cGMP 通路",
+  "en": "Nitric oxide – sGC – cGMP pathway",
+  "category": "信号转导",
+  "definition": "血管内皮一氧化氮合酶（NOS）将 Arg 氧化放出自由基短命气体 NO（t₁/₂ ≈ 1–5s），穿透平滑肌激活可溶性 sGC 产 cGMP，引发强烈血管舒张。",
+  "expanded": "硝酸甘油在体内缓慢释出 NO 救急心绞痛，西地那非通过专一抑制平滑肌 PDE5 阻止 cGMP 降解以维持扩血管效应。",
+  "properties": [
+   "气体旁分泌信使无需膜受体直接入胞结合 sGC 血红素",
+   "高浓度西地那非狙击 PDE5"
+  ],
+  "confusions": "NO 本身半衰期仅数秒极易失活，无需胞外降解酶清理。",
+  "related": [
+   "camp-pka-pathway"
+  ],
+  "source": "第18章 · 激素与信号转导"
+ },
+ {
+  "slug": "rtk-mapk-pi3k",
+  "zh": "RTK – Ras/MAPK 与 PI3K 通路",
+  "en": "RTK signaling (MAPK & PI3K/PKB)",
+  "category": "信号转导",
+  "definition": "单次跨膜受体酪氨酸激酶结合 EGF 或胰岛素后二聚化并交叉自磷酸化尾部 Tyr，经 SH2/SH3 接头蛋白 Grb2 招募 SOS 激活小 G 蛋白 Ras 点燃 Raf→MEK→MAPK 激酶级联。",
+  "expanded": "胰岛素受体自磷酸化另外分叉经 IRS→PI3K→PDK1→PKB（Akt）快速驱动 GLUT4 囊泡上膜吸糖降血糖。",
+  "properties": [
+   "依赖 pTyr–SH2 蛋白对接而非传统小分子 cAMP 信使",
+   "小 G 蛋白 Ras 充当核心开关（致癌高发突变靶点）"
+  ],
+  "confusions": "MAPKK (MEK) 是极其罕见的双特异性激酶，能同时磷酸化 MAPK 的 Thr 和 Tyr。",
+  "related": [
+   "gpcr-g-protein-cycle"
+  ],
+  "source": "第18章 · 激素与信号转导"
  }
 ]

@@ -6,6 +6,7 @@
 <title>第2章 氨基酸 · 生物化学</title>
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="content.css">
+<link rel="stylesheet" href="biochem-labs.css">
 </head>
 <body>
 <header class="topbar">
@@ -22,7 +23,7 @@
 <nav>
 <p class="nav-label">自学空间</p>
 <a href="index.html">◫　学习总览</a>
-<a class="active" href="lesson-01.html">01　章节学习</a>
+<a href="lesson-01.html">01　章节学习</a>
 <a href="recall.html">↻　主动回忆</a>
 <a href="practice.html">✓　练习中心</a>
 <a href="terms.html">Aa　双语词条库</a>
@@ -33,18 +34,26 @@
 <a href="chapter-05.html">05　性质与研究方法</a>
 <a href="chapter-06.html">06　核苷酸</a>
 <a href="chapter-07.html">07　核酸的结构与功能</a>
+<a href="chapter-08.html">08　核酸的性质与研究方法</a>
+<a href="chapter-09.html">09　酶学概论</a>
+<a href="chapter-10.html">10　酶动力学</a>
+<a href="chapter-11.html">11　酶的催化机制</a>
+<a href="chapter-12.html">12　核酶</a>
+<a href="chapter-13.html">13　酶活性的调节机制</a>
+<a href="chapter-14.html">14　维生素与辅酶</a>
+<a href="chapter-15.html">15　酶的应用及研究方法</a>
+<a href="chapter-16.html">16　糖类</a>
+<a href="chapter-17.html">17　脂质与生物膜</a>
+<a href="chapter-18.html">18　激素与信号转导</a>
 </nav>
-<div class="privacy">
-<b>●　私人知识库</b>
-<small>仅所有者可访问</small>
-</div>
+<div class="privacy"><b>●　私人知识库</b><small>仅所有者可访问</small></div>
 </aside>
 <main class="workspace article">
 <a class="back" href="lesson-01.html">← 返回章节学习</a>
 <header class="article-head">
 <p class="eyebrow">CHAPTER 02 · AMINO ACIDS</p>
 <h1>氨基酸：侧链把同一骨架写成不同化学性格</h1>
-<p>课堂 PPT + 杨荣武《生物化学原理》第四版，围绕“R 基团怎样改变电荷、反应性与蛋白质结构”整理。</p>
+<p>围绕“R 基团如何决定氨基酸电荷状态、化学反应性与蛋白质折叠规律”构建完整知识脉络。</p>
 <div>
 <span>结构与分类</span>
 <span>酸碱平衡</span>
@@ -55,7 +64,7 @@
 <h2 id="mainchain">1. 先抓住不变与可变</h2>
 <div class="figure-card">
 <img src="assets/amino-acid-zwitterion.png" alt="氨基酸在酸性和碱性环境中的两性离解图">
-<p>图源：第2章《氨基酸》PPT，第19页。</p>
+<p>第19页。</p>
 </div>
 <p>标准 α-氨基酸的主链都由 α-碳、α-氨基和 α-羧基组成；真正决定差异的是 <a class="term-link" href="term.html?slug=side-chain">R 基团</a>。因此不要把“20 种氨基酸”当成 20 个孤立名字：它们是在同一主链上替换 R 的一组化学探针。</p>
 <p>核糖体合成蛋白质使用的标准氨基酸通常为 L-构型；Gly 的 R 基团只是 H，因此 α-碳不构成手性中心。Ile 和 Thr 除 α-碳外，侧链中还各有一个手性中心。这里的 L/D 描述相对构型，并不直接等同于旋光方向的正负。</p>
@@ -76,7 +85,7 @@
 </section>
 <section>
 <h2 id="classify">2. 分类的真正用途：预测它在蛋白质里想待在哪里</h2>
-<p>课程按 R 基团对水的亲和性分为疏水与亲水。更实用的理解是：非极性侧链倾向避水并参与疏水核心；极性但不带电的侧链常形成氢键；酸性和碱性侧链的电荷随 pH 变化，因而常位于结合面或催化位点。</p>
+<p>按 R 基团对水的亲和性，标准氨基酸可分为疏水（非极性）与亲水（极性）两大类。更实用的理解是：非极性侧链倾向避水并参与疏水核心；极性但不带电的侧链常形成氢键；酸性和碱性侧链的电荷随 pH 变化，因而常位于结合面或催化位点。</p>
 <div class="classification">
 <article>
 <b>疏水 / 非极性</b>
@@ -143,6 +152,8 @@
 <p>氨基酸同时含酸性羧基和碱性氨基，水溶液中主要以 <a class="term-link" href="term.html?slug=zwitterion">两性离子</a>形式存在。pH 低时更易质子化，pH 高时更易去质子化。Henderson–Hasselbalch 方程不只是计算器：</p>
 <div class="formula">pH = pKa + log₁₀([A⁻]/[HA])</div>
 <p>当 pH = pKa，两种形态比例为 1:1；pH 每高 1，去质子化态约增加十倍。<a class="term-link" href="term.html?slug=isoelectric-point">等电点 pI</a>是平均净电荷为零的 pH，不代表分子没有任何电荷。无可电离 R 基的氨基酸，pI 取夹住两性离子那两个 pKa 的平均；酸性或碱性侧链存在时，要取夹住净电荷为 0 状态的两个 pKa。</p>
+<div class="figure-card"><img src="assets/02-his-pka.webp" alt="组氨酸咪唑基在生理pH附近的质子化与去质子化平衡"><p>组氨酸（His）咪唑基侧链在生理 pH 附近（pKa ≈ 6.0）可同时充当质子供体与受体，是许多酶活性中心最灵活的酸碱催化残基。</p></div>
+<div data-biochem-lab="aa-titration" class="lab-box"></div>
 <div class="memory-check">
 <b>预测再验证</b>
 <p>把一个 pI 约 3 的酸性氨基酸放进 pH 7 缓冲液，它更可能带正、带负，还是净电荷为零？先画电离状态再回答。</p>
@@ -150,7 +161,7 @@
 </section>
 <section>
 <h2 id="special">5. 从“官能团”走向功能</h2>
-<p>课程最后列出的侧链贡献可以整理成一条更可迁移的逻辑：<strong>官能团决定局部化学，局部化学决定结合、催化和调控机会。</strong>
+<p>不同侧链官能团在蛋白质中扮演的角色可以归结为一条核心逻辑：<strong>官能团决定局部化学，局部化学决定结合、催化和调控机会。</strong>
 </p>
 <div class="property-grid">
 <article>
@@ -170,6 +181,9 @@
 <p>贡献疏水堆积与 π 相互作用。蛋白在 280 nm 的吸收主要来自 Trp 和 Tyr，Phe 较弱。</p>
 </article>
 </div>
+<div class="figure-card"><img src="assets/02-cys-disulfide.webp" alt="两个半胱氨酸氧化形成胱氨酸二硫键及其可逆还原"><p>两个半胱氨酸（Cys）侧链巯基在氧化环境下脱氢形成共价二硫键（胱氨酸残基），稳定分泌型和膜外蛋白质的三维拓扑结构。</p></div>
+<div class="figure-card"><img src="assets/02-aromatic-uv.webp" alt="色氨酸、酪氨酸和苯丙氨酸在280nm附近的紫外吸收光谱"><p>色氨酸（Trp）和酪氨酸（Tyr）的共轭芳环在 280 nm 附近具有特征紫外吸收峰（摩尔消光系数远高于 Phe），构成 A₂₈₀ 定量测定蛋白质浓度的光学基础。</p></div>
+<div class="figure-card"><img src="assets/02-dnfb-pitc-edman.webp" alt="DNFB与PITC试剂修饰多肽N端游离氨基的反应原理"><p>Sanger 试剂（DNFB）与 Edman 试剂（PITC）分别通过亲核芳香取代和异硫氰酸酯加成特异性标记游离 α-氨基，前者用于早期 N 端鉴定，后者支撑了循环 Edman 测序。</p></div>
 <p>茚三酮能检测游离 α-氨基。绝大多数显蓝紫色，而 Pro 与羟脯氨酸因是亚氨基酸，产物偏黄。DNFB、PITC 则把“可反应的 N 端”转成可鉴定衍生物，历史上服务于多肽序列分析。</p>
 </section>
 <section>
@@ -189,9 +203,9 @@
 <p>下一章会解释：肽键的部分双键性质如何让“R 基团的化学性格”在有限的主链构象中组织成蛋白质结构。</p>
 <a class="primary" href="chapter-03.html">进入第3章：蛋白质的结构 →</a>
 </section>
-<footer class="source">来源：第2章《氨基酸》PPT；杨荣武《生物化学原理》第四版（按需核对与补充）。</footer>
+
 </main>
-<script src="script.js">
-</script>
+<script src="script.js"></script>
+<script src="biochem-labs.js"></script>
 </body>
 </html>

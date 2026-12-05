@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第13章 酶活性的调节机制 · 生物化学</title>
+<link rel="canonical" href="https://biochem.chemistryatlas.xyz/chapter-13.html">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="content.css">
+<link rel="stylesheet" href="biochem-labs.css">
+</head>
+<body>
+<header class="topbar">
+<a class="brand" href="index.html"><span class="mark">B</span><span>生物化学 · Memory Atlas</span></a>
+<label class="search">⌕ <input id="global-search" placeholder="搜索笔记、中文名或英文名…"><kbd>⌘ K</kbd></label>
+<button id="theme">◐</button>
+</header>
+<aside class="sidebar">
+<nav>
+<p class="nav-label">自学空间</p>
+<a href="index.html">◫　学习总览</a>
+<a href="lesson-01.html">01　章节学习</a>
+<a href="recall.html">↻　主动回忆</a>
+<a href="practice.html">✓　练习中心</a>
+<a href="terms.html">Aa　双语词条库</a>
+<p class="nav-label">当前章节</p>
+<a href="chapter-02.html">02　氨基酸</a>
+<a href="chapter-03.html">03　蛋白质的结构</a>
+<a href="chapter-04.html">04　蛋白质的功能</a>
+<a href="chapter-05.html">05　性质与研究方法</a>
+<a href="chapter-06.html">06　核苷酸</a>
+<a href="chapter-07.html">07　核酸的结构与功能</a>
+<a href="chapter-08.html">08　核酸的性质与研究方法</a>
+<a href="chapter-09.html">09　酶学概论</a>
+<a href="chapter-10.html">10　酶动力学</a>
+<a href="chapter-11.html">11　酶的催化机制</a>
+<a href="chapter-12.html">12　核酶</a>
+<a class="active" href="chapter-13.html">13　酶活性的调节机制</a>
+<a href="chapter-14.html">14　维生素与辅酶</a>
+<a href="chapter-15.html">15　酶的应用及研究方法</a>
+<a href="chapter-16.html">16　糖类</a>
+<a href="chapter-17.html">17　脂质与生物膜</a>
+<a href="chapter-18.html">18　激素与信号转导</a>
+</nav>
+<div class="privacy"><b>●　私人知识库</b><small>仅所有者可访问</small></div>
+</aside>
+<main class="workspace article">
+<a class="back" href="lesson-01.html">← 返回章节学习</a>
+<header class="article-head">
+<p class="eyebrow">CHAPTER 13 · ENZYME REGULATION</p>
+<h1>酶活性的调节机制：细胞时空调控酶活的“量变”与“质变”</h1>
+<p>如果细胞内所有酶每时每刻全速运转，能量瞬间耗竭且互相抵消的“无效循环”将彻底摧毁代谢稳态。本章系统构建酶调控的两大策略体系——“量变”（同工酶分布与基因合成降解）与“质变”（别构、可逆共价修饰、酶原水解、蛋白结合及最新发现的生物凝聚物液相分离）。</p>
+<div><span>量变与质变</span><span>别构调节 MWC/KNF</span><span>可逆磷酸化</span><span>酶原水解激活</span><span>液相分离凝聚物</span></div>
+</header>
+
+<section>
+<h2 id="quant-vs-qual">1. 酶调控的宏观框架：“量变”与“质变”的时空博弈</h2>
+<p>细胞必须在毫秒级应对外界突袭（如肾上腺素飙升瞬间动员肝糖原），又必须在数小时至数天尺度适应长期营养转向（如长期饥饿诱导糖异生酶系大量表达）。为了兼顾速度与经济性，生命进化出两条调控维度：改变酶分子总数目的<strong>酶的“量变”</strong>，以及不改酶总量、直接拨动现有酶催化开关的<strong>酶的“质变”</strong>。</p>
+<div class="compare-table-wrap"><table class="compare-table">
+<thead><tr><th>比较维度</th><th>酶的“量变”（酶量调节）</th><th>酶的“质变”（酶活快速调节）</th></tr></thead>
+<tbody>
+<tr><td><b>调节本质</b></td><td>改变基因转录/翻译速率或蛋白酶体/溶酶体降解速率；或切换组织<strong>同工酶（isozymes）</strong>表达谱</td><td>不改变已有酶浓度，通过配体结合、共价基团接枝、蛋白裂解或亚基聚散改变 <em>k</em><sub>cat</sub> 或 <em>K</em><sub>0.5</sub></td></tr>
+<tr><td><b>响应速度</b></td><td>慢（数小时至数天）</td><td>极快（毫秒至数分钟）</td></tr>
+<tr><td><b>能量代价</b></td><td>高（反复进行 mRNA 转录、核糖体合成与泛素降解消耗大量 ATP/GTP）</td><td>极低（别构仅消耗微弱热运动，磷酸化每轮仅耗 1 分子 ATP）</td></tr>
+<tr><td><b>持续时间与适用场景</b></td><td>持久；适合生长发育、组织分化（如心脏 LDH H₄ vs 骨骼肌 M₄）与长期激素适应</td><td>短促或受精妙信号逆转；适合代谢通路限速酶瞬时通断与应急放大</td></tr>
+</tbody></table></div>
+<p><strong>同工酶（isozymes）</strong>是“量变”中极具巧妙色彩的一环：它们催化完全相同的化学反应，却由不同基因（或同一基因不同剪接）编码，因而在一级序列、电泳迁移率、<em>K</em><sub>m</sub>、热稳定性与别构敏感性上分化出组织特化版本。例如四聚体乳酸脱氢酶（LDH）由 H（心肌型）和 M（骨骼肌型）亚基组合出 H₄ 到 M₄ 共五种同工酶——H₄ 对丙酮酸有极强底物抑制，确保心肌持续有氧彻底氧化燃料；而 M₄ 不被高浓度丙酮酸抑制，专职保障剧烈无氧冲刺时的快速乳酸再生 NAD⁺。</p>
+</section>
+
+<section>
+<h2 id="allostery">2. 别构调节：代谢通量最敏捷的“模拟开关”</h2>
+<p><strong>别构酶（allosteric enzymes）</strong>除了直接迎纳底物的活性中心（catalytic site），还在空间远端另辟一个或多个<strong>别构中心（allosteric / regulatory site）</strong>。当小分子代谢物（别构效应物）可逆嵌合到别构中心时，非共价相互作用力通过亚基界面多米诺骨牌式地传递构象扰动，从而远程调高或调低活性中心的催化效率或底物亲和力。若别构效应物就是底物分子本身，称为<strong>同促效应（homotropic effect）</strong>，通常表现为典型的 S 形动力学曲线；若由另一种异类分子发挥调节，则称为<strong>异促效应（heterotropic effect）</strong>。值得注意的是，别构调节并不局限于具备亚基正协同的寡聚酶，部分单体酶或无协同的酶同样可以被别构激活剂或抑制剂调节。</p>
+<p>在复杂的细胞代谢网络中，别构调节最普遍的功能布局是<strong>终产物反馈抑制（feedback inhibition）</strong>：长链合成途径的最终产物 D（或分支途径中各自的独立终产物 F、Y）作为别构抑制剂回过头来精确扼制途径入口处第一个不可逆的<strong>限速酶（committed step enzyme）</strong>；反之，上游积累的关键代谢中间体也可实施<strong>前馈激活（feed-forward activation）</strong>（例如糖酵解中果糖-1,6-二磷酸前馈激活丙酮酸激酶），促使下游畅通消纳洪峰。</p>
+<div class="figure-card"><img src="assets/13-feedback-inhibition.webp" alt="线性途径与分支代谢途径中的终产物反馈抑制模式"><p>代谢反馈抑制网络：直链终产物 D 抑制入口酶 E₁；分支路径中各自终产物 F、Y 分别抑制分支点后的专职限速酶 E₄、E₅，防止单一产物累积拖垮共用前体合成。</p></div>
+
+<h3 id="mwc-knf">2.1 解释协同与别构转换的两大经典模型</h3>
+<p>为何别构酶能够在 T 态（tense，紧凑低活性/低亲和）与 R 态（relaxed，松弛高活性/高亲和）之间敏锐换挡？1965 年 Monod、Wyman 和 Changeux 提出<strong>齐变模型（MWC 模型 / 对称模型）</strong>：核心假设在于一个寡聚体内部所有亚基在任一瞬间必须严格保持<strong>高度对称的同一种构象</strong>（要么全 T<sub>4</sub>，要么全 R<sub>4</sub>，绝无混合状态），两者在无底物时早已存在动态平衡 <em>L</em>₀ = [T₀]/[R₀]。底物与别构激活剂更青睐绑定 R 态，从而靠质量作用定律把平衡整体拔向高亲和力 R 态；抑制剂则反向锁死 T 态。</p>
+<div class="figure-card"><img src="assets/13-mwc-model.webp" alt="MWC齐变模型全T态与全R态同步翻转示意图"><p>MWC 齐变模型（对称模型）：寡聚体内部不存在 T/R 混合四聚体；所有亚基必须同步整体切换状态，配体凭借高亲和偏好拉偏 T<sub>4</sub> ⇌ R<sub>4</sub> 平衡。</p></div>
+<p>一年后 Koshland、Némethy 和 Filmer 提出<strong>序变模型（KNF 模型 / 诱导契合序贯模型）</strong>：无配体时酶几乎纯居于低亲和 T₄ 态；然而当第一个底物靠“诱导契合”强行把所结合的那个亚基扳成 R 态后，产生了 T₃R₁、T₂R₂、T₁R₃ 等一连串<strong>非对称混合中间态</strong>，并借助相邻亚基的界面耦合逐步改写邻居对下一个底物的结合亲和力。值得一提的是，只有 KNF 序变模型（通过允许诱发负向构象阻滞）能自洽解释<strong>负协同效应（<em>h</em> &lt; 1）</strong>，而真实蛋白质往往兼具齐变与序变的混合特征。</p>
+<div class="figure-card"><img src="assets/13-knf-model.webp" alt="KNF序变模型允许R/T混合中间态按序逐步诱导转变"><p>KNF 序变模型：允许存在 T₃R₁、T₂R₂、T₁R₃ 等混合过渡态，底物逐个结合并经亚基界面逐级影响下一亚基的构象倾向。</p></div>
+<div class="figure-card"><img src="assets/13-allosteric-regulation.webp" alt="别构激活剂与别构抑制剂对活性中心和别构中心耦合平衡的作用机制"><p>别构酶双状态平衡与效应物耦合：激活剂结合稳态 R 型别构中心促进高亲和结合，抑制剂结合 T 型别构中心降低活性。</p></div>
+<p>反映在宏观酶动力学图谱上，正协同（S 形曲线）的别构酶在加入别构激活剂后 <em>K</em><sub>0.5</sub> 显著左移（低底物即可飙出高活性，曲线甚至向双曲线靠拢）；加入抑制剂后 <em>K</em><sub>0.5</sub> 右移且 S 形愈发陡峭（需更高浓度底物方能冲开抑制）。相比之下，无协同效应的别构酶虽保留双曲线形状，激活剂与抑制剂仍能直接改变其表观 <em>V</em><sub>max</sub> 或 <em>K</em><sub>m</sub>。请利用下方互动模拟台亲手调节 <em>L</em>₀ 与正负效应物偏移量验证这一规律！</p>
+<div class="figure-card"><img src="assets/13-allosteric-kinetics.webp" alt="有协同效应与无协同效应别构酶受激活剂和抑制剂调节的动力学曲线对比"><p>左：正协同别构酶（K 型主流）受激活剂左移、抑制剂右移的 S 形响应；右：无协同别构酶维持经典双曲线轮廓。</p></div>
+<div data-biochem-lab="allostery-mwc" class="lab-box"></div>
+</section>
+
+<section>
+<h2 id="covalent">3. 共价修饰调节：可逆的细胞分子“继电器”</h2>
+<p>比别构调节稍慢（秒至分钟级）、但能够接收细胞外激素指令并实现巨大级联信号放大的机制是<strong>酶的共价修饰（covalent modification）</strong>：在专门的“修饰酶”与“去修饰酶”协同下，给目标酶的特定侧链强行接上或切下共价化学基团，从而实现接近“全或无（on/off）”的剧烈构象重塑。最核心、分布最广的形式是 ATP 供能、蛋白激酶催化的<strong>可逆磷酸化（reversible phosphorylation）</strong>（主要发生于真核 Ser、Thr、Tyr 羟基，以及原核组氨酸激酶的双组分 His/Asp 体系）；其余重要类型还包括谷氨酰胺合成酶的<strong>腺苷酸化（adenylylation）</strong>与 <strong>尿苷酸化（uridylylation）</strong>、细菌毒素/免疫调节常触发的 <strong>ADP-核糖基化（ADP-ribosylation）</strong>、信号染色质与蛋白修饰中的<strong>甲基化</strong>，以及植物叶绿体光暗转换中依赖硫氧还蛋白的<strong>二硫键氧化还原切换</strong>。</p>
+<div class="compare-table-wrap"><table class="compare-table">
+<thead><tr><th>共价修饰类型</th><th>直接基团供体</th><th>靶氨基酸受体残基</th><th>典型生物学分布与功能代表</th></tr></thead>
+<tbody>
+<tr><td><b>磷酸化</b><small>Phosphorylation</small></td><td>ATP（少数用 GTP）</td><td>真核：Ser, Thr, Tyr；原核：His, Asp</td><td>真核信号转导、糖原磷酸化酶/合酶双向切换的核心枢纽</td></tr>
+<tr><td><b>腺苷酸化 / 尿苷酸化</b></td><td>ATP / UTP</td><td>Tyr 酚羟基</td><td>原核氮代谢中枢（如大肠杆菌谷氨酰胺合成酶与 P<sub>II</sub> 蛋白调节）</td></tr>
+<tr><td><b>ADP-核糖基化</b></td><td>NAD⁺</td><td>Arg, Glu, Lys, Cys, His</td><td>霍乱/百日咳毒素修饰 Gα；细胞核 PARP 修复 DNA 损伤</td></tr>
+<tr><td><b>甲基化 / 乙酰化</b></td><td>SAM / Acetyl-CoA</td><td>Lys, Arg, Asp, Glu 等</td><td>染色质组蛋白表观遗传修饰、趋化受体与代谢酶长效微调</td></tr>
+<tr><td><b>二硫键转换</b><small>Disulfide switch</small></td><td>硫氧还蛋白（Thioredoxin）</td><td>一对邻近 Cys 巯基</td><td>植物叶绿体中光反应还原力直接唤醒暗反应（Calvin 循环）关键酶</td></tr>
+</tbody></table></div>
+<div class="figure-card"><img src="assets/13-reversible-phosphorylation.webp" alt="蛋白激酶利用ATP与磷蛋白磷酸酶水解形成的可逆磷酸化循环"><p>可逆磷酸化双开关循环：蛋白激酶耗费 1 分子 ATP 嫁接强负电磷酸基团引起构象剧变；蛋白磷酸酶则通过简单水解脱磷逆转活性。注意：磷酸化并非总是“激活”——如糖原磷酸化酶磷酸化激活，而糖原合酶磷酸化反而失活！</p></div>
+</section>
+
+<section>
+<h2 id="zymogen">4. 酶原的水解激活：不可逆的“一次性保险栓”</h2>
+<p>许多极具破坏力的酶（若在合成地提前开工就会把自身消化殆尽！）以完全没有活性的前体——<strong>酶原（zymogen / proenzyme）</strong>形态合成并储存，直到运抵目标安全隔室后，才由上游蛋白酶或自身在特定肽键处精准一刀剪除封闭 N 端或局部环肽，诱发活性中心与氧阴离子穴立即就位折叠。不同于别构与可逆磷酸化，<strong>酶原水解激活是彻底不可逆的全或无过程</strong>；想要再次熄灭已激活的酶，只能靠专职抑制蛋白把它死死套牢或彻底降解。</p>
+<p>这一策略统御着人体三大生死攸关的生理级联：① <strong>消化道蛋白酶级联</strong>：小肠上皮细胞膜上的肠肽酶（enteropeptidase）切开无活性胰蛋白酶原 N 端六肽 Val-(Asp)₄-Lys-Ile↓Val 产生少量活性<strong>胰蛋白酶（trypsin）</strong>；后者不仅自我放大激活更多胰蛋白酶原，更充当总开关一并激活胰凝乳蛋白酶原、弹性蛋白酶原和羧肽酶原；其中<strong>胰凝乳蛋白酶原（245 aa）</strong>先被胰蛋白酶在 Arg15–Ile16 切开形成仍有完整二硫键系连的活性 <strong>π-胰凝乳蛋白酶</strong>，随后自我切割掉两段二肽（Ser14-Arg15 与 Thr147-Asn148）转为最稳定的成熟 <strong>α-胰凝乳蛋白酶（A/B/C 三链二硫交联）</strong>。② <strong>血浆凝血级联</strong>：微弱的血管损伤信号（内源接触表面或外源组织因子）经一连串丝氨酸蛋白酶酶原连续剪切，将信号指数级放大直至凝血酶（IIa）切开纤维蛋白原交联血栓。③ <strong>细胞凋亡胱天蛋白酶（Caspases）级联</strong>：启动型 Caspase 切割效应型 Caspase，在几分钟内不可逆拆解细胞骨架与基因组。</p>
+<div class="figure-card"><img src="assets/13-zymogen-activation.webp" alt="肠肽酶激活胰蛋白酶并引发全套消化道酶原连锁激活"><p>消化道酶原逐级引爆机制：位于小肠壁的肠肽酶扮演“首颗扳机”，激活后的胰蛋白酶随即将信号并行广播给所有胰腺消化酶原。</p></div>
+<div class="figure-card"><img src="assets/13-chymotrypsin-activation.webp" alt="胰凝乳蛋白酶原经Arg15切开变为π型再经自切转化为α型成熟酶"><p>胰凝乳蛋白酶的分子成熟史：Arg15↓Ile16 的一刀解放出新 N 端 Ile16–NH₃⁺，折回分子内部形成关键盐桥才使活性中心的氧阴离子穴准确成型。</p></div>
+<div class="figure-card"><img src="assets/13-coagulation-cascade.webp" alt="内源途径与外源途径汇合至共同凝血途径的水解激活瀑布"><p>凝血瀑布级联：极少量的初始创伤因子经过每级 10–100 倍的催化放大，迅速令血液由液态转为交联的纤维蛋白凝块。</p></div>
+</section>
+
+<section>
+<h2 id="reg-proteins-llps">5. 调节蛋白的结合与相分离“生物凝聚物”前沿</h2>
+<p>除了剪切与化学修饰，另一条极常见的“质变”通路是<strong>调节蛋白（regulatory proteins）的直接蛋白–蛋白结合调控</strong>：激活蛋白（如驱动真核细胞周期的<strong>周期蛋白 Cyclins 与各自伴侣蛋白激酶 CDK1–CDK11</strong>）结合后撬开催化域激活环（T-loop）；而<strong>抑制蛋白（如丝氨酸蛋白酶抑制剂 Serpins）</strong>则像严丝合缝的“假底物诱饵”直接堵死蛋白酶的活性裂隙以收尾酶原激活。<strong>α₁-抗胰蛋白酶（α₁-antitrypsin）</strong>在肺泡中的保护作用便是最震撼的病理教训：它专职抑制中性粒细胞释放的弹性蛋白酶以防止肺泡壁被自溶；长期吸烟释放的活性氧会把 α₁-抗胰蛋白酶活性中心关键残基 <strong>Met358</strong> 氧化成无结合力的甲硫氨酸亚砜，失去制衡的弹性蛋白酶狂乱啃噬肺泡弹性纤维，最终诱发严重的<strong>肺气肿</strong>。</p>
+<div class="figure-card"><img src="assets/13-antitrypsin-smoking.webp" alt="α1-抗胰蛋白酶结合弹性蛋白酶及吸烟氧化Met358导致肺气肿机理"><p>分子级病理机制：正常状态下 α₁-抗胰蛋白酶死死卡住弹性蛋白酶；香烟烟雾氧化关键的 Met358 残基后抑制崩溃，导致肺组织破坏。</p></div>
+<p>近年来细胞生物学与生物化学的重大前沿突破揭示：酶无需膜囊泡包裹，也能通过局部蛋白高浓度触发<strong>液–液相分离（liquid-liquid phase separation, LLPS）</strong>可逆凝聚成无膜细胞器——<strong>生物凝聚物（biological condensates）</strong>来陡然切换活性。典型的真核脂肪酸合成限速酶<strong>乙酰 CoA 羧化酶 1（ACC1）</strong>平时以孤立紧密的<strong>无活性二聚体</strong>分散在胞质；一旦能量充沛、胞内<strong>柠檬酸（citrate）</strong>浓度攀升，柠檬酸促使成百上千个 ACC1 二聚体沿轴线聚合成丝状生物凝聚物（聚合物形态将酶活抬升数十倍）；反之，若终产物<strong>长链脂酰 CoA（acyl-CoA）</strong>囤积，则会像拉链一样迅速将该丝状凝聚物解聚回无活性二聚体。</p>
+<div class="figure-card"><img src="assets/13-acc1-phase-separation.webp" alt="柠檬酸诱导ACC1二聚体聚合成有活性凝聚物、脂酰CoA促进解离"><p>相分离开关（ACC1）：无活性二聚体（左）受上游代谢物柠檬酸驱使聚合为高活性的生物凝聚物细丝（右），受脂酰 CoA 负反馈迅速解聚。</p></div>
+</section>
+
+<section id="ch13-summary">
+<h2>6. 六类酶活性调节机制综合比较总表</h2>
+<div class="compare-table-wrap"><table class="compare-table">
+<thead><tr><th>调控层次与类别</th><th>典型响应速度与可逆性</th><th>能量消耗</th><th>核心分子原理与关键特征</th></tr></thead>
+<tbody>
+<tr><td><b>酶合成/降解与同工酶</b><small>量变</small></td><td>慢（小时–天） / 长期可逆转换</td><td>极高（基因转录翻译与蛋白周转）</td><td>改变 [E<sub>t</sub>] 或切换心脏 LDH H₄ vs 骨骼肌 LDH M₄ 等 <em>K</em><sub>m</sub>/调控敏感度迥异的同工酶</td></tr>
+<tr><td><b>别构调节</b><small>质变</small></td><td>极快（毫秒–秒） / 完全可逆</td><td>几乎零消耗</td><td>激活剂稳 R 态、抑制剂稳 T 态（MWC/KNF）；实现线性/分支反馈抑制与前馈激活</td></tr>
+<tr><td><b>可逆共价修饰</b><small>质变</small></td><td>快（秒–分钟） / 酶催化可逆</td><td>每循环消耗 ~1 ATP（或 UTP/NAD⁺）</td><td>蛋白激酶/磷酸酶实现全或无式“磷酸化继电器”；常位于激素信号级联下游</td></tr>
+<tr><td><b>酶原水解激活</b><small>质变</small></td><td>快 / <strong>彻底不可逆</strong></td><td>仅肽键水解，无 ATP 消耗</td><td>切除封闭前肽释放真活性构象；消化酶、凝血瀑布、凋亡 Caspases 防自毁策略</td></tr>
+<tr><td><b>调节蛋白互作</b><small>质变</small></td><td>快–中等 / 可逆（部分准不可逆）</td><td>低（有时涉及蛋白降解解除）</td><td>激活（Cyclin 激活 CDK）或封闭阻断（Serpins / α₁-抗胰蛋白酶护肺 Met358）</td></tr>
+<tr><td><b>相分离凝聚物形成</b><small>质变</small></td><td>快（秒–分钟） / 动态高度可逆</td><td>无需共价耗能，依赖弱多价作用</td><td>局部超阈值聚合形成无膜代谢体/细丝（ACC1 受柠檬酸聚合激活、脂酰 CoA 解离）</td></tr>
+</tbody></table></div>
+</section>
+
+<section class="next-step">
+<p class="eyebrow">CONTINUITY</p>
+<h2>知识衔接与巩固</h2>
+<p>整理完本章核心机制与对照表后，建议立即前往配套测验检验分子原理迁移能力。</p>
+<a class="primary" href="chapter-14.html">进入第14章 →</a>
+</section>
+<section id="chapter-quiz">
+<h2>章节测验</h2>
+<p><a href="https://quiz.chemistryatlas.xyz/index.html?quiz=BIOC-L13">第13章测验：酶活性的调节机制（22题） →</a></p>
+<p>涵盖概念辨析、催化/调控机制推导、定量计算与生物医学整合应用；交卷后附逐题解析。</p>
+</section>
+</main>
+<script src="script.js"></script>
+<script src="biochem-labs.js"></script>
+</body>
+</html>

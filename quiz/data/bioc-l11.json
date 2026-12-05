@@ -1,0 +1,632 @@
+{
+  "id": "BIOC-L11",
+  "title": "酶的催化机制",
+  "description": "对应第11章笔记的22题练习：过渡态稳定学说、六大催化机制、蛋白酶催化三联体与溶菌酶机制。",
+  "subject": "biochemistry",
+  "chapter": "Chapter 11 · 酶的催化机制",
+  "version": "1.0.0",
+  "totalPoints": 30,
+  "selection": {
+    "mode": "fixed"
+  },
+  "sources": [
+    {
+      "title": "酶的催化机制 · Chemistry Atlas 笔记",
+      "url": "https://biochem.chemistryatlas.xyz/chapter-11.html",
+      "role": "章节知识体系"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "type": "single-choice",
+      "question": "Pauling 在 1946 年提出酶高效催化的核心热力学本质是？",
+      "points": 1,
+      "explanation": "酶对过渡态的亲和力远高于对基态底物的亲和力，借结合能降低活化能垒 ΔG‡。",
+      "difficulty": "easy",
+      "tags": [
+        "过渡态理论"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "优先紧密结合基态底物"
+        },
+        {
+          "id": "B",
+          "text": "优先稳定反应高能过渡态"
+        },
+        {
+          "id": "C",
+          "text": "直接升高反应产物自由能"
+        },
+        {
+          "id": "D",
+          "text": "向反应体系净输入 ATP"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q002",
+      "type": "single-choice",
+      "question": "脯氨酸消旋酶催化 L-Pro 与 D-Pro 互变时经由平面过渡态，其极强的过渡态类似物抑制剂是？",
+      "points": 1,
+      "explanation": "2-羧酸吡咯含有平面 sp2 环，能精准模拟平面碳负离子过渡态的几何构象。",
+      "difficulty": "easy",
+      "tags": [
+        "过渡态类似物"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "草酰乙酸"
+        },
+        {
+          "id": "B",
+          "text": "2-羧酸吡咯"
+        },
+        {
+          "id": "C",
+          "text": "丙二酸"
+        },
+        {
+          "id": "D",
+          "text": "亮氨醛"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q003",
+      "type": "single-choice",
+      "question": "下列哪种氨基酸侧链因其游离 pKa 最接近生理中性 pH，成为酶活性中心最常见的广义酸碱催化残基？",
+      "points": 1,
+      "explanation": "His 咪唑基 pKa ≈ 6.0，在生理 pH 下既能供质子又能受质子。",
+      "difficulty": "easy",
+      "tags": [
+        "广义酸碱催化"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Lys"
+        },
+        {
+          "id": "B",
+          "text": "His"
+        },
+        {
+          "id": "C",
+          "text": "Arg"
+        },
+        {
+          "id": "D",
+          "text": "Val"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q004",
+      "type": "single-choice",
+      "question": "碳酸酐酶活性中心 Zn²⁺ 在催化 CO₂ 水合中的核心化学作用是？",
+      "points": 1,
+      "explanation": "Zn²⁺ 强烈吸引电子，大幅降低结合水的 pKa，使生理 pH 下高效产生强亲核试剂 OH⁻。",
+      "difficulty": "medium",
+      "tags": [
+        "金属离子催化"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "直接将 CO₂ 还原为甲酸"
+        },
+        {
+          "id": "B",
+          "text": "作为 Lewis 酸极化配位水使其 pKa 降至约 7 生成 Zn²⁺-OH⁻"
+        },
+        {
+          "id": "C",
+          "text": "提供游离电子产生自由基"
+        },
+        {
+          "id": "D",
+          "text": "仅维持四级结构对称性"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q005",
+      "type": "single-choice",
+      "question": "溶菌酶活性中心内直接充当广义酸向糖苷键氧提供质子的残基及其所处微环境是？",
+      "points": 1,
+      "explanation": "埋在非极性口袋中的 Glu35 去质子化受罚、pKa 升高，因此在最适 pH 5.2 时仍保持质子化充当广义酸。",
+      "difficulty": "medium",
+      "tags": [
+        "溶菌酶"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "极性环境中的 Glu35"
+        },
+        {
+          "id": "B",
+          "text": "非极性疏水微环境中的 Glu35（pKa 升高至 ~5.9）"
+        },
+        {
+          "id": "C",
+          "text": "表面极性暴露的 Asp52"
+        },
+        {
+          "id": "D",
+          "text": "His57"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q006",
+      "type": "single-choice",
+      "question": "溶菌酶催化的 6 糖底物中，发生“椅式 → 半椅式”显著底物形变张力的亚位点是？",
+      "points": 1,
+      "explanation": "D 位点糖环紧邻切断的 β-(1→4) 键，被迫扭曲为半椅式以预演氧碳正离子过渡态共平面几何。",
+      "difficulty": "medium",
+      "tags": [
+        "底物形变"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "A 位点"
+        },
+        {
+          "id": "B",
+          "text": "B 位点"
+        },
+        {
+          "id": "C",
+          "text": "D 位点"
+        },
+        {
+          "id": "D",
+          "text": "F 位点"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "q007",
+      "type": "single-choice",
+      "question": "乙酰乙酸脱羧酶在共价催化中利用活性中心 Lys 形成“电子穴（electron sink）”以加速脱羧，该共价中间体属于？",
+      "points": 1,
+      "explanation": "质子化亚胺氮吸电子能力远强于羰基氧，可稳定脱羧生成的烯胺负电荷。",
+      "difficulty": "medium",
+      "tags": [
+        "共价催化"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "酰基硫酯"
+        },
+        {
+          "id": "B",
+          "text": "质子化席夫碱（亚胺正离子）"
+        },
+        {
+          "id": "C",
+          "text": "磷酸组氨酸"
+        },
+        {
+          "id": "D",
+          "text": "腺苷酸酶"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q008",
+      "type": "single-choice",
+      "question": "下列哪一组对应关系准确描述了四类蛋白酶的标志性不可逆抑制剂或敏感试剂？",
+      "points": 1,
+      "explanation": "DIFP 共价磷酸化活性 Ser；碘代乙酸烷化 Cys 巯基；EDTA 螯合金属蛋白酶离子；天冬氨酸蛋白酶在偏碱性 pH 失活。",
+      "difficulty": "medium",
+      "tags": [
+        "蛋白酶"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "丝氨酸蛋白酶—EDTA；金属蛋白酶—DIFP"
+        },
+        {
+          "id": "B",
+          "text": "丝氨酸蛋白酶—DIFP；巯基蛋白酶—碘代乙酸"
+        },
+        {
+          "id": "C",
+          "text": "天冬氨酸蛋白酶—DIFP；巯基蛋白酶—EDTA"
+        },
+        {
+          "id": "D",
+          "text": "金属蛋白酶—碘代乙酸；丝氨酸蛋白酶—Pepstatin"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q009",
+      "type": "single-choice",
+      "question": "胰蛋白酶、糜蛋白酶与弹性蛋白酶均使用同一催化三联体，却分别偏爱 Lys/Arg、Phe/Tyr/Trp 与 Ala/Gly，原因在于？",
+      "points": 1,
+      "explanation": "胰蛋白酶口袋深底有负电 Asp189，糜蛋白酶宽阔疏水，弹性蛋白酶入口被 Val/Thr 堵浅。",
+      "difficulty": "easy",
+      "tags": [
+        "丝氨酸蛋白酶"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "辅助因子 Zn²⁺ 价态不同"
+        },
+        {
+          "id": "B",
+          "text": "S1 底物结合口袋的深度、电荷与疏水壁结构各异"
+        },
+        {
+          "id": "C",
+          "text": "肽键 ω 角方向不同"
+        },
+        {
+          "id": "D",
+          "text": "分别属于核酶与金属酶"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q010",
+      "type": "single-choice",
+      "question": "丝氨酸蛋白酶催化三联体中，Asp102 的核心职责是？",
+      "points": 1,
+      "explanation": "Asp102 与 His57 构成强氢键使后者精准定向并提高碱度，由 His57 激活 Ser195。",
+      "difficulty": "medium",
+      "tags": [
+        "催化三联体"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "直接亲核进攻底物肽键羰基碳"
+        },
+        {
+          "id": "B",
+          "text": "与水分子结合产生自由 OH⁻"
+        },
+        {
+          "id": "C",
+          "text": "固定 His57 取向并提升其咪唑 pKa 以便夺取 Ser195 质子"
+        },
+        {
+          "id": "D",
+          "text": "形成氧阴离子穴直接结合底物主链"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "q011",
+      "type": "single-choice",
+      "question": "胰凝乳蛋白酶活性中心中负责用两个主链 N–H 稳定四面体氧负离子过渡态的结构称为？",
+      "points": 1,
+      "explanation": "主链 Gly193 与 Ser195 酰胺氮朝内精准适配四面体过渡态的羰基氧负离子。",
+      "difficulty": "medium",
+      "tags": [
+        "氧阴离子穴"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "锌指模体"
+        },
+        {
+          "id": "B",
+          "text": "氧阴离子穴（oxyanion hole，由 Gly193 与 Ser195 主链 NH 组成）"
+        },
+        {
+          "id": "C",
+          "text": "Rossmann 折叠"
+        },
+        {
+          "id": "D",
+          "text": "EF 手相"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q012",
+      "type": "single-choice",
+      "question": "用四面体磷酸酯作半抗原免疫动物筛选出的具有酯水解活性的单克隆抗体称为？",
+      "points": 1,
+      "explanation": "抗体酶是支持 Pauling 过渡态互补理论的经典人工证据。",
+      "difficulty": "easy",
+      "tags": [
+        "抗体酶"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "核酶"
+        },
+        {
+          "id": "B",
+          "text": "抗体酶（abzyme）"
+        },
+        {
+          "id": "C",
+          "text": "同工酶"
+        },
+        {
+          "id": "D",
+          "text": "酶原"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q013",
+      "type": "single-choice",
+      "question": "“铁丝酶（stickase）”思想实验主要说明了什么动力学陷阱？",
+      "points": 2,
+      "explanation": "过分稳定基态 ES 会增大从 ES 到 TS‡ 的爬坡高度；有效结合能必须主要在过渡态释放。",
+      "difficulty": "hard",
+      "tags": [
+        "过渡态理论"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "底物越大扩散越快"
+        },
+        {
+          "id": "B",
+          "text": "若酶与未弯曲的基态底物完美互补，ES 自由能降得太深反而抬高了活化能垒"
+        },
+        {
+          "id": "C",
+          "text": "酶可以违背热力学平衡常数"
+        },
+        {
+          "id": "D",
+          "text": "邻近效应只存在于金属酶中"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q014",
+      "type": "single-choice",
+      "question": "RNase A 裂解 RNA 磷酸二酯键的两步催化循环中，His12 和 His119 的角色变化为？",
+      "points": 2,
+      "explanation": "RNase A 呈乒乓双步广义酸碱循环，第二步水解环磷酸使两位 His 恢复初始质子态。",
+      "difficulty": "hard",
+      "tags": [
+        "核糖核酸酶A"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "两步中 His12 均作广义酸"
+        },
+        {
+          "id": "B",
+          "text": "第一步 His12 作广义碱激活 2′-OH、His119 作广义酸促 5′-O 离去；第二步角色精确对调"
+        },
+        {
+          "id": "C",
+          "text": "全程仅靠 Asp52 完成静电催化"
+        },
+        {
+          "id": "D",
+          "text": "全程不需要形成 2′,3′-环磷酸中间体"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q015",
+      "type": "single-choice",
+      "question": "以最适 pH ≈ 5.2 工作的溶菌酶为例，当反应体系由 pH 5.2 调高至 pH 8.0 时，活性大幅跌落的直接原因是？",
+      "points": 2,
+      "explanation": "溶菌酶 pH 钟形曲线高 pH 侧受 Glu35 (pKa≈5.9) 去质子化限制。",
+      "difficulty": "hard",
+      "tags": [
+        "溶菌酶"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Asp52 发生质子化丧失负电"
+        },
+        {
+          "id": "B",
+          "text": "Glu35 去质子化变为 –COO⁻，失去作为广义酸提供质子的能力"
+        },
+        {
+          "id": "C",
+          "text": "肽键发生酸水解"
+        },
+        {
+          "id": "D",
+          "text": "底物变为 D-型构型"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q016",
+      "type": "multiple-choice",
+      "question": "关于金属离子在酶活性中心催化作用的表述，下列哪些正确？",
+      "points": 2,
+      "explanation": "过渡金属离子（Fe、Cu 等）可以通过可逆价态变化直接参与电子得失氧化还原反应，故 D 错误。",
+      "difficulty": "medium",
+      "tags": [
+        "金属离子催化"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "金属酶紧密结合 Fe、Zn、Cu、Mn 等过渡金属离子"
+        },
+        {
+          "id": "B",
+          "text": "金属激活酶往往松散结合 Na⁺、K⁺、Mg²⁺ 或 Ca²⁺"
+        },
+        {
+          "id": "C",
+          "text": "金属离子可作为 Lewis 酸极化水或底物羰基"
+        },
+        {
+          "id": "D",
+          "text": "金属离子从不参与氧化还原反应中的电子转移"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q017",
+      "type": "multiple-choice",
+      "question": "关于邻近定向效应对化学反应速率的影响，正确的叙述有？",
+      "points": 2,
+      "explanation": "任何酶促催化均不改变反应热力学平衡常数 K_eq。",
+      "difficulty": "medium",
+      "tags": [
+        "邻近定向"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "同时结合双底物消除了部分平动与转动活化熵损失"
+        },
+        {
+          "id": "B",
+          "text": "可使分子间碰撞的有效浓度提升至 10³–10⁵ mol/L 量级"
+        },
+        {
+          "id": "C",
+          "text": "将反应轨道对准有利于键的形成方向"
+        },
+        {
+          "id": "D",
+          "text": "邻近效应会使反应的平衡常数 K_eq 增大一千倍"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q018",
+      "type": "multiple-choice",
+      "question": "丝氨酸蛋白酶催化的肽键水解反应依次经过以下哪些关键物种？",
+      "points": 2,
+      "explanation": "共价酰化与去酰化对称两阶段共六步，依次形成两个由氧阴离子穴稳定的四面体中间体及一个共价酯化酰基–酶。",
+      "difficulty": "hard",
+      "tags": [
+        "丝氨酸蛋白酶"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "四面体中间体 I"
+        },
+        {
+          "id": "B",
+          "text": "酰基–酶共价中间体（伴随着 C 端产物释放）"
+        },
+        {
+          "id": "C",
+          "text": "水分子进攻后形成四面体中间体 II"
+        },
+        {
+          "id": "D",
+          "text": "N 端产物释放与三联体复原"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "q019",
+      "type": "true-false",
+      "question": "在核糖核酸酶 A 中，即使发生定点突变把 Ser195 换为 Ala，丝氨酸蛋白酶仍保留正常酰胺水解活性。",
+      "points": 1,
+      "explanation": "Ser195 是丝氨酸蛋白酶催化三联体不可缺少的共价亲核体（且此题明确属于丝氨酸蛋白酶机制核对）。",
+      "difficulty": "easy",
+      "tags": [
+        "催化三联体"
+      ],
+      "answer": false
+    },
+    {
+      "id": "q020",
+      "type": "true-false",
+      "question": "过渡态类似物通常在体外能充当极其强效的竞争性酶抑制剂，但并不是所有酶都一定形成共价键才能实现高亲和力抑制。",
+      "points": 1,
+      "explanation": "过渡态类似物依靠几何与静电完美契合过渡态口袋即可达到极高亲和（如 2-羧酸吡咯）。",
+      "difficulty": "medium",
+      "tags": [
+        "过渡态理论"
+      ],
+      "answer": true
+    },
+    {
+      "id": "q021",
+      "type": "fill-in-the-blank",
+      "question": "研究某未知酶活性机制时，若定点突变某残基后观察到 k_cat 下降 10,000 倍而 K_m 基本不变，说明该残基主要负责____而非底物结合。",
+      "points": 2,
+      "explanation": "K_m 近似反映表观亲和/结合，而 k_cat 反映过渡态能垒转化速率，故该残基专职催化。",
+      "difficulty": "medium",
+      "tags": [
+        "研究方法"
+      ],
+      "answer": "催化",
+      "acceptableAnswers": [
+        "催化",
+        "催化作用",
+        "稳定过渡态"
+      ]
+    },
+    {
+      "id": "q022",
+      "type": "fill-in-the-blank",
+      "question": "胰蛋白酶的 S1 口袋底部带有一个负电荷的____残基，使其专一识别并结合多肽底物中带正电的 Lys 或 Arg 侧链。",
+      "points": 2,
+      "explanation": "胰蛋白酶 S1 口袋底端的 Asp189 与 Lys/Arg 正电荷侧链形成静电盐桥。",
+      "difficulty": "hard",
+      "tags": [
+        "丝氨酸蛋白酶"
+      ],
+      "answer": "Asp",
+      "acceptableAnswers": [
+        "Asp",
+        "天冬氨酸",
+        "Asp189"
+      ]
+    }
+  ]
+}

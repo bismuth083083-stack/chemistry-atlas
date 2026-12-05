@@ -1,0 +1,632 @@
+{
+  "id": "BIOC-L15",
+  "title": "酶的应用及研究方法",
+  "description": "对应第15章笔记的22题练习：活力单位换算、直接/间接/偶联测活原则、纯化表计算与现代酶工程。",
+  "subject": "biochemistry",
+  "chapter": "Chapter 15 · 酶的应用及研究方法",
+  "version": "1.0.0",
+  "totalPoints": 29,
+  "selection": {
+    "mode": "fixed"
+  },
+  "sources": [
+    {
+      "title": "酶的应用及研究方法 · Chemistry Atlas 笔记",
+      "url": "https://biochem.chemistryatlas.xyz/chapter-15.html",
+      "role": "章节知识体系"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "type": "single-choice",
+      "question": "国际酶学单位（U）与国际单位制（katal, kat）之间的正确换算关系是？",
+      "points": 1,
+      "explanation": "1 kat = 1 mol/s = 60 mol/min = 6 × 10⁷ μmol/min = 6 × 10⁷ U。",
+      "difficulty": "easy",
+      "tags": [
+        "活力单位"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "1 kat = 60 U"
+        },
+        {
+          "id": "B",
+          "text": "1 kat = 6 × 10⁷ U"
+        },
+        {
+          "id": "C",
+          "text": "1 U = 100 kat"
+        },
+        {
+          "id": "D",
+          "text": "1 kat = 1,000 U"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q002",
+      "type": "single-choice",
+      "question": "用来评估多步层析过程中酶蛋白绝对纯化进展程度（判断是否越来越纯）的最核心指标是？",
+      "points": 1,
+      "explanation": "比活力反映每毫克总蛋白蕴含多少活性单位，随杂蛋白被清除稳步升高直至达到均质纯品极值。",
+      "difficulty": "easy",
+      "tags": [
+        "纯化指标"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "总活力 (U)"
+        },
+        {
+          "id": "B",
+          "text": "反应总体积 (mL)"
+        },
+        {
+          "id": "C",
+          "text": "比活力（Specific activity, U/mg）"
+        },
+        {
+          "id": "D",
+          "text": "溶液吸光度 A280"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "q003",
+      "type": "single-choice",
+      "question": "采用比色法或紫外分光法测定酶活力时，严格要求底物浓度必须远远过量（如 [S] ≫ Km），目的在于？",
+      "points": 1,
+      "explanation": "当 [S] ≫ Km 时 v₀ ≈ Vmax = kcat[Et]，测出的速度变动才真正忠实反映酶含量而非底物浓度起伏。",
+      "difficulty": "easy",
+      "tags": [
+        "测活条件"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "避免温度升高"
+        },
+        {
+          "id": "B",
+          "text": "使反应几乎恒定工作于 Vmax 平台，保证初速率 v₀ 严格正比于酶浓度 [Et]"
+        },
+        {
+          "id": "C",
+          "text": "强迫生成可逆抑制剂"
+        },
+        {
+          "id": "D",
+          "text": "消除溶液中的金属离子"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q004",
+      "type": "single-choice",
+      "question": "在测定己糖激酶催化葡萄糖生成 6-磷酸葡萄糖（G6P）的活力时，最常向体系加入过量 6-磷酸葡萄糖脱氢酶与 NADP⁺，并跟踪 340 nm 吸光度增加，这属于？",
+      "points": 1,
+      "explanation": "利用过量指示酶将无光学信号的产物 G6P 定量转换为 340 nm 强吸收的 NADPH。",
+      "difficulty": "easy",
+      "tags": [
+        "偶联测活"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "直接测定法"
+        },
+        {
+          "id": "B",
+          "text": "间接染料法"
+        },
+        {
+          "id": "C",
+          "text": "偶联测定法（Coupled assay）"
+        },
+        {
+          "id": "D",
+          "text": "放射性同位素法"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "q005",
+      "type": "single-choice",
+      "question": "进行偶联测定法时，所加入辅助指示酶的活力（U_指示）与待测目标酶活力（U_目标）应当满足什么比例原则？",
+      "points": 1,
+      "explanation": "如果指示酶太少成了瓶颈，测出的将是假性的指示酶速率而非待测酶真实活力。",
+      "difficulty": "medium",
+      "tags": [
+        "偶联测活"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "两者必须严格 1:1 相等"
+        },
+        {
+          "id": "B",
+          "text": "指示酶活力必须远远过量（至少 10–100 倍以上）于待测酶，确保待测酶是整条链唯一的限速步"
+        },
+        {
+          "id": "C",
+          "text": "待测酶应当大大过量"
+        },
+        {
+          "id": "D",
+          "text": "无需控制比例"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q006",
+      "type": "single-choice",
+      "question": "已知某步酶纯化处理前总蛋白 10,000 mg、总活力 100,000 U；经过离子交换层析后剩余总蛋白 100 mg、总活力 60,000 U。此步纯化累积的纯化倍数（相对于粗提物）与得率分别为？",
+      "points": 2,
+      "explanation": "原比活力 10 U/mg，现比活力 60,000/100 = 600 U/mg；纯化倍数 = 600/10 = 60 倍；得率 = 60,000/100,000 = 60%。",
+      "difficulty": "medium",
+      "tags": [
+        "纯化表计算"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "纯化倍数 6 倍，得率 60%"
+        },
+        {
+          "id": "B",
+          "text": "纯化倍数 60 倍，得率 60%"
+        },
+        {
+          "id": "C",
+          "text": "纯化倍数 100 倍，得率 10%"
+        },
+        {
+          "id": "D",
+          "text": "纯化倍数 60 倍，得率 40%"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q007",
+      "type": "single-choice",
+      "question": "还原型细胞色素 c 在 550 nm 具有尖锐特征吸收峰而氧化态很弱，据此在线监测细胞色素氧化酶活性的方案属于？",
+      "points": 1,
+      "explanation": "反应物自身光学性质直接变化且无需加入其他工具酶或人工染料，即为直接法。",
+      "difficulty": "easy",
+      "tags": [
+        "直接测活"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "偶联测定法"
+        },
+        {
+          "id": "B",
+          "text": "直接连续测定法"
+        },
+        {
+          "id": "C",
+          "text": "固定化酶层析法"
+        },
+        {
+          "id": "D",
+          "text": "电泳染色法"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q008",
+      "type": "single-choice",
+      "question": "二氢乳清酸脱氢酶活性的体外常用比色测活法采用人工染料 2,6-二氯酚靛酚（DCPIP）接收电子由蓝褪为无色，这一技巧属于？",
+      "points": 1,
+      "explanation": "借助人工氧化还原指示染料替代体内自然辅酶/呼吸链终点读取速率。",
+      "difficulty": "medium",
+      "tags": [
+        "间接测活"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "直接测定法"
+        },
+        {
+          "id": "B",
+          "text": "间接测定法（引入人工光学受替物）"
+        },
+        {
+          "id": "C",
+          "text": "偶联脱羧法"
+        },
+        {
+          "id": "D",
+          "text": "荧光共振能量转移"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q009",
+      "type": "single-choice",
+      "question": "酶纯化表显示：某步骤之后总活力保留高达 95%，但比活力竟然比上一步跌落了 30%。可能发生了什么失误？",
+      "points": 2,
+      "explanation": "比活力 = 总活力 / 总蛋白，得率高而比活力不升反降必然源于引入额外非酶蛋白污染或计算错误。",
+      "difficulty": "hard",
+      "tags": [
+        "纯化表分析"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "纯化效果极其惊人"
+        },
+        {
+          "id": "B",
+          "text": "未去掉杂蛋白反而混入了大量外源惰性杂蛋白（如加过量牛血清白蛋白或错加缓冲蛋白）导致总蛋白大增"
+        },
+        {
+          "id": "C",
+          "text": "酶变成了纯品晶体"
+        },
+        {
+          "id": "D",
+          "text": "测定忘记加底物"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q010",
+      "type": "single-choice",
+      "question": "把催化活性极佳却毫无序列识别特异性的葡萄球菌核酸酶 Cys116 位点共价连接一段互补寡核苷酸形成杂合分子，使其获得定点剪裁单链 DNA/RNA 的超能力，这种工程蛋白称为？",
+      "points": 1,
+      "explanation": "蛋白质催化域 + 异源识别分子共价拼搭打造跨界杂交酶。",
+      "difficulty": "medium",
+      "tags": [
+        "酶工程"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "人工合成聚体模拟酶"
+        },
+        {
+          "id": "B",
+          "text": "抗体酶"
+        },
+        {
+          "id": "C",
+          "text": "杂交酶（Hybrid enzyme）"
+        },
+        {
+          "id": "D",
+          "text": "同工酶"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "q011",
+      "type": "single-choice",
+      "question": "关于固定化酶（Immobilized enzymes）在生物化工生产中的核心优势，下列哪项陈述“不准确”？",
+      "points": 1,
+      "explanation": "固定化通常良好保留酶对底物的专一性（仅对极端大分子底物可能产生一定空间位阻）。",
+      "difficulty": "easy",
+      "tags": [
+        "固定化酶"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "便于酶与产物轻松分离且能反复装柱循环使用"
+        },
+        {
+          "id": "B",
+          "text": "通常显著提高酶对热与有机溶剂的构象稳定性"
+        },
+        {
+          "id": "C",
+          "text": "固定在载体表面后彻底失去了对底物的选择专一性"
+        },
+        {
+          "id": "D",
+          "text": "常用方法包括载体结合、交联与微囊凝胶包埋"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "q012",
+      "type": "single-choice",
+      "question": "设计一台能够催化天然界根本不存在的有机化学反应的新生酶，现代计算蛋白质设计通常的逻辑出发点是？",
+      "points": 1,
+      "explanation": "计算机辅助设计（De novo design）以过渡态几何互补为中心展开序列采样与能量排序。",
+      "difficulty": "medium",
+      "tags": [
+        "计算机设计"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "先随机突变百万个菌落不加筛选"
+        },
+        {
+          "id": "B",
+          "text": "先基于目标反应过渡态几何构建理想活性口袋（theozyme），再搜索或生成适配折叠骨架及低能序列计算打分"
+        },
+        {
+          "id": "C",
+          "text": "强迫核糖体直接读取人工非天然碱基"
+        },
+        {
+          "id": "D",
+          "text": "把现有酶煮沸后重冷"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q013",
+      "type": "single-choice",
+      "question": "某科研人员将酶溶液从 200 mL（比活力 50 U/mg，总蛋白 400 mg）经亲和层析得到 10 mL 洗脱液（比活力 1,800 U/mg，蛋白浓度 0.8 mg/mL）。该亲和步骤的得率是？",
+      "points": 2,
+      "explanation": "初始总活力 = 50×400 = 20,000 U；终总蛋白 = 10×0.8 = 8 mg；终总活力 = 8×1,800 = 14,400 U；得率 = 14,400/20,000 = 72%。",
+      "difficulty": "hard",
+      "tags": [
+        "纯化表计算"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "72%"
+        },
+        {
+          "id": "B",
+          "text": "36%"
+        },
+        {
+          "id": "C",
+          "text": "90%"
+        },
+        {
+          "id": "D",
+          "text": "18%"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "q014",
+      "type": "single-choice",
+      "question": "测量反应速率为何必须捕捉初始反应线性区（消耗底物通常不超过 5%–10%），即严格测定“初速率 v₀”？",
+      "points": 1,
+      "explanation": "唯有初速率区间的 [S]≈[S]₀ 且几乎无 [P]，方能严格套用经典稳态近似直线斜率。",
+      "difficulty": "medium",
+      "tags": [
+        "测活条件"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "反应初期颜色最浅"
+        },
+        {
+          "id": "B",
+          "text": "防止底物显著下降、产物反向积累逆转平衡或抑制产物累积，同时防止酶在长时间孵育中热失活"
+        },
+        {
+          "id": "C",
+          "text": "酶在零时刻才刚被核糖体翻译完"
+        },
+        {
+          "id": "D",
+          "text": "初速率不需要控温"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q015",
+      "type": "single-choice",
+      "question": "利用化学合成的多聚物、功能化环糊精或金属配合物模拟天然酶疏水腔和酸碱基团，不含任何多肽却能类似加速水解的仿生分子称为？",
+      "points": 1,
+      "explanation": "合成高聚物/大环分子构筑的人工模拟催化剂具备优异耐高温酸碱极限。",
+      "difficulty": "easy",
+      "tags": [
+        "酶工程"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "酶原"
+        },
+        {
+          "id": "B",
+          "text": "人工酶 / 模拟酶（Synzyme / Artificial enzyme）"
+        },
+        {
+          "id": "C",
+          "text": "同工酶"
+        },
+        {
+          "id": "D",
+          "text": "核酶"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q016",
+      "type": "multiple-choice",
+      "question": "设计合理且高效的蛋白质（酶）纯化方案通常按理化性质接力推进，以下常见纯化手段与依据性质对应正确的有？",
+      "points": 2,
+      "explanation": "四大常规手段各自利用溶解度、净电荷、尺寸和生物特异性四维性质。",
+      "difficulty": "easy",
+      "tags": [
+        "酶纯化"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "硫酸铵分级盐析 — 蛋白质在不同盐离子强度下的溶解度差异"
+        },
+        {
+          "id": "B",
+          "text": "离子交换层析 — 蛋白质在给定 pH 缓冲液下所带的净表面电荷差异"
+        },
+        {
+          "id": "C",
+          "text": "凝胶过滤（分子筛）层析 — 蛋白质分子量与流体力学半径大小差异"
+        },
+        {
+          "id": "D",
+          "text": "亲和层析 — 酶与其专属配体/底物类似物/抗体的特异生物亲和识别"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "q017",
+      "type": "multiple-choice",
+      "question": "将可溶性游离酶制成固定化酶的主要物理化学技术路线包括？",
+      "points": 2,
+      "explanation": "载体结合、分子交联和凝胶/微囊包埋构成固定化酶三大工艺。",
+      "difficulty": "easy",
+      "tags": [
+        "固定化酶"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "固体不溶载体物理吸附或共价结合法"
+        },
+        {
+          "id": "B",
+          "text": "采用戊二醛等双功能交联剂形成不溶微网络（交联法）"
+        },
+        {
+          "id": "C",
+          "text": "包裹入半透膜囊或聚丙烯酰胺/海藻酸钠凝胶网格（包埋法）"
+        },
+        {
+          "id": "D",
+          "text": "通过高压均质机把酶直接粉碎成氨基酸溶液"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q018",
+      "type": "multiple-choice",
+      "question": "关于酶活力单位“比活力（U/mg）”的实验诊断价值，正确的说法有？",
+      "points": 2,
+      "explanation": "加水稀释会同时按同比例降低 U/mL 与 mg/mL，因此比活力（比值）不随简单加水稀释变化，除非酶本身失活。",
+      "difficulty": "hard",
+      "tags": [
+        "纯化指标"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "随纯化步骤成功去掉杂蛋白而不断升高"
+        },
+        {
+          "id": "B",
+          "text": "当反复层析后比活力不再提高并伴随电泳呈单一谱带，高度提示样品已达到均一纯度"
+        },
+        {
+          "id": "C",
+          "text": "若两批相同基因工程酶中有一批因保存不当半数变性失活，其测得的比活力将明显偏低"
+        },
+        {
+          "id": "D",
+          "text": "比活力与酶溶液被额外水稀释了多少倍成反比"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q019",
+      "type": "true-false",
+      "question": "测定蛋白酶或激酶活力的直接法要求底物本身与产物之间在测定波长处存在明显的光吸收（或荧光）差异。",
+      "points": 1,
+      "explanation": "存在显著可观测的直接物理化学信号差方可免去额外辅助酶或染料。",
+      "difficulty": "easy",
+      "tags": [
+        "直接测活"
+      ],
+      "answer": true
+    },
+    {
+      "id": "q020",
+      "type": "true-false",
+      "question": "在偶联酶法测活中，若把待测液加水稀释 2 倍后再等体积取样测活，测出的每毫升酶活力单位（U/mL）会减半，但比活力（U/mg）基本保持不变。",
+      "points": 1,
+      "explanation": "只要在初速率饱和线性区间，U/mL 与 mg/mL 等比例同步缩水，两者之比（比活力）不变。",
+      "difficulty": "medium",
+      "tags": [
+        "活力计算"
+      ],
+      "answer": true
+    },
+    {
+      "id": "q021",
+      "type": "fill-in-the-blank",
+      "question": "在国际单位换算中，1 U 等于 ____ nmol/s（或近似记作多少 nkat）？（填写整数或约 16.67）",
+      "points": 2,
+      "explanation": "1 U = 1 μmol / 60 s ≈ 16.67 × 10⁻⁹ mol/s = 16.67 nkat。",
+      "difficulty": "hard",
+      "tags": [
+        "活力单位"
+      ],
+      "answer": "16.67",
+      "acceptableAnswers": [
+        "16.67",
+        "16.7",
+        "100/6"
+      ]
+    },
+    {
+      "id": "q022",
+      "type": "fill-in-the-blank",
+      "question": "用酶工程技术对蛋白质编码基因进行精准碱基置换以改善热稳定性或改变底物谱的经典手段称为____突变。",
+      "points": 1,
+      "explanation": "定点突变（Site-directed mutagenesis）是理性和半理性酶改造的基石。",
+      "difficulty": "easy",
+      "tags": [
+        "酶工程"
+      ],
+      "answer": "定点",
+      "acceptableAnswers": [
+        "定点",
+        "site-directed",
+        "定点诱变"
+      ]
+    }
+  ]
+}

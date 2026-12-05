@@ -1,0 +1,632 @@
+{
+  "id": "BIOC-L16",
+  "title": "糖类",
+  "description": "对应第16章笔记的22题练习：单糖 D/L 与差向异构、Haworth 环化、变旋与还原糖、蔗糖性质与多糖对比。",
+  "subject": "biochemistry",
+  "chapter": "Chapter 16 · 糖类",
+  "version": "1.0.0",
+  "totalPoints": 29,
+  "selection": {
+    "mode": "fixed"
+  },
+  "sources": [
+    {
+      "title": "糖类 · Chemistry Atlas 笔记",
+      "url": "https://biochem.chemistryatlas.xyz/chapter-16.html",
+      "role": "章节知识体系"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "type": "single-choice",
+      "question": "生物化学中决定某个单糖是属于 D-型还是 L-型，严格依据哪一个手性中心的相对构型？",
+      "points": 1,
+      "explanation": "D/L 永远仅参照离羰基最远的手性中心与 D/L-甘油醛的关系，与光学旋光方向（+/-）无必然绑定。",
+      "difficulty": "easy",
+      "tags": [
+        "立体化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "C1 异头碳"
+        },
+        {
+          "id": "B",
+          "text": "距离羰基最远的最高编号手性碳（对照甘油醛）"
+        },
+        {
+          "id": "C",
+          "text": "分子中所有手性碳旋光方向之总和"
+        },
+        {
+          "id": "D",
+          "text": "C2 位氨基或羟基"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q002",
+      "type": "single-choice",
+      "question": "D-甘露糖、D-半乳糖与 D-葡萄糖之间的立体异构精准关系分别是？",
+      "points": 1,
+      "explanation": "差向异构体（Epimers）要求仅在一个手性中心构型相反；Man 与 Gal 在 C2 和 C4 两处同时不同。",
+      "difficulty": "medium",
+      "tags": [
+        "差向异构"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "都是 D-葡萄糖的对映异构体"
+        },
+        {
+          "id": "B",
+          "text": "D-甘露糖是葡萄糖 C2 差向异构体，D-半乳糖是葡萄糖 C4 差向异构体；甘露糖与半乳糖互不为差向异构体"
+        },
+        {
+          "id": "C",
+          "text": "D-甘露糖和 D-半乳糖互为差向异构体"
+        },
+        {
+          "id": "D",
+          "text": "三者全是结构异构酮糖"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q003",
+      "type": "single-choice",
+      "question": "在标准绘制的 Haworth 透视式中，判断 D-型吡喃葡萄糖为 α-异头物还是 β-异头物的依据是？",
+      "points": 1,
+      "explanation": "对于 D-系列糖，记住“α 向下、β 向上”（L-糖反向）。",
+      "difficulty": "easy",
+      "tags": [
+        "Haworth与异头物"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "C2 羟基朝向"
+        },
+        {
+          "id": "B",
+          "text": "C1 异头羟基与 C6 –CH₂OH 位于环平面异侧（即向下）为 α 型，同侧（即向上）为 β 型"
+        },
+        {
+          "id": "C",
+          "text": "环内氧原子是否在左上角"
+        },
+        {
+          "id": "D",
+          "text": "旋光度是否为负值"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q004",
+      "type": "single-choice",
+      "question": "α-D-吡喃葡萄糖水溶液（+112.0°）和 β-D-吡喃葡萄糖水溶液（+18.7°）各自静置后，比旋光度最终都会自发平衡在 +52.7°，这称为？",
+      "points": 1,
+      "explanation": "保留自由半缩醛的糖通过微弱瞬态开链醛实现 α/β 异头物平衡转换。",
+      "difficulty": "easy",
+      "tags": [
+        "变旋现象"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "消旋化"
+        },
+        {
+          "id": "B",
+          "text": "变旋现象（Mutarotation）"
+        },
+        {
+          "id": "C",
+          "text": "差向异构化"
+        },
+        {
+          "id": "D",
+          "text": "变性反应"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q005",
+      "type": "single-choice",
+      "question": "在水溶液中，β-D-吡喃葡萄糖（约 64%）天然含量显著高于 α-型（约 36%）的主要立体化学原因是？",
+      "points": 1,
+      "explanation": "C1 异头羟基转向平伏键彻底消除了 1,3-双直立键空间拥挤。",
+      "difficulty": "medium",
+      "tags": [
+        "糖环构象"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "β 型没有手性中心"
+        },
+        {
+          "id": "B",
+          "text": "β-D-吡喃葡萄糖椅式构象中全部五个非氢大体积基团均恰好处于空旷的平伏键（e 键）上"
+        },
+        {
+          "id": "C",
+          "text": "α 型极难溶于水"
+        },
+        {
+          "id": "D",
+          "text": "β 型分子内没有氧原子"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q006",
+      "type": "single-choice",
+      "question": "以下天然双糖中，“唯一不属于还原糖”、无法被斐林试剂或银氨溶液氧化的是？",
+      "points": 1,
+      "explanation": "蔗糖由两个单糖各自唯一的异头碳头碰头锁定成缩醛/缩酮，没有任何自由还原端。",
+      "difficulty": "easy",
+      "tags": [
+        "寡糖"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "麦芽糖（Maltose）"
+        },
+        {
+          "id": "B",
+          "text": "乳糖（Lactose）"
+        },
+        {
+          "id": "C",
+          "text": "纤维二糖（Cellobiose）"
+        },
+        {
+          "id": "D",
+          "text": "蔗糖（Sucrose, Glc α1↔2β Fru）"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "q007",
+      "type": "single-choice",
+      "question": "为什么果糖（一种 2-酮糖）在碱性费林/班氏试液测试中也能像醛糖一样呈强正还原糖反应？",
+      "points": 1,
+      "explanation": "烯二醇互变令酮糖在弱碱下迅速产生活泼可氧化的醛糖平衡态。",
+      "difficulty": "medium",
+      "tags": [
+        "单糖性质"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "果糖本身含有自由游离醛基"
+        },
+        {
+          "id": "B",
+          "text": "碱性条件下 2-酮糖可经由烯二醇（enediol）中间体可逆异构为对应醛糖（葡萄糖与甘露糖）"
+        },
+        {
+          "id": "C",
+          "text": "果糖能把 Cu²⁺ 还原为金属铁"
+        },
+        {
+          "id": "D",
+          "text": "果糖不含异头碳"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q008",
+      "type": "single-choice",
+      "question": "把 α-D-葡萄糖溶液与过量甲醇及少量酸催化脱水合成“甲基-α-D-吡喃葡萄糖苷”，产物将失去什么性质？",
+      "points": 1,
+      "explanation": "半缩醛转换为全缩醛（糖苷）后无法自发开环产生自由醛基。",
+      "difficulty": "medium",
+      "tags": [
+        "糖苷"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "手性"
+        },
+        {
+          "id": "B",
+          "text": "水溶性"
+        },
+        {
+          "id": "C",
+          "text": "变旋现象以及作为还原糖的化学还原能力"
+        },
+        {
+          "id": "D",
+          "text": "碳原子数不变"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "q009",
+      "type": "single-choice",
+      "question": "人类消化道分泌的 α-淀粉酶能轻松水煮糊化后高效分解淀粉却完全消化不了纤维素，根本分子差异在于？",
+      "points": 1,
+      "explanation": "仅仅是 C1 糖苷键从 α 翻转到 β，就把柔卷储能微粒变作刚性木质素骨架且脱离 α-淀粉酶活性袋识别。",
+      "difficulty": "easy",
+      "tags": [
+        "多糖对比"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "单体糖完全不同（淀粉全由果糖构成）"
+        },
+        {
+          "id": "B",
+          "text": "淀粉采用 α(1→4)（带 100° 曲折成螺旋），而纤维素采用 β(1→4)（迫使相邻糖环翻转 180° 拉平为致密氢键直带）"
+        },
+        {
+          "id": "C",
+          "text": "纤维素含有氮元素"
+        },
+        {
+          "id": "D",
+          "text": "淀粉仅含 5 个碳"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q010",
+      "type": "single-choice",
+      "question": "为什么支链淀粉和动物糖原演化出如此高密度的 α(1→6) 分支（糖原约每 8–12 残基即分出一枝），而非连成一根巨型直链？",
+      "points": 1,
+      "explanation": "糖原磷酸化酶仅能从非还原端逐颗切下 G1P，分枝密度直接决定细胞应急释放葡萄糖的极限速率。",
+      "difficulty": "medium",
+      "tags": [
+        "多糖功能"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "防止链被碘染成黑色"
+        },
+        {
+          "id": "B",
+          "text": "分支成倍创造了海量的非还原端入口，供糖原磷酸化酶并发攻击以实现血糖/能量的爆发式快速释放或储存"
+        },
+        {
+          "id": "C",
+          "text": "减少在水中的溶解度"
+        },
+        {
+          "id": "D",
+          "text": "节省单糖原料数量"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q011",
+      "type": "single-choice",
+      "question": "微生物合成且经化学交联后制成生化实验室大名鼎鼎“Sephadex 分子筛（凝胶过滤）”填料的葡聚糖是？",
+      "points": 1,
+      "explanation": "主链 α(1→6) 柔韧亲水、经交联的右旋糖酐凝胶吸水量高达 98%。",
+      "difficulty": "medium",
+      "tags": [
+        "右旋糖酐"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "纤维素"
+        },
+        {
+          "id": "B",
+          "text": "右旋糖酐（Dextrans，α(1→6) 为主链）"
+        },
+        {
+          "id": "C",
+          "text": "几丁质"
+        },
+        {
+          "id": "D",
+          "text": "糖原"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q012",
+      "type": "single-choice",
+      "question": "构成昆虫外骨骼与真菌细胞壁的几丁质（Chitin），是在纤维素主链结构基础上于每个葡萄糖单元哪一位置做了什么化学替换？",
+      "points": 1,
+      "explanation": "C2 N-乙酰氨基通过强氢键进一步固化平行/反平行几丁质微纤丝装甲。",
+      "difficulty": "medium",
+      "tags": [
+        "几丁质"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "将 C6 羟基氧化为羧基"
+        },
+        {
+          "id": "B",
+          "text": "将 C2 羟基替换为 N-乙酰氨基（即 N-乙酰-D-葡糖胺 β(1→4) 聚合物）"
+        },
+        {
+          "id": "C",
+          "text": "改为 α(1→3) 糖苷键"
+        },
+        {
+          "id": "D",
+          "text": "去掉 C3 氧原子"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q013",
+      "type": "single-choice",
+      "question": "以下哪一个单糖构象命名与自然界对应最“不”匹配？",
+      "points": 2,
+      "explanation": "D-果糖（昔称左旋糖 Levulose）比旋光度实为强负值（−92°）！D/L 与 (+)/(−) 完全无直接对应。",
+      "difficulty": "hard",
+      "tags": [
+        "立体化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "构成 DNA 的 2-脱氧-D-核糖采用呋喃环"
+        },
+        {
+          "id": "B",
+          "text": "乳糖由 D-半乳糖与 D-葡萄糖以 β(1→4) 键构成"
+        },
+        {
+          "id": "C",
+          "text": "动物肌肉糖原遇碘液一般呈红紫色，直链淀粉呈深蓝色"
+        },
+        {
+          "id": "D",
+          "text": "D-果糖因为带“D”前缀，其水溶液必定产生向右旋转（正值）的偏振光"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "q014",
+      "type": "single-choice",
+      "question": "糖胺聚糖（肝素、透明质酸等细胞外基质多糖）通常由大量带有硫酸基与糖醛酸的重复二糖构成，它们在物理上如何缓冲关节受压？",
+      "points": 2,
+      "explanation": "密集负电荷静电排斥与渗透水合能力赋予软骨滑液极佳的黏弹缓冲性。",
+      "difficulty": "hard",
+      "tags": [
+        "杂多糖"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "高度疏水排干水分形成硬晶"
+        },
+        {
+          "id": "B",
+          "text": "高密度负电荷吸引极大量水分子与阳离子形成高水合膨胀凝胶垫，受压挤水、减压吸回"
+        },
+        {
+          "id": "C",
+          "text": "形成 α-螺旋金属螯合纤维"
+        },
+        {
+          "id": "D",
+          "text": "氧化成高能油滴"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q015",
+      "type": "single-choice",
+      "question": "利用 α(1→4) 糖苷键与 α(1→6) 糖苷键组合而成的 3 个葡萄糖寡糖分支结构，它拥有多少个自由“还原端”和多少个“非还原端”？",
+      "points": 2,
+      "explanation": "不管分支繁茂至几万个单糖（除极少数环状多糖外），一棵支链多糖树整棵永远只有根部唯一 1 个自由还原端，却有 n+1 个末端非还原端。",
+      "difficulty": "hard",
+      "tags": [
+        "多糖拓扑"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "3 个还原端，0 个非还原端"
+        },
+        {
+          "id": "B",
+          "text": "永远只有 1 个还原端，以及 2 个非还原端"
+        },
+        {
+          "id": "C",
+          "text": "2 个还原端，1 个非还原端"
+        },
+        {
+          "id": "D",
+          "text": "全无还原端"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q016",
+      "type": "multiple-choice",
+      "question": "下列糖类中属于“还原糖”的有？",
+      "points": 2,
+      "explanation": "游离单糖（无论醛酮糖）以及保留至少一个自由半缩醛的麦芽糖、乳糖、纤维二糖均是还原糖；唯有蔗糖锁住双异头碳。",
+      "difficulty": "easy",
+      "tags": [
+        "还原糖"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "D-葡萄糖"
+        },
+        {
+          "id": "B",
+          "text": "D-果糖"
+        },
+        {
+          "id": "C",
+          "text": "麦芽糖和乳糖"
+        },
+        {
+          "id": "D",
+          "text": "蔗糖"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q017",
+      "type": "multiple-choice",
+      "question": "临床或生化测定葡萄糖常用的酶法试纸（葡萄糖氧化酶反应）具有比传统强碱铜试液更高的特异性和灵敏度，下列与该机制相符的有？",
+      "points": 2,
+      "explanation": "葡萄糖氧化酶严格只认葡萄糖构型而不受果糖或部分其它还原糖交叉干扰。",
+      "difficulty": "medium",
+      "tags": [
+        "还原糖检测"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "葡萄糖氧化酶专一氧化 β-D-吡喃葡萄糖生成 D-葡萄糖酸-δ-内酯与 H₂O₂"
+        },
+        {
+          "id": "B",
+          "text": "避免其他非葡萄糖还原物（如尿酸、维生素 C 等直接还原铜试剂）带来的假阳性干扰"
+        },
+        {
+          "id": "C",
+          "text": "常偶联过氧化物酶氧化显色底物实时定量"
+        },
+        {
+          "id": "D",
+          "text": "把果糖一并错判为葡萄糖"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q018",
+      "type": "multiple-choice",
+      "question": "关于葡萄糖从开链 Fischer 式闭合转变成六元吡喃 Haworth 透视式的规则，下列正确表述有？",
+      "points": 2,
+      "explanation": "Haworth 标准绘制下 D-糖的 C6 –CH₂OH 朝上，L-糖的则朝向下侧。",
+      "difficulty": "hard",
+      "tags": [
+        "Haworth环化"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "通常由 C5 羟基亲核进攻 C1 醛基碳闭合形成六元半缩醛环"
+        },
+        {
+          "id": "B",
+          "text": "闭环瞬间 C1 沦为新的手性异头碳"
+        },
+        {
+          "id": "C",
+          "text": "开链式中朝向右侧的 –OH（如 C2、C4）在 Haworth 式中朝向下侧，朝左的 C3–OH 朝向上侧"
+        },
+        {
+          "id": "D",
+          "text": "C6 –CH₂OH 对所有 L-糖也全部朝向上侧"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q019",
+      "type": "true-false",
+      "question": "由于直链淀粉由纯净的 α(1→4) 糖苷键构成而毫无立体刚性，因此碘分子恰好嵌入其天然形成的螺旋空腔里呈深蓝色。",
+      "points": 1,
+      "explanation": "碘多聚阴离子嵌入直链淀粉左旋螺旋轴心呈现特征深蓝色。",
+      "difficulty": "easy",
+      "tags": [
+        "淀粉"
+      ],
+      "answer": true
+    },
+    {
+      "id": "q020",
+      "type": "true-false",
+      "question": "所有单糖衍生物都不再有还原性。",
+      "points": 1,
+      "explanation": "诸如 D-葡糖胺、2-脱氧-D-核糖或 6-磷酸葡萄糖只要 C1 异头羟基依然游离未接成全缩醛糖苷键，它们统统照样是还原糖！",
+      "difficulty": "medium",
+      "tags": [
+        "衍生物"
+      ],
+      "answer": false
+    },
+    {
+      "id": "q021",
+      "type": "fill-in-the-blank",
+      "question": "蔗糖是由一分子 α-D-葡萄糖与一分子 β-D-果糖通过____糖苷键头碰头连接而成的非还原性双糖（填连接方式如 α1↔2β）。",
+      "points": 2,
+      "explanation": "两个单糖的 C1（葡萄糖异头碳）和 C2（果糖异头碳）全部参与成键锁死。",
+      "difficulty": "medium",
+      "tags": [
+        "双糖"
+      ],
+      "answer": "α1↔2β",
+      "acceptableAnswers": [
+        "α1↔2β",
+        "α(1→2)β",
+        "α1,2β",
+        "(α1↔2β)"
+      ]
+    },
+    {
+      "id": "q022",
+      "type": "fill-in-the-blank",
+      "question": "动物肝脏和肌肉中的储能同多糖是____，其分支密度高于植物支链淀粉（约每 8–12 个残基即出现一次 α(1→6) 分支）。",
+      "points": 1,
+      "explanation": "高分支密度糖原既提高溶解度又提供极端密集的酶攻击端。",
+      "difficulty": "easy",
+      "tags": [
+        "多糖"
+      ],
+      "answer": "糖原",
+      "acceptableAnswers": [
+        "糖原",
+        "Glycogen",
+        "肝糖原/肌糖原"
+      ]
+    }
+  ]
+}

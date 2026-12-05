@@ -1,0 +1,634 @@
+{
+  "id": "BIOC-L14",
+  "title": "维生素与辅酶",
+  "description": "对应第14章笔记的22题练习：水溶vs脂溶比较、13种维生素活性辅酶形式、传递化学基团机制与缺乏病。",
+  "subject": "biochemistry",
+  "chapter": "Chapter 14 · 维生素与辅酶",
+  "version": "1.0.0",
+  "totalPoints": 28,
+  "selection": {
+    "mode": "fixed"
+  },
+  "sources": [
+    {
+      "title": "维生素与辅酶 · Chemistry Atlas 笔记",
+      "url": "https://biochem.chemistryatlas.xyz/chapter-14.html",
+      "role": "章节知识体系"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "type": "single-choice",
+      "question": "体内负责催化丙酮酸等 α-酮酸氧化脱羧以及磷酸戊糖途径转酮酶（Transketolase）反应的关键辅酶源于维生素 B₁，它是？",
+      "points": 1,
+      "explanation": "TPP 噻唑环 C2 可解离生成碳负离子攻击 α-酮酸羰基并携带活化的二碳醛。",
+      "difficulty": "easy",
+      "tags": [
+        "维生素B1"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "NAD⁺"
+        },
+        {
+          "id": "B",
+          "text": "焦磷酸硫胺素（TPP）"
+        },
+        {
+          "id": "C",
+          "text": "磷酸吡哆醛（PLP）"
+        },
+        {
+          "id": "D",
+          "text": "四氢叶酸（THF）"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q002",
+      "type": "single-choice",
+      "question": "缺乏维生素 PP（烟酸/烟酰胺，辅酶 NAD⁺/NADP⁺ 前体）所引发的以“皮炎、腹泻、痴呆”为典型 3D 表现的疾病是？",
+      "points": 1,
+      "explanation": "维生素 PP 又名抗癞皮病维生素；体内可少量从色氨酸转化而来。",
+      "difficulty": "easy",
+      "tags": [
+        "维生素PP"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "脚气病"
+        },
+        {
+          "id": "B",
+          "text": "坏血病"
+        },
+        {
+          "id": "C",
+          "text": "癞皮病（Pellagra）"
+        },
+        {
+          "id": "D",
+          "text": "佝偻病"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "q003",
+      "type": "single-choice",
+      "question": "在几乎所有氨基酸代谢核心（转氨、脱羧、消旋以及糖原磷酸化酶质子酸碱催化）中扮演全能“电子沉井”的辅酶是？",
+      "points": 1,
+      "explanation": "PLP 与氨基酸形成质子化席夫碱，正电吡啶环稳定 α-碳各种化学键的断裂。",
+      "difficulty": "easy",
+      "tags": [
+        "维生素B6"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "FMN"
+        },
+        {
+          "id": "B",
+          "text": "磷酸吡哆醛（PLP，源自维生素 B₆）"
+        },
+        {
+          "id": "C",
+          "text": "生物素"
+        },
+        {
+          "id": "D",
+          "text": "辅酶 A"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q004",
+      "type": "single-choice",
+      "question": "一碳单位（除 CO₂ 外）生物合成的公共携带者四氢叶酸（THF）利用分子中哪两个特定原子位点连接各种一碳基团？",
+      "points": 1,
+      "explanation": "四氢叶酸的 N⁵ 与 N¹⁰ 形成不同氧化态一碳单位（甲基、亚甲基、甲酰基等）的化学码头。",
+      "difficulty": "medium",
+      "tags": [
+        "叶酸"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "N¹ 和 N³"
+        },
+        {
+          "id": "B",
+          "text": "N⁵ 和 N¹⁰"
+        },
+        {
+          "id": "C",
+          "text": "C2 和 C6"
+        },
+        {
+          "id": "D",
+          "text": "腺嘌呤环 N9"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q005",
+      "type": "single-choice",
+      "question": "丙酮酸羧化酶和乙酰 CoA 羧化酶等固定 HCO₃⁻/CO₂ 反应中，将活化的羧基摆渡于两个活性口袋之间的柔性长臂辅酶是？",
+      "points": 1,
+      "explanation": "生物素末端通过约 1.5 nm 长臂在羧化酶双中心间甩动转移 N1′-羧基。",
+      "difficulty": "easy",
+      "tags": [
+        "生物素"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "硫胺素焦磷酸"
+        },
+        {
+          "id": "B",
+          "text": "生物素（通过 Lys ε-NH₂ 共价连接成生物胞素）"
+        },
+        {
+          "id": "C",
+          "text": "甲基钴胺素"
+        },
+        {
+          "id": "D",
+          "text": "辅酶 Q"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q006",
+      "type": "single-choice",
+      "question": "维生素 B₁₂ 在人体胃肠道顺畅吸收必须依赖胃壁细胞分泌的哪一种糖蛋白？",
+      "points": 1,
+      "explanation": "缺乏内在因子将导致恶性贫血及严重 B₁₂ 缺乏。",
+      "difficulty": "easy",
+      "tags": [
+        "维生素B12"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "白蛋白"
+        },
+        {
+          "id": "B",
+          "text": "内在因子（Intrinsic factor）"
+        },
+        {
+          "id": "C",
+          "text": "铁蛋白"
+        },
+        {
+          "id": "D",
+          "text": "血清球蛋白"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q007",
+      "type": "single-choice",
+      "question": "抗坏血酸（维生素 C）缺乏之所以直接诱发血管壁脆裂出血与牙龈溃烂的坏血病，核心生化学原因是？",
+      "points": 1,
+      "explanation": "Vit C 维持羟化酶内铁离子的还原态以确保 Pro/Lys 羟基化及胶原链间稳定氢键。",
+      "difficulty": "medium",
+      "tags": [
+        "维生素C"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "血红素完全无法吸收"
+        },
+        {
+          "id": "B",
+          "text": "胶原合成过程中脯氨酰/赖氨酰羟化酶活性中心的 Fe²⁺ 无法被维持还原态，导致胶原三股螺旋崩解"
+        },
+        {
+          "id": "C",
+          "text": "凝血因子不能合成 mRNA"
+        },
+        {
+          "id": "D",
+          "text": "上皮无法吸收钙"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q008",
+      "type": "single-choice",
+      "question": "长期只靠生鸡蛋清喂养实验动物导致鳞状皮炎和脱发的原因是蛋清富含抗生物素蛋白阻断了哪种维生素吸收？",
+      "points": 1,
+      "explanation": "生蛋白中的 Avidin 对生物素有极高的不可逆结合亲和力，煮熟变性后方消除威胁。",
+      "difficulty": "easy",
+      "tags": [
+        "生物素"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "维生素 B₁"
+        },
+        {
+          "id": "B",
+          "text": "生物素（维生素 B₇ / H）"
+        },
+        {
+          "id": "C",
+          "text": "叶酸"
+        },
+        {
+          "id": "D",
+          "text": "维生素 E"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q009",
+      "type": "single-choice",
+      "question": "维持视网膜杆细胞感光的视紫红质（Rhodopsin）辅基以及调控基因发育核信号（视黄酸）的脂溶性维生素同源分子分别衍生于？",
+      "points": 1,
+      "explanation": "视黄醇 ⇌ 11-顺视黄醛负责视觉光异构开关，而不可逆氧化产物视黄酸负责靶向核受体调控细胞分化。",
+      "difficulty": "medium",
+      "tags": [
+        "维生素A"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "维生素 D"
+        },
+        {
+          "id": "B",
+          "text": "维生素 A（11-顺视黄醛 / 全反式视黄酸）"
+        },
+        {
+          "id": "C",
+          "text": "维生素 E"
+        },
+        {
+          "id": "D",
+          "text": "维生素 K"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q010",
+      "type": "single-choice",
+      "question": "皮肤合成的胆钙化醇（Vit D₃）必须先后经过哪两个器官的连续两步羟基化方能化身为具备高度钙磷调节活性的激素？",
+      "points": 1,
+      "explanation": "“肝 25-羟化 + 肾 1α-羟化”两步接力造就活性骨化三醇。",
+      "difficulty": "medium",
+      "tags": [
+        "维生素D"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "先肾小管 25-羟化，再肺 1α-羟化"
+        },
+        {
+          "id": "B",
+          "text": "先肝脏 25-羟化，再肾小管 1α-羟化生成 1,25-(OH)₂-D₃"
+        },
+        {
+          "id": "C",
+          "text": "先脾脏，再骨骼"
+        },
+        {
+          "id": "D",
+          "text": "先小肠，再甲状旁腺"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q011",
+      "type": "single-choice",
+      "question": "凝血因子 II、VII、IX、X 与骨钙蛋白分子上的特定谷氨酸残基在翻译后获得高亲和力抓取 Ca²⁺ 锚定磷脂膜的能力，仰赖于哪种维生素参与的 γ-羧化修饰？",
+      "points": 1,
+      "explanation": "还原型维生素 K 辅助 γ-谷氨酰羧化酶把 Glu 改造为带双负电“钙离子钳”的 γ-羧基谷氨酸（Gla）。",
+      "difficulty": "medium",
+      "tags": [
+        "维生素K"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "维生素 E"
+        },
+        {
+          "id": "B",
+          "text": "维生素 K（K₁/K₂ 醌类）"
+        },
+        {
+          "id": "C",
+          "text": "维生素 C"
+        },
+        {
+          "id": "D",
+          "text": "泛酸"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q012",
+      "type": "single-choice",
+      "question": "水溶性维生素与脂溶性维生素相比，在体内代谢与临床药代特征上最显著的差异不包括？",
+      "points": 1,
+      "explanation": "水溶性维生素溶于水相，多以游离态或简易载流进入门静脉血液，不需要脂蛋白包载。",
+      "difficulty": "easy",
+      "tags": [
+        "分类对比"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "脂溶性需要胆汁乳化并借淋巴系统吸收"
+        },
+        {
+          "id": "B",
+          "text": "脂溶性易蓄积肝脏和脂肪组织，大剂量过量易中毒"
+        },
+        {
+          "id": "C",
+          "text": "水溶性（除 B₁₂ 外）多由尿液排泄，几乎不产生过量蓄积毒性"
+        },
+        {
+          "id": "D",
+          "text": "水溶性维生素在血液里完全靠高密度脂蛋白运载"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "q013",
+      "type": "single-choice",
+      "question": "核黄素衍生辅酶 FMN/FAD 与烟酰胺衍生辅酶 NAD⁺/NADP⁺ 最深刻的一条氧化还原化学分野是？",
+      "points": 2,
+      "explanation": "黄素充当代谢双电子流向呼吸链单电子铁硫簇过渡的“变流器”，NAD(P)⁺ 则是可溶的双电子快车。",
+      "difficulty": "hard",
+      "tags": [
+        "氧化还原辅酶"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "FMN/FAD 仅能一次转移 2 个电子，绝不能产生自由基"
+        },
+        {
+          "id": "B",
+          "text": "FMN/FAD 常紧固为黄酶辅基且异咯嗪环能稳定单电子半醌态；NAD(P)⁺ 自由扩散且仅能进行一步 2 电子氢负离子(:H⁻)转移"
+        },
+        {
+          "id": "C",
+          "text": "NAD⁺ 专门固定在膜磷脂上不动"
+        },
+        {
+          "id": "D",
+          "text": "两者都不含核糖核苷酸结构模块"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q014",
+      "type": "single-choice",
+      "question": "维生素 B₁₂ 缺乏不仅直接中断甲基丙二酰 CoA 变位酶引起神经髓鞘病变，还会锁死甲基四氢叶酸导致“叶酸陷阱（folate trap）”引发巨幼红细胞贫血，受害于该陷阱的是哪一步？",
+      "points": 2,
+      "explanation": "N⁵-CH₃-THF 的形成在体内不可逆；没有 B₁₂ 就无法回收游离 THF，最终枯竭 dTMP 与嘌呤所需的活态一碳库。",
+      "difficulty": "hard",
+      "tags": [
+        "维生素B12"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "二氢叶酸还原酶"
+        },
+        {
+          "id": "B",
+          "text": "甲硫氨酸合酶（需甲基钴胺素催化 N⁵-CH₃-THF 转移甲基给同型半胱氨酸再生游离 THF）"
+        },
+        {
+          "id": "C",
+          "text": "丙酮酸脱氢酶"
+        },
+        {
+          "id": "D",
+          "text": "谷氨酸脱羧酶"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q015",
+      "type": "single-choice",
+      "question": "膜内最强大的断链自由基清除剂 α-生育酚（维生素 E）熄灭脂质过氧自由基后产生生育酚自由基，水–膜界面上直接协助它还原再生并循环使用的经典搭档是？",
+      "points": 1,
+      "explanation": "水溶性的维生素 C 在磷脂极性头界面牺牲自己还原再生脂溶性的维生素 E，构成跨相协作抗氧化网。",
+      "difficulty": "medium",
+      "tags": [
+        "维生素E"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "维生素 K"
+        },
+        {
+          "id": "B",
+          "text": "维生素 C（L-抗坏血酸）"
+        },
+        {
+          "id": "C",
+          "text": "生物素"
+        },
+        {
+          "id": "D",
+          "text": "维生素 D₂"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q016",
+      "type": "multiple-choice",
+      "question": "关于辅酶 A（CoA）及其母体泛酸的正确描述有？",
+      "points": 2,
+      "explanation": "乙酰 CoA 与脂酰 CoA 是脂肪酸 β-氧化、柠檬酸循环和酮体胆固醇合成的总调度枢纽。",
+      "difficulty": "medium",
+      "tags": [
+        "辅酶A"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "泛酸由 α,γ-二羟-β,β-二甲基丁酸和 β-丙氨酸缩合而成"
+        },
+        {
+          "id": "B",
+          "text": "CoA 分子末端 –SH 与羧酸形成的高能硫酯键极大活化了羰基及其 α-碳"
+        },
+        {
+          "id": "C",
+          "text": "CoA 分子含有一个 3′-磷酸-ADP 的核苷酸结构模块"
+        },
+        {
+          "id": "D",
+          "text": "人类缺失 CoA 几乎只影响核酸复制，对脂肪酸氧化毫无影响"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q017",
+      "type": "multiple-choice",
+      "question": "以下哪些生理功能或酶反应需要维生素 C 直接参与？",
+      "points": 2,
+      "explanation": "维生素 C 作为多条羟化酶铁还原助手及胞内水相抗氧化盾牌承担全部四项职责。",
+      "difficulty": "medium",
+      "tags": [
+        "维生素C"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "胶原蛋白 Pro 与 Lys 残基的羟化反应"
+        },
+        {
+          "id": "B",
+          "text": "酪氨酸降解代谢途径与去甲肾上腺素合成"
+        },
+        {
+          "id": "C",
+          "text": "胆汁酸生物合成与肝脏外源药物/毒物羟化"
+        },
+        {
+          "id": "D",
+          "text": "维持小肠内 Fe²⁺ 还原态促进铁吸收与保护蛋白巯基"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "q018",
+      "type": "multiple-choice",
+      "question": "抗凝血药物华法林（Warfarin）在临床阻止静脉血栓形成，其分子靶标与机制关联着以下哪些正确事实？",
+      "points": 2,
+      "explanation": "华法林扮演维生素 K 环氧化物还原酶抑制剂，切断 Gla 结构成熟。",
+      "difficulty": "hard",
+      "tags": [
+        "维生素K"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "阻断维生素 K 环氧化物的再生还原循环"
+        },
+        {
+          "id": "B",
+          "text": "令凝血因子 II, VII, IX, X N 端谷氨酸无法完成 γ-羧化"
+        },
+        {
+          "id": "C",
+          "text": "使这些凝血因子丧失对 Ca²⁺ 与带负电血小板膜的锚定力"
+        },
+        {
+          "id": "D",
+          "text": "直接裂解血红素环破坏氧气结合"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q019",
+      "type": "true-false",
+      "question": "由于大肠杆菌等肠道细菌可少量合成维生素 B₆ 与维生素 K₂，而且人类膳食来源广泛，单纯饮食性维生素 B₆ 缺乏在临床相对少见。",
+      "points": 1,
+      "explanation": "饮食性单纯缺乏较罕见，多发生在服用异烟肼等 B₆ 拮抗药物后。",
+      "difficulty": "easy",
+      "tags": [
+        "维生素B6"
+      ],
+      "answer": true
+    },
+    {
+      "id": "q020",
+      "type": "true-false",
+      "question": "维生素 D 必须经过阳光紫外线将饮食 7-脱氢胆固醇直接裂解即为最终最高活性的脂溶性激素，无需任何内脏酶处理。",
+      "points": 1,
+      "explanation": "皮肤紫外转化得到的 Vit D₃ 尚无活性，须在肝脏和肾小管先后经两次羟化方活化。",
+      "difficulty": "easy",
+      "tags": [
+        "维生素D"
+      ],
+      "answer": false
+    },
+    {
+      "id": "q021",
+      "type": "fill-in-the-blank",
+      "question": "缺乏维生素____将损伤电子传递和碳水糖类代谢（转酮与 α-酮酸氧化），早期即出现外周神经炎及心脏衰竭症状，故又名抗脚气病维生素。",
+      "points": 1,
+      "explanation": "硫胺素衍生出辅酶 TPP，神经高度依赖葡萄糖有氧氧化，故最先受损。",
+      "difficulty": "easy",
+      "tags": [
+        "维生素B1"
+      ],
+      "answer": "B1",
+      "acceptableAnswers": [
+        "B1",
+        "B₁",
+        "硫胺素",
+        "维生素B1"
+      ]
+    },
+    {
+      "id": "q022",
+      "type": "fill-in-the-blank",
+      "question": "维生素 B₁₂（钴胺素）的核心是一座精巧配位着居中____离子的咕啉环结构。",
+      "points": 2,
+      "explanation": "维生素 B₁₂ 是自然界唯一含有金属元素钴并直接构成有机金属 Co–C 共价键的维生素。",
+      "difficulty": "medium",
+      "tags": [
+        "维生素B12"
+      ],
+      "answer": "Co",
+      "acceptableAnswers": [
+        "Co",
+        "钴",
+        "钴离子",
+        "Co+"
+      ]
+    }
+  ]
+}

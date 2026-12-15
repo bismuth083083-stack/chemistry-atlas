@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>质谱（MS）M+n 同位素、中性丢失与裂解全表 · 有机化学知识库</title>
+<meta name="description" content="全面质谱（MS）M+1/M+2/M+4/M+6 同位素丰度矩阵、M−1 至 M−127 常见中性丢失表、低端特征碎片、ESI 加合峰与六步看图指南。">
+<link rel="stylesheet" href="style.css?v=20261215-ed">
+<link rel="stylesheet" href="content.css">
+<link rel="stylesheet" href="org26.css">
+<link rel="stylesheet" href="spec-ref.css?v=20261215-spec">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#131210">
+<link rel="stylesheet" href="editorial.css?v=20261215-ed">
+</head>
+<body>
+<header class="topbar">
+<a class="brand" href="index.html"><span class="mark">C</span><span>有机化学知识库</span></a>
+<label class="search"><span>⌕</span><input id="global-search" placeholder="搜索笔记、中文名或英文名…" aria-label="搜索知识库"><kbd>⌘ K</kbd></label>
+<button id="theme" class="icon-button" title="切换明暗主题">◐</button>
+</header>
+<aside class="sidebar"><nav>
+<p class="nav-label">知识库</p>
+<a href="index.html"><span>◫</span>课程笔记</a>
+<a href="terms.html"><span>Aa</span>双语词条库</a>
+<p class="nav-label">波谱速查手册</p>
+<a href="ir-reference.html"><span>IR</span>红外光谱（IR）全表与解谱</a>
+<a href="hnmr-reference.html"><span>¹H</span>氢谱（¹H NMR）全表与裂分</a>
+<a href="cnmr-reference.html"><span>¹³C</span>碳谱（¹³C NMR）全表与解析</a>
+<a class="active" href="ms-reference.html"><span>MS</span>质谱（MS）M+n 与裂解全表</a>
+<p class="nav-label">有机化学 I</p>
+<a href="lesson-01.html"><span>01</span>介绍与回顾</a>
+<a href="lesson-02.html"><span>02</span>酸碱与分子轨道</a>
+<a href="lesson-03.html"><span>03</span>酸碱理论</a>
+<a href="lesson-04.html"><span>04</span>烷烃与系统命名</a>
+<a href="lesson-05.html"><span>05</span>异构、构象与反应</a>
+<a href="lesson-06.html"><span>06</span>自由基、热力学与动力学</a>
+<a href="lesson-07.html"><span>07</span>反应选择性与活性中间体</a>
+<a href="lesson-08.html"><span>08</span>手性、对映体与 R/S 构型</a>
+<a href="lesson-09.html"><span>09</span>Fischer 投影式与光学活性</a>
+<a href="lesson-10.html"><span>10</span>卤代烷与 SN2 亲核取代</a>
+<a href="lesson-11.html"><span>11</span>SN2底物效应、SN1与重排</a>
+<a href="lesson-12.html"><span>12</span>E1/E2消除与取代竞争</a>
+<a href="lesson-13.html"><span>13</span>卤代烷反应、有机金属与烯丙位溴化</a>
+<a href="lesson-14.html"><span>14</span>烯烃的结构与性质</a>
+<a href="lesson-15.html"><span>15</span>烯烃的稳定性与制备</a>
+<a href="lesson-16.html"><span>16</span>烯烃加成Ⅰ：HX 加成与水合</a>
+<a href="lesson-17.html"><span>17</span>烯烃加成Ⅱ：硼氢化、卤化与卤代醇</a>
+<a href="lesson-18.html"><span>18</span>烯烃反应Ⅲ：催化加氢、卡宾与氧化加成</a>
+<a href="lesson-19.html"><span>19</span>烯烃反应Ⅳ：氧化断裂、聚合与复分解</a>
+<a href="lesson-20.html"><span>20</span>炔烃Ⅰ：结构、酸性与制备</a>
+<a href="lesson-22.html"><span>22</span>醇Ⅰ：命名、结构与酸性</a>
+<a href="lesson-23.html"><span>23</span>醇Ⅱ：合成、羰基还原与硫醇</a>
+<a href="lesson-24.html"><span>24</span>醇Ⅲ：氧化、磺酸酯与卤代转化</a>
+<a href="lesson-25.html"><span>25</span>醇Ⅳ：脱水、重排、酯化与成醚</a>
+<a href="lesson-26.html"><span>26</span>红外光谱与质谱</a>
+<a href="lesson-27.html"><span>27</span>核磁共振Ⅰ：化学位移、积分与裂分</a>
+<a href="lesson-28.html"><span>28</span>核磁共振Ⅱ：耦合常数、复杂裂分与解谱</a>
+<a href="substitution-elimination.html"><span>◆</span>SN1/SN2/E1/E2 总结</a>
+<a href="resonance.html"><span>↔</span>共振专题</a>
+</nav><div class="privacy"><span>●</span><div><b>私人知识库</b><small>仅所有者可访问</small></div></div></aside>
+<main class="workspace">
+<article class="lesson-article">
+<a class="back" href="index.html">← 返回有机化学课程目录</a>
+<header class="spec-hero">
+  <p class="eyebrow">SPECTROSCOPY HANDBOOK · MASS SPECTROMETRY (MS)</p>
+  <h1>质谱（MS）M+n 同位素、中性丢失与裂解特征全表</h1>
+  <p class="lede">完整收录单元素与多卤素（Cl/Br/S/Si/B）M+n 相对丰度矩阵、M−1 至 M−127 高频被打出去的小基团（中性丢失）总表、低质量端特征碎片离子、ESI-MS 软电离加合峰，以及 EI 裂解机理与六步看图解谱法。</p>
+  <div class="spec-meta-row">
+    <span class="spec-chip">M+1 / M+2 / M+4 / M+6 完整矩阵</span>
+    <span class="spec-chip">M−1 至 M−127 中性丢失全表</span>
+    <span class="spec-chip">17 个核心诊断碎片</span>
+    <span class="spec-chip">ESI 正/负加合峰 + 污染排坑</span>
+  </div>
+</header>
+
+<nav class="spec-jump" aria-label="本页快速跳转">
+  <a href="#ms-isotopes">1. M+n 同位素与多卤素矩阵</a>
+  <a href="#ms-losses">2. 常见中性丢失（M−X 表）</a>
+  <a href="#ms-fragments">3. 低端特征碎片离子表</a>
+  <a href="#ms-esi">4. ESI-MS 软电离加合峰</a>
+  <a href="#ms-mechanisms">5. 裂解机理与六步看图法</a>
+</nav>
+
+<div class="spec-filter-bar">
+  <input id="spec-filter" class="spec-filter-input" type="search" placeholder="输入质量数/差值（如 15、18、28、31、42、91、105）或关键词（如 Cl、Br、甲酯、Boc、McLafferty、Na）…" aria-label="筛选质谱全表">
+  <div class="spec-quick-tags">
+    <button type="button" class="spec-qtag" data-kw="Cl">Cl/Br 同位素</button>
+    <button type="button" class="spec-qtag" data-kw="M −">中性丢失</button>
+    <button type="button" class="spec-qtag" data-kw="m/z">碎片离子</button>
+    <button type="button" class="spec-qtag" data-kw="酯">酯/酰基</button>
+    <button type="button" class="spec-qtag" data-kw="McLafferty">McLafferty</button>
+    <button type="button" class="spec-qtag" data-kw="污染">常见污染</button>
+  </div>
+  <span id="spec-count" class="spec-count"></span>
+</div>
+
+<section id="ms-isotopes">
+  <p class="section-kicker">MS.1 · M+1 / M+2 / M+n ISOTOPE ABUNDANCE TABLES</p>
+  <h2>常见元素同位素贡献与多卤素 M+n 相对强度矩阵</h2>
+  <p>高分辨质谱（HRMS）通过<strong>精确质量与质量亏损</strong>直接锁定分子式；而在常规单位分辨 EI-MS 中，<strong>M+1、M+2、M+4 等同位素簇峰形</strong>是瞬间锁定 Cl、Br、S、Si、B 及碳数上限的王牌工具：</p>
+
+  <h3>1. 常见元素天然同位素对 M+1 / M+2 的贡献</h3>
+  <div class="spec-table-wrap">
+    <table class="spec-table">
+      <thead>
+        <tr><th>元素</th><th>主要同位素 (相对丰度)</th><th>对 M+1 贡献</th><th>对 M+2 贡献</th><th>解谱与氮规则要点</th></tr>
+      </thead>
+      <tbody><tr data-min="0" data-max="0"><td><strong>碳 C</strong></td><td class="struct-mono">¹²C (100) / ¹³C (1.08)</td><td class="val-mono">+1.1% / 个 C</td><td class="val-mono">—</td><td>M+1 估算最大碳数：n_C ≈ [M+1]% / 1.1%（实际常略小于此值）</td></tr><tr data-min="0" data-max="0"><td><strong>氢 H</strong></td><td class="struct-mono">¹H (100) / ²H (0.012)</td><td class="val-mono">+0.012% / 个 H</td><td class="val-mono">—</td><td>对 M+1 贡献极微，但精确质量正亏损极大（+0.00783 Da）</td></tr><tr data-min="0" data-max="0"><td><strong>氮 N</strong></td><td class="struct-mono">¹⁴N (100) / ¹⁵N (0.37)</td><td class="val-mono">+0.37% / 个 N</td><td class="val-mono">—</td><td><strong>氮规则核心：</strong>奇数个 N → 奇数分子量 M；偶数个 N → 偶数 M</td></tr><tr data-min="0" data-max="0"><td><strong>氧 O</strong></td><td class="struct-mono">¹⁶O (100) / ¹⁷O (0.04) / ¹⁸O (0.20)</td><td class="val-mono">+0.04% / 个 O</td><td class="val-mono">+0.20% / 个 O</td><td>单氧 M+2 仅 0.2%，多氧（如糖/聚醚）可叠加至 1–2%</td></tr><tr data-min="0" data-max="0"><td><strong>氟 F / 磷 P / 碘 I</strong></td><td class="struct-mono">¹⁹F / ³¹P / ¹²⁷I (均 100%)</td><td class="val-mono">0（单同位素！）</td><td class="val-mono">0（单同位素！）</td><td>无 M+1/M+2 贡献；含 I 在 m/z 127 与 M−127 有强峰，质量亏损 −0.0955 Da</td></tr><tr data-min="0" data-max="0"><td><strong>硅 Si</strong></td><td class="struct-mono">²⁸Si (100) / ²⁹Si (5.08) / ³⁰Si (3.35)</td><td class="val-mono">+5.1% / 个 Si</td><td class="val-mono">+3.4% / 个 Si</td><td>TMS / TBS 硅醚保护基必见显著 M+1 与 M+2，配 m/z 73 (Me₃Si⁺) 强峰</td></tr><tr data-min="0" data-max="0"><td><strong>硫 S</strong></td><td class="struct-mono">³²S (100) / ³³S (0.79) / ³⁴S (4.43)</td><td class="val-mono">+0.8% / 个 S</td><td class="val-mono">+4.4% / 个 S</td><td>显著 M+2（~4.4% / 个 S），明显高于 O、远低于 Cl</td></tr><tr data-min="0" data-max="0"><td><strong>氯 Cl</strong></td><td class="struct-mono">³⁵Cl (100) / ³⁷Cl (32.0)</td><td class="val-mono">—</td><td class="val-mono">+32.0%（M : M+2 = 3 : 1）</td><td>最经典的 3 : 1 双峰特征；精确质量显著负亏损（−0.0311 Da）</td></tr><tr data-min="0" data-max="0"><td><strong>溴 Br</strong></td><td class="struct-mono">⁷⁹Br (100) / ⁸¹Br (97.3)</td><td class="val-mono">—</td><td class="val-mono">+97.3%（M : M+2 = 1 : 1）</td><td>最经典的 1 : 1 等高双峰；精确质量强负亏损（−0.0817 Da）</td></tr><tr data-min="0" data-max="0"><td><strong>硼 B（有机硼酸/酯）</strong></td><td class="struct-mono">¹⁰B (24.8) / ¹¹B (100)</td><td class="val-mono"><strong>M−1 占 ~25%！</strong></td><td class="val-mono">—</td><td><strong>反常在 M−1（1:4）！</strong>Suzuki 偶联底物频哪醇硼酸酯必见特征</td></tr><tr data-min="0" data-max="0"><td><strong>硒 Se / 锡 Sn / 钯 Pd</strong></td><td class="struct-mono">多同位素簇</td><td class="val-mono">宽簇状</td><td class="val-mono">多峰簇</td><td>Se 六峰簇（⁸⁰Se 主峰，⁷⁸Se ~48%）；Sn/Pd 呈极具辨识度的 6–10 峰梳状簇</td></tr></tbody>
+    </table>
+  </div>
+
+  <h3>2. 多卤素 / 硫 / 硅组合的 M : M+2 : M+4 : M+6 相对峰高表（以最高峰归一为 100）</h3>
+  <p>含多个 Cl/Br 时，簇峰总数为 <strong>n(Cl) + n(Br) + 1</strong> 条（间隔 2 Da），相对强度服从二项式展开 (a + b)<sup>n</sup>：</p>
+  <div class="spec-table-wrap">
+    <table class="spec-table">
+      <thead>
+        <tr><th>原子组合</th><th>M</th><th>M+2</th><th>M+4</th><th>M+6</th><th>经典视觉比例特征</th></tr>
+      </thead>
+      <tbody><tr data-min="0" data-max="0"><td class="struct-mono"><strong>Cl₁</strong></td><td class="val-mono">100</td><td class="val-mono">32.0</td><td class="val-mono">—</td><td class="val-mono">—</td><td>3 : 1（单氯典型双峰）</td></tr><tr data-min="0" data-max="0"><td class="struct-mono"><strong>Cl₂</strong></td><td class="val-mono">100</td><td class="val-mono">64.0</td><td class="val-mono">10.2</td><td class="val-mono">—</td><td>9 : 6 : 1（如二氯甲烷、二氯苯）</td></tr><tr data-min="0" data-max="0"><td class="struct-mono"><strong>Cl₃</strong></td><td class="val-mono">100</td><td class="val-mono">96.0</td><td class="val-mono">30.7</td><td class="val-mono">3.3</td><td>27 : 27 : 9 : 1（如氯仿、三氯乙酰）</td></tr><tr data-min="0" data-max="0"><td class="struct-mono"><strong>Cl₄</strong></td><td class="val-mono">78.1</td><td class="val-mono">100</td><td class="val-mono">48.0</td><td class="val-mono">10.2 (M+8: 0.8)</td><td>M+2 超过 M！</td></tr><tr data-min="0" data-max="0"><td class="struct-mono"><strong>Br₁</strong></td><td class="val-mono">100</td><td class="val-mono">97.3</td><td class="val-mono">—</td><td class="val-mono">—</td><td>1 : 1（单溴等高双峰）</td></tr><tr data-min="0" data-max="0"><td class="struct-mono"><strong>Br₂</strong></td><td class="val-mono">51.4</td><td class="val-mono">100</td><td class="val-mono">48.6</td><td class="val-mono">—</td><td>1 : 2 : 1（中间峰最高！）</td></tr><tr data-min="0" data-max="0"><td class="struct-mono"><strong>Br₃</strong></td><td class="val-mono">34.2</td><td class="val-mono">100</td><td class="val-mono">97.3</td><td class="val-mono">31.5</td><td>1 : 3 : 3 : 1（对称四重簇）</td></tr><tr data-min="0" data-max="0"><td class="struct-mono"><strong>Br₄</strong></td><td class="val-mono">17.6</td><td class="val-mono">68.5</td><td class="val-mono">100</td><td class="val-mono">64.9 (M+8: 15.8)</td><td>1 : 4 : 6 : 4 : 1</td></tr><tr data-min="0" data-max="0"><td class="struct-mono"><strong>Cl₁Br₁</strong></td><td class="val-mono">77.3</td><td class="val-mono">100</td><td class="val-mono">24.4</td><td class="val-mono">—</td><td>3 : 4 : 1（M+2 最高，M 明显高于 M+4）</td></tr><tr data-min="0" data-max="0"><td class="struct-mono"><strong>Cl₂Br₁</strong></td><td class="val-mono">61.9</td><td class="val-mono">100</td><td class="val-mono">45.6</td><td class="val-mono">6.2</td><td>≈ 9 : 15 : 7 : 1</td></tr><tr data-min="0" data-max="0"><td class="struct-mono"><strong>Cl₁Br₂</strong></td><td class="val-mono">44.0</td><td class="val-mono">100</td><td class="val-mono">69.5</td><td class="val-mono">13.6</td><td>≈ 3 : 7 : 5 : 1</td></tr><tr data-min="0" data-max="0"><td class="struct-mono"><strong>S₁</strong></td><td class="val-mono">100</td><td class="val-mono">4.4</td><td class="val-mono">—</td><td class="val-mono">—</td><td>单硫：M+2 ≈ 4.4%</td></tr><tr data-min="0" data-max="0"><td class="struct-mono"><strong>S₂</strong></td><td class="val-mono">100</td><td class="val-mono">8.9</td><td class="val-mono">0.2</td><td class="val-mono">—</td><td>双硫（二硫醚）：M+2 ≈ 8.9%</td></tr><tr data-min="0" data-max="0"><td class="struct-mono"><strong>Si₁</strong></td><td class="val-mono">100</td><td class="val-mono">3.4 (M+1: 5.1)</td><td class="val-mono">—</td><td class="val-mono">—</td><td>单硅：M+1 异常高 + M+2 约 3.4%</td></tr></tbody>
+    </table>
+  </div>
+</section>
+
+<section id="ms-losses">
+  <p class="section-kicker">MS.2 · COMMON NEUTRAL LOSSES (M − X TABLE)</p>
+  <h2>常见被打出去的小基团特征表（中性丢失 M − X）</h2>
+  <p>从分子离子峰 M⁺• 往低质量端数，<strong>两峰之差 Δm = M − (碎片 m/z)</strong> 直接暴露分子外围最容易脱落的小基团或稳定中性分子（如 H₂O、CO、C₂H₄、烯酮、异丁烯、CO₂）。</p>
+  <div class="callout-card" style="padding:14px 18px;margin:14px 0 18px">
+    <p style="margin:0"><strong>⚠️ 黄金排坑禁区（不可能的丢失）：</strong>常规有机分子在 <strong>M−4 至 M−13</strong> 以及 <strong>M−21 至 M−25</strong> 区间几乎不可能存在合理的中性丢失！如果你算出的 Δm 落在这两个禁区里，说明<strong>你选的“M 峰”不是真正的分子离子峰</strong>（可能是杂质、加合峰，或真实 M 峰已碎裂消失）。</p>
+  </div>
+  <div class="spec-table-wrap">
+    <table class="spec-table">
+      <thead>
+        <tr><th>质量差 Δm</th><th>丢出的基团 / 中性分子</th><th>典型来源官能团</th><th>裂解特征与鉴别提示</th></tr>
+      </thead>
+      <tbody><tr class="spec-group-row"><td colspan="4">一、小质量中性丢失（M−1 至 M−36）</td></tr><tr data-min="1" data-max="1"><td class="val-mono"><strong>M − 1</strong></td><td class="struct-mono">•H</td><td>醛、醇、醚、胺、苄基/烯丙基烃</td><td>α-裂解失氢自由基；芳香醛常给出极强 [M−1]⁺（酰基正离子）</td></tr><tr data-min="2" data-max="2"><td class="val-mono"><strong>M − 2</strong></td><td class="struct-mono">H₂</td><td>环己二烯、二氢芳环、醇/胺</td><td>芳构化驱动脱氢，常伴随很强脱氢峰</td></tr><tr data-min="15" data-max="15"><td class="val-mono"><strong>M − 15</strong></td><td class="struct-mono">•CH₃</td><td>含甲基、异丙基、叔丁基、TMS、芳甲醚</td><td><strong>最常见丢失之一！</strong>叔丁基/新戊基/甲基酮/硅醚中极强</td></tr><tr data-min="16" data-max="16"><td class="val-mono"><strong>M − 16</strong></td><td class="struct-mono">O 或 •NH₂</td><td>硝基、N-氧化物、亚砜/砜；伯酰胺、芳胺</td><td>N-氧化物/硝基失 O；伯酰胺 RCONH₂ α-裂解失 •NH₂ 得 RCO⁺</td></tr><tr data-min="17" data-max="17"><td class="val-mono"><strong>M − 17</strong></td><td class="struct-mono">•OH 或 NH₃</td><td>羧酸、肟、邻位醇；脂肪胺、氨基酸</td><td>羧酸 α-裂解失 •OH；某些醇/肟失 •OH；伯胺热/重排消除 NH₃</td></tr><tr data-min="18" data-max="18"><td class="val-mono"><strong>M − 18</strong></td><td class="struct-mono">H₂O</td><td>醇、醛、酮、羧酸、邻位效应衍生物</td><td><strong>伯/仲/叔醇最特征丢失！</strong>（叔醇常看不到 M⁺•，最高峰直接是 M−18！）</td></tr><tr data-min="19" data-max="19"><td class="val-mono"><strong>M − 19 / 20</strong></td><td class="struct-mono">•F / HF</td><td>氟代烃、三氟甲基化合物</td><td>脂肪氟代烷极易消除 HF（M−20）</td></tr><tr data-min="26" data-max="26"><td class="val-mono"><strong>M − 26</strong></td><td class="struct-mono">C₂H₂ 或 •CN</td><td>芳环、炔烃、腈类</td><td>苯环/杂芳环骨架碎裂常失乙炔 C₂H₂（26）</td></tr><tr data-min="27" data-max="27"><td class="val-mono"><strong>M − 27</strong></td><td class="struct-mono">HCN 或 •C₂H₃</td><td>含氮杂芳（吡啶/吲哚/吡咯）、苯胺、腈</td><td>苯胺、吡啶环碎裂的标志性中性丢失 HCN（27）</td></tr><tr data-min="28" data-max="28"><td class="val-mono"><strong>M − 28</strong></td><td class="struct-mono">CO / C₂H₄ / N₂</td><td>酚·醌·酮·酯(CO)；乙酯·McLafferty(C₂H₄)；叠氮·重氮(N₂)</td><td><strong>三大经典 28！</strong>高分辨 HRMS 可直接区分：CO (27.9949) vs N₂ (28.0061) vs C₂H₄ (28.0313)</td></tr><tr data-min="29" data-max="29"><td class="val-mono"><strong>M − 29</strong></td><td class="struct-mono">•CHO 或 •C₂H₅</td><td>醛、酚(失CO+H)、乙基酮/乙基化合物</td><td>乙基取代物 α-裂解失 •C₂H₅；芳香醛/酚失 •CHO</td></tr><tr data-min="30" data-max="30"><td class="val-mono"><strong>M − 30</strong></td><td class="struct-mono">NO / CH₂O / C₂H₆</td><td><strong>硝基芳烃(失NO)</strong>、芳甲醚(失甲醛)</td><td>硝基苯先重排为亚硝酸酯再失 NO (30)，极强特征峰！</td></tr><tr data-min="31" data-max="31"><td class="val-mono"><strong>M − 31</strong></td><td class="struct-mono">•OCH₃</td><td><strong>甲酯、甲醚、缩醛</strong></td><td>甲酯 RCOOCH₃ α-裂解失 •OCH₃ 得 RCO⁺，极可靠锁定甲酯</td></tr><tr data-min="32" data-max="32"><td class="val-mono"><strong>M − 32</strong></td><td class="struct-mono">CH₃OH 或 S</td><td>邻位取代甲酯（Ortho Effect）、甲醚、硫醚</td><td>水杨酸甲酯等邻位含活泼氢甲酯极易经六元环消除 CH₃OH (32)</td></tr><tr data-min="33" data-max="33"><td class="val-mono"><strong>M − 33</strong></td><td class="struct-mono">H₂O + •CH₃ 或 •SH</td><td>醇类连续丢失；硫醇</td><td>仲/叔醇先失 H₂O (18) 再失 •CH₃ (15) 常见强峰</td></tr><tr data-min="34" data-max="34"><td class="val-mono"><strong>M − 34</strong></td><td class="struct-mono">H₂S</td><td>脂肪硫醇 R–SH</td><td>类比醇失 H₂O (18)</td></tr><tr data-min="35" data-max="35"><td class="val-mono"><strong>M − 35 / 37</strong></td><td class="struct-mono">•Cl</td><td>氯代烷、氯代芳烃</td><td>丢失后残留碎片失去 3:1 同位素特征（若仅含 1 个 Cl）</td></tr><tr data-min="36" data-max="36"><td class="val-mono"><strong>M − 36</strong></td><td class="struct-mono">HCl</td><td>仲/叔氯代烷</td><td>消除 HCl 得烯烃自由基阳离子</td></tr><tr class="spec-group-row"><td colspan="4">二、中等与大基团特征丢失（M−41 至 M−127）</td></tr><tr data-min="41" data-max="41"><td class="val-mono"><strong>M − 41</strong></td><td class="struct-mono">•C₃H₅（烯丙基）</td><td>环烷烃、长链烯烃、丁基化合物</td><td>环己烯/烷烃骨架裂解常见</td></tr><tr data-min="42" data-max="42"><td class="val-mono"><strong>M − 42</strong></td><td class="struct-mono">CH₂=C=O（烯酮）或 C₃H₆</td><td><strong>乙酰基化合物（乙酸酯/乙酰胺/芳基乙酸酯）</strong>、丙酯</td><td>乙酰胺/酚乙酸酯通过氢转移消除中性烯酮（42 Da），非常尖锐特征！</td></tr><tr data-min="43" data-max="43"><td class="val-mono"><strong>M − 43</strong></td><td class="struct-mono">•C₃H₇ 或 CH₃CO•</td><td>丙基/异丙基化合物、甲基酮、乙酸酯</td><td>异丙基优先断链失 43；HRMS 可分 C₃H₇ (43.0548) vs CH₃CO (43.0184)</td></tr><tr data-min="44" data-max="44"><td class="val-mono"><strong>M − 44</strong></td><td class="struct-mono">CO₂ / C₃H₈ / CONH₂</td><td>羧酸、酸酐、碳酸酯、内酯、氨基酸</td><td>脱羧失 CO₂ (44) 极常见；N,N-二甲胺可失 •NMe₂ (44)</td></tr><tr data-min="45" data-max="45"><td class="val-mono"><strong>M − 45</strong></td><td class="struct-mono">•OCH₂CH₃ 或 •COOH</td><td><strong>乙酯、乙醚</strong>；羧酸</td><td>乙酯 α-裂解失 •OEt (45)；羧酸失 •COOH (45)</td></tr><tr data-min="46" data-max="46"><td class="val-mono"><strong>M − 46</strong></td><td class="struct-mono">•NO₂ 或 C₂H₅OH</td><td><strong>硝基化合物</strong>；邻位效应乙酯</td><td>硝基烷/硝基芳烃必见 M−46（配 M−30 双重锁定 –NO₂！）</td></tr><tr data-min="56" data-max="56"><td class="val-mono"><strong>M − 56</strong></td><td class="struct-mono">i-C₄H₈（异丁烯）</td><td><strong>叔丁酯、叔丁基醚、Boc 保护基</strong></td><td>McLafferty/β-消除脱出中性异丁烯 56 Da，合成化学高频峰</td></tr><tr data-min="57" data-max="57"><td class="val-mono"><strong>M − 57</strong></td><td class="struct-mono">•C₄H₉ 或 C₂H₅CO•</td><td>叔丁基/丁基化合物、乙基酮</td><td>叔丁基直接断链得 M−57 并伴随 m/z 57 极强峰</td></tr><tr data-min="59" data-max="59"><td class="val-mono"><strong>M − 59</strong></td><td class="struct-mono">•COOCH₃ 或 CH₃CONH₂</td><td>甲酯、乙酰胺</td><td>甲酯直接失去整个 –COOCH₃ 基团</td></tr><tr data-min="60" data-max="60"><td class="val-mono"><strong>M − 60</strong></td><td class="struct-mono">CH₃COOH</td><td><strong>乙酸酯（ROAc）</strong></td><td>醇的乙酸酯极易发生 β-消除脱出整分子乙酸（60 Da）！</td></tr><tr data-min="64" data-max="64"><td class="val-mono"><strong>M − 64</strong></td><td class="struct-mono">SO₂</td><td>砜、磺酸酯、磺酰胺</td><td>挤出中性 SO₂ (64 Da) 是磺酰基化合物的标志性重排</td></tr><tr data-min="73" data-max="73"><td class="val-mono"><strong>M − 73</strong></td><td class="struct-mono">•OSiMe₃ / •COOCH₂CH₃</td><td>TMS 衍生醇/酸、乙酯</td><td>乙酯失 –COOEt；TMS 醚另见 M−15 与 m/z 73</td></tr><tr data-min="77" data-max="77"><td class="val-mono"><strong>M − 77</strong></td><td class="struct-mono">•C₆H₅（苯基）</td><td>苯基酮、联苯、芳基醚/酯</td><td>伴随低端 m/z 77 强峰</td></tr><tr data-min="79" data-max="79"><td class="val-mono"><strong>M − 79 / 81</strong></td><td class="struct-mono">•Br</td><td>溴代烷、溴代芳烃</td><td>丢失后 1:1 双峰坍缩为单峰（单溴时）</td></tr><tr data-min="80" data-max="80"><td class="val-mono"><strong>M − 80 / 82</strong></td><td class="struct-mono">HBr</td><td>仲/叔溴代烷</td><td>β-消除 HBr</td></tr><tr data-min="90" data-max="90"><td class="val-mono"><strong>M − 90</strong></td><td class="struct-mono">TMSOH (Me₃SiOH)</td><td>TMS 保护醇（GC-MS 衍生化）</td><td>等价于未保护醇的 M−18 脱水！</td></tr><tr data-min="91" data-max="91"><td class="val-mono"><strong>M − 91</strong></td><td class="struct-mono">•C₇H₇（苄基）</td><td>苄醚、苄酯、苄胺（Bn 保护基）</td><td>伴随极强 m/z 91 䓬离子基峰</td></tr><tr data-min="100" data-max="100"><td class="val-mono"><strong>M − 100</strong></td><td class="struct-mono">CO₂ + i-C₄H₈</td><td><strong>Boc 保护胺（–NHBoc）</strong></td><td>Boc 脱除异丁烯 (56) + CO₂ (44) = 总失 100 Da！</td></tr><tr data-min="127" data-max="127"><td class="val-mono"><strong>M − 127</strong></td><td class="struct-mono">•I</td><td>碘代烷、碘代芳烃</td><td>C–I 键极弱，M−127 与 m/z 127 常为全谱最强峰</td></tr></tbody>
+    </table>
+  </div>
+</section>
+
+<section id="ms-fragments">
+  <p class="section-kicker">MS.3 · DIAGNOSTIC LOW-MASS FRAGMENT IONS</p>
+  <h2>低质量端高频诊断碎片离子表（m/z 29 – 149）</h2>
+  <p>这些稳定阳离子（特别是酰基正离子、氧鎓/亚胺离子、䓬正离子、McLafferty 偶电子重排离子）往往是全谱最强的<strong>基峰（Base Peak）</strong>：</p>
+  <div class="spec-table-wrap">
+    <table class="spec-table">
+      <thead>
+        <tr><th>碎片 m/z</th><th>离子结构</th><th>指向的母体结构</th><th>特征与偶/奇电子规律</th></tr>
+      </thead>
+      <tbody><tr data-min="29" data-max="29"><td class="val-mono"><strong>m/z 29</strong></td><td class="struct-mono">CHO⁺ / C₂H₅⁺</td><td>醛、乙基链</td><td>偶电子离子（EE⁺）</td></tr><tr data-min="30" data-max="30"><td class="val-mono"><strong>m/z 30</strong></td><td class="struct-mono">CH₂=NH₂⁺</td><td><strong>伯胺（RCH₂NH₂）基峰！</strong></td><td>α-裂解产物；偶数 m/z（含 1 个 N 的偶电子离子）</td></tr><tr data-min="31" data-max="31"><td class="val-mono"><strong>m/z 31</strong></td><td class="struct-mono">CH₂=OH⁺</td><td><strong>伯醇（RCH₂OH）/ 甲醚基峰！</strong></td><td>α-裂解产物；仲醇移至 45，叔醇移至 59</td></tr><tr data-min="43" data-max="43"><td class="val-mono"><strong>m/z 43</strong></td><td class="struct-mono">CH₃–C≡O⁺ / C₃H₇⁺</td><td><strong>甲基酮、乙酸酯、乙酰胺</strong>；丙基/异丙基</td><td>乙酰基化合物最常见的基峰（100% 强度）</td></tr><tr data-min="45" data-max="45"><td class="val-mono"><strong>m/z 45</strong></td><td class="struct-mono">CH₃CH=OH⁺ / CH₂=OCH₃⁺ / COOH⁺</td><td>仲醇、乙醚、甲醚、羧酸</td><td>含氧碎片核心序列：31 → 45 → 59 → 73</td></tr><tr data-min="57" data-max="57"><td class="val-mono"><strong>m/z 57</strong></td><td class="struct-mono">(CH₃)₃C⁺ / C₂H₅CO⁺</td><td><strong>叔丁基化合物</strong>、丙酰基</td><td>极其稳定的叔碳正离子</td></tr><tr data-min="58" data-max="58"><td class="val-mono"><strong>m/z 58</strong></td><td class="struct-mono">CH₂=C(OH)CH₃⁺•</td><td><strong>甲基酮 McLafferty 重排！</strong></td><td>偶数 m/z 奇电子重排离子（含 γ-H 的 2-链酮必见！）</td></tr><tr data-min="59" data-max="59"><td class="val-mono"><strong>m/z 59</strong></td><td class="struct-mono">⁺C(OH)(CH₃)₂ / ⁺COOCH₃</td><td>叔醇、甲酯、丙醚</td><td>含氧序列重要成员</td></tr><tr data-min="65" data-max="65"><td class="val-mono"><strong>m/z 65</strong></td><td class="struct-mono">C₅H₅⁺（环戊二烯基）</td><td>苄基 / 芳环二次碎裂</td><td>由 m/z 91 䓬离子再失乙炔 C₂H₂ (26) 生成</td></tr><tr data-min="73" data-max="73"><td class="val-mono"><strong>m/z 73</strong></td><td class="struct-mono">Me₃Si⁺ / ⁺COOCH₂CH₃</td><td><strong>TMS 硅醚 / 硅油污染</strong>；乙酯</td><td>看到极强 73 + 147 需警惕硅胶/硅脂污染</td></tr><tr data-min="74" data-max="74"><td class="val-mono"><strong>m/z 74</strong></td><td class="struct-mono">CH₂=C(OH)OCH₃⁺•</td><td><strong>脂肪族甲酯 McLafferty 重排！</strong></td><td>长链脂肪酸甲酯（FAME）GC-MS 的王牌标志峰</td></tr><tr data-min="77" data-max="77"><td class="val-mono"><strong>m/z 77 / 51</strong></td><td class="struct-mono">C₆H₅⁺ → C₄H₃⁺</td><td>单取代苯环</td><td>77 失乙炔 (26) 得 51，成对出现锁定苯环</td></tr><tr data-min="91" data-max="91"><td class="val-mono"><strong>m/z 91</strong></td><td class="struct-mono">C₇H₇⁺（䓬正离子 Tropylium）</td><td><strong>烷基苯 / 苄基化合物神峰！</strong></td><td>苄基正离子扩环为芳香性七元环䓬离子，常为全谱基峰；配 m/z 65</td></tr><tr data-min="92" data-max="92"><td class="val-mono"><strong>m/z 92</strong></td><td class="struct-mono">C₇H₈⁺•（甲苯自由基阳离子）</td><td>长链烷基苯 McLafferty 重排</td><td>含 γ-H 的正丙基/丁基苯特征偶数峰</td></tr><tr data-min="105" data-max="105"><td class="val-mono"><strong>m/z 105</strong></td><td class="struct-mono">Ph–C≡O⁺ / C₈H₉⁺</td><td><strong>苯甲酰基（PhCO–）</strong>、苯乙基</td><td>苯甲酸酯/苯乙酮强基峰，继续失 CO (28) 得 77</td></tr><tr data-min="127" data-max="127"><td class="val-mono"><strong>m/z 127</strong></td><td class="struct-mono">I⁺</td><td>碘代化合物</td><td>单同位素锐峰，配 M−127</td></tr><tr data-min="149" data-max="149"><td class="val-mono"><strong>m/z 149</strong></td><td class="struct-mono">质子化邻苯二甲酸酐离子</td><td><strong>增塑剂（邻苯二甲酸酯）常见污染物！</strong></td><td>橡胶管/塑料瓶浸出物，看到 m/z 149 极强峰务必排查污染！</td></tr></tbody>
+    </table>
+  </div>
+</section>
+
+<section id="ms-esi">
+  <p class="section-kicker">MS.4 · ESI-MS / LC-MS SOFT IONIZATION ADDUCTS</p>
+  <h2>现代实验室常用 ESI-MS（电喷雾软电离）加合峰速查</h2>
+  <p>有机合成实验室日常测的 LC-MS / ESI-HRMS 多为软电离，几乎不碎裂，主要看到的是<strong>准分子离子与溶剂/盐加合峰</strong>（玻璃瓶浸出的 Na⁺ 极常见！）：</p>
+  <div class="spec-table-wrap">
+    <table class="spec-table">
+      <thead>
+        <tr><th>电离模式</th><th>常见加合离子</th><th>与精确分子量 M 的差值</th><th>实战识别要点</th></tr>
+      </thead>
+      <tbody>
+        <tr data-min="1" data-max="1"><td><strong>ESI+ 正离子</strong></td><td class="struct-mono">[M + H]⁺</td><td class="val-mono">+1.0073</td><td>最标准准分子离子；常与 [M+Na]⁺ 相差 <strong>22 Da</strong> 成对出现！</td></tr>
+        <tr data-min="18" data-max="18"><td><strong>ESI+ 正离子</strong></td><td class="struct-mono">[M + NH₄]⁺</td><td class="val-mono">+18.0338</td><td>流动相含醋酸铵/甲酸铵时极强，适合不易质子化的酯/醇/醚</td></tr>
+        <tr data-min="23" data-max="23"><td><strong>ESI+ 正离子</strong></td><td class="struct-mono">[M + Na]⁺</td><td class="val-mono">+22.9892</td><td><strong>极高频！</strong>与 [M+H]⁺ 差 22 Da、与 [M+K]⁺ 差 16 Da，瞬间锁死真实 M</td></tr>
+        <tr data-min="39" data-max="39"><td><strong>ESI+ 正离子</strong></td><td class="struct-mono">[M + K]⁺</td><td class="val-mono">+38.9632</td><td>比 [M+Na]⁺ 高 16 Da</td></tr>
+        <tr data-min="42" data-max="42"><td><strong>ESI+ 正离子</strong></td><td class="struct-mono">[M + CH₃CN + H]⁺ / [M + MeOH + H]⁺</td><td class="val-mono">+42.0338 / +33.0335</td><td>流动相乙腈 (+41) 或甲醇 (+32) 溶剂加合峰</td></tr>
+        <tr data-min="0" data-max="0"><td><strong>ESI+ 多聚/多电荷</strong></td><td class="struct-mono">[2M + H]⁺ / [2M + Na]⁺ / [M + 2H]²⁺</td><td class="val-mono">2M+1 / 2M+23 / (M+2)/2</td><td>高浓度极易出二聚体；多肽/多胺出双电荷峰（同位素间距缩为 <strong>0.5 Da</strong>！）</td></tr>
+        <tr data-min="1" data-max="1"><td><strong>ESI− 负离子</strong></td><td class="struct-mono">[M − H]⁻</td><td class="val-mono">−1.0073</td><td>羧酸、酚、磺酸、酰亚胺、β-二酮等酸性分子首选</td></tr>
+        <tr data-min="35" data-max="59"><td><strong>ESI− 阴离子加合</strong></td><td class="struct-mono">[M + Cl]⁻ / [M + HCOO]⁻ / [M + AcO]⁻</td><td class="val-mono">+34.969 / +44.998 / +59.014</td><td>中性糖/醇在负离子模式常抓 Cl⁻（3:1 双峰）或甲酸根 (+45) 现身</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="ms-mechanisms">
+  <p class="section-kicker">MS.5 · FRAGMENTATION MECHANISMS &amp; 6-STEP READING GUIDE</p>
+  <h2>经典 EI 裂解机理与简要看图六步法</h2>
+  <div class="factor-grid">
+    <div class="factor-card">
+      <span class="factor-delta">产物为偶电子离子 EE⁺（不含 N 时呈奇数 m/z）</span>
+      <h3>1. α-裂解（杂原子孤对电子驱动）</h3>
+      <p>醇、醚、胺、硫醚、酮、酯在杂原子孤对电子被轰出 1 个电子后，紧邻的 α–β 碳碳键均裂，生成共振稳定的氧鎓（R₂C=O⁺R'）、亚胺（R₂C=N⁺R'₂）或酰基正离子（R–C≡O⁺），同时<strong>优先丢出体积最大的烷基自由基</strong>。</p>
+    </div>
+    <div class="factor-card">
+      <span class="factor-delta">产物为奇电子离子 OE⁺•（不含 N 时呈偶数 m/z！）</span>
+      <h3>2. McLafferty 重排（六元环氢转移）</h3>
+      <p>凡是含 <strong>C=O（酮/醛/酯/酸/酰胺）、C=N 或芳环</strong> 且具备 <strong>γ-氢</strong> 的分子，均可通过六元环过渡态转移一个 γ-H 并断裂 α–β 键，丢出<strong>中性烯烃分子</strong>！例如：2-戊酮（M=86）丢乙烯 (28) 得 <strong>m/z 58</strong>；正丁酸甲酯（M=102）丢乙烯 (28) 得 <strong>m/z 74</strong>。</p>
+    </div>
+    <div class="factor-card">
+      <span class="factor-delta">环己烯类特征 · 逆向 [4+2]</span>
+      <h3>3. 逆 Diels–Alder（RDA）与邻位效应</h3>
+      <p><strong>RDA 裂解：</strong>环己烯类衍生物直接裂解为共轭二烯离子 + 中性烯烃（如柠檬烯 M=136 一分为二得 m/z 68 异戊二烯基峰）。<br>
+      <strong>邻位效应（Ortho Effect）：</strong>苯环上邻位存在给氢基团（如邻甲基苯甲酸、水杨酸甲酯）时，极易失 H₂O (18) 或 CH₃OH (32)，而间/对位异构体几乎不失，是区分邻位与间/对位芳烃的利器！</p>
+    </div>
+    <div class="factor-card">
+      <span class="factor-delta">偶电子规则（Even-Electron Rule）</span>
+      <h3>4. 奇电子（OE⁺•）vs 偶电子（EE⁺）速判规律</h3>
+      <p>对不含氮（或含偶数氮）的分子：<strong>简单单键断裂</strong>只生成<strong>奇数 m/z 的偶电子离子（EE⁺）</strong>；一旦在谱图中看到显著的<strong>偶数 m/z 碎片峰</strong>，几乎必然意味着发生了<strong>重排反应（McLafferty、RDA、脱水/脱醇/脱烯酮/失 CO）</strong>！</p>
+    </div>
+  </div>
+
+  <ol class="guide-steps">
+    <li><strong>确认分子离子峰 M⁺•（警惕 M 缺失）：</strong>找最高质量端且合乎逻辑的峰；若发现它与次高峰差 5–13 Da，立刻警惕它不是 M。叔醇、支链烷烃、多硝基化合物常看不到 M⁺•（可改用 ESI/CI 软电离验证）。</li>
+    <li><strong>套用氮规则（Nitrogen Rule）：</strong>若 M 为<strong>奇数</strong>，分子必含<strong>奇数个 N</strong>（1, 3, 5…）；若 M 为<strong>偶数</strong>，含 0 或偶数个 N。</li>
+    <li><strong>扫同位素簇（M+2 / M+4 / M+1）：</strong>先看 M+2 锁定 Cl (3:1)、Br (1:1)、S (4.4%)、Si (3.4% + 高 M+1)；再由 [M+1]% / 1.1% 估算最大碳数；若有 HRMS 精确质量，直接计算分子式与不饱和度 RDB = C − (H+X)/2 + N/2 + 1。</li>
+    <li><strong>高端算差值（M − X）抓外围小基团：</strong>逐一用 M 减去高端强峰，对照上方中性丢失表锁定 –CH₃ (15)、–OH/H₂O (17/18)、–OCH₃ (31)、乙酰基 (42/43)、–OEt (45)、–NO₂ (30 &amp; 46)、–tBu/Boc (56/57/100)、卤素 (35/79/127)。</li>
+    <li><strong>低端看基峰抓核心骨架：</strong>30 (伯胺)、31 (伯醇)、43 (乙酰基)、57 (叔丁基)、58/74 (McLafferty)、77/51 (苯环)、91/65 (苄基䓬离子)、105 (苯甲酰基)、149 (先排增塑剂污染！)。</li>
+    <li><strong>与 IR / ¹H NMR / ¹³C NMR 交叉闭环：</strong>质谱定分子量、杂原子与碎片拼接，IR 锁官能团，NMR 定碳氢连接与立体构型——四谱合璧即可无死角唯一确证结构。</li>
+  </ol>
+</section>
+
+<div class="spec-cross-nav">
+  <a class="spec-cross-card" href="ir-reference.html"><small>IR HANDBOOK</small><strong>← 红外光谱（IR）全表与解谱指南</strong></a>
+  <a class="spec-cross-card" href="hnmr-reference.html"><small>1H NMR HANDBOOK</small><strong>← 氢谱（¹H NMR）全表与裂分指南</strong></a>
+  <a class="spec-cross-card" href="cnmr-reference.html"><small>13C NMR HANDBOOK</small><strong>← 碳谱（¹³C NMR）全表与解析指南</strong></a>
+</div>
+</article>
+</main>
+<script src="script.js"></script>
+<script>
+(() => {
+  const input = document.getElementById('spec-filter');
+  const countEl = document.getElementById('spec-count');
+  const qtags = [...document.querySelectorAll('.spec-qtag')];
+  const tables = [...document.querySelectorAll('.spec-table')];
+  if (!input || !tables.length) return;
+
+  const dataRows = [];
+  tables.forEach(tb => {
+    [...tb.querySelectorAll('tbody tr:not(.spec-group-row)')].forEach(tr => {
+      dataRows.push({ tr, text: tr.textContent.toLowerCase(), table: tb });
+    });
+  });
+
+  function apply(val) {
+    const raw = val.trim().toLowerCase();
+    const numMatch = raw.match(/^-?\d+(?:\.\d+)?$/);
+    const numVal = numMatch ? parseFloat(raw) : null;
+    let shown = 0;
+    for (const item of dataRows) {
+      let ok = !raw;
+      if (!ok) {
+        if (item.text.includes(raw)) {
+          ok = true;
+        } else if (numVal !== null) {
+          const lo = parseFloat(item.tr.dataset.min);
+          const hi = parseFloat(item.tr.dataset.max);
+          if (!Number.isNaN(lo) && !Number.isNaN(hi) && numVal >= lo && numVal <= hi) ok = true;
+        }
+      }
+      item.tr.classList.toggle('is-hidden', !ok);
+      if (ok) shown++;
+    }
+    // Hide group header rows whose following sibling data rows are all hidden
+    tables.forEach(tb => {
+      const rows = [...tb.querySelectorAll('tbody tr')];
+      for (let i = 0; i < rows.length; i++) {
+        if (!rows[i].classList.contains('spec-group-row')) continue;
+        let hasVisible = false;
+        for (let j = i + 1; j < rows.length && !rows[j].classList.contains('spec-group-row'); j++) {
+          if (!rows[j].classList.contains('is-hidden')) { hasVisible = true; break; }
+        }
+        rows[i].classList.toggle('is-hidden', !hasVisible);
+      }
+    });
+    if (countEl) countEl.textContent = raw ? `匹配 ${shown} / ${dataRows.length} 条` : `共 ${dataRows.length} 条记录`;
+  }
+
+  input.addEventListener('input', () => {
+    qtags.forEach(b => b.classList.remove('active'));
+    apply(input.value);
+  });
+  qtags.forEach(btn => btn.addEventListener('click', () => {
+    const kw = btn.dataset.kw || '';
+    const wasActive = btn.classList.contains('active');
+    qtags.forEach(b => b.classList.remove('active'));
+    if (wasActive) {
+      input.value = '';
+      apply('');
+    } else {
+      btn.classList.add('active');
+      input.value = kw;
+      apply(kw);
+    }
+  }));
+  apply('');
+})();
+</script>
+<script src="editorial.js?v=20261215-ed" defer></script>
+</body>
+</html>

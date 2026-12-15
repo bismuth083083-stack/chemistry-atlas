@@ -1,5 +1,5 @@
-const CACHE="chemistry-atlas-editorial-v1-biochem-20261215";
-const SHELL=["./", "index.html", "style.css", "content.css", "editorial.css", "script.js", "editorial.js", "manifest.webmanifest", "icon.svg", "study.js"];
+const CACHE="chemistry-atlas-editorial-v2-biochem-20261215";
+const SHELL=["./", "index.html", "style.css?v=20261215-ed", "content.css", "editorial.css?v=20261215-ed", "script.js", "editorial.js?v=20261215-ed", "manifest.webmanifest", "icon.svg", "study.js"];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{

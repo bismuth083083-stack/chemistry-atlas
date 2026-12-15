@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>碳-13 核磁共振（¹³C NMR）全谱速查与解析指南 · 有机化学知识库</title>
+<meta name="description" content="全面 ¹³C NMR 化学位移表、氘代溶剂裂分、α/β/γ-gauche 与重原子效应、¹⁹F/³¹P 杂核裂分、DEPT-90/135 与 2D 联合看图指南。">
+<link rel="stylesheet" href="style.css?v=20261215-ed">
+<link rel="stylesheet" href="content.css">
+<link rel="stylesheet" href="org26.css">
+<link rel="stylesheet" href="spec-ref.css?v=20261215-spec">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#131210">
+<link rel="stylesheet" href="editorial.css?v=20261215-ed">
+</head>
+<body>
+<header class="topbar">
+<a class="brand" href="index.html"><span class="mark">C</span><span>有机化学知识库</span></a>
+<label class="search"><span>⌕</span><input id="global-search" placeholder="搜索笔记、中文名或英文名…" aria-label="搜索知识库"><kbd>⌘ K</kbd></label>
+<button id="theme" class="icon-button" title="切换明暗主题">◐</button>
+</header>
+<aside class="sidebar"><nav>
+<p class="nav-label">知识库</p>
+<a href="index.html"><span>◫</span>课程笔记</a>
+<a href="terms.html"><span>Aa</span>双语词条库</a>
+<p class="nav-label">波谱速查手册</p>
+<a href="ir-reference.html"><span>IR</span>红外光谱（IR）全表与解谱</a>
+<a href="hnmr-reference.html"><span>¹H</span>氢谱（¹H NMR）全表与裂分</a>
+<a class="active" href="cnmr-reference.html"><span>¹³C</span>碳谱（¹³C NMR）全表与解析</a>
+<p class="nav-label">有机化学 I</p>
+<a href="lesson-01.html"><span>01</span>介绍与回顾</a>
+<a href="lesson-02.html"><span>02</span>酸碱与分子轨道</a>
+<a href="lesson-03.html"><span>03</span>酸碱理论</a>
+<a href="lesson-04.html"><span>04</span>烷烃与系统命名</a>
+<a href="lesson-05.html"><span>05</span>异构、构象与反应</a>
+<a href="lesson-06.html"><span>06</span>自由基、热力学与动力学</a>
+<a href="lesson-07.html"><span>07</span>反应选择性与活性中间体</a>
+<a href="lesson-08.html"><span>08</span>手性、对映体与 R/S 构型</a>
+<a href="lesson-09.html"><span>09</span>Fischer 投影式与光学活性</a>
+<a href="lesson-10.html"><span>10</span>卤代烷与 SN2 亲核取代</a>
+<a href="lesson-11.html"><span>11</span>SN2底物效应、SN1与重排</a>
+<a href="lesson-12.html"><span>12</span>E1/E2消除与取代竞争</a>
+<a href="lesson-13.html"><span>13</span>卤代烷反应、有机金属与烯丙位溴化</a>
+<a href="lesson-14.html"><span>14</span>烯烃的结构与性质</a>
+<a href="lesson-15.html"><span>15</span>烯烃的稳定性与制备</a>
+<a href="lesson-16.html"><span>16</span>烯烃加成Ⅰ：HX 加成与水合</a>
+<a href="lesson-17.html"><span>17</span>烯烃加成Ⅱ：硼氢化、卤化与卤代醇</a>
+<a href="lesson-18.html"><span>18</span>烯烃反应Ⅲ：催化加氢、卡宾与氧化加成</a>
+<a href="lesson-19.html"><span>19</span>烯烃反应Ⅳ：氧化断裂、聚合与复分解</a>
+<a href="lesson-20.html"><span>20</span>炔烃Ⅰ：结构、酸性与制备</a>
+<a href="lesson-22.html"><span>22</span>醇Ⅰ：命名、结构与酸性</a>
+<a href="lesson-23.html"><span>23</span>醇Ⅱ：合成、羰基还原与硫醇</a>
+<a href="lesson-24.html"><span>24</span>醇Ⅲ：氧化、磺酸酯与卤代转化</a>
+<a href="lesson-25.html"><span>25</span>醇Ⅳ：脱水、重排、酯化与成醚</a>
+<a href="lesson-26.html"><span>26</span>红外光谱与质谱</a>
+<a href="lesson-27.html"><span>27</span>核磁共振Ⅰ：化学位移、积分与裂分</a>
+<a href="lesson-28.html"><span>28</span>核磁共振Ⅱ：耦合常数、复杂裂分与解谱</a>
+<a href="substitution-elimination.html"><span>◆</span>SN1/SN2/E1/E2 总结</a>
+<a href="resonance.html"><span>↔</span>共振专题</a>
+</nav><div class="privacy"><span>●</span><div><b>私人知识库</b><small>仅所有者可访问</small></div></div></aside>
+<main class="workspace">
+<article class="lesson-article">
+<a class="back" href="index.html">← 返回有机化学课程目录</a>
+<header class="spec-hero">
+  <p class="eyebrow">SPECTROSCOPY HANDBOOK · CARBON-13 NMR (¹³C NMR)</p>
+  <h1>碳-13 核磁共振（¹³C NMR）全谱速查、位移机制与解析指南</h1>
+  <p class="lede">收录 δ −20 至 235 ppm 完整碳环境与氘代溶剂裂分峰，深入拆解 α/β 去屏蔽、γ-gauche 空间压缩屏蔽、重原子（I/Br）反常屏蔽与共振极化，并系统梳理 DEPT-90/135、¹⁹F/³¹P/²H 杂核耦合与 2D 联合看图方法。</p>
+  <div class="spec-meta-row">
+    <span class="spec-chip">δ −20 – 235 ppm 全域覆盖</span>
+    <span class="spec-chip">γ-gauche &amp; 重原子效应</span>
+    <span class="spec-chip">¹⁹F / ³¹P / ²H 裂分防坑</span>
+    <span class="spec-chip">DEPT + HSQC / HMBC 实战</span>
+  </div>
+</header>
+
+<nav class="spec-jump" aria-label="本页快速跳转">
+  <a href="#c-table">1. 全景 ¹³C 位移详表</a>
+  <a href="#c-solvents">2. 氘代溶剂裂分表</a>
+  <a href="#c-factors">3. 周边基团六大位移机制</a>
+  <a href="#c-coupling">4. 去耦、杂核裂分与 DEPT</a>
+  <a href="#c-reading">5. 碳谱五步看图法</a>
+</nav>
+
+<div class="spec-filter-bar">
+  <input id="spec-filter" class="spec-filter-input" type="search" placeholder="输入 δ 数值（如 170、77.2、128、205）或关键词（如 季碳、碘、氟、羰基、DEPT、CDCl₃）…" aria-label="筛选碳谱总表">
+  <div class="spec-quick-tags">
+    <button type="button" class="spec-qtag" data-kw="C=O">羰基区</button>
+    <button type="button" class="spec-qtag" data-kw="C–O">C–O/缩醛</button>
+    <button type="button" class="spec-qtag" data-kw="杂芳">芳/杂芳</button>
+    <button type="button" class="spec-qtag" data-kw="重原子">重原子反常</button>
+    <button type="button" class="spec-qtag" data-kw="DEPT">DEPT</button>
+  </div>
+  <span id="spec-count" class="spec-count"></span>
+</div>
+
+<section id="c-table">
+  <p class="section-kicker">13C.1 · COMPREHENSIVE CHEMICAL SHIFT TABLE</p>
+  <h2>全景 ¹³C 化学位移速查表（δ −20 – 235 ppm）</h2>
+  <p>¹³C 的化学位移窗口（~230 ppm）是 ¹H（~14 ppm）的 <strong>16 倍以上</strong>，谱峰极少重叠，几乎每一个化学不等价碳都能给出独立单峰。</p>
+  <div class="spec-table-wrap">
+    <table class="spec-table">
+      <thead>
+        <tr><th>碳环境类别</th><th>结构片段</th><th>δ / ppm</th><th>谱图位置</th><th>DEPT 指向与归属要点</th></tr>
+      </thead>
+      <tbody><tr class="spec-group-row"><td colspan="5">一、饱和脂肪碳区（δ −5 – 60 ppm）</td></tr><tr data-min="-2" data-max="2"><td><strong>四甲基硅烷 TMS</strong></td><td class="struct-mono">(CH₃)₄Si</td><td class="val-mono">0.0</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:95.0%;width:2.2%"></span></div></td><td><span class="tag-w" style="margin-right:6px">基准</span>¹³C 化学位移零点</td></tr><tr data-min="-3" data-max="5"><td><strong>环丙烷碳</strong></td><td class="struct-mono">c-C₃H₆</td><td class="val-mono">−3 – 5</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:93.8%;width:3.3%"></span></div></td><td><span class="tag-s" style="margin-right:6px">反常高场</span>三元环强抗磁环电流屏蔽，可出现负 δ 值！</td></tr><tr data-min="8" data-max="30"><td><strong>伯碳（甲基）</strong></td><td class="struct-mono">R–CH₃</td><td class="val-mono">8 – 30</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:83.3%;width:9.2%"></span></div></td><td><span class="tag-m" style="margin-right:6px">DEPT-135 ↑</span>末端甲基常在 10–15；连在叔/季碳或双键上可达 20–30</td></tr><tr data-min="15" data-max="55"><td><strong>仲碳（亚甲基）</strong></td><td class="struct-mono">R–CH₂–R'</td><td class="val-mono">15 – 55</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:72.9%;width:16.7%"></span></div></td><td><span class="tag-m" style="margin-right:6px">DEPT-135 ↓</span>环己烷 27.1；长链烷烃内 CH₂ ~29.7</td></tr><tr data-min="25" data-max="60"><td><strong>叔碳（次甲基）</strong></td><td class="struct-mono">R₃CH</td><td class="val-mono">25 – 60</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:70.8%;width:14.6%"></span></div></td><td><span class="tag-m" style="margin-right:6px">DEPT-90/135 ↑</span>每多一个 α-碳取代基约低场移动 +8 ~ +10 ppm</td></tr><tr data-min="30" data-max="65"><td><strong>季碳（无氢碳）</strong></td><td class="struct-mono">R₄C</td><td class="val-mono">30 – 65</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:68.8%;width:14.6%"></span></div></td><td><span class="tag-w" style="margin-right:6px">DEPT 消失</span>常规谱中因无 NOE 增强且 T₁ 长，峰高往往极矮！</td></tr><tr data-min="18" data-max="50"><td><strong>烯丙位 / 苄基 / 羰基 α-碳</strong></td><td class="struct-mono">C=C–C / Ar–C / O=C–C</td><td class="val-mono">18 – 50</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:75.0%;width:13.3%"></span></div></td><td><span class="tag-m" style="margin-right:6px">弱去屏蔽</span>丙酮 CH₃ 30.9；甲苯 CH₃ 21.4；乙酰酯 CH₃ 21.0</td></tr><tr class="spec-group-row"><td colspan="5">二、杂原子相连 sp³ 碳区（δ −20 – 115 ppm）</td></tr><tr data-min="-20" data-max="40"><td><strong>碘代烷 C–I</strong></td><td class="struct-mono">R–CH₂–I</td><td class="val-mono">−20 – 40</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:79.2%;width:20.8%"></span></div></td><td><span class="tag-s" style="margin-right:6px">重原子反常！</span>CH₃I −24 ppm、CHI₃ −140 ppm！重原子自旋-轨道耦合强烈屏蔽</td></tr><tr data-min="15" data-max="45"><td><strong>溴代烷 C–Br</strong></td><td class="struct-mono">R–CH₂–Br</td><td class="val-mono">15 – 45</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:77.1%;width:12.5%"></span></div></td><td><span class="tag-m" style="margin-right:6px">重原子微屏蔽</span>CH₃Br 10 ppm；RCH₂Br ~33 ppm</td></tr><tr data-min="35" data-max="62"><td><strong>氯代烷 C–Cl</strong></td><td class="struct-mono">R–CH₂–Cl</td><td class="val-mono">35 – 62</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:70.0%;width:11.2%"></span></div></td><td><span class="tag-m" style="margin-right:6px">诱导去屏蔽</span>CH₃Cl 25；RCH₂Cl ~45；CH₂Cl₂ 53.5；CHCl₃ 77.2</td></tr><tr data-min="75" data-max="105"><td><strong>氟代烷 C–F</strong></td><td class="struct-mono">R–CH₂–F</td><td class="val-mono">75 – 105</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:52.1%;width:12.5%"></span></div></td><td><span class="tag-s" style="margin-right:6px">¹J_CF 165–250Hz</span>强电负性拉至低场且被 ¹⁹F 裂分为巨大双峰！–CF₃ 约 120–130 (q, ~270 Hz)</td></tr><tr data-min="20" data-max="58"><td><strong>硫醇 / 硫醚 / 砜 C–S</strong></td><td class="struct-mono">–CH₂–SR / –SO₂R</td><td class="val-mono">20 – 58</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:71.7%;width:15.8%"></span></div></td><td><span class="tag-m" style="margin-right:6px">α-硫</span>硫醚 ~25–38；亚砜/砜 ~40–58</td></tr><tr data-min="35" data-max="65"><td><strong>脂肪胺 / 酰胺 N–C</strong></td><td class="struct-mono">–CH₂–NR₂ / –CONH–C</td><td class="val-mono">35 – 65</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:68.8%;width:12.5%"></span></div></td><td><span class="tag-m" style="margin-right:6px">α-氮</span>仲/叔胺碳常在 45–60；季铵盐 55–70</td></tr><tr data-min="60" data-max="90"><td><strong>硝基 α-碳</strong></td><td class="struct-mono">–CH₂–NO₂</td><td class="val-mono">60 – 90</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:58.3%;width:12.5%"></span></div></td><td><span class="tag-s" style="margin-right:6px">强吸电子</span>硝基甲烷 62.5；仲硝基 ~80</td></tr><tr data-min="40" data-max="58"><td><strong>环氧化物 C–O</strong></td><td class="struct-mono">三元环醚</td><td class="val-mono">40 – 58</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:71.7%;width:7.5%"></span></div></td><td><span class="tag-m" style="margin-right:6px">三元环屏蔽</span>比普通脂肪醚高场 ~15–20 ppm</td></tr><tr data-min="50" data-max="82"><td><strong>醇 / 醚 / 酯烷氧 C–O</strong></td><td class="struct-mono">–CH₂–OH / –OR / –OCOR</td><td class="val-mono">50 – 82</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:61.7%;width:13.3%"></span></div></td><td><span class="tag-s" style="margin-right:6px">最典型 C–O 区</span>甲氧基 –OCH₃ 50–58；伯醇/醚 60–68；仲/叔醇 68–80</td></tr><tr data-min="90" data-max="115"><td><strong>缩醛 / 半缩醛 / 糖异头碳</strong></td><td class="struct-mono">RO–CH–OR</td><td class="val-mono">90 – 115</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:47.9%;width:10.4%"></span></div></td><td><span class="tag-s" style="margin-right:6px">双氧夹心</span>糖类异头碳 C1 约 92–108 ppm，极易与普通 C–O 区分</td></tr><tr class="spec-group-row"><td colspan="5">三、炔烃、腈与累积双键区（δ 65 – 215 ppm）</td></tr><tr data-min="65" data-max="92"><td><strong>端炔 ≡CH / 内炔 ≡C–</strong></td><td class="struct-mono">R–C≡CH / R–C≡C–R'</td><td class="val-mono">65–78 / 75–92</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:57.5%;width:11.3%"></span></div></td><td><span class="tag-m" style="margin-right:6px">高场于烯烃</span>与 ¹H 相同，三键圆柱 π 云屏蔽使其落在 C–O 与烯烃之间</td></tr><tr data-min="114" data-max="122"><td><strong>腈 –C≡N</strong></td><td class="struct-mono">R–C≡N / Ar–C≡N</td><td class="val-mono">114 – 122</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:45.0%;width:3.3%"></span></div></td><td><span class="tag-s" style="margin-right:6px">季碳矮峰</span>乙腈 116.4；苯甲腈 118.8；DEPT 中消失</td></tr><tr data-min="120" data-max="165"><td><strong>异氰酸酯 / 异腈</strong></td><td class="struct-mono">–N=C=O / –N⁺≡C⁻</td><td class="val-mono">120–135 / 155–165</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:27.1%;width:18.7%"></span></div></td><td><span class="tag-m" style="margin-right:6px">特征杂累积</span>异腈碳可与 ¹⁴N 耦合呈窄 1:1:1 三重峰</td></tr><tr data-min="200" data-max="215"><td><strong>丙二烯中心碳</strong></td><td class="struct-mono">R₂C=C=CR₂</td><td class="val-mono">200 – 215</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:6.2%;width:6.2%"></span></div></td><td><span class="tag-s" style="margin-right:6px">极低场伪羰基！</span>极易被误判为酮羰基（必须结合 IR 1950 cm⁻¹ 无 1715 排除！）</td></tr><tr class="spec-group-row"><td colspan="5">四、烯烃、芳环与杂芳环区（δ 85 – 168 ppm）</td></tr><tr data-min="110" data-max="145"><td><strong>普通烯烃 C=C</strong></td><td class="struct-mono">RCH=CHR'</td><td class="val-mono">110 – 145</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:35.4%;width:14.6%"></span></div></td><td><span class="tag-s" style="margin-right:6px">sp² 烯碳</span>端烯 =CH₂ 108–118；内烯/多取代烯 125–145</td></tr><tr data-min="80" data-max="160"><td><strong>乙烯基醚（富电子烯）</strong></td><td class="struct-mono">RO–C(α)=C(β)H₂</td><td class="val-mono">α 145–160 / β 80–95</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:29.2%;width:33.3%"></span></div></td><td><span class="tag-s" style="margin-right:6px">+M 剧烈极化</span>β-碳富电子高场至 ~85 ppm（几乎落入炔/C–O 区！）</td></tr><tr data-min="120" data-max="160"><td><strong>α,β-不饱和羰基烯</strong></td><td class="struct-mono">C(β)=C(α)–C=O</td><td class="val-mono">α 120–135 / β 140–160</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:29.2%;width:16.7%"></span></div></td><td><span class="tag-s" style="margin-right:6px">−M 极化</span>β-碳带部分正电，比 α-碳低场 15–30 ppm</td></tr><tr data-min="128" data-max="129"><td><strong>苯环基准碳</strong></td><td class="struct-mono">C₆H₆</td><td class="val-mono">128.5</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:42.1%;width:2.2%"></span></div></td><td><span class="tag-s" style="margin-right:6px">芳环基准</span>取代芳环大多围绕 110–165 分布</td></tr><tr data-min="92" data-max="166"><td><strong>苯环 ipso 碳（C–X）</strong></td><td class="struct-mono">Ar–X（直连碳）</td><td class="val-mono">见右侧细分</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:26.7%;width:30.8%"></span></div></td><td><span class="tag-s" style="margin-right:6px">季碳定取代基</span>C–F 163 (d, 245Hz) | C–OH/OR 155–160 | C–NO₂ 148 | C–NH₂ 147 | C–C 138–143 | C–Cl 134 | C–Br 122 | C–I 94（重原子高场！）</td></tr><tr data-min="123" data-max="151"><td><strong>吡啶（Pyridine）</strong></td><td class="struct-mono">C2,6 / C4 / C3,5</td><td class="val-mono">150 / 136 / 124</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:32.9%;width:11.7%"></span></div></td><td><span class="tag-s" style="margin-right:6px">缺电子杂芳</span>氮邻位 C2/C6 高达 ~150 ppm</td></tr><tr data-min="109" data-max="144"><td><strong>呋喃（Furan）</strong></td><td class="struct-mono">C2,5 / C3,4</td><td class="val-mono">143 / 110</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:35.8%;width:14.6%"></span></div></td><td><span class="tag-m" style="margin-right:6px">五元杂芳</span>氧邻位 C2 143；β-碳 C3 仅 110</td></tr><tr data-min="107" data-max="128"><td><strong>噻吩 / 吡咯</strong></td><td class="struct-mono">C2,5 / C3,4</td><td class="val-mono">125–127 / 118–108</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:42.5%;width:8.7%"></span></div></td><td><span class="tag-m" style="margin-right:6px">五元杂芳</span>吡咯 β-碳 108 极富电子</td></tr><tr data-min="145" data-max="168"><td><strong>亚胺 / 肟 C=N</strong></td><td class="struct-mono">R₂C=NR' / C=NOH</td><td class="val-mono">145 – 168</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:25.8%;width:9.6%"></span></div></td><td><span class="tag-m" style="margin-right:6px">类羰基</span>比对应酮 C=O 高场 ~40–50 ppm</td></tr><tr class="spec-group-row"><td colspan="5">五、羰基与硫代羰基区（δ 150 – 230 ppm，按 C=O 家族精准分界）</td></tr><tr data-min="152" data-max="163"><td><strong>碳酸酯 / 脲 / 氨基甲酸酯</strong></td><td class="struct-mono">RO–CO–OR / R₂N–CO–NR₂</td><td class="val-mono">152 – 163</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:27.9%;width:4.6%"></span></div></td><td><span class="tag-s" style="margin-right:6px">双杂原子给电子</span>两个氧/氮共振供电子使羰基碳在全羰基家族中最高场</td></tr><tr data-min="165" data-max="175"><td><strong>酸酐 / 酰氯</strong></td><td class="struct-mono">RCO–O–COR / RCOCl</td><td class="val-mono">165 – 175</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:22.9%;width:4.2%"></span></div></td><td><span class="tag-m" style="margin-right:6px">季碳</span>常需结合 IR (1800+) 区分酯/酸酐/酰氯</td></tr><tr data-min="165" data-max="178"><td><strong>酯 / 内酯</strong></td><td class="struct-mono">R–COOR'</td><td class="val-mono">165 – 178</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:21.7%;width:5.4%"></span></div></td><td><span class="tag-s" style="margin-right:6px">最常见 ~170–174</span>共轭/芳香酯降到 165–169；γ-五元内酯 ~177</td></tr><tr data-min="165" data-max="178"><td><strong>酰胺 / 内酰胺</strong></td><td class="struct-mono">R–CONR'₂</td><td class="val-mono">165 – 178</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:21.7%;width:5.4%"></span></div></td><td><span class="tag-s" style="margin-right:6px">与酯高度重叠</span>DMF 162.5；普通乙酰胺 ~170–174；需用 IR 1660 vs 1740 区分酯与酰胺！</td></tr><tr data-min="170" data-max="185"><td><strong>羧酸 / 羧酸盐</strong></td><td class="struct-mono">R–COOH / R–COO⁻</td><td class="val-mono">170 – 185</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:18.8%;width:6.2%"></span></div></td><td><span class="tag-s" style="margin-right:6px">略低场于酯</span>脂肪羧酸 176–182；共轭/芳香羧酸 168–174</td></tr><tr data-min="190" data-max="205"><td><strong>醛 –CHO</strong></td><td class="struct-mono">R–CHO / Ar–CHO</td><td class="val-mono">190 – 205</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:10.4%;width:6.2%"></span></div></td><td><span class="tag-s" style="margin-right:6px">DEPT-90/135 ↑！</span><strong>醛碳连有 1 个氢，是唯一在 DEPT 中保留朝上的羰基碳！</strong>共轭醛 ~191–195；脂肪醛 ~200–205</td></tr><tr data-min="195" data-max="222"><td><strong>酮 C=O</strong></td><td class="struct-mono">R–CO–R'</td><td class="val-mono">195 – 222</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:3.3%;width:11.2%"></span></div></td><td><span class="tag-s" style="margin-right:6px">最高低场季碳</span>共轭/芳酮 195–202；开链脂肪酮 205–212；环己酮 211；环戊酮 219；醌 180–188</td></tr><tr data-min="200" data-max="235"><td><strong>硫代羰基 C=S</strong></td><td class="struct-mono">R₂C=S</td><td class="val-mono">200 – 235</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:0.0%;width:12.5%"></span></div></td><td><span class="tag-m" style="margin-right:6px">极端低场</span>n→π* 跃迁能隙更小，顺磁去屏蔽极强</td></tr></tbody>
+    </table>
+  </div>
+</section>
+
+<section id="c-solvents">
+  <p class="section-kicker">13C.2 · DEUTERATED SOLVENT SIGNALS IN 13C NMR</p>
+  <h2>氘代溶剂 ¹³C 特征裂分峰速查（2nI + 1 规则）</h2>
+  <p>常规碳谱只对 <strong>¹H</strong> 施加宽带去耦，<strong>并不对 ²H（氘，自旋量子数 I = 1）去耦</strong>！因此连有 n 个氘原子的溶剂碳会裂分为 <strong>2n + 1</strong> 条峰（¹J_CD ≈ 20–32 Hz），千万不要误认为是样品峰：</p>
+  <div class="spec-table-wrap">
+    <table class="spec-table">
+      <thead>
+        <tr><th>氘代溶剂</th><th>中心 δ / ppm</th><th>裂分峰形与相对强度</th><th>¹J_CD / Hz</th></tr>
+      </thead>
+      <tbody>
+        <tr data-min="77.16" data-max="77.16"><td><strong>CDCl₃</strong></td><td class="val-mono">77.16</td><td>三重峰 t（1 : 1 : 1，三根等高柱！）</td><td class="val-mono">32 Hz</td></tr>
+        <tr data-min="39.52" data-max="39.52"><td><strong>DMSO-d₆</strong></td><td class="val-mono">39.52</td><td>七重峰 septet（1:3:6:7:6:3:1）</td><td class="val-mono">21 Hz</td></tr>
+        <tr data-min="49.00" data-max="49.00"><td><strong>CD₃OD</strong></td><td class="val-mono">49.00</td><td>七重峰 septet</td><td class="val-mono">21 Hz</td></tr>
+        <tr data-min="29.84" data-max="206.26"><td><strong>Acetone-d₆</strong></td><td class="val-mono">29.84 &amp; 206.26</td><td>CD₃ 七重峰 + C=O 矮单峰</td><td class="val-mono">20 Hz</td></tr>
+        <tr data-min="1.32" data-max="118.26"><td><strong>CD₃CN</strong></td><td class="val-mono">1.32 &amp; 118.26</td><td>CD₃ 七重峰 + CN 单峰</td><td class="val-mono">21 Hz</td></tr>
+        <tr data-min="128.06" data-max="128.06"><td><strong>C₆D₆</strong></td><td class="val-mono">128.06</td><td>三重峰 t（1 : 1 : 1）</td><td class="val-mono">24 Hz</td></tr>
+        <tr data-min="25.31" data-max="67.21"><td><strong>THF-d₈</strong></td><td class="val-mono">67.21 &amp; 25.31</td><td>两组五重峰 quintet（1:2:3:2:1）</td><td class="val-mono">22 / 20 Hz</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="c-factors">
+  <p class="section-kicker">13C.3 · SIX NEIGHBORING GROUP &amp; STRUCTURAL FACTORS</p>
+  <h2>影响 ¹³C 化学位移的六大周边基团要素</h2>
+  <div class="factor-grid">
+    <div class="factor-card">
+      <span class="factor-delta">α (+9) · β (+9) · γ-gauche (−2 ~ −6 ppm)</span>
+      <h3>1. 碳链取代基效应（α / β 去屏蔽与 γ-gauche 屏蔽！）</h3>
+      <p>依据 <strong>Grant–Paul 经验规律</strong>，在烷烃碳链上引入一个碳取代基：<strong>α-位与 β-位</strong>均产生约 <strong>+8 ~ +10 ppm 的低场去屏蔽</strong>。</p>
+      <p><strong>最关键的立体化学利器——γ-gauche 效应：</strong>相隔三键处于邻位交叉（gauche）空间拥挤的 γ-基团会压缩 C–H 电子云，产生 <strong>−2 ~ −6 ppm 的显著高场屏蔽</strong>！因此，<strong>顺式烯烃的烯丙碳、直立键取代的环己烷环碳</strong>总是明显比对应反式/平伏异构体更偏高场。</p>
+    </div>
+    <div class="factor-card">
+      <span class="factor-delta">C–F (+70) &gt; C–Cl (+31) &gt; C–Br (+19) &gt; C–I (−7)</span>
+      <h3>2. 电负性诱导与“重原子反常屏蔽效应”</h3>
+      <p>在第二周期杂原子（O、N、F）中，电负性诱导主导 α-碳大幅低场移动（C–F ~85, C–O ~65, C–N ~50）。</p>
+      <p>但进入第四、五周期重卤素（Br、尤其是 <strong>I</strong>）时，重原子强<strong>自旋-轨道耦合（spin–orbit coupling）</strong>产生极强的抗磁屏蔽，彻底压倒电负性：<strong>C–I 碳不仅不低场，反而向高场倒退</strong>（例：碘苯 ipso 碳仅 94 ppm，远低于苯的 128.5 ppm；四碘甲烷 CI₄ 甚至低至 −292 ppm！）。</p>
+    </div>
+    <div class="factor-card">
+      <span class="factor-delta">约 160 ppm / 每单位 π 电荷</span>
+      <h3>3. 共振电子极化（+M / −M）</h3>
+      <p>¹³C 位移对局部 π 电子密度极其敏感：给电子基团（–OR、–NR₂）使双键 β-碳与苯环邻/对位碳剧烈高场（乙烯基醚 β-C ≈ 85 ppm）；吸电子基团（–C=O、–NO₂）使 β-碳与邻/对位剧烈低场（α,β-不饱和酮 β-C ≈ 150 ppm）。</p>
+    </div>
+    <div class="factor-card">
+      <span class="factor-delta">共轭降 8–15 ppm · 氢键升 +5–8 ppm</span>
+      <h3>4. 共轭与氢键对羰基碳（C=O）的反向作用</h3>
+      <p>与直觉相反，<strong>共轭使羰基碳向高场移动 ~8–15 ppm</strong>（例如饱和酮 ~210 → 苯乙酮 198；饱和酯 ~173 → 苯甲酸酯 166），因为 π 电子离域反而增加了羰基碳上的电子云密度、并提高了 n→π* 激发能。</p>
+      <p>相反，<strong>氢键</strong>进一步极化 C⁺–O⁻，使羰基碳向<strong>低场移动 +5 ~ +8 ppm</strong>（羧酸二聚体高于酯）。</p>
+    </div>
+    <div class="factor-card">
+      <span class="factor-delta">sp³ (0–60) &lt; sp (65–95) &lt; sp² (110–165)</span>
+      <h3>5. 杂化状态与磁各向异性</h3>
+      <p>sp² 碳因顺磁项（低能 π→π* 激发）大幅低场；sp 炔碳虽 s 成分最高，但与 ¹H NMR 同理，受圆柱形 π 电子云轴向屏蔽锥保护而落在 65–92 ppm 中间区。</p>
+    </div>
+    <div class="factor-card">
+      <span class="factor-delta">环丙烷 −3 ppm · 环戊酮 219 ppm</span>
+      <h3>6. 环张力与立体位阻效应</h3>
+      <p>三元环（环丙烷 −3 ppm、环氧乙烷 40 ppm）因特殊成键轨道环电流异常高场；五元环酮（环戊酮 219 ppm）与 γ-内酯（177 ppm）则比六元环明显偏低场。</p>
+    </div>
+  </div>
+</section>
+
+<section id="c-coupling">
+  <p class="section-kicker">13C.4 · DECOUPLING, HETERONUCLEAR COUPLING &amp; DEPT</p>
+  <h2>去耦模式、杂核耦合（¹⁹F / ³¹P）与 DEPT 判读</h2>
+  <p><strong>为什么常规 ¹³C 谱全是单峰且不能直接积分？</strong>① ¹³C 天然丰度仅 1.1%，相邻两个碳同时为 ¹³C 的概率仅万分之一，几乎看不到 ¹³C–¹³C 耦合；② 仪器施加<strong>宽带质子去耦（broadband ¹H decoupling）</strong>彻底抹去了 ¹³C–¹H 裂分；③ 连有氢的碳享受强 <strong>NOE 增强</strong> 且弛豫（T₁）快，而<strong>季碳与羰基碳</strong>无 NOE 且 T₁ 极长，故常规碳谱中季碳/羰基峰通常<strong>特别矮</strong>，绝不能按峰高直接算碳数！</p>
+
+  <div class="spec-table-wrap">
+    <table class="spec-table">
+      <thead>
+        <tr><th>判读工具 / 耦合类型</th><th>CH₃（甲基）</th><th>CH₂（亚甲基）</th><th>CH（次甲基 / 醛）</th><th>C（季碳 / 酮酯酸）</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>常规宽带去耦 ¹³C 谱</strong></td><td>强单峰 ↑</td><td>强单峰 ↑</td><td>强单峰 ↑</td><td>较矮单峰 ↑</td></tr>
+        <tr><td><strong>DEPT-135（最常用！）</strong></td><td class="val-mono">朝上 ↑</td><td class="val-mono">朝下 ↓（倒峰！）</td><td class="val-mono">朝上 ↑</td><td class="val-mono">完全消失 ✕</td></tr>
+        <tr><td><strong>DEPT-90</strong></td><td class="val-mono">消失 ✕</td><td class="val-mono">消失 ✕</td><td class="val-mono">仅 CH 朝上 ↑</td><td class="val-mono">消失 ✕</td></tr>
+        <tr><td><strong>偏共振 / 质子耦合 ¹J_CH</strong></td><td colspan="4"><strong>¹J_CH ≈ 500 × (% s 成分)</strong>：sp³ C–H <strong>125 Hz</strong>（杂原子旁 140–150 Hz）、sp² =C–H <strong>155–170 Hz</strong>、sp ≡C–H <strong>250 Hz</strong>、环丙烷 <strong>161 Hz</strong>（证明高 s 成分！）</td></tr>
+        <tr><td><strong>¹³C–¹⁹F 杂核裂分（不去耦！）</strong></td><td colspan="4"><strong>¹J_CF = 165 – 280 Hz</strong>（巨大双峰，极易被误数成两个独立碳！）、<strong>²J_CF = 18 – 35 Hz</strong>、<strong>³J_CF = 4 – 12 Hz</strong>；–CF₃ 碳呈 1:3:3:1 四重峰（~270 Hz）</td></tr>
+        <tr><td><strong>¹³C–³¹P 杂核裂分（不去耦！）</strong></td><td colspan="4"><strong>¹J_CP = 40 – 200 Hz</strong>（膦 ~15–40、氧化膦/膦酸酯 ~60–180 Hz）、<strong>²J_CP / ³J_CP = 5 – 15 Hz</strong></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="c-reading">
+  <p class="section-kicker">13C.5 · FIVE-STEP 13C SPECTRUM READING PROTOCOL</p>
+  <h2>碳谱简要看图五步法（与 ¹H / 2D NMR 联动）</h2>
+  <ol class="guide-steps">
+    <li><strong>划掉氘代溶剂峰，数净碳数判对称性：</strong>先剔除 CDCl₃ (77.16 三重峰) 或 DMSO-d₆ (39.52 七重峰)。若分子式含 10 个碳而谱图仅见 6 条峰，立刻锁定对称结构（例如单取代苯环 6 个碳只出 4 条峰：1 矮季碳 + 2 组双倍高邻/间 CH + 1 单倍高对位 CH）。</li>
+    <li><strong>检查是否含 ¹⁹F / ³¹P：</strong>若分子式含氟或磷，先把间距 170–260 Hz（在 100 MHz 碳谱上相距约 1.7–2.6 ppm！）的等高成对双峰合并为<strong>同一个碳</strong>，避免数错碳数。</li>
+    <li><strong>先切四大高辨识区锁定骨架：</strong>① <strong>160–220 ppm</strong> 查羰基家族（&gt;190 醛/酮，165–182 酸/酯/酰胺，并看 DEPT 区分醛 vs 酮）；② <strong>105–160 ppm</strong> 查芳环/烯烃/腈；③ <strong>50–105 ppm</strong> 查 C–O/C–N/缩醛/炔；④ <strong>0–50 ppm</strong> 查饱和碳链。</li>
+    <li><strong>对照 DEPT-135 与 DEPT-90 贴满 CH₃ / CH₂ / CH / C 标签：</strong>倒峰全标 CH₂；90° 与 135° 同在的标 CH；仅 135° 朝上的标 CH₃；常规谱有而 DEPT 全消失的标季碳 C（并顺便核对总氢数 = 3×CH₃ + 2×CH₂ + CH + 活泼氢）。</li>
+    <li><strong>进阶 2D 联动拼装全分子：</strong>复杂未知物先用 <strong>HSQC</strong> 把每个 ¹H 信号与直连 ¹³C 一一绑定，再用 <strong>COSY</strong> 串起相邻 CH 碎片，最后用 <strong>HMBC</strong>（跨 2–3 键 C–H 相关）把被季碳、氧原子、氮原子或羰基隔断的片段彻底缝合。</li>
+  </ol>
+</section>
+
+<div class="spec-cross-nav">
+  <a class="spec-cross-card" href="ir-reference.html"><small>IR HANDBOOK</small><strong>← 红外光谱（IR）全表与解谱指南</strong></a>
+  <a class="spec-cross-card" href="hnmr-reference.html"><small>1H NMR HANDBOOK</small><strong>← 氢谱（¹H NMR）全表与裂分指南</strong></a>
+  <a class="spec-cross-card" href="index.html"><small>ORGANIC ATLAS</small><strong>返回有机化学课程总目录 →</strong></a>
+</div>
+</article>
+</main>
+<script src="script.js"></script>
+<script>
+(() => {
+  const input = document.getElementById('spec-filter');
+  const countEl = document.getElementById('spec-count');
+  const qtags = [...document.querySelectorAll('.spec-qtag')];
+  const tables = [...document.querySelectorAll('.spec-table')];
+  if (!input || !tables.length) return;
+
+  const dataRows = [];
+  tables.forEach(tb => {
+    [...tb.querySelectorAll('tbody tr:not(.spec-group-row)')].forEach(tr => {
+      dataRows.push({ tr, text: tr.textContent.toLowerCase(), table: tb });
+    });
+  });
+
+  function apply(val) {
+    const raw = val.trim().toLowerCase();
+    const numMatch = raw.match(/^-?\d+(?:\.\d+)?$/);
+    const numVal = numMatch ? parseFloat(raw) : null;
+    let shown = 0;
+    for (const item of dataRows) {
+      let ok = !raw;
+      if (!ok) {
+        if (item.text.includes(raw)) {
+          ok = true;
+        } else if (numVal !== null) {
+          const lo = parseFloat(item.tr.dataset.min);
+          const hi = parseFloat(item.tr.dataset.max);
+          if (!Number.isNaN(lo) && !Number.isNaN(hi) && numVal >= lo && numVal <= hi) ok = true;
+        }
+      }
+      item.tr.classList.toggle('is-hidden', !ok);
+      if (ok) shown++;
+    }
+    // Hide group header rows whose following sibling data rows are all hidden
+    tables.forEach(tb => {
+      const rows = [...tb.querySelectorAll('tbody tr')];
+      for (let i = 0; i < rows.length; i++) {
+        if (!rows[i].classList.contains('spec-group-row')) continue;
+        let hasVisible = false;
+        for (let j = i + 1; j < rows.length && !rows[j].classList.contains('spec-group-row'); j++) {
+          if (!rows[j].classList.contains('is-hidden')) { hasVisible = true; break; }
+        }
+        rows[i].classList.toggle('is-hidden', !hasVisible);
+      }
+    });
+    if (countEl) countEl.textContent = raw ? `匹配 ${shown} / ${dataRows.length} 条` : `共 ${dataRows.length} 条记录`;
+  }
+
+  input.addEventListener('input', () => {
+    qtags.forEach(b => b.classList.remove('active'));
+    apply(input.value);
+  });
+  qtags.forEach(btn => btn.addEventListener('click', () => {
+    const kw = btn.dataset.kw || '';
+    const wasActive = btn.classList.contains('active');
+    qtags.forEach(b => b.classList.remove('active'));
+    if (wasActive) {
+      input.value = '';
+      apply('');
+    } else {
+      btn.classList.add('active');
+      input.value = kw;
+      apply(kw);
+    }
+  }));
+  apply('');
+})();
+</script>
+<script src="editorial.js?v=20261215-ed" defer></script>
+</body>
+</html>

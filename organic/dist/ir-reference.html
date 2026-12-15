@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>红外光谱（IR）全谱速查与解谱指南 · 有机化学知识库</title>
+<meta name="description" content="有机化学红外光谱（IR）完整官能团吸收表、诱导/共轭/环张力/氢键/场效应位移机制及五步实战看图指南。">
+<link rel="stylesheet" href="style.css?v=20261215-ed">
+<link rel="stylesheet" href="content.css">
+<link rel="stylesheet" href="org26.css">
+<link rel="stylesheet" href="spec-ref.css?v=20261215-spec">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#131210">
+<link rel="stylesheet" href="editorial.css?v=20261215-ed">
+</head>
+<body>
+<header class="topbar">
+<a class="brand" href="index.html"><span class="mark">C</span><span>有机化学知识库</span></a>
+<label class="search"><span>⌕</span><input id="global-search" placeholder="搜索笔记、中文名或英文名…" aria-label="搜索知识库"><kbd>⌘ K</kbd></label>
+<button id="theme" class="icon-button" title="切换明暗主题">◐</button>
+</header>
+<aside class="sidebar"><nav>
+<p class="nav-label">知识库</p>
+<a href="index.html"><span>◫</span>课程笔记</a>
+<a href="terms.html"><span>Aa</span>双语词条库</a>
+<p class="nav-label">波谱速查手册</p>
+<a class="active" href="ir-reference.html"><span>IR</span>红外光谱（IR）全表与解谱</a>
+<a href="hnmr-reference.html"><span>¹H</span>氢谱（¹H NMR）全表与裂分</a>
+<a href="cnmr-reference.html"><span>¹³C</span>碳谱（¹³C NMR）全表与解析</a>
+<p class="nav-label">有机化学 I</p>
+<a href="lesson-01.html"><span>01</span>介绍与回顾</a>
+<a href="lesson-02.html"><span>02</span>酸碱与分子轨道</a>
+<a href="lesson-03.html"><span>03</span>酸碱理论</a>
+<a href="lesson-04.html"><span>04</span>烷烃与系统命名</a>
+<a href="lesson-05.html"><span>05</span>异构、构象与反应</a>
+<a href="lesson-06.html"><span>06</span>自由基、热力学与动力学</a>
+<a href="lesson-07.html"><span>07</span>反应选择性与活性中间体</a>
+<a href="lesson-08.html"><span>08</span>手性、对映体与 R/S 构型</a>
+<a href="lesson-09.html"><span>09</span>Fischer 投影式与光学活性</a>
+<a href="lesson-10.html"><span>10</span>卤代烷与 SN2 亲核取代</a>
+<a href="lesson-11.html"><span>11</span>SN2底物效应、SN1与重排</a>
+<a href="lesson-12.html"><span>12</span>E1/E2消除与取代竞争</a>
+<a href="lesson-13.html"><span>13</span>卤代烷反应、有机金属与烯丙位溴化</a>
+<a href="lesson-14.html"><span>14</span>烯烃的结构与性质</a>
+<a href="lesson-15.html"><span>15</span>烯烃的稳定性与制备</a>
+<a href="lesson-16.html"><span>16</span>烯烃加成Ⅰ：HX 加成与水合</a>
+<a href="lesson-17.html"><span>17</span>烯烃加成Ⅱ：硼氢化、卤化与卤代醇</a>
+<a href="lesson-18.html"><span>18</span>烯烃反应Ⅲ：催化加氢、卡宾与氧化加成</a>
+<a href="lesson-19.html"><span>19</span>烯烃反应Ⅳ：氧化断裂、聚合与复分解</a>
+<a href="lesson-20.html"><span>20</span>炔烃Ⅰ：结构、酸性与制备</a>
+<a href="lesson-22.html"><span>22</span>醇Ⅰ：命名、结构与酸性</a>
+<a href="lesson-23.html"><span>23</span>醇Ⅱ：合成、羰基还原与硫醇</a>
+<a href="lesson-24.html"><span>24</span>醇Ⅲ：氧化、磺酸酯与卤代转化</a>
+<a href="lesson-25.html"><span>25</span>醇Ⅳ：脱水、重排、酯化与成醚</a>
+<a href="lesson-26.html"><span>26</span>红外光谱与质谱</a>
+<a href="lesson-27.html"><span>27</span>核磁共振Ⅰ：化学位移、积分与裂分</a>
+<a href="lesson-28.html"><span>28</span>核磁共振Ⅱ：耦合常数、复杂裂分与解谱</a>
+<a href="substitution-elimination.html"><span>◆</span>SN1/SN2/E1/E2 总结</a>
+<a href="resonance.html"><span>↔</span>共振专题</a>
+</nav><div class="privacy"><span>●</span><div><b>私人知识库</b><small>仅所有者可访问</small></div></div></aside>
+<main class="workspace">
+<article class="lesson-article">
+<a class="back" href="index.html">← 返回有机化学课程目录</a>
+<header class="spec-hero">
+  <p class="eyebrow">SPECTROSCOPY HANDBOOK · INFRARED (IR)</p>
+  <h1>红外光谱（IR）全谱速查与解谱指南</h1>
+  <p class="lede">收录 65+ 细分官能团波数区间（对标 Pretsch / Silverstein 实验室手册），系统拆解诱导、共轭、环张力、氢键、场效应与费米共振对峰位的定量影响，并附五步实战看图法。</p>
+  <div class="spec-meta-row">
+    <span class="spec-chip">4000 – 400 cm⁻¹ 全域覆盖</span>
+    <span class="spec-chip">20+ 羰基细分</span>
+    <span class="spec-chip">烯/芳 oop 取代模式</span>
+    <span class="spec-chip">支持输入数字或关键词即时过滤</span>
+  </div>
+</header>
+
+<nav class="spec-jump" aria-label="本页快速跳转">
+  <a href="#ir-table">1. 全官能团吸收总表</a>
+  <a href="#ir-factors">2. 周边基团位移六大要素</a>
+  <a href="#ir-reading">3. 简要看图与五步解谱法</a>
+  <a href="#ir-pitfalls">4. 经典易错与鉴别对照</a>
+</nav>
+
+<div class="spec-filter-bar">
+  <input id="spec-filter" class="spec-filter-input" type="search" placeholder="输入波数（如 1715、1745、2250）或关键词（如 酯、酰胺、氢键、反式、对位）即时筛选…" aria-label="筛选红外光谱表">
+  <div class="spec-quick-tags">
+    <button type="button" class="spec-qtag" data-kw="C=O">羰基</button>
+    <button type="button" class="spec-qtag" data-kw="O–H">O–H</button>
+    <button type="button" class="spec-qtag" data-kw="N–H">N–H</button>
+    <button type="button" class="spec-qtag" data-kw="C≡">三键</button>
+    <button type="button" class="spec-qtag" data-kw="oop">烯/芳取代</button>
+    <button type="button" class="spec-qtag" data-kw="S=O">含硫</button>
+  </div>
+  <span id="spec-count" class="spec-count"></span>
+</div>
+
+<section id="ir-table">
+  <p class="section-kicker">IR.1 · COMPREHENSIVE ABSORPTION TABLE</p>
+  <h2>全官能团红外特征吸收总表（4000 – 400 cm⁻¹）</h2>
+  <p>波数条左侧对应高波数 4000 cm⁻¹，右侧对应低波数 400 cm⁻¹，与标准红外谱图横坐标方向完全一致。强度缩写：<code>vs</code> 极强、<code>s</code> 强、<code>m</code> 中、<code>w</code> 弱、<code>br</code> 宽峰。</p>
+  <div class="spec-table-wrap">
+    <table class="spec-table">
+      <thead>
+        <tr>
+          <th>官能团与振动模式</th>
+          <th>波数 / cm⁻¹</th>
+          <th>谱图位置</th>
+          <th>强度/峰形</th>
+          <th>结构归属与鉴别要点</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="spec-group-row"><td colspan="5">一、X–H 伸缩振动区（3700 – 2500 cm⁻¹）</td></tr><tr data-min="3580" data-max="3650"><td><strong>醇 / 酚 O–H（游离单体）</strong><br><small style="color:var(--muted)">O–H 伸缩</small></td><td class="val-mono">3650 – 3580</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:9.7%;width:2.2%"></span></div></td><td><span class="tag-m">尖锐 m</span></td><td>仅在稀非极性溶液（如 CCl₄）或位阻极大叔醇中出现</td></tr><tr data-min="3200" data-max="3550"><td><strong>醇 / 酚 O–H（分子间氢键）</strong><br><small style="color:var(--muted)">O–H 伸缩</small></td><td class="val-mono">3550 – 3200</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:12.5%;width:9.7%"></span></div></td><td><span class="tag-s">宽强 s, br</span></td><td>液膜/浓溶液典型圆滑宽峰；稀释后向高频移动并变尖</td></tr><tr data-min="2400" data-max="3200"><td><strong>分子内螯合氢键 O–H</strong><br><small style="color:var(--muted)">O–H 伸缩</small></td><td class="val-mono">3200 – 2400</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:22.2%;width:22.2%"></span></div></td><td><span class="tag-m">极宽 m–w</span></td><td>水杨醛、邻羟基苯乙酮、β-二酮烯醇；稀释峰位不变</td></tr><tr data-min="2500" data-max="3300"><td><strong>羧酸二聚体 O–H</strong><br><small style="color:var(--muted)">O–H 伸缩</small></td><td class="val-mono">3300 – 2500</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:19.4%;width:22.2%"></span></div></td><td><span class="tag-s">超宽 s, vbr</span></td><td>横跨 C–H 区呈“胡须状”宽带，常在 2700–2500 见费米共振小肩峰</td></tr><tr data-min="3300" data-max="3500"><td><strong>伯胺 R–NH₂ / 伯酰胺 –CONH₂</strong><br><small style="color:var(--muted)">N–H 不对称/对称伸缩</small></td><td class="val-mono">3500 – 3300</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:13.9%;width:5.6%"></span></div></td><td><span class="tag-m">双峰 m</span></td><td>两个尖峰相距约 60–90 cm⁻¹；伯酰胺缔合后降到 ~3350 / 3180</td></tr><tr data-min="3250" data-max="3450"><td><strong>仲胺 R₂NH / 仲酰胺 –CONHR</strong><br><small style="color:var(--muted)">N–H 伸缩</small></td><td class="val-mono">3450 – 3250</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:15.3%;width:5.6%"></span></div></td><td><span class="tag-m">单峰 m–w</span></td><td>仅有一条 N–H 伸缩峰；叔胺 R₃N 此区完全无峰</td></tr><tr data-min="2200" data-max="3200"><td><strong>胺盐 / 氨基酸 R–NH₃⁺</strong><br><small style="color:var(--muted)">N⁺–H 伸缩</small></td><td class="val-mono">3200 – 2200</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:22.2%;width:27.8%"></span></div></td><td><span class="tag-s">宽带多峰 s</span></td><td>强氢键展宽，常在 2700–2250 出现典型“铵带”组合峰</td></tr><tr data-min="3260" data-max="3330"><td><strong>端炔 R–C≡C–H</strong><br><small style="color:var(--muted)">sp C–H 伸缩</small></td><td class="val-mono">3330 – 3260</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:18.6%;width:2.2%"></span></div></td><td><span class="tag-s">尖强 s</span></td><td>极尖锐，与宽的 O–H / N–H 极易区分；内炔无此峰</td></tr><tr data-min="3010" data-max="3100"><td><strong>烯烃 =C–H / 环丙烷 C–H</strong><br><small style="color:var(--muted)">sp² / 高 s 成分 C–H</small></td><td class="val-mono">3100 – 3010</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:25.0%;width:2.5%"></span></div></td><td><span class="tag-m">m–w</span></td><td>位于 3000 cm⁻¹ 左侧！环丙烷因键角张力 C–H 也高达 ~3080</td></tr><tr data-min="3010" data-max="3080"><td><strong>芳香环 Ar–H</strong><br><small style="color:var(--muted)">芳环 C–H 伸缩</small></td><td class="val-mono">3080 – 3010</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:25.6%;width:2.2%"></span></div></td><td><span class="tag-m">多小峰 m–w</span></td><td>位于 3000 cm⁻¹ 左侧，常被强脂肪 C–H 掩盖需放大细看</td></tr><tr data-min="2870" data-max="2960"><td><strong>烷烃甲基 –CH₃</strong><br><small style="color:var(--muted)">sp³ C–H 不对称/对称</small></td><td class="val-mono">2960 & 2870</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:28.9%;width:2.5%"></span></div></td><td><span class="tag-s">s–m</span></td><td>位于 3000 cm⁻¹ 右侧；不对称伸缩始终高于对称伸缩 ~90 cm⁻¹</td></tr><tr data-min="2850" data-max="2925"><td><strong>烷烃亚甲基 –CH₂–</strong><br><small style="color:var(--muted)">sp³ C–H 不对称/对称</small></td><td class="val-mono">2925 & 2850</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:29.9%;width:2.2%"></span></div></td><td><span class="tag-s">s</span></td><td>长链脂肪烃中最强的 C–H 双峰</td></tr><tr data-min="2800" data-max="2850"><td><strong>甲氧基 O–CH₃ / N–CH₃</strong><br><small style="color:var(--muted)">杂原子 α-C–H 伸缩</small></td><td class="val-mono">2850 – 2800</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:31.9%;width:2.2%"></span></div></td><td><span class="tag-m">m</span></td><td>氧/氮孤对电子向 C–H σ* 超共轭削弱 C–H 键，移向低频（Bohlmann 带）</td></tr><tr data-min="2695" data-max="2830"><td><strong>醛基 –CHO</strong><br><small style="color:var(--muted)">醛 C–H 费米双峰</small></td><td class="val-mono">2830 – 2695</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:32.5%;width:3.8%"></span></div></td><td><span class="tag-m">双峰 m–w</span></td><td>典型 ~2820 与 ~2720 cm⁻¹ 双峰（基频与弯曲倍频费米共振），极佳醛基佐证</td></tr><tr data-min="2540" data-max="2600"><td><strong>硫醇 R–SH</strong><br><small style="color:var(--muted)">S–H 伸缩</small></td><td class="val-mono">2600 – 2540</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:38.9%;width:2.2%"></span></div></td><td><span class="tag-w">弱 w</span></td><td>虽弱但处于空白区，不易被其他峰掩盖</td></tr><tr data-min="2100" data-max="2440"><td><strong>磷烷 P–H / 硅烷 Si–H</strong><br><small style="color:var(--muted)">P–H / Si–H 伸缩</small></td><td class="val-mono">2440 – 2100</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:43.3%;width:9.4%"></span></div></td><td><span class="tag-m">尖 m–s</span></td><td>P–H 约 2440–2275；Si–H 约 2250–2100（尖强，受 Si 取代基电负性影响大）</td></tr><tr class="spec-group-row"><td colspan="5">二、三键与累积双键区（2300 – 1900 cm⁻¹，几乎无干扰空白区）</td></tr><tr data-min="2190" data-max="2260"><td><strong>内炔 R–C≡C–R'</strong><br><small style="color:var(--muted)">C≡C 伸缩</small></td><td class="val-mono">2260 – 2190</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:48.3%;width:2.2%"></span></div></td><td><span class="tag-w">弱或无 w</span></td><td>完全对称内炔偶极矩变化为零，IR 非活性（需靠拉曼或碳谱）</td></tr><tr data-min="2100" data-max="2140"><td><strong>端炔 R–C≡C–H</strong><br><small style="color:var(--muted)">C≡C 伸缩</small></td><td class="val-mono">2140 – 2100</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:51.7%;width:2.2%"></span></div></td><td><span class="tag-m">尖 m–w</span></td><td>配 3300 cm⁻¹ 尖强 ≡C–H 双重锁定端炔</td></tr><tr data-min="2240" data-max="2260"><td><strong>脂肪腈 R–C≡N</strong><br><small style="color:var(--muted)">C≡N 伸缩</small></td><td class="val-mono">2260 – 2240</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:48.3%;width:2.2%"></span></div></td><td><span class="tag-m">尖 m–s</span></td><td>比 C≡C 偶极大得多，峰更尖强</td></tr><tr data-min="2215" data-max="2240"><td><strong>共轭 / 芳香腈 Ar–C≡N</strong><br><small style="color:var(--muted)">C≡N 伸缩</small></td><td class="val-mono">2240 – 2215</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:48.9%;width:2.2%"></span></div></td><td><span class="tag-s">尖 s</span></td><td>共轭降频 20–30 cm⁻¹ 且显著增强</td></tr><tr data-min="2240" data-max="2275"><td><strong>异氰酸酯 –N=C=O</strong><br><small style="color:var(--muted)">不对称伸缩</small></td><td class="val-mono">2275 – 2240</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:47.9%;width:2.2%"></span></div></td><td><span class="tag-s">极强 vs</span></td><td>强特征宽峰，常用于聚氨酯监测</td></tr><tr data-min="2110" data-max="2165"><td><strong>叠氮化物 R–N₃</strong><br><small style="color:var(--muted)">N₃ 不对称伸缩</small></td><td class="val-mono">2165 – 2110</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:51.0%;width:2.2%"></span></div></td><td><span class="tag-s">极强 vs</span></td><td>叠氮点击化学最灵敏的监测窗口</td></tr><tr data-min="2130" data-max="2155"><td><strong>碳二亚胺 –N=C=N–</strong><br><small style="color:var(--muted)">不对称伸缩</small></td><td class="val-mono">2155 – 2130</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:51.2%;width:2.2%"></span></div></td><td><span class="tag-s">极强 vs</span></td><td>如 DCC / EDC</td></tr><tr data-min="1990" data-max="2140"><td><strong>异硫氰酸酯 –N=C=S</strong><br><small style="color:var(--muted)">不对称伸缩</small></td><td class="val-mono">2140 – 1990</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:51.7%;width:4.2%"></span></div></td><td><span class="tag-s">宽强 s</span></td><td>常呈双峰或宽峰</td></tr><tr data-min="2040" data-max="2155"><td><strong>烯酮 R₂C=C=O / 重氮 C=N₂</strong><br><small style="color:var(--muted)">累积不对称伸缩</small></td><td class="val-mono">2155 – 2040</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:51.2%;width:3.2%"></span></div></td><td><span class="tag-s">强 s</span></td><td>烯酮 ~2150；重氮酮/酯 ~2100–2050</td></tr><tr data-min="1920" data-max="1980"><td><strong>丙二烯 R₂C=C=CR₂</strong><br><small style="color:var(--muted)">C=C=C 不对称伸缩</small></td><td class="val-mono">1980 – 1920</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:56.1%;width:2.2%"></span></div></td><td><span class="tag-m">m–s</span></td><td>极少与他峰重叠的特征累积双键峰</td></tr><tr data-min="1700" data-max="2120"><td><strong>金属羰基 M–C≡O</strong><br><small style="color:var(--muted)">端基 / 桥基 CO</small></td><td class="val-mono">2120 – 1700</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:52.2%;width:11.7%"></span></div></td><td><span class="tag-s">极强 vs</span></td><td>端基 2120–1850；μ₂/μ₃ 桥基 1850–1700；金属富电子反馈 π 越强波数越低</td></tr><tr class="spec-group-row"><td colspan="5">三、羰基 C=O 精细分区（1870 – 1540 cm⁻¹，结构解析核心战场）</td></tr><tr data-min="1830" data-max="1870"><td><strong>酰氟 R–COF</strong><br><small style="color:var(--muted)">C=O 伸缩</small></td><td class="val-mono">1870 – 1830</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:59.2%;width:2.2%"></span></div></td><td><span class="tag-s">极强 vs</span></td><td>氟极强 −I 效应将 C=O 拉至最高频</td></tr><tr data-min="1775" data-max="1870"><td><strong>五元环酸酐（如琥珀酸酐）</strong><br><small style="color:var(--muted)">对称 / 不对称双峰</small></td><td class="val-mono">1870–1845 & 1800–1775</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:59.2%;width:2.6%"></span></div></td><td><span class="tag-s">双强峰 s</span></td><td>环张力叠加机械耦合，双峰间距 ~60–70 cm⁻¹，低频峰通常更强</td></tr><tr data-min="1740" data-max="1830"><td><strong>开链酸酐 RCO–O–COR</strong><br><small style="color:var(--muted)">对称 / 不对称双峰</small></td><td class="val-mono">1830–1800 & 1775–1740</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:60.3%;width:2.5%"></span></div></td><td><span class="tag-s">双强峰 s</span></td><td>高频峰通常略强于低频峰；共轭双峰各降 ~20 cm⁻¹</td></tr><tr data-min="1815" data-max="1840"><td><strong>β-内酯（四元环酯）</strong><br><small style="color:var(--muted)">C=O 伸缩</small></td><td class="val-mono">1840 – 1815</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:60.0%;width:2.2%"></span></div></td><td><span class="tag-s">极强 vs</span></td><td>四元环巨大角张力使酯羰基飙升 ~90 cm⁻¹</td></tr><tr data-min="1790" data-max="1815"><td><strong>脂肪酰氯 R–COCl</strong><br><small style="color:var(--muted)">C=O 伸缩</small></td><td class="val-mono">1815 – 1790</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:60.7%;width:2.2%"></span></div></td><td><span class="tag-s">极强 vs</span></td><td>Cl 强 −I 远大于弱 +M（3p–2p 重叠差）</td></tr><tr data-min="1765" data-max="1785"><td><strong>芳香 / 共轭酰氯 Ar–COCl</strong><br><small style="color:var(--muted)">C=O 伸缩</small></td><td class="val-mono">1785 – 1765</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:61.5%;width:2.2%"></span></div></td><td><span class="tag-s">极强 vs</span></td><td>常在 ~1735 附带费米共振弱肩峰</td></tr><tr data-min="1780" data-max="1820"><td><strong>环丙酮 / 环丁酮</strong><br><small style="color:var(--muted)">C=O 伸缩</small></td><td class="val-mono">1815 / 1785</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:60.6%;width:2.2%"></span></div></td><td><span class="tag-s">极强 vs</span></td><td>每缩减一个环碳约抬升 +30~35 cm⁻¹</td></tr><tr data-min="1765" data-max="1780"><td><strong>γ-内酯（五元环酯）</strong><br><small style="color:var(--muted)">C=O 伸缩</small></td><td class="val-mono">1780 – 1765</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:61.7%;width:2.2%"></span></div></td><td><span class="tag-s">极强 vs</span></td><td>比开链酯高 ~35 cm⁻¹</td></tr><tr data-min="1755" data-max="1775"><td><strong>酚酯 / 乙烯基酯 RCOOAr</strong><br><small style="color:var(--muted)">C=O 伸缩</small></td><td class="val-mono">1775 – 1755</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:61.8%;width:2.2%"></span></div></td><td><span class="tag-s">极强 vs</span></td><td>氧孤对电子被芳环/双键分流，削弱对 C=O 的 +M 共轭 → 蓝移 +25–35 cm⁻¹！</td></tr><tr data-min="1740" data-max="1760"><td><strong>碳酸酯 RO–CO–OR</strong><br><small style="color:var(--muted)">C=O 伸缩</small></td><td class="val-mono">1760 – 1740</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:62.2%;width:2.2%"></span></div></td><td><span class="tag-s">极强 vs</span></td><td>两个烷氧基 −I 叠加略高于普通酯</td></tr><tr data-min="1735" data-max="1750"><td><strong>饱和脂肪酯 / δ-内酯（六元）</strong><br><small style="color:var(--muted)">C=O 伸缩</small></td><td class="val-mono">1750 – 1735</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:62.5%;width:2.2%"></span></div></td><td><span class="tag-s">极强 vs</span></td><td>配指纹区 1300–1050 两条强 C–O 伸缩带锁定酯类</td></tr><tr data-min="1740" data-max="1750"><td><strong>环戊酮（五元环酮）</strong><br><small style="color:var(--muted)">C=O 伸缩</small></td><td class="val-mono">1750 – 1740</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:62.5%;width:2.2%"></span></div></td><td><span class="tag-s">极强 vs</span></td><td>极易与开链酯混淆，需查 1300–1050 有无强 C–O 区分！</td></tr><tr data-min="1730" data-max="1765"><td><strong>β-内酰胺（四元环，如青霉素）</strong><br><small style="color:var(--muted)">C=O 伸缩</small></td><td class="val-mono">1765 – 1730</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:62.1%;width:2.2%"></span></div></td><td><span class="tag-s">极强 vs</span></td><td>四元环张力与扭曲抑制酰胺共振，比普通酰胺高近 +100 cm⁻¹</td></tr><tr data-min="1720" data-max="1740"><td><strong>饱和脂肪醛 R–CHO</strong><br><small style="color:var(--muted)">C=O 伸缩</small></td><td class="val-mono">1740 – 1720</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:62.8%;width:2.2%"></span></div></td><td><span class="tag-s">极强 vs</span></td><td>比饱和酮高 ~10 cm⁻¹（氢无给电子烷基诱导）；配 2820/2720 双峰</td></tr><tr data-min="1715" data-max="1730"><td><strong>α,β-不饱和 / 芳香酯</strong><br><small style="color:var(--muted)">C=O 伸缩</small></td><td class="val-mono">1730 – 1715</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:63.1%;width:2.2%"></span></div></td><td><span class="tag-s">极强 vs</span></td><td>共轭降频 ~20 cm⁻¹，与饱和酮重叠需靠 C–O 峰分辨</td></tr><tr data-min="1705" data-max="1725"><td><strong>饱和脂肪酮 / 环己酮</strong><br><small style="color:var(--muted)">C=O 伸缩</small></td><td class="val-mono">1725 – 1705</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:63.2%;width:2.2%"></span></div></td><td><span class="tag-s">极强 vs</span></td><td>经典基准点 ~1715 cm⁻¹；α-卤代可升高 +15~25 cm⁻¹</td></tr><tr data-min="1700" data-max="1725"><td><strong>饱和羧酸（二聚体）</strong><br><small style="color:var(--muted)">C=O 伸缩</small></td><td class="val-mono">1725 – 1700</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:63.2%;width:2.2%"></span></div></td><td><span class="tag-s">极强宽 vs</span></td><td>稀气相单体高达 ~1760；固态/液态二聚体氢键降至 ~1710；共轭降至 ~1690</td></tr><tr data-min="1690" data-max="1740"><td><strong>氨基甲酸酯 –OCONH– / 酰亚胺</strong><br><small style="color:var(--muted)">C=O 伸缩</small></td><td class="val-mono">1740 – 1690</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:62.8%;width:2.2%"></span></div></td><td><span class="tag-s">强 s</span></td><td>酰亚胺常呈 1770 & 1710 双峰（类似酸酐但波数低 ~50）</td></tr><tr data-min="1685" data-max="1710"><td><strong>α,β-不饱和 / 芳香醛</strong><br><small style="color:var(--muted)">C=O 伸缩</small></td><td class="val-mono">1710 – 1685</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:63.6%;width:2.2%"></span></div></td><td><span class="tag-s">极强 vs</span></td><td>如苯甲醛 ~1700 cm⁻¹</td></tr><tr data-min="1665" data-max="1695"><td><strong>α,β-不饱和 / 芳香酮</strong><br><small style="color:var(--muted)">C=O 伸缩</small></td><td class="val-mono">1695 – 1665</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:64.0%;width:2.2%"></span></div></td><td><span class="tag-s">极强 vs</span></td><td>苯乙酮 ~1685；二苯甲酮 ~1660；醌类 1690–1660</td></tr><tr data-min="1685" data-max="1705"><td><strong>γ-内酰胺（五元环酰胺）</strong><br><small style="color:var(--muted)">C=O 伸缩</small></td><td class="val-mono">1705 – 1685</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:63.7%;width:2.2%"></span></div></td><td><span class="tag-s">极强 vs</span></td><td>环张力高于开链酰胺</td></tr><tr data-min="1630" data-max="1690"><td><strong>酰胺（酰胺Ⅰ带）</strong><br><small style="color:var(--muted)">C=O 伸缩</small></td><td class="val-mono">1690 – 1630</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:64.2%;width:2.2%"></span></div></td><td><span class="tag-s">极强 vs</span></td><td>N 的强 +M 共振使 C=O 显著单键化；伯/仲酰胺在 1640–1515 另有酰胺Ⅱ带（N–H 弯曲）</td></tr><tr data-min="1580" data-max="1640"><td><strong>β-二酮烯醇式（螯合）</strong><br><small style="color:var(--muted)">共轭氢键 C=O</small></td><td class="val-mono">1640 – 1580</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:65.6%;width:2.2%"></span></div></td><td><span class="tag-s">宽强 s</span></td><td>强分子内氢键 + 共轭协同，波数异常低</td></tr><tr data-min="1300" data-max="1610"><td><strong>羧酸盐 R–COO⁻</strong><br><small style="color:var(--muted)">不对称 / 对称伸缩</small></td><td class="val-mono">1610–1550 & 1420–1300</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:66.4%;width:8.6%"></span></div></td><td><span class="tag-s">双强峰 s</span></td><td>C–O 键级均等为 1.5，不再出现 ~1710 游离羰基峰</td></tr><tr class="spec-group-row"><td colspan="5">四、双键、芳环骨架与含氮基团区（1680 – 1300 cm⁻¹）</td></tr><tr data-min="1630" data-max="1680"><td><strong>孤立烯烃 C=C</strong><br><small style="color:var(--muted)">C=C 伸缩</small></td><td class="val-mono">1680 – 1630</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:64.4%;width:2.2%"></span></div></td><td><span class="tag-m">m–w</span></td><td>取代越多越对称峰越弱；反式对称烯几乎无吸收；顺式/端烯明显</td></tr><tr data-min="1595" data-max="1650"><td><strong>共轭烯烃 C=C–C=C / C=C–C=O</strong><br><small style="color:var(--muted)">C=C 伸缩</small></td><td class="val-mono">1650 – 1595</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:65.3%;width:2.2%"></span></div></td><td><span class="tag-m">m–s</span></td><td>共轭红移 ~25 cm⁻¹ 且强度显著增强</td></tr><tr data-min="1620" data-max="1690"><td><strong>亚胺 / 肟 / 腙 C=N</strong><br><small style="color:var(--muted)">C=N 伸缩</small></td><td class="val-mono">1690 – 1620</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:64.2%;width:2.2%"></span></div></td><td><span class="tag-m">m–s</span></td><td>强度一般强于 C=C、弱于 C=O</td></tr><tr data-min="1450" data-max="1600"><td><strong>苯环骨架振动</strong><br><small style="color:var(--muted)">芳环 C=C 四带</small></td><td class="val-mono">1600, 1580, 1500, 1450</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:66.7%;width:4.2%"></span></div></td><td><span class="tag-m">尖 m–s</span></td><td>1600 与 1500 cm⁻¹ 是一对最可靠的芳环身份标志</td></tr><tr data-min="1350" data-max="1565"><td><strong>脂肪硝基 R–NO₂</strong><br><small style="color:var(--muted)">不对称 / 对称伸缩</small></td><td class="val-mono">1565–1545 & 1385–1350</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:67.6%;width:6.0%"></span></div></td><td><span class="tag-s">双强峰 vs</span></td><td>两条极强锐峰，极易辨认</td></tr><tr data-min="1325" data-max="1535"><td><strong>芳香 / 共轭硝基 Ar–NO₂</strong><br><small style="color:var(--muted)">不对称 / 对称伸缩</small></td><td class="val-mono">1535–1505 & 1360–1325</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:68.5%;width:5.8%"></span></div></td><td><span class="tag-s">双强峰 vs</span></td><td>共轭使双峰各降低 ~25–30 cm⁻¹</td></tr><tr data-min="1375" data-max="1465"><td><strong>CH₂ 剪式 / CH₃ 弯曲</strong><br><small style="color:var(--muted)">C–H 面内弯曲</small></td><td class="val-mono">1465 & 1375</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:70.4%;width:2.5%"></span></div></td><td><span class="tag-m">m</span></td><td>1375 为甲基伞式弯曲；异丙基/叔丁基在 1385 & 1365 裂分为特征双峰（叔丁基低频峰更强）</td></tr><tr class="spec-group-row"><td colspan="5">五、指纹区：C–O / C–N / S=O / P=O / 卤素与烯·芳取代模式（1400 – 400 cm⁻¹）</td></tr><tr data-min="1000" data-max="1400"><td><strong>C–F 伸缩</strong><br><small style="color:var(--muted)">C–F 伸缩</small></td><td class="val-mono">1400 – 1000</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:72.2%;width:11.1%"></span></div></td><td><span class="tag-s">极强 vs</span></td><td>多氟代（–CF₃）出现多条极强带</td></tr><tr data-min="1165" data-max="1375"><td><strong>磺酸酯 / 磺酰胺 –SO₂–</strong><br><small style="color:var(--muted)">S=O 不对称 / 对称</small></td><td class="val-mono">1375–1335 & 1195–1165</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:72.9%;width:5.8%"></span></div></td><td><span class="tag-s">双极强 vs</span></td><td>双峰间距约 170–190 cm⁻¹</td></tr><tr data-min="1120" data-max="1350"><td><strong>砜 R₂SO₂</strong><br><small style="color:var(--muted)">S=O 不对称 / 对称</small></td><td class="val-mono">1350–1300 & 1160–1120</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:73.6%;width:6.4%"></span></div></td><td><span class="tag-s">双强 vs</span></td><td>比磺酸酯略低 ~25 cm⁻¹</td></tr><tr data-min="1030" data-max="1070"><td><strong>亚砜 R₂S=O</strong><br><small style="color:var(--muted)">S=O 伸缩</small></td><td class="val-mono">1070 – 1030</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:81.4%;width:2.2%"></span></div></td><td><span class="tag-s">强 s</span></td><td>如 DMSO ~1055 cm⁻¹</td></tr><tr data-min="970" data-max="1300"><td><strong>磷酰基 P=O / P–O–C</strong><br><small style="color:var(--muted)">P=O / P–O 伸缩</small></td><td class="val-mono">1300–1150 & 1050–970</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:75.0%;width:9.2%"></span></div></td><td><span class="tag-s">极强 vs</span></td><td>磷酸酯 P=O 约 1280–1250；氧化膦约 1190–1150</td></tr><tr data-min="1000" data-max="1260"><td><strong>硅氧烷 Si–O–Si / Si–CH₃</strong><br><small style="color:var(--muted)">Si–O / CH₃ 摇摆</small></td><td class="val-mono">1100–1000 & 1260</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:76.1%;width:7.2%"></span></div></td><td><span class="tag-s">极强/尖 vs</span></td><td>1260 cm⁻¹ 极尖峰是硅油/TMS 基团的典型指纹</td></tr><tr data-min="1200" data-max="1275"><td><strong>酚 / 芳醚 / 乙烯基醚 C–O</strong><br><small style="color:var(--muted)">sp² C–O 伸缩</small></td><td class="val-mono">1275 – 1200</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:75.7%;width:2.2%"></span></div></td><td><span class="tag-s">强 s</span></td><td>p–π 共轭增强 C–O 键，高于饱和醇醚 ~100–150 cm⁻¹</td></tr><tr data-min="1050" data-max="1300"><td><strong>酯 C–O（双带）</strong><br><small style="color:var(--muted)">酰氧 / 烷氧 C–O</small></td><td class="val-mono">1300–1150 & 1150–1050</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:75.0%;width:6.9%"></span></div></td><td><span class="tag-s">强 s</span></td><td>高频带（O=C–O）常极强，是区分酯与酮/环戊酮的铁证</td></tr><tr data-min="1040" data-max="1160"><td><strong>醇 C–O（1° / 2° / 3°）</strong><br><small style="color:var(--muted)">C–O 伸缩</small></td><td class="val-mono">1050 / 1100 / 1150</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:78.9%;width:3.3%"></span></div></td><td><span class="tag-s">强 s</span></td><td>随 α-碳支化增多向高频阶梯上升</td></tr><tr data-min="1060" data-max="1150"><td><strong>脂肪醚 C–O–C</strong><br><small style="color:var(--muted)">不对称伸缩</small></td><td class="val-mono">1150 – 1060</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:79.2%;width:2.5%"></span></div></td><td><span class="tag-s">强 s</span></td><td>环氧化物另在 ~1250 与 950–810 见环呼吸峰</td></tr><tr data-min="1020" data-max="1360"><td><strong>胺 C–N（脂肪 vs 芳香）</strong><br><small style="color:var(--muted)">C–N 伸缩</small></td><td class="val-mono">1250–1020 / 1360–1250</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:73.3%;width:9.4%"></span></div></td><td><span class="tag-m">m–s</span></td><td>芳胺因 p–π 共轭移向高频 ~1300 cm⁻¹</td></tr><tr data-min="905" data-max="995"><td><strong>烯烃 =C–H 面外弯曲（单取代 RCH=CH₂）</strong><br><small style="color:var(--muted)">=C–H oop</small></td><td class="val-mono">995–985 & 915–905</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:83.5%;width:2.5%"></span></div></td><td><span class="tag-s">双强峰 s</span></td><td>两条尖强峰，极可靠锁定端乙烯基</td></tr><tr data-min="960" data-max="980"><td><strong>烯烃 =C–H 面外弯曲（反式 trans）</strong><br><small style="color:var(--muted)">=C–H oop</small></td><td class="val-mono">980 – 960</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:83.9%;width:2.2%"></span></div></td><td><span class="tag-s">强 s</span></td><td>单条强峰，区分顺/反二取代烯烃最直接</td></tr><tr data-min="885" data-max="895"><td><strong>烯烃 =C–H 面外弯曲（偕二取代 R₂C=CH₂）</strong><br><small style="color:var(--muted)">=C–H oop</small></td><td class="val-mono">895 – 885</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:86.2%;width:2.2%"></span></div></td><td><span class="tag-s">强 s</span></td><td>单条强峰（配 ~1780 弱倍频）</td></tr><tr data-min="790" data-max="840"><td><strong>烯烃 =C–H 面外弯曲（三取代 R₂C=CHR）</strong><br><small style="color:var(--muted)">=C–H oop</small></td><td class="val-mono">840 – 790</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:87.8%;width:2.2%"></span></div></td><td><span class="tag-m">m–s</span></td><td>四取代烯无 =C–H 故无此峰</td></tr><tr data-min="665" data-max="730"><td><strong>烯烃 =C–H 面外弯曲（顺式 cis）</strong><br><small style="color:var(--muted)">=C–H oop</small></td><td class="val-mono">730 – 665</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:90.8%;width:2.2%"></span></div></td><td><span class="tag-m">m–s</span></td><td>位置比反式低约 250 cm⁻¹</td></tr><tr data-min="690" data-max="770"><td><strong>苯环单取代 Ar–R（5 个相邻 H）</strong><br><small style="color:var(--muted)">Ar–H oop</small></td><td class="val-mono">770–730 & 710–690</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:89.7%;width:2.2%"></span></div></td><td><span class="tag-s">双强峰 s</span></td><td>750 + 700 cm⁻¹ 经典双峰</td></tr><tr data-min="735" data-max="770"><td><strong>苯环邻位二取代 ortho（4 个相邻 H）</strong><br><small style="color:var(--muted)">Ar–H oop</small></td><td class="val-mono">770 – 735</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:89.7%;width:2.2%"></span></div></td><td><span class="tag-s">单强峰 s</span></td><td>仅 750 附近一条强峰（无 700 峰）</td></tr><tr data-min="680" data-max="900"><td><strong>苯环间位二取代 meta（3+1 H）</strong><br><small style="color:var(--muted)">Ar–H oop</small></td><td class="val-mono">900–860, 810–750, 710–680</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:86.1%;width:6.1%"></span></div></td><td><span class="tag-s">三峰 s–m</span></td><td>约 880 / 780 / 690 三组峰</td></tr><tr data-min="800" data-max="850"><td><strong>苯环对位二取代 para（2+2 H）</strong><br><small style="color:var(--muted)">Ar–H oop</small></td><td class="val-mono">850 – 800</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:87.5%;width:2.2%"></span></div></td><td><span class="tag-s">单强峰 s</span></td><td>820 附近干净的单强峰</td></tr><tr data-min="480" data-max="850"><td><strong>卤代烃 C–Cl / C–Br / C–I</strong><br><small style="color:var(--muted)">C–X 伸缩</small></td><td class="val-mono">850–550 / 690–515 / 600–480</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:87.5%;width:10.3%"></span></div></td><td><span class="tag-s">s–m</span></td><td>受质谱同位素峰验证更可靠；CHCl₃ 在 ~760 极强</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="ir-factors">
+  <p class="section-kicker">IR.2 · STRUCTURAL &amp; NEIGHBORING GROUP EFFECTS</p>
+  <h2>影响红外谱线位置的六大周边基团要素</h2>
+  <p>由胡克定律 ν̃ ∝ √(k / μ) 可知：任何<strong>增大键力常数 k（提高双键/三键成分、缩短键长）</strong>的因素都会使峰向<strong>高频（蓝移，左移）</strong>移动；反之削弱键级则向<strong>低频（红移，右移）</strong>移动。</p>
+  <div class="factor-grid">
+    <div class="factor-card">
+      <span class="factor-delta">−I 蓝移（↑） vs +M 红移（↓）</span>
+      <h3>1. 诱导效应与共轭效应的竞争（羰基排序核心）</h3>
+      <p>与羰基相连的杂原子 X 同时具有<strong>吸电子诱导（−I，缩短 C=O 键、升频）</strong>和<strong>孤对电子供电子共振（+M，增加 C⁺–O⁻ 单键成分、降频）</strong>：</p>
+      <p><strong>总排序：</strong>酰氟 (~1850) &gt; 酸酐 (~1815) &gt; 酰氯 (~1800，Cl 3p 轨道与 C 2p 重叠差，−I 完胜) &gt; 酚酯 (~1765) &gt; 酯 (~1740，O 电负性强，−I 略胜 +M) &gt; 醛 (~1725) &gt; 酮 (~1715) &gt; 羧酸二聚 (~1710) &gt; 酰胺 (~1660，N 电负性小、+M 完胜) &gt; 羧酸盐 (~1580)。</p>
+      <p><strong>π–π 共轭：</strong>C=C 或芳环与 C=O、C≡N、NO₂ 共轭时，电子离域降低键级，普遍<strong>红移 20 – 35 cm⁻¹</strong>（例：丙酮 1715 → 苯乙酮 1685 → 二苯甲酮 1660）。</p>
+    </div>
+    <div class="factor-card">
+      <span class="factor-delta">环每缩小一碳 Δν̃ ≈ +30 ~ +35 cm⁻¹</span>
+      <h3>2. 环张力效应（角张力与轨道重杂化）</h3>
+      <p>小环中环内 C–C–C 键角被压缩，迫使环内成键轨道增加 p 成分，从而把更多 <strong>s 成分挤向环外 C=O 键</strong>。s 成分越高，C=O 键越短越刚硬，波数大幅升高：</p>
+      <p><strong>环酮系列：</strong>环己酮 1715 → 环戊酮 1745 → 环丁酮 1785 → 环丙酮 1815 cm⁻¹。<br>
+      <strong>内酯系列：</strong>δ-六元内酯 1740 → γ-五元内酯 1775 → β-四元内酯 1830 cm⁻¹。<br>
+      <strong>内酰胺系列：</strong>δ-内酰胺 1650 → γ-内酰胺 1700 → β-内酰胺 1750 cm⁻¹。</p>
+    </div>
+    <div class="factor-card">
+      <span class="factor-delta">O–H 降 150–400 cm⁻¹ · C=O 降 20–50 cm⁻¹</span>
+      <h3>3. 氢键与分子内螯合效应</h3>
+      <p>氢键拉长并削弱 X–H 与 C=O 键，同时多种缔合长度叠加导致谱带<strong>显著红移并剧烈展宽</strong>。</p>
+      <p><strong>区分分子间 vs 分子内氢键：</strong>用非极性溶剂（如 CCl₄）逐步稀释样品——<strong>分子间氢键</strong>解离，3350 cm⁻¹ 宽峰逐渐减弱并在 3620 cm⁻¹ 长出游离尖峰；<strong>分子内螯合氢键</strong>（如水杨酸甲酯、邻硝基苯酚、β-二酮烯醇）不随稀释改变！</p>
+    </div>
+    <div class="factor-card">
+      <span class="factor-delta">e-卤素 +20 cm⁻¹ vs a-卤素 ~0 cm⁻¹</span>
+      <h3>4. 空间场效应（Field Effect）</h3>
+      <p>在 α-卤代酮中，当 C–X 键与 C=O 键处于<strong>近共平面顺式排布</strong>（如环己酮中的平伏键 e-Cl）时，两个负电端（δ⁻O 与 δ⁻Cl）在空间直接静电排斥，抑制 C⁺–O⁻ 极性共振式，使 ν(C=O) <strong>蓝移 +15 ~ +25 cm⁻¹</strong>；而直立键 a-Cl 与 C=O 几乎垂直，几乎不产生蓝移。</p>
+    </div>
+    <div class="factor-card">
+      <span class="factor-delta">双峰分裂 Δν̃ ≈ 50–100 cm⁻¹</span>
+      <h3>5. 振动偶合与费米共振（Fermi Resonance）</h3>
+      <p><strong>机械偶合：</strong>两个相同且相邻的振子发生同相/反相偶合，裂分为对称与不对称双峰（如酸酐 1820/1760、伯胺 NH₂ 3400/3320、硝基 NO₂ 1550/1370）。</p>
+      <p><strong>费米共振：</strong>当一个基频与另一振动的倍频/合频能量极接近且对称性相同时，二者相互排斥并借用强度，形成特征双峰——最经典即<strong>醛基 C–H（~2820 &amp; ~2720 cm⁻¹）</strong>与环戊酮 C=O 偶发双峰。</p>
+    </div>
+    <div class="factor-card">
+      <span class="factor-delta">气相 &gt; 非极性溶液 &gt; 液膜 / KBr 固相</span>
+      <h3>6. 物态与溶剂极性效应</h3>
+      <p>极性溶剂（如 CHCl₃、MeOH）通过偶极-偶极作用或氢键稳定 C⁺–O⁻ 极性态，使 C=O 比气相/己烷溶液低 15–30 cm⁻¹。查手册比对标准值时，务必注意测试介质（ATR 液膜/固相通常比稀 CCl₄ 溶液低 ~10–20 cm⁻¹）。</p>
+    </div>
+  </div>
+</section>
+
+<section id="ir-reading">
+  <p class="section-kicker">IR.3 · PRACTICAL SPECTRUM READING PROTOCOL</p>
+  <h2>红外光谱简要看图五步法</h2>
+  <ol class="guide-steps">
+    <li><strong>以 3000 cm⁻¹ 为刀，先切饱和与不饱和：</strong>先看 3000 cm⁻¹ 左侧有没有峰（3100–3010 = 烯/芳 C–H；3300 极尖 = 端炔），再看右侧 2960–2850（饱和烷基）。若 2820 &amp; 2720 出现一对小尖峰，立刻怀疑<strong>醛基</strong>。</li>
+    <li><strong>直奔 1870 – 1630 cm⁻¹ 锁定羰基（或排除羰基）：</strong>如果此区出现全谱最强的尖锐吸收，立刻按波数定位家族（&gt;1780 酰氯/酸酐/小环；1740 酯；1725 醛；1715 酮/酸；&lt;1690 酰胺/共轭酮），并立刻找<strong>佐证峰</strong>：酯找 1200/1050 强 C–O、酸找 3300–2500 超宽 O–H、醛找 2720、酰胺找 3350 N–H 与 1550 酰胺Ⅱ带。</li>
+    <li><strong>扫描 3600 – 3100 cm⁻¹（O–H / N–H）与 2300 – 1900 cm⁻¹（三键空白区）：</strong>圆滑宽峰是醇/酚 O–H，双尖峰是伯胺/伯酰胺，单峰是仲胺/仲酰胺；空白区有尖峰直接锁定炔、腈、叠氮或异氰酸酯。</li>
+    <li><strong>检查 1660 – 1450 cm⁻¹ 骨架区：</strong>1600 + 1500 cm⁻¹ 双峰确认苯环；1650 左右确认 C=C；1550 + 1350 一对极强峰直接锁定硝基 –NO₂。</li>
+    <li><strong>谨慎利用指纹区（1300 – 650 cm⁻¹）做最终验证：</strong>不要试图归属指纹区里的每一根杂峰，只用来<strong>验证假设</strong>——查 C–O/S=O/P=O、用 970 vs 700 判反/顺烯烃、用 750+700 / 750 / 820 判苯环单/邻/对取代。</li>
+  </ol>
+</section>
+
+<section id="ir-pitfalls">
+  <p class="section-kicker">IR.4 · COMMON PITFALLS &amp; DIAGNOSTIC PAIRS</p>
+  <h2>高频易混陷阱自查</h2>
+  <details class="spec-details">
+    <summary>陷阱 1：1740 cm⁻¹ 强峰——怎么区分“饱和开链酯”与“环戊酮”？</summary>
+    <div>两者 C=O 都在 1740–1745 cm⁻¹。区分铁证在 <strong>1300–1050 cm⁻¹</strong>：饱和酯必定伴随 1–2 条极强 C–O 伸缩带（尤其 1240 附近乙酸酯峰极强），而环戊酮在此区无强 C–O 峰。</div>
+  </details>
+  <details class="spec-details">
+    <summary>陷阱 2：红外里完全看不到 C≡C 或 C=C，是不是就没有不饱和键？</summary>
+    <div><strong>绝对不是！</strong>对称内炔（如 2-丁炔）、对称反式四取代烯烃振动时偶极矩变化 dμ/dq = 0，属于 <strong>IR 非活性</strong>。必须结合不饱和度 Ω、¹H NMR（或 ¹³C NMR 75–90 / 110–145 ppm）及拉曼光谱确认。</div>
+  </details>
+  <details class="spec-details">
+    <summary>陷阱 3：KBr 压片里 3400 cm⁻¹ 宽峰和 1640 cm⁻¹ 中等峰</summary>
+    <div>如果样品本不含羟基，3400 cm⁻¹（O–H 伸缩）+ 1640 cm⁻¹（H–O–H 剪式弯曲）极大概率是 <strong>KBr 吸潮水峰</strong>，务必结合分子式与 ¹H NMR 排除。</div>
+  </details>
+</section>
+
+<div class="spec-cross-nav">
+  <a class="spec-cross-card" href="lesson-26.html"><small>LECTURE 26</small><strong>回到第 26 课：IR 与 MS 详解 →</strong></a>
+  <a class="spec-cross-card" href="hnmr-reference.html"><small>NEXT HANDBOOK</small><strong>氢谱（¹H NMR）全表与裂分指南 →</strong></a>
+  <a class="spec-cross-card" href="cnmr-reference.html"><small>CARBON-13</small><strong>碳谱（¹³C NMR）全表与解析指南 →</strong></a>
+</div>
+</article>
+</main>
+<script src="script.js"></script>
+<script>
+(() => {
+  const input = document.getElementById('spec-filter');
+  const countEl = document.getElementById('spec-count');
+  const qtags = [...document.querySelectorAll('.spec-qtag')];
+  const tables = [...document.querySelectorAll('.spec-table')];
+  if (!input || !tables.length) return;
+
+  const dataRows = [];
+  tables.forEach(tb => {
+    [...tb.querySelectorAll('tbody tr:not(.spec-group-row)')].forEach(tr => {
+      dataRows.push({ tr, text: tr.textContent.toLowerCase(), table: tb });
+    });
+  });
+
+  function apply(val) {
+    const raw = val.trim().toLowerCase();
+    const numMatch = raw.match(/^-?\d+(?:\.\d+)?$/);
+    const numVal = numMatch ? parseFloat(raw) : null;
+    let shown = 0;
+    for (const item of dataRows) {
+      let ok = !raw;
+      if (!ok) {
+        if (item.text.includes(raw)) {
+          ok = true;
+        } else if (numVal !== null) {
+          const lo = parseFloat(item.tr.dataset.min);
+          const hi = parseFloat(item.tr.dataset.max);
+          if (!Number.isNaN(lo) && !Number.isNaN(hi) && numVal >= lo && numVal <= hi) ok = true;
+        }
+      }
+      item.tr.classList.toggle('is-hidden', !ok);
+      if (ok) shown++;
+    }
+    // Hide group header rows whose following sibling data rows are all hidden
+    tables.forEach(tb => {
+      const rows = [...tb.querySelectorAll('tbody tr')];
+      for (let i = 0; i < rows.length; i++) {
+        if (!rows[i].classList.contains('spec-group-row')) continue;
+        let hasVisible = false;
+        for (let j = i + 1; j < rows.length && !rows[j].classList.contains('spec-group-row'); j++) {
+          if (!rows[j].classList.contains('is-hidden')) { hasVisible = true; break; }
+        }
+        rows[i].classList.toggle('is-hidden', !hasVisible);
+      }
+    });
+    if (countEl) countEl.textContent = raw ? `匹配 ${shown} / ${dataRows.length} 条` : `共 ${dataRows.length} 条记录`;
+  }
+
+  input.addEventListener('input', () => {
+    qtags.forEach(b => b.classList.remove('active'));
+    apply(input.value);
+  });
+  qtags.forEach(btn => btn.addEventListener('click', () => {
+    const kw = btn.dataset.kw || '';
+    const wasActive = btn.classList.contains('active');
+    qtags.forEach(b => b.classList.remove('active'));
+    if (wasActive) {
+      input.value = '';
+      apply('');
+    } else {
+      btn.classList.add('active');
+      input.value = kw;
+      apply(kw);
+    }
+  }));
+  apply('');
+})();
+</script>
+<script src="editorial.js?v=20261215-ed" defer></script>
+</body>
+</html>

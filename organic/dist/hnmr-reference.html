@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>质子核磁共振（¹H NMR）全谱速查与裂分指南 · 有机化学知识库</title>
+<meta name="description" content="全面 ¹H NMR 化学位移表、氘代溶剂与杂质表、Shoolery/烯烃/苯环增量公式、全套耦合常数 J、Karplus 方程与复杂裂分树看图法。">
+<link rel="stylesheet" href="style.css?v=20261215-ed">
+<link rel="stylesheet" href="content.css">
+<link rel="stylesheet" href="org26.css">
+<link rel="stylesheet" href="spec-ref.css?v=20261215-spec">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#131210">
+<link rel="stylesheet" href="editorial.css?v=20261215-ed">
+</head>
+<body>
+<header class="topbar">
+<a class="brand" href="index.html"><span class="mark">C</span><span>有机化学知识库</span></a>
+<label class="search"><span>⌕</span><input id="global-search" placeholder="搜索笔记、中文名或英文名…" aria-label="搜索知识库"><kbd>⌘ K</kbd></label>
+<button id="theme" class="icon-button" title="切换明暗主题">◐</button>
+</header>
+<aside class="sidebar"><nav>
+<p class="nav-label">知识库</p>
+<a href="index.html"><span>◫</span>课程笔记</a>
+<a href="terms.html"><span>Aa</span>双语词条库</a>
+<p class="nav-label">波谱速查手册</p>
+<a href="ir-reference.html"><span>IR</span>红外光谱（IR）全表与解谱</a>
+<a class="active" href="hnmr-reference.html"><span>¹H</span>氢谱（¹H NMR）全表与裂分</a>
+<a href="cnmr-reference.html"><span>¹³C</span>碳谱（¹³C NMR）全表与解析</a>
+<p class="nav-label">有机化学 I</p>
+<a href="lesson-01.html"><span>01</span>介绍与回顾</a>
+<a href="lesson-02.html"><span>02</span>酸碱与分子轨道</a>
+<a href="lesson-03.html"><span>03</span>酸碱理论</a>
+<a href="lesson-04.html"><span>04</span>烷烃与系统命名</a>
+<a href="lesson-05.html"><span>05</span>异构、构象与反应</a>
+<a href="lesson-06.html"><span>06</span>自由基、热力学与动力学</a>
+<a href="lesson-07.html"><span>07</span>反应选择性与活性中间体</a>
+<a href="lesson-08.html"><span>08</span>手性、对映体与 R/S 构型</a>
+<a href="lesson-09.html"><span>09</span>Fischer 投影式与光学活性</a>
+<a href="lesson-10.html"><span>10</span>卤代烷与 SN2 亲核取代</a>
+<a href="lesson-11.html"><span>11</span>SN2底物效应、SN1与重排</a>
+<a href="lesson-12.html"><span>12</span>E1/E2消除与取代竞争</a>
+<a href="lesson-13.html"><span>13</span>卤代烷反应、有机金属与烯丙位溴化</a>
+<a href="lesson-14.html"><span>14</span>烯烃的结构与性质</a>
+<a href="lesson-15.html"><span>15</span>烯烃的稳定性与制备</a>
+<a href="lesson-16.html"><span>16</span>烯烃加成Ⅰ：HX 加成与水合</a>
+<a href="lesson-17.html"><span>17</span>烯烃加成Ⅱ：硼氢化、卤化与卤代醇</a>
+<a href="lesson-18.html"><span>18</span>烯烃反应Ⅲ：催化加氢、卡宾与氧化加成</a>
+<a href="lesson-19.html"><span>19</span>烯烃反应Ⅳ：氧化断裂、聚合与复分解</a>
+<a href="lesson-20.html"><span>20</span>炔烃Ⅰ：结构、酸性与制备</a>
+<a href="lesson-22.html"><span>22</span>醇Ⅰ：命名、结构与酸性</a>
+<a href="lesson-23.html"><span>23</span>醇Ⅱ：合成、羰基还原与硫醇</a>
+<a href="lesson-24.html"><span>24</span>醇Ⅲ：氧化、磺酸酯与卤代转化</a>
+<a href="lesson-25.html"><span>25</span>醇Ⅳ：脱水、重排、酯化与成醚</a>
+<a href="lesson-26.html"><span>26</span>红外光谱与质谱</a>
+<a href="lesson-27.html"><span>27</span>核磁共振Ⅰ：化学位移、积分与裂分</a>
+<a href="lesson-28.html"><span>28</span>核磁共振Ⅱ：耦合常数、复杂裂分与解谱</a>
+<a href="substitution-elimination.html"><span>◆</span>SN1/SN2/E1/E2 总结</a>
+<a href="resonance.html"><span>↔</span>共振专题</a>
+</nav><div class="privacy"><span>●</span><div><b>私人知识库</b><small>仅所有者可访问</small></div></div></aside>
+<main class="workspace">
+<article class="lesson-article">
+<a class="back" href="index.html">← 返回有机化学课程目录</a>
+<header class="spec-hero">
+  <p class="eyebrow">SPECTROSCOPY HANDBOOK · PROTON NMR (¹H NMR)</p>
+  <h1>质子核磁共振（¹H NMR）全谱速查、位移增量与裂分耦合指南</h1>
+  <p class="lede">涵盖 70+ 细分基团与杂芳环位移、实验室常见氘代溶剂/水峰/杂质表（Fulmer 2010）、Shoolery / 烯烃 / 苯环定量经验公式、全套耦合常数 J 与 Karplus 规律，以及复杂裂分树与二级谱实战看图法。</p>
+  <div class="spec-meta-row">
+    <span class="spec-chip">δ 0 – 16 ppm 全覆盖</span>
+    <span class="spec-chip">8 种氘代溶剂 + 常见杂质峰</span>
+    <span class="spec-chip">3 套定量经验增量表</span>
+    <span class="spec-chip">J 耦合全表 + 裂分树法</span>
+  </div>
+</header>
+
+<nav class="spec-jump" aria-label="本页快速跳转">
+  <a href="#h-table">1. 全景 ¹H 位移详表</a>
+  <a href="#h-solvents">2. 氘代溶剂与杂质峰</a>
+  <a href="#h-increments">3. 周边基团影响与增量公式</a>
+  <a href="#h-jtable">4. 耦合常数 J 全表</a>
+  <a href="#h-splitting-guide">5. 看图、裂分与耦合分析法</a>
+</nav>
+
+<div class="spec-filter-bar">
+  <input id="spec-filter" class="spec-filter-input" type="search" placeholder="输入 δ 数值（如 7.26、3.8、1.25）或关键词（如 吡啶、溶剂、水峰、酯、Karplus、顺式）…" aria-label="筛选氢谱总表">
+  <div class="spec-quick-tags">
+    <button type="button" class="spec-qtag" data-kw="杂芳">杂芳环</button>
+    <button type="button" class="spec-qtag" data-kw="烯">烯烃</button>
+    <button type="button" class="spec-qtag" data-kw="CDCl₃">CDCl₃/溶剂</button>
+    <button type="button" class="spec-qtag" data-kw="Hz">耦合 J</button>
+    <button type="button" class="spec-qtag" data-kw="活泼">活泼氢</button>
+  </div>
+  <span id="spec-count" class="spec-count"></span>
+</div>
+
+<section id="h-table">
+  <p class="section-kicker">1H.1 · COMPREHENSIVE CHEMICAL SHIFT TABLE</p>
+  <h2>全景 ¹H 化学位移速查表（δ 0 – 16 ppm）</h2>
+  <p>位置条遵循 NMR 惯例：左侧为<strong>低场（downfield，去屏蔽，大 δ）</strong>，右侧为<strong>高场（upfield，强屏蔽，小 δ）</strong>。</p>
+  <div class="spec-table-wrap">
+    <table class="spec-table">
+      <thead>
+        <tr><th>质子类别</th><th>结构片段</th><th>δ / ppm</th><th>谱图位置</th><th>特征与归属说明</th></tr>
+      </thead>
+      <tbody><tr class="spec-group-row"><td colspan="5">一、高场饱和烃与环烷烃区（δ −0.5 – 2.0 ppm）</td></tr><tr data-min="-0.1" data-max="0.1"><td><strong>四甲基硅烷 TMS</strong></td><td class="struct-mono">(CH₃)₄Si</td><td class="val-mono">0.00</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:97.8%;width:2.2%"></span></div></td><td><span class="tag-w" style="margin-right:6px">基准 s</span>Si 电负性低于 C，高屏蔽内标零点</td></tr><tr data-min="0.2" data-max="0.9"><td><strong>环丙烷质子</strong></td><td class="struct-mono">c-C₃H₆</td><td class="val-mono">0.20 – 0.90</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:94.4%;width:4.4%"></span></div></td><td><span class="tag-m" style="margin-right:6px">反常高场</span>环丙烷环电流屏蔽效应；取代环丙烷常在 0.2–1.2</td></tr><tr data-min="0.8" data-max="1.0"><td><strong>饱和伯烷基甲基</strong></td><td class="struct-mono">R–CH₃</td><td class="val-mono">0.80 – 1.00</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:93.8%;width:2.2%"></span></div></td><td><span class="tag-s" style="margin-right:6px">最常见高场</span>末端甲基；β-杂原子可拉低至 1.1–1.5</td></tr><tr data-min="1.2" data-max="1.45"><td><strong>饱和仲烷基亚甲基</strong></td><td class="struct-mono">R–CH₂–R'</td><td class="val-mono">1.20 – 1.45</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:90.9%;width:2.2%"></span></div></td><td><span class="tag-s" style="margin-right:6px">长链主峰</span>环己烷 1.43（e-H 比 a-H 低场 ~0.4 ppm）</td></tr><tr data-min="1.45" data-max="1.75"><td><strong>饱和叔烷基次甲基</strong></td><td class="struct-mono">R₃C–H</td><td class="val-mono">1.45 – 1.75</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:89.1%;width:2.2%"></span></div></td><td><span class="tag-m" style="margin-right:6px">多重峰 m</span>烷基越多屏蔽越弱</td></tr><tr data-min="1.5" data-max="2.0"><td><strong>环戊烷 / 环丁烷</strong></td><td class="struct-mono">c-C₅H₁₀ / c-C₄H₈</td><td class="val-mono">1.51 / 1.96</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:87.5%;width:3.1%"></span></div></td><td><span class="tag-w" style="margin-right:6px">环烷烃</span>环丁烷因张力略低场于环戊/环己烷</td></tr><tr data-min="1.1" data-max="1.8"><td><strong>β-杂原子烷基</strong></td><td class="struct-mono">X–C–CH₃</td><td class="val-mono">1.10 – 1.80</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:88.8%;width:4.4%"></span></div></td><td><span class="tag-m" style="margin-right:6px">β-诱导</span>如 CH₃CH₂O– 1.2、CH₃CH₂Br 1.7、CH₃CH₂NO₂ 1.6</td></tr><tr data-min="1.6" data-max="2.2"><td><strong>烯丙位质子</strong></td><td class="struct-mono">C=C–CH₃ / –CH₂–</td><td class="val-mono">1.60 – 2.20</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:86.2%;width:3.8%"></span></div></td><td><span class="tag-m" style="margin-right:6px">allylic</span>C=C 各向异性 + sp² 碳诱导；环外/共轭可达 2.3</td></tr><tr class="spec-group-row"><td colspan="5">二、官能团 α-位质子区（δ 1.8 – 5.2 ppm）</td></tr><tr data-min="2.0" data-max="2.6"><td><strong>酮 / 醛 / 酯 / 酸 α-H</strong></td><td class="struct-mono">–CH₂–C(=O)Y</td><td class="val-mono">2.00 – 2.60</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:83.8%;width:3.8%"></span></div></td><td><span class="tag-s" style="margin-right:6px">羰基 α-H</span>酮 ~2.1–2.4、醛 ~2.2–2.5、酯/酸 ~2.1–2.4、酰胺 ~2.0–2.3</td></tr><tr data-min="3.2" data-max="3.8"><td><strong>双羰基夹心亚甲基</strong></td><td class="struct-mono">O=C–CH₂–C=O</td><td class="val-mono">3.20 – 3.80</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:76.2%;width:3.8%"></span></div></td><td><span class="tag-s" style="margin-right:6px">强去屏蔽</span>丙二酸酯 ~3.35；β-二酮酮式 ~3.6</td></tr><tr data-min="2.25" data-max="2.9"><td><strong>苄基质子</strong></td><td class="struct-mono">Ar–CH₃ / Ar–CH₂–</td><td class="val-mono">2.25 – 2.90</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:81.9%;width:4.1%"></span></div></td><td><span class="tag-s" style="margin-right:6px">benzylic</span>甲苯 2.35；乙苯 CH₂ 2.65；二苯甲烷 3.98</td></tr><tr data-min="2.2" data-max="2.65"><td><strong>腈 α-H</strong></td><td class="struct-mono">–CH₂–C≡N</td><td class="val-mono">2.20 – 2.65</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:83.4%;width:2.8%"></span></div></td><td><span class="tag-m" style="margin-right:6px">α-腈</span>乙腈 CH₃ 1.98；RCH₂CN ~2.35</td></tr><tr data-min="1.8" data-max="3.2"><td><strong>端炔质子</strong></td><td class="struct-mono">R–C≡C–H</td><td class="val-mono">1.80 – 3.20</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:80.0%;width:8.8%"></span></div></td><td><span class="tag-s" style="margin-right:6px">反常高场</span>圆柱形 π 云轴向抗磁屏蔽锥压倒 sp 碳电负性；芳炔 ~3.1</td></tr><tr data-min="2.2" data-max="2.95"><td><strong>脂肪胺 α-H</strong></td><td class="struct-mono">–CH₂–NR₂</td><td class="val-mono">2.20 – 2.95</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:81.6%;width:4.7%"></span></div></td><td><span class="tag-m" style="margin-right:6px">α-胺</span>N–CH₃ ~2.2–2.5；芳胺 N–CH₃ ~2.9；质子化铵盐移至 3.0–3.5</td></tr><tr data-min="2.8" data-max="3.5"><td><strong>酰胺氮侧 α-H</strong></td><td class="struct-mono">RCONH–CH₂–</td><td class="val-mono">2.80 – 3.50</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:78.1%;width:4.4%"></span></div></td><td><span class="tag-s" style="margin-right:6px">N-酰基</span>受酰胺共振带部分正电的 N 去屏蔽（如 DMF N–CH₃ 2.88 & 2.96 不等价！）</td></tr><tr data-min="2.4" data-max="2.8"><td><strong>硫醇 / 硫醚 α-H</strong></td><td class="struct-mono">–CH₂–SR / –SH</td><td class="val-mono">2.40 – 2.80</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:82.5%;width:2.5%"></span></div></td><td><span class="tag-m" style="margin-right:6px">α-硫</span>氧化为亚砜/砜后去屏蔽至 2.7–3.3（如 DMSO 2.50）</td></tr><tr data-min="3.05" data-max="3.35"><td><strong>碘代烷 α-H</strong></td><td class="struct-mono">–CH₂–I</td><td class="val-mono">3.05 – 3.35</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:79.1%;width:2.2%"></span></div></td><td><span class="tag-m" style="margin-right:6px">α-I</span>CH₃I 2.16；RCH₂I ~3.2</td></tr><tr data-min="3.3" data-max="3.65"><td><strong>溴代烷 α-H</strong></td><td class="struct-mono">–CH₂–Br</td><td class="val-mono">3.30 – 3.65</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:77.2%;width:2.2%"></span></div></td><td><span class="tag-m" style="margin-right:6px">α-Br</span>CH₃Br 2.68；RCH₂Br ~3.4；R₂CHBr ~4.2</td></tr><tr data-min="3.45" data-max="3.85"><td><strong>氯代烷 α-H</strong></td><td class="struct-mono">–CH₂–Cl</td><td class="val-mono">3.45 – 3.85</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:75.9%;width:2.5%"></span></div></td><td><span class="tag-m" style="margin-right:6px">α-Cl</span>CH₃Cl 3.05；RCH₂Cl ~3.5；CH₂Cl₂ 5.30；CHCl₃ 7.26</td></tr><tr data-min="4.2" data-max="4.7"><td><strong>氟代烷 α-H</strong></td><td class="struct-mono">–CH₂–F</td><td class="val-mono">4.20 – 4.70</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:70.6%;width:3.1%"></span></div></td><td><span class="tag-s" style="margin-right:6px">α-F (²J~47Hz)</span>强电负性叠加 ¹⁹F 巨大双峰裂分（²J_HF ≈ 45–50 Hz）</td></tr><tr data-min="3.3" data-max="4.0"><td><strong>醇 / 脂肪醚 α-H</strong></td><td class="struct-mono">–CH₂–OH / –OR</td><td class="val-mono">3.30 – 4.00</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:75.0%;width:4.4%"></span></div></td><td><span class="tag-s" style="margin-right:6px">α-O</span>–OCH₃ 3.2–3.4；RCH₂OH ~3.6；R₂CHOH ~3.9；环氧化物 2.5–3.2</td></tr><tr data-min="3.7" data-max="4.15"><td><strong>酚醚 / 芳醚 α-H</strong></td><td class="struct-mono">Ar–O–CH₃ / –CH₂–</td><td class="val-mono">3.70 – 4.15</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:74.1%;width:2.8%"></span></div></td><td><span class="tag-s" style="margin-right:6px">ArO–R</span>氧孤对入芳环使 O 带 δ⁺，比脂肪醚低场 ~0.5 ppm（苯甲醚 3.79）</td></tr><tr data-min="3.65" data-max="4.45"><td><strong>酯烷氧侧 α-H</strong></td><td class="struct-mono">RCOO–CH₃ / –CH₂–</td><td class="val-mono">3.65 – 4.45</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:72.2%;width:5.0%"></span></div></td><td><span class="tag-s" style="margin-right:6px">酯氧侧</span>甲酯 –COOCH₃ 3.65–3.90；乙酯 –COOCH₂– 4.10–4.35；叔丁酯无 α-H</td></tr><tr data-min="4.25" data-max="4.65"><td><strong>硝基 α-H</strong></td><td class="struct-mono">–CH₂–NO₂</td><td class="val-mono">4.25 – 4.65</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:70.9%;width:2.5%"></span></div></td><td><span class="tag-s" style="margin-right:6px">强吸电子</span>硝基甲烷 4.33；RCH₂NO₂ ~4.4</td></tr><tr data-min="4.4" data-max="5.6"><td><strong>缩醛 / 半缩醛 / 糖异头氢</strong></td><td class="struct-mono">RO–CH(R)–OR</td><td class="val-mono">4.40 – 5.60</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:65.0%;width:7.5%"></span></div></td><td><span class="tag-s" style="margin-right:6px">双氧夹心</span>两个氧诱导叠加；糖类 α-异头氢 (~5.0–5.4) 常低于 β-异头氢 (~4.4–4.8)</td></tr><tr class="spec-group-row"><td colspan="5">三、烯烃、芳环与杂芳环区（δ 4.5 – 9.2 ppm）</td></tr><tr data-min="4.6" data-max="5.4"><td><strong>端烯 =CH₂</strong></td><td class="struct-mono">RCH=CH₂ / R₂C=CH₂</td><td class="val-mono">4.60 – 5.40</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:66.2%;width:5.0%"></span></div></td><td><span class="tag-s" style="margin-right:6px">端烯</span>偕二取代 =CH₂ ~4.6–4.9；单取代端 =CH₂ ~4.9–5.3</td></tr><tr data-min="5.2" data-max="5.9"><td><strong>内烯 / 环烯 =CH–</strong></td><td class="struct-mono">RCH=CHR'</td><td class="val-mono">5.20 – 5.90</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:63.1%;width:4.4%"></span></div></td><td><span class="tag-s" style="margin-right:6px">内烯</span>顺式 ³J 6–12 Hz；反式 ³J 12–18 Hz</td></tr><tr data-min="4.0" data-max="6.5"><td><strong>乙烯基醚（富电子烯）</strong></td><td class="struct-mono">RO–CH=CH₂</td><td class="val-mono">α 6.4 / β 4.0–4.3</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:59.4%;width:15.6%"></span></div></td><td><span class="tag-m" style="margin-right:6px">+M 极化</span>β-H 因氧孤对共振富电子而大幅高场至 ~4.0–4.2！</td></tr><tr data-min="5.8" data-max="7.6"><td><strong>α,β-不饱和羰基烯（缺电子烯）</strong></td><td class="struct-mono">–CH(β)=CH(α)–C=O</td><td class="val-mono">α 5.8–6.4 / β 6.7–7.6</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:52.5%;width:11.2%"></span></div></td><td><span class="tag-s" style="margin-right:6px">−M 极化</span>β-H 承受共轭正电 + 羰基去屏蔽，常落入芳氢区！</td></tr><tr data-min="7.26" data-max="7.36"><td><strong>苯环基准 Ar–H</strong></td><td class="struct-mono">C₆H₆</td><td class="val-mono">7.26 – 7.36</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:54.0%;width:2.2%"></span></div></td><td><span class="tag-s" style="margin-right:6px">芳环电流</span>苯在 CDCl₃ 中 7.36；环外缘强去屏蔽</td></tr><tr data-min="6.45" data-max="7.2"><td><strong>富电子取代芳环</strong></td><td class="struct-mono">Ar–NH₂ / –OH / –OR</td><td class="val-mono">6.45 – 7.20</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:55.0%;width:4.7%"></span></div></td><td><span class="tag-s" style="margin-right:6px">+M 高场</span>邻/对位芳氢显著高场至 6.5–6.9（间位变化小）</td></tr><tr data-min="7.45" data-max="8.4"><td><strong>缺电子取代芳环</strong></td><td class="struct-mono">Ar–NO₂ / –CHO / –COOR</td><td class="val-mono">7.45 – 8.40</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:47.5%;width:5.9%"></span></div></td><td><span class="tag-s" style="margin-right:6px">−M 低场</span>邻位芳氢受诱导+各向异性双重打击飙至 7.8–8.3</td></tr><tr data-min="7.2" data-max="8.7"><td><strong>吡啶（Pyridine）</strong></td><td class="struct-mono">α / γ / β</td><td class="val-mono">α 8.6 / γ 7.7 / β 7.3</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:45.6%;width:9.4%"></span></div></td><td><span class="tag-s" style="margin-right:6px">缺电子杂芳</span>氮邻位 α-H 极低场（8.5–8.7），极佳识别标志</td></tr><tr data-min="6.3" data-max="7.5"><td><strong>呋喃（Furan）</strong></td><td class="struct-mono">α (2,5) / β (3,4)</td><td class="val-mono">α 7.42 / β 6.37</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:53.1%;width:7.5%"></span></div></td><td><span class="tag-m" style="margin-right:6px">五元杂芳</span>³J(2,3) 仅 ~1.8 Hz（五元环特征小 J）</td></tr><tr data-min="7.0" data-max="7.4"><td><strong>噻吩（Thiophene）</strong></td><td class="struct-mono">α (2,5) / β (3,4)</td><td class="val-mono">α 7.32 / β 7.10</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:53.8%;width:2.5%"></span></div></td><td><span class="tag-m" style="margin-right:6px">五元杂芳</span>³J(2,3) ≈ 4.9 Hz，³J(3,4) ≈ 3.5 Hz</td></tr><tr data-min="6.1" data-max="6.8"><td><strong>吡咯（Pyrrole）</strong></td><td class="struct-mono">α (2,5) / β (3,4)</td><td class="val-mono">α 6.68 / β 6.22</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:57.5%;width:4.4%"></span></div></td><td><span class="tag-m" style="margin-right:6px">富电子杂芳</span>N–H 在 8.0–9.0 宽峰</td></tr><tr data-min="6.5" data-max="8.9"><td><strong>咪唑 / 吲哚 / 喹啉</strong></td><td class="struct-mono">杂芳 CH</td><td class="val-mono">6.5 – 8.9</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:44.4%;width:15.0%"></span></div></td><td><span class="tag-m" style="margin-right:6px">常见药化骨架</span>咪唑 C2-H ~7.7；吲哚 C3-H ~6.5；喹啉 C2-H ~8.9</td></tr><tr class="spec-group-row"><td colspan="5">四、低场醛/酸/螯合烯醇与活泼氢区（δ 8.0 – 18.0 ppm）</td></tr><tr data-min="7.95" data-max="8.25"><td><strong>甲酸酯 / 酰胺醛氢</strong></td><td class="struct-mono">HCOOR / HCONR₂</td><td class="val-mono">7.95 – 8.25</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:48.4%;width:2.2%"></span></div></td><td><span class="tag-s" style="margin-right:6px">单峰 s</span>氧/氮 +M 共轭比普通醛高场 ~1.7 ppm（DMF CHO 8.02）</td></tr><tr data-min="9.45" data-max="9.85"><td><strong>脂肪醛 –CHO</strong></td><td class="struct-mono">R–CHO</td><td class="val-mono">9.45 – 9.85</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:38.4%;width:2.5%"></span></div></td><td><span class="tag-s" style="margin-right:6px">极低场 (³J~2Hz)</span>与 α-CH₂ 耦合常数仅 1–3 Hz，常呈窄三重峰</td></tr><tr data-min="9.6" data-max="10.25"><td><strong>芳香 / α,β-不饱和醛</strong></td><td class="struct-mono">Ar–CHO</td><td class="val-mono">9.60 – 10.25</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:35.9%;width:4.1%"></span></div></td><td><span class="tag-s" style="margin-right:6px">尖单峰 s</span>苯甲醛 10.02；邻位有给/吸电子基可移至 10.4</td></tr><tr data-min="10.5" data-max="13.2"><td><strong>羧酸 –COOH</strong></td><td class="struct-mono">R–COOH</td><td class="val-mono">10.50 – 13.20</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:17.5%;width:16.9%"></span></div></td><td><span class="tag-s" style="margin-right:6px">宽峰 br</span>强二聚氢键 + 强吸电子；加 D₂O 摇匀立即消失</td></tr><tr data-min="11.0" data-max="16.8"><td><strong>分子内螯合烯醇 / 水杨醛 O–H</strong></td><td class="struct-mono">C=C(OH)–C=O</td><td class="val-mono">11.00 – 16.80</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:0.0%;width:31.2%"></span></div></td><td><span class="tag-s" style="margin-right:6px">尖锐极低场</span>乙酰丙酮烯醇 ~15.5；水杨醛 ~11.0；峰形常出奇地尖锐！</td></tr><tr data-min="0.5" data-max="8.0"><td><strong>醇 O–H / 酚 Ar–OH</strong></td><td class="struct-mono">R–OH / Ar–OH</td><td class="val-mono">0.5–5.0 / 4.5–8.0</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:50.0%;width:46.9%"></span></div></td><td><span class="tag-v" style="margin-right:6px">随浓度/溶剂变</span>在 DMSO-d₆ 中质子交换极慢，醇 OH 常裂分为清晰 d/t（³J ~5 Hz）！</td></tr><tr data-min="0.5" data-max="11.0"><td><strong>胺 N–H / 酰胺 CONH / 吲哚 NH</strong></td><td class="struct-mono">–NH₂ / –CONHR</td><td class="val-mono">0.5–4.5 / 5.5–8.5 / 8–11</td><td class="range-cell"><div class="range-track"><span class="range-bar" style="left:31.2%;width:65.6%"></span></div></td><td><span class="tag-v" style="margin-right:6px">宽峰 br</span>受 ¹⁴N 四极矩弛豫展宽；加 D₂O 交换消失或显著减弱</td></tr></tbody>
+    </table>
+  </div>
+</section>
+
+<section id="h-solvents">
+  <p class="section-kicker">1H.2 · DEUTERATED SOLVENTS, WATER &amp; COMMON IMPURITIES</p>
+  <h2>实验室常用氘代溶剂残留峰、水峰与常见杂质速查（解谱先排坑！）</h2>
+  <p>真实核磁谱图中最常误导初学者的就是<strong>溶剂残留峰、水峰、旋蒸未抽干的乙酸乙酯/二氯甲烷/硅脂</strong>。看图第一步务必先划掉它们（数据源自 Gottlieb / Fulmer <i>Organometallics</i> 2010）：</p>
+  <div class="spec-table-wrap">
+    <table class="spec-table">
+      <thead>
+        <tr><th>氘代溶剂</th><th>残留溶剂峰 δ (多重性)</th><th>水峰 H₂O / HDO δ</th><th>常用实验室杂质在 CDCl₃ 中的位置 (δ, 裂分)</th></tr>
+      </thead>
+      <tbody>
+        <tr data-min="7.26" data-max="7.26"><td><strong>CDCl₃</strong></td><td class="val-mono">7.26 (s)</td><td class="val-mono">1.56 (s)</td><td><strong>乙酸乙酯 (EtOAc)：</strong>4.12 (q, 2H), 2.05 (s, 3H), 1.26 (t, 3H)</td></tr>
+        <tr data-min="2.50" data-max="3.33"><td><strong>DMSO-d₆</strong></td><td class="val-mono">2.50 (quintet)</td><td class="val-mono">3.33 (s)</td><td><strong>二氯甲烷 (DCM)：</strong>5.30 (s, 2H) &nbsp;|&nbsp; <strong>丙酮：</strong>2.17 (s, 6H)</td></tr>
+        <tr data-min="3.31" data-max="4.87"><td><strong>CD₃OD</strong></td><td class="val-mono">3.31 (quintet)</td><td class="val-mono">4.87 (s)</td><td><strong>乙醚 (Et₂O)：</strong>3.48 (q, 4H), 1.21 (t, 6H)</td></tr>
+        <tr data-min="4.79" data-max="4.79"><td><strong>D₂O</strong></td><td class="val-mono">4.79 (s)</td><td class="val-mono">4.79 (s)</td><td><strong>正己烷 (Hexane)：</strong>1.26 (m, 8H), 0.88 (t, 6H)</td></tr>
+        <tr data-min="2.05" data-max="2.84"><td><strong>Acetone-d₆</strong></td><td class="val-mono">2.05 (quintet)</td><td class="val-mono">2.84 (s)</td><td><strong>THF：</strong>3.76 (m, 4H), 1.85 (m, 4H) &nbsp;|&nbsp; <strong>MeOH：</strong>3.49 (s)</td></tr>
+        <tr data-min="1.94" data-max="2.13"><td><strong>CD₃CN</strong></td><td class="val-mono">1.94 (quintet)</td><td class="val-mono">2.13 (s)</td><td><strong>DMF：</strong>8.02 (s, 1H), 2.96 (s, 3H), 2.88 (s, 3H)</td></tr>
+        <tr data-min="7.16" data-max="7.16"><td><strong>C₆D₆</strong></td><td class="val-mono">7.16 (s)</td><td class="val-mono">0.40 (s)</td><td><strong>甲苯：</strong>7.17–7.25 (m, 5H), 2.36 (s, 3H)</td></tr>
+        <tr data-min="1.72" data-max="3.58"><td><strong>THF-d₈</strong></td><td class="val-mono">3.58 (m), 1.72 (m)</td><td class="val-mono">2.46 (s)</td><td><strong>真空硅脂 (Grease)：</strong>0.07 (s) &nbsp;|&nbsp; <strong>H-grease：</strong>1.26, 0.86</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="h-increments">
+  <p class="section-kicker">1H.3 · NEIGHBORING GROUP EFFECTS &amp; EMPIRICAL INCREMENTS</p>
+  <h2>影响 ¹H 化学位移的周边基团要素与三大定量估算表</h2>
+  <div class="factor-grid">
+    <div class="factor-card">
+      <span class="factor-delta">δ(CH₂XY) ≈ 0.23 + σ_X + σ_Y</span>
+      <h3>1. 诱导累加：Shoolery 亚甲基估算规则</h3>
+      <p>当一个亚甲基同时连有两个官能团（X–CH₂–Y）时，去屏蔽效应近似线性叠加（误差通常 &lt; 0.3 ppm；若连三个基团则略偏高）。</p>
+      <p><strong>常用 σ 增量：</strong>–CH₃ (0.47)、–C=C (1.32)、–C≡CH (1.44)、–NR₂ (1.57)、–SR (1.64)、–COR (1.70)、–COOR (1.55)、–CN (1.70)、–Ph (1.85)、–I (1.82)、–Br (2.33)、–Cl (2.53)、–OH (2.56)、–OR (2.36)、–OCOR (3.13)、–OPh (3.23)、–NO₂ (3.80)。</p>
+      <p><strong>速算例：</strong>Ph–CH₂–Br ≈ 0.23 + 1.85 + 2.33 = <strong>4.41 ppm</strong>（实测 4.49 ppm）。</p>
+    </div>
+    <div class="factor-card">
+      <span class="factor-delta">δ(=C–H) ≈ 5.25 + Z_gem + Z_cis + Z_trans</span>
+      <h3>2. 烯烃质子：Pascual–Meier–Simon 公式</h3>
+      <p>根据取代基相对目标 H 位于<strong>偕位 (gem)</strong>、<strong>顺位 (cis)</strong> 还是<strong>反位 (trans)</strong> 分别查表累加，极易区分 α,β-不饱和体系的 E/Z 构型：</p>
+      <p><strong>典型 Z(gem / cis / trans)：</strong>烷基 (+0.45 / −0.22 / −0.28)、芳基 (+1.38 / +0.36 / −0.07)、–OR (+1.22 / −1.07 / −1.21，强高场！)、–OCOR (+2.11 / −0.35 / −0.64)、–COOR (+0.80 / +1.18 / +0.55)、–COR (+1.10 / +1.12 / +0.87)、–CHO (+1.02 / +0.95 / +1.17)、–Cl (+1.08 / +0.18 / +0.13)。</p>
+    </div>
+    <div class="factor-card">
+      <span class="factor-delta">δ(Ar–H) ≈ 7.26 + Σ S_i (ortho / meta / para)</span>
+      <h3>3. 取代苯环邻 / 间 / 对位共振极化增量</h3>
+      <p>供电子基团（+M）向邻/对位注入 π 电子云使 δ 大幅<strong>高场</strong>；吸电子基团（−M）抽走邻/对位电子使 δ 大幅<strong>低场</strong>；间位主要受微弱诱导影响：</p>
+      <p><strong>典型 S(o / m / p)：</strong>–NH₂ (−0.75 / −0.25 / −0.65)、–OH (−0.56 / −0.12 / −0.45)、–OMe (−0.48 / −0.09 / −0.44)、–Me (−0.20 / −0.12 / −0.22)、–Cl (+0.03 / −0.02 / −0.09)、–COOR (+0.71 / +0.11 / +0.21)、–COR (+0.62 / +0.14 / +0.21)、–CHO (+0.56 / +0.22 / +0.29)、–NO₂ (+0.95 / +0.26 / +0.38)。</p>
+    </div>
+    <div class="factor-card">
+      <span class="factor-delta">空间取向 · 氢键 · 溶剂</span>
+      <h3>4. 磁各向异性、立体构象与氢键效应</h3>
+      <p><strong>环己烷构象：</strong>由于环骨架 C–C 键磁各向异性，<strong>平伏氢（e-H）通常比同一碳上的直立氢（a-H）低场 0.3 – 0.5 ppm</strong>。</p>
+      <p><strong>空间位阻与氢键：</strong>共轭羰基若因邻位大基团被迫扭转脱离共平面，共轭去屏蔽会显著减弱；分子内氢键可将 O–H 拉至 11–16 ppm 且对稀释不敏感。</p>
+    </div>
+  </div>
+</section>
+
+<section id="h-jtable">
+  <p class="section-kicker">1H.4 · COUPLING CONSTANTS (J) REFERENCE</p>
+  <h2>全套耦合常数 J (Hz) 速查表（立体化学的标尺）</h2>
+  <p>耦合常数 <strong>J（单位 Hz）完全独立于波谱仪场强</strong>，直接反映两个质子之间的键数、杂化以及<strong>二面角 φ（Karplus 方程：³J ≈ A cos²φ + B cosφ + C）</strong>：</p>
+  <div class="spec-table-wrap">
+    <table class="spec-table">
+      <thead>
+        <tr><th>耦合类型</th><th>结构示意</th><th>典型 |J| / Hz</th><th>核心结构与立体化学判据</th></tr>
+      </thead>
+      <tbody>
+        <tr data-min="10" data-max="18"><td><strong>同碳偕偶 ²J（饱和 sp³）</strong></td><td class="struct-mono">H–C–H（非对映）</td><td class="val-mono">10 – 18 Hz</td><td>仅在两氢化学不等价（环系或邻手性中心）时可见；邻接 π 键/羰基可增至 15–20 Hz</td></tr>
+        <tr data-min="0" data-max="3.5"><td><strong>同碳偕偶 ²J（端烯）</strong></td><td class="struct-mono">R₂C=CH₂</td><td class="val-mono">0 – 3.5 Hz</td><td>极小裂分，极易与远程耦合混淆</td></tr>
+        <tr data-min="6" data-max="8"><td><strong>邻碳邻偶 ³J（开链自由旋转）</strong></td><td class="struct-mono">H–C–C–H</td><td class="val-mono">6 – 8 Hz</td><td>常见乙基、异丙基、正丙基经典基准值 ~7.0 Hz</td></tr>
+        <tr data-min="9" data-max="13"><td><strong>环己烷 ³J（双直立 a–a）</strong></td><td class="struct-mono">φ ≈ 180°</td><td class="val-mono">9 – 13 Hz</td><td><strong>Karplus 最大值！</strong>看到 10–12 Hz 大裂分即锁定反式双直立构型</td></tr>
+        <tr data-min="2" data-max="5"><td><strong>环己烷 ³J（a–e 或 e–e）</strong></td><td class="struct-mono">φ ≈ 60°</td><td class="val-mono">2 – 5 Hz</td><td>明显小于 a–a；若 φ ≈ 90° 则 ³J ≈ 0–1 Hz（可能表现为“假单峰”！）</td></tr>
+        <tr data-min="12" data-max="18"><td><strong>烯烃反式 ³J（trans）</strong></td><td class="struct-mono">trans HC=CH</td><td class="val-mono">12 – 18 Hz</td><td>常见 ~15–16 Hz，最可靠的反式双键铁证</td></tr>
+        <tr data-min="6" data-max="12"><td><strong>烯烃顺式 ³J（cis）</strong></td><td class="struct-mono">cis HC=CH</td><td class="val-mono">6 – 12 Hz</td><td>常见 ~10–11 Hz；小环烯烃（如环戊烯 ~5.5 Hz、环丁烯 ~3 Hz）随环缩小而变小</td></tr>
+        <tr data-min="7" data-max="9"><td><strong>苯环邻位 ³J（ortho）</strong></td><td class="struct-mono">o-Ar–H</td><td class="val-mono">7 – 9 Hz</td><td>标准 ~8 Hz；对位二取代苯环呈对称双“双重峰”（实质 AA'BB'）</td></tr>
+        <tr data-min="1" data-max="3"><td><strong>苯环间位 ⁴J（meta）</strong></td><td class="struct-mono">m-Ar–H</td><td class="val-mono">1 – 3 Hz</td><td>常见 ~2 Hz；对位 ⁵J (para) 为 0–1 Hz 通常不分辨</td></tr>
+        <tr data-min="1" data-max="3"><td><strong>醛基邻偶 ³J（CH–CHO）</strong></td><td class="struct-mono">R–CH–CHO</td><td class="val-mono">1 – 3 Hz</td><td>明显小于普通烷烃 7 Hz，醛峰裂分极窄</td></tr>
+        <tr data-min="0.5" data-max="3"><td><strong>远程耦合 ⁴J（烯丙 / W-耦合）</strong></td><td class="struct-mono">H–C=C–CH / W型</td><td class="val-mono">0.5 – 3 Hz</td><td>刚性双环/椅式平伏键呈平面“W”排布时可见 1–2 Hz 远程裂分</td></tr>
+        <tr data-min="45" data-max="55"><td><strong>杂核耦合 ¹H–¹⁹F</strong></td><td class="struct-mono">H–C–F / H–C–C–F</td><td class="val-mono">²J 45–55 / ³J 5–25</td><td>¹⁹F 自旋 I=1/2、丰度 100%，直接把邻近氢裂成巨大双峰！</td></tr>
+        <tr data-min="8" data-max="22"><td><strong>杂核耦合 ¹H–³¹P</strong></td><td class="struct-mono">P–O–CH / P–CH</td><td class="val-mono">²J 10–20 / ³J 6–15</td><td>³¹P 自旋 I=1/2、丰度 100%，磷酸酯/膦配体极常见</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="h-splitting-guide">
+  <p class="section-kicker">1H.5 · PRACTICAL SPLITTING &amp; COUPLING ANALYSIS</p>
+  <h2>简要看图、裂分树与耦合分析实战法</h2>
+  <ol class="guide-steps">
+    <li><strong>先算不饱和度 Ω，再划掉溶剂与杂质：</strong>由分子式算 Ω = (2C + 2 + N − H − X)/2（Ω ≥ 4 优先考虑苯环），先剔除 CDCl₃ (7.26)、H₂O (1.56)、EtOAc 等背景峰。</li>
+    <li><strong>积分定氢数，对称性看组数：</strong>若分子式有 10 个氢却只见 2–3 组峰，立刻意识到<strong>高度对称结构</strong>（如对位二取代苯环 4H、叔丁基 9H、异丙基 6H 双峰 + 1H 七重峰）。</li>
+    <li><strong>用“屋顶效应（Roofing）”与相等 J 值做配对：</strong>相互耦合的两组多重峰必定<strong>共享完全相同的 J 值</strong>，且各自朝向对方一侧的谱线更高（像屋顶互相倾斜）。先配出经典组合：乙基（3H t + 2H q）、异丙基（6H d + 1H septet）、对二取代苯（两组 2H 互相倾斜的 d）。</li>
+    <li><strong>复杂裂分（dd / dt / ddd）口诀——从外向内量 J：</strong>当一个质子同时与不等价邻氢耦合（J₁ ≠ J₂）时，不能用 N+1，而应画<strong>裂分树</strong>：<strong>最外侧第 1 根与第 2 根线的间距必然等于最小耦合常数 J_min；第 1 根与第 3 根（或两组中心距）等于较大耦合常数 J_max</strong>。</li>
+    <li><strong>警惕非一级谱与非对映异构氢陷阱：</strong>① 若相邻两组峰的频差 Δν / J &lt; 6，谱图发生强烈倾斜甚至出现额外二级峰（如对位苯环的 AA'BB' 系统常在主双峰旁冒出小峰，不要误判为杂质！）；② 即使在开链分子中，只要邻近有手性中心，–CH₂– 上的两个氢就是<strong>非对映异构氢</strong>，它们化学位移不同且会互相产生 12–16 Hz 的巨大 ²J 偕偶（典型 ABX 系统）。</li>
+  </ol>
+
+  <div class="tree-box">【复杂裂分树速读示例：单取代苯乙烯烯氢 H_x（J_trans = 17 Hz, J_cis = 11 Hz）】
+
+                    原单峰（未耦合）
+                    /                       ←── J_trans = 17 Hz ──→
+          /                                 (1)                         (1)
+       /   \                       /      ← J_cis=11 →                ← J_cis=11 →
+     |       |                   |       |
+    线1     线2                 线3     线4   ← 四条等高线 (dd, 1:1:1:1)
+
+  判读口诀：
+  · (线2 − 线1) = (线4 − 线3) = 11 Hz = J_cis
+  · (线3 − 线1) = (线4 − 线2) = 17 Hz = J_trans
+  · 若 J_trans ≈ 2 × J_cis，中间两线重合 → 退化为“假三重峰 (apparent t)”！</div>
+</section>
+
+<div class="spec-cross-nav">
+  <a class="spec-cross-card" href="ir-reference.html"><small>PREV HANDBOOK</small><strong>← 红外光谱（IR）全表与解谱指南</strong></a>
+  <a class="spec-cross-card" href="lesson-28.html"><small>LECTURE 27–28</small><strong>回到第 28 课：复杂裂分与习题精讲</strong></a>
+  <a class="spec-cross-card" href="cnmr-reference.html"><small>NEXT HANDBOOK</small><strong>碳谱（¹³C NMR）全表与解析指南 →</strong></a>
+</div>
+</article>
+</main>
+<script src="script.js"></script>
+<script>
+(() => {
+  const input = document.getElementById('spec-filter');
+  const countEl = document.getElementById('spec-count');
+  const qtags = [...document.querySelectorAll('.spec-qtag')];
+  const tables = [...document.querySelectorAll('.spec-table')];
+  if (!input || !tables.length) return;
+
+  const dataRows = [];
+  tables.forEach(tb => {
+    [...tb.querySelectorAll('tbody tr:not(.spec-group-row)')].forEach(tr => {
+      dataRows.push({ tr, text: tr.textContent.toLowerCase(), table: tb });
+    });
+  });
+
+  function apply(val) {
+    const raw = val.trim().toLowerCase();
+    const numMatch = raw.match(/^-?\d+(?:\.\d+)?$/);
+    const numVal = numMatch ? parseFloat(raw) : null;
+    let shown = 0;
+    for (const item of dataRows) {
+      let ok = !raw;
+      if (!ok) {
+        if (item.text.includes(raw)) {
+          ok = true;
+        } else if (numVal !== null) {
+          const lo = parseFloat(item.tr.dataset.min);
+          const hi = parseFloat(item.tr.dataset.max);
+          if (!Number.isNaN(lo) && !Number.isNaN(hi) && numVal >= lo && numVal <= hi) ok = true;
+        }
+      }
+      item.tr.classList.toggle('is-hidden', !ok);
+      if (ok) shown++;
+    }
+    // Hide group header rows whose following sibling data rows are all hidden
+    tables.forEach(tb => {
+      const rows = [...tb.querySelectorAll('tbody tr')];
+      for (let i = 0; i < rows.length; i++) {
+        if (!rows[i].classList.contains('spec-group-row')) continue;
+        let hasVisible = false;
+        for (let j = i + 1; j < rows.length && !rows[j].classList.contains('spec-group-row'); j++) {
+          if (!rows[j].classList.contains('is-hidden')) { hasVisible = true; break; }
+        }
+        rows[i].classList.toggle('is-hidden', !hasVisible);
+      }
+    });
+    if (countEl) countEl.textContent = raw ? `匹配 ${shown} / ${dataRows.length} 条` : `共 ${dataRows.length} 条记录`;
+  }
+
+  input.addEventListener('input', () => {
+    qtags.forEach(b => b.classList.remove('active'));
+    apply(input.value);
+  });
+  qtags.forEach(btn => btn.addEventListener('click', () => {
+    const kw = btn.dataset.kw || '';
+    const wasActive = btn.classList.contains('active');
+    qtags.forEach(b => b.classList.remove('active'));
+    if (wasActive) {
+      input.value = '';
+      apply('');
+    } else {
+      btn.classList.add('active');
+      input.value = kw;
+      apply(kw);
+    }
+  }));
+  apply('');
+})();
+</script>
+<script src="editorial.js?v=20261215-ed" defer></script>
+</body>
+</html>

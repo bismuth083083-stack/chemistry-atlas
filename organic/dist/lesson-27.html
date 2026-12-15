@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>27 核磁共振Ⅰ：化学位移、积分与裂分 · 有机化学知识库</title>
+<meta name="description" content="核磁共振物理基础、电子磁屏蔽与 TMS 标尺、诱导效应与 π 电子磁各向异性、信号数目与化学等价性、峰面积积分与 N+1 自旋裂分规则，含互动模拟台与 15 题测验。">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="content.css">
+<link rel="stylesheet" href="org26.css">
+<link rel="stylesheet" href="ppt-figures.css">
+<link rel="stylesheet" href="lecture-02.css">
+<link rel="stylesheet" href="custom.css">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#07111f">
+</head>
+<body>
+<header class="topbar">
+<a class="brand" href="index.html"><span class="mark">C</span><span>有机化学知识库</span></a>
+<label class="search"><span>⌕</span><input id="global-search" placeholder="搜索笔记、中文名或英文名…" aria-label="搜索知识库"><kbd>⌘ K</kbd></label>
+<button id="theme" class="icon-button" title="切换明暗主题">◐</button>
+</header>
+<aside class="sidebar"><nav>
+<p class="nav-label">知识库</p>
+<a href="index.html"><span>◫</span>课程笔记</a>
+<a href="terms.html"><span>Aa</span>双语词条库</a>
+<p class="nav-label">有机化学 I</p>
+<a href="lesson-01.html"><span>01</span>介绍与回顾</a>
+<a href="lesson-02.html"><span>02</span>酸碱与分子轨道</a>
+<a href="lesson-03.html"><span>03</span>酸碱理论</a>
+<a href="lesson-04.html"><span>04</span>烷烃与系统命名</a>
+<a href="lesson-05.html"><span>05</span>异构、构象与反应</a>
+<a href="lesson-06.html"><span>06</span>自由基、热力学与动力学</a>
+<a href="lesson-07.html"><span>07</span>反应选择性与活性中间体</a>
+<a href="lesson-08.html"><span>08</span>手性、对映体与 R/S 构型</a>
+<a href="lesson-09.html"><span>09</span>Fischer 投影式与光学活性</a>
+<a href="lesson-10.html"><span>10</span>卤代烷与 SN2 亲核取代</a>
+<a href="lesson-11.html"><span>11</span>SN2底物效应、SN1与重排</a>
+<a href="lesson-12.html"><span>12</span>E1/E2消除与取代竞争</a>
+<a href="lesson-13.html"><span>13</span>卤代烷反应、有机金属与烯丙位溴化</a>
+<a href="lesson-14.html"><span>14</span>烯烃的结构与性质</a>
+<a href="lesson-15.html"><span>15</span>烯烃的稳定性与制备</a>
+<a href="lesson-16.html"><span>16</span>烯烃加成Ⅰ：HX 加成与水合</a>
+<a href="lesson-17.html"><span>17</span>烯烃加成Ⅱ：硼氢化、卤化与卤代醇</a>
+<a href="lesson-18.html"><span>18</span>烯烃反应Ⅲ：催化加氢、卡宾与氧化加成</a>
+<a href="lesson-19.html"><span>19</span>烯烃反应Ⅳ：氧化断裂、聚合与复分解</a>
+<a href="lesson-20.html"><span>20</span>炔烃Ⅰ：结构、酸性与制备</a>
+<a href="lesson-22.html"><span>22</span>醇Ⅰ：命名、结构与酸性</a>
+<a href="lesson-23.html"><span>23</span>醇Ⅱ：合成、羰基还原与硫醇</a>
+<a href="lesson-24.html"><span>24</span>醇Ⅲ：氧化、磺酸酯与卤代转化</a>
+<a href="lesson-25.html"><span>25</span>醇Ⅳ：脱水、重排、酯化与成醚</a>
+<a href="lesson-26.html"><span>26</span>红外光谱与质谱</a>
+<a class="active" href="lesson-27.html"><span>27</span>核磁共振Ⅰ：化学位移、积分与裂分</a>
+<div class="org26-outline" aria-label="第27课章节">
+<a href="#nmr-physics"><span>27.1</span>核自旋与共振物理基础</a>
+<a href="#shielding-tms"><span>27.2</span>电子屏蔽效应与 TMS 标尺</a>
+<a href="#chemical-shift-factors"><span>27.3</span>电负性、磁各向异性与氢键</a>
+<a href="#signal-count"><span>27.4</span>信号数目、化学等价与偶然等价</a>
+<a href="#integration"><span>27.5</span>峰面积积分与结构匹配精讲</a>
+<a href="#spin-splitting"><span>27.6</span>自旋—自旋裂分与 N+1 规则</a>
+<a href="#nmr-lab"><span>27.7</span>互动实验台：化学位移与裂分模拟</a>
+<a href="#summary-27"><span>27.8</span>核心规律总表与配套测验</a>
+</div>
+<a href="lesson-28.html"><span>28</span>核磁共振Ⅱ：耦合常数、复杂裂分与解谱</a>
+<a href="substitution-elimination.html"><span>◆</span>SN1/SN2/E1/E2 总结</a>
+<a href="resonance.html"><span>↔</span>共振专题</a>
+</nav><div class="privacy"><span>●</span><div><b>私人知识库</b><small>仅所有者可访问</small></div></div></aside>
+<main class="workspace">
+<article class="lesson-article">
+<header class="lesson-header">
+<p class="eyebrow">LECTURE 27 · CHAPTER 13-1 · PROTON NMR BASICS</p>
+<h1>核磁共振Ⅰ：原理、化学位移、积分与简单裂分</h1>
+<p class="lede">从原子核自旋能级出发，用电子屏蔽与磁各向异性读懂化学位移，用积分与 N+1 裂分规则破译碳氢连接关系。</p>
+<div class="tag-row"><span>核自旋与共振</span><span>电子屏蔽与 TMS</span><span>磁各向异性</span><span>峰面积积分</span><span>N+1 裂分规则</span><span>互动 NMR 模拟</span></div>
+</header>
+
+<section id="nmr-physics">
+<p class="section-kicker">27.1 · NUCLEAR SPIN &amp; RESONANCE</p>
+<h2>核自旋、能级裂分与核磁共振物理基础</h2>
+<p>在现代有机结构解析“三大波谱”的分工中，<strong>红外光谱（IR）</strong>负责锁定官能团的化学键振动指纹，<strong>质谱（MS）</strong>负责给出分子量、分子式及碎片骨架信息，而真正能够把碳氢骨架的精确连接方式、取代位置乃至立体化学关系完整拼合出来的终极工具，正是<strong>核磁共振波谱（Nuclear Magnetic Resonance Spectroscopy, NMR）</strong>。与紫外和红外吸收不同，核磁共振探测的不是分子外层电子跃迁或共价键伸缩，而是<strong>原子核自身在强外磁场中的自旋取向跃迁</strong>。</p>
+<p>并非所有原子核都具备可观测的核磁共振信号。量子力学规定，凡是<strong>原子序数为奇数或质量数为奇数</strong>的原子核（即质子数与中子数不同时为偶数），均具有非零核自旋量子数（nuclear spin），从而像一根高速自转的带电陀螺一样在周围产生微观磁矩（magnetic moment），表现如同一枚极微小的条形磁铁。有机化学中最核心的活性核包括 <sup>1</sup>H、<sup>13</sup>C、<sup>15</sup>N、<sup>19</sup>F 与 <sup>31</sup>P（其中自旋量子数 <i>I</i> = 1/2 的 <sup>1</sup>H 与 <sup>13</sup>C 构成有机分子的骨架与外壳，而 <sup>12</sup>C 与 <sup>16</sup>O 因质子数与中子数均为偶数，<i>I</i> = 0，对 NMR 完全透明）。</p>
+<div class="figure-grid">
+<figure class="ppt-figure"><img src="assets/lecture-27/bar-magnet-field.webp" alt="宏观条形磁铁在外磁场 B0 中的低能顺场排列与高能逆场排列类比" loading="lazy"><figcaption>宏观条形磁铁在外磁场 B0 中的低能顺场排列与高能逆场排列类比</figcaption></figure>
+<figure class="ppt-figure"><img src="assets/lecture-27/alpha-beta-spin.webp" alt="质子在外磁场 B0 中的两种量子化自旋态：低能 α-自旋态与高能 β-自旋态" loading="lazy"><figcaption>质子在外磁场 B0 中的两种量子化自旋态：低能 α-自旋态与高能 β-自旋态</figcaption></figure>
+</div>
+<p>在没有外磁场时，样品中无数质子的磁矩朝向完全随机且简并（能量相等）。一旦把样品置入强度为 <i>B</i><sub>0</sub> 的强大外磁场中，量子力学限制 <sup>1</sup>H 核磁矩只能取两种分立取向：与外磁场 <i>B</i><sub>0</sub> 方向一致、能量较低的 <strong>α-自旋态（α-spin state）</strong>，以及与 <i>B</i><sub>0</sub> 方向相反、能量较高的 <strong>β-自旋态（β-spin state）</strong>。热力学平衡下，处于低能 α 态的核数目略多于高能 β 态。两能级之间的能量差 Δ<i>E</i> 严格正比于外磁场强度 <i>B</i><sub>0</sub>：</p>
+<div class="formula-box">
+<p><strong>拉莫尔共振条件：</strong> &nbsp; Δ<i>E</i> = <i>h</i>ν = γ · (<i>h</i> / 2π) · <i>B</i><sub>0</sub> &nbsp;&nbsp;⇒&nbsp;&nbsp; ν = (γ / 2π) · <i>B</i><sub>0</sub></p>
+<p class="formula-note">其中 <i>h</i> 为普朗克常数，<i>B</i><sub>0</sub> 为外加磁场强度，γ 为原子核特征常数——<strong>旋磁比（gyromagnetic ratio）</strong>（<sup>1</sup>H 的 γ = 26,753 s<sup>−1</sup>·G<sup>−1</sup>，对应每 1 T 约 42.58 MHz；在 7.05 T 磁场下 <sup>1</sup>H 共振频率为 300 MHz，位于射频 RF 波段）。</p>
+</div>
+<p>当用频率恰好满足 <i>h</i>ν = Δ<i>E</i> 的射频电磁波（radio-frequency radiation）照射处于强磁场中的样品时，低能 α 态的质子吸收光子能量翻转至高能 β 态，这种选择性吸收现象称为<strong>核磁共振（in resonance）</strong>。一台经典的核磁共振波谱仪由四大核心模块协同工作：<strong>① 高度稳定的超导磁体与稳场控制器</strong>（产生均匀且精确的强磁场 <i>B</i><sub>0</sub>）、<strong>② 射频发射器</strong>（提供精确频率的射频脉冲或连续波）、<strong>③ 射频检测器</strong>（测量样品对射频能量的吸收/弛豫信号）以及<strong>④ 信号处理与记录仪</strong>（将检测信号按频率/化学位移绘成谱图）。</p>
+<div class="figure-grid">
+<figure class="ppt-figure"><img src="assets/lecture-27/spin-energy-gap.webp" alt="α 与 β 自旋态能量差 ΔE 随外磁场 B0 增强呈线性张开" loading="lazy"><figcaption>α 与 β 自旋态能量差 ΔE 随外磁场 B0 增强呈线性张开</figcaption></figure>
+<figure class="ppt-figure"><img src="assets/lecture-27/nmr-spectrometer.webp" alt="核磁共振波谱仪核心结构示意图：磁体、射频发射器、检测器与记录输出" loading="lazy"><figcaption>核磁共振波谱仪核心结构示意图：磁体、射频发射器、检测器与记录输出</figcaption></figure>
+</div>
+</section>
+
+<section id="shielding-tms">
+<p class="section-kicker">27.2 · SHIELDING &amp; CHEMICAL SHIFT</p>
+<h2>电子磁屏蔽效应、化学位移与 TMS 基准标尺</h2>
+<p>如果分子中所有质子感受到的磁场都严格等于外加磁场 <i>B</i><sub>0</sub>，那么任何有机物的 <sup>1</sup>H NMR 都只会坍缩成一条毫无结构价值的单峰。核磁共振之所以能成为分子结构的“透视镜”，全赖于原子核外围高速运动的电子云所产生的<strong>电子磁屏蔽效应（magnetic shielding by electrons）</strong>：在外磁场 <i>B</i><sub>0</sub> 驱动下，环绕质子的局部电子云发生抗磁性环流，进而激发一个<strong>方向与外磁场 <i>B</i><sub>0</sub> 相反的微小感应磁场 <i>B</i><sub>ind</sub></strong>。</p>
+<p>因此，质子核真实感受到的有效磁场 <i>B</i><sub>eff</sub> 弱于外磁场：<strong><i>B</i><sub>eff</sub> = <i>B</i><sub>0</sub> − <i>B</i><sub>ind</sub></strong>。局部电子云密度越高，抗磁屏蔽越强，质子需要更强的外加磁场（或在恒场下更低的射频频率）才能共振，信号出现在谱图右侧，称为<strong>高场（upfield，屏蔽区，δ 值较小）</strong>；反之，若邻近强电负性原子拉走电子云，屏蔽减弱（即<strong>去屏蔽，deshielding</strong>），质子在较弱外场（或较高频率）即发生共振，信号移向谱图左侧，称为<strong>低场（downfield，去屏蔽区，δ 值较大）</strong>。以甲醇（CH<sub>3</sub>OH）为例，直接连在强电负性氧原子上的羟基氢处于更强去屏蔽环境（低场），而三个甲基氢电子云较丰厚（高场），两者清晰分离。</p>
+<div class="figure-grid">
+<figure class="ppt-figure"><img src="assets/lecture-27/electron-shielding.webp" alt="核外电子云感应磁场削弱有效磁场：屏蔽质子需更强外加磁场才能达到共振条件" loading="lazy"><figcaption>核外电子云感应磁场削弱有效磁场：屏蔽质子需更强外加磁场才能达到共振条件</figcaption></figure>
+<figure class="ppt-figure"><img src="assets/lecture-27/methanol-nmr-intro.webp" alt="甲醇的 1H NMR 谱图示意：去屏蔽的羟基质子位于低场（左），屏蔽较强的甲基质子位于高场（右）" loading="lazy"><figcaption>甲醇的 1H NMR 谱图示意：去屏蔽的羟基质子位于低场（左），屏蔽较强的甲基质子位于高场（右）</figcaption></figure>
+</div>
+<p>由于不同实验室波谱仪的磁场强度不同（常见 60 MHz、300 MHz、400 MHz、600 MHz 等），同一质子相对于基准的绝对频率差（Hz）会随仪器频率成比例变化。为建立一套<strong>不依赖于仪器磁场强度</strong>的通用坐标，国际上规定以<strong>四甲基硅烷（Tetramethylsilane, TMS，(CH<sub>3</sub>)<sub>4</sub>Si）</strong>作为内标零点（δ = 0.00 ppm），并定义无量纲<strong>化学位移（chemical shift, δ）</strong>：</p>
+<div class="formula-box">
+<p><strong>化学位移定义式：</strong> &nbsp; δ (ppm) = [ (ν<sub>S</sub> − ν<sub>TMS</sub>) / ν<sub>0</sub> ] × 10<sup>6</sup> = 相对 TMS 低场频移 (Hz) / 波谱仪工作频率 (MHz)</p>
+<p class="formula-note">例如在 300 MHz 波谱仪上，1 ppm = 300 Hz（若某峰距 TMS 1500 Hz，则 δ = 1500/300 = 5.0 ppm）；而在 60 MHz 波谱仪上，同一质子仅距 TMS 300 Hz，但 δ = 300/60 依然严格等于 5.0 ppm！</p>
+</div>
+<p><strong>为什么偏偏选择 TMS 作为内标？</strong>这源于其四个无可替代的化学与波谱优势：① 硅的电负性（1.9）明显低于碳（2.5），Si—C 键电子云强烈偏向碳端，使四个甲基上的 12 个质子被高度屏蔽，吸收位于绝大多数有机质子之右（高场），不会与样品峰重叠；② 12 个质子完全等价，微量添加即可给出单一尖锐强峰；③ 化学性质高度惰性，不与常见有机样品反应；④ 沸点极低（27 °C），测完谱图后只需轻度减压即可彻底蒸除回收样品。</p>
+<figure class="ppt-figure"><img src="assets/lecture-27/ppm-frequency-scale.webp" alt="60 MHz 与 300 MHz 波谱仪的 Hz 频移与 ppm 化学位移对照：ppm 标尺完全独立于磁场强度" loading="lazy"><figcaption>60 MHz 与 300 MHz 波谱仪的 Hz 频移与 ppm 化学位移对照：ppm 标尺完全独立于磁场强度</figcaption></figure>
+<p>综合一张 <sup>1</sup>H NMR 谱图，我们可以系统读取四大维度的核心结构信息：<strong>① 信号数目</strong>（有几类化学不等价质子）、<strong>② 化学位移 δ</strong>（每类质子所处的电子与官能团环境）、<strong>③ 峰面积积分</strong>（各类质子的相对数目比）、<strong>④ 自旋—自旋裂分</strong>（邻近碳上相连的质子数与立体空间关系）。</p>
+</section>
+
+<section id="chemical-shift-factors">
+<p class="section-kicker">27.3 · ELECTRONEGATIVITY, ANISOTROPY &amp; H-BONDING</p>
+<h2>主导化学位移的三大物理机制：诱导、磁各向异性与氢键</h2>
+<h3>1. 电负性诱导效应、距离衰减与累加效应</h3>
+<p>当质子所连碳原子连接电负性较大的杂原子（F, O, N, Cl, Br, I）时，σ 键电子云被吸走，质子周围电子屏蔽下降，化学位移向低场（大 δ 值）移动。在卤代甲烷 CH<sub>3</sub>—X 系列中，随着 X 电负性由 I（2.7）→ Br（3.0）→ Cl（3.2）→ OH（3.4）→ F（4.0）递增，化学位移单调攀升（δ 2.2 → 2.7 → 3.0 → 3.4 → 4.3）。</p>
+<p>诱导效应沿 σ 键骨架迅速衰减：对比正丁烷与 1-溴丁烷（CH<sub>3</sub>–CH<sub>2</sub>–CH<sub>2</sub>–CH<sub>2</sub>–Br），α 位质子受 Br 去屏蔽暴增 +2.5 ppm（0.9 → 3.4），β 位仅增 +0.4 ppm（1.3 → 1.7），到了 γ、δ 位几乎彻底消失（1.3 与 0.9，与烷烃无异）。相反，若同一个碳上叠加多个吸电子基团，去屏蔽效应近似呈<strong>加和性</strong>：CH<sub>4</sub>（δ 0.2）→ CH<sub>3</sub>Cl（δ 3.0，+2.8）→ CH<sub>2</sub>Cl<sub>2</sub>（δ 5.3，+2.3）→ CHCl<sub>3</sub>（δ 7.2，+1.9），这正是常用氘代溶剂 CDCl<sub>3</sub> 残留峰恰好落在 δ 7.26 ppm 的直接原因。</p>
+<div class="figure-grid">
+<figure class="ppt-figure"><img src="assets/lecture-27/electronegativity-table.webp" alt="CH3–X 化学位移随取代基电负性单调递增规律" loading="lazy"><figcaption>CH3–X 化学位移随取代基电负性单调递增规律</figcaption></figure>
+<figure class="ppt-figure"><img src="assets/lecture-27/bromobutane-inductive.webp" alt="1-溴丁烷中诱导去屏蔽沿碳链 α → β → γ → δ 迅速衰减" loading="lazy"><figcaption>1-溴丁烷中诱导去屏蔽沿碳链 α → β → γ → δ 迅速衰减</figcaption></figure>
+<figure class="ppt-figure"><img src="assets/lecture-27/chloromethanes-additive.webp" alt="氯代甲烷系列化学位移的近似累加效应（每增一个 Cl 低场移动约 2–3 ppm）" loading="lazy"><figcaption>氯代甲烷系列化学位移的近似累加效应（每增一个 Cl 低场移动约 2–3 ppm）</figcaption></figure>
+</div>
+
+<h3>2. π 电子的磁各向异性（Magnetic Anisotropy）</h3>
+<p>单纯用电负性无法解释一个令人费解的实验事实：杂化轨道 s 成分越高，碳的电负性越强（sp &gt; sp<sup>2</sup> &gt; sp<sup>3</sup>），按理端炔氢（≡C—H）应比烯烃氢（=C—H）和芳环氢（Ar—H）更低场；然而实验测得 <strong>Ar—H ≈ δ 7.2、=C—H ≈ δ 5–6、≡C—H 却反常高场至 δ 2.5</strong>！破解这一反常的关键在于<strong>π 电子云在不同空间方向上产生的局部感应磁场（磁各向异性）</strong>：</p>
+<ul>
+<li><strong>芳香环电流（Ring Current，δ 7.0–8.0）</strong>：苯环的闭合 6π 共轭云如同一圈微型超导线圈，在外磁场 <i>B</i><sub>0</sub> 下激发强环电流。感应磁力线在苯环中央与 <i>B</i><sub>0</sub> 反向（强屏蔽区），但绕行至环外缘时折返与 <i>B</i><sub>0</sub> <strong>同向叠加</strong>。苯环上的 6 个芳氢恰位于环外缘去屏蔽区，因此大幅低场位移至 δ 7.0–8.0（苯为 δ 7.2）。</li>
+<li><strong>烯烃乙烯基质子（Vinyl Protons，δ 5.0–6.0）</strong>：C=C 双键的 π 电子循环同样在双键中央对抗 <i>B</i><sub>0</sub>、而在双键平面外缘加强 <i>B</i><sub>0</sub>，使连在双键上的乙烯基氢显著去屏蔽，落在 δ 5.0–6.0。</li>
+<li><strong>端炔质子（Acetylenic Protons，δ 2.5）</strong>：C≡C 三键的圆柱形对称 π 电子云在分子轴平行于外磁场时环绕碳碳键轴旋转，其感应磁场在<strong>三键轴线上方向与 <i>B</i><sub>0</sub> 相反</strong>。由于端炔的 C—H 键严格位于三键延长轴上，深陷<strong>抗磁屏蔽锥</strong>中；这一强屏蔽效应压倒了 sp 碳的高电负性，使端炔氢在溶液中各取向平均后落在 δ 2.5 左右。</li>
+<li><strong>醛基质子（Aldehyde –CHO，δ 9.0–10.0）</strong>：同时遭受<strong>双重去屏蔽打击</strong>——既处于 C=O 双键 π 电子磁各向异性的去屏蔽边缘，又承受高电负性羰基氧的强诱导吸电子，因此极度低场至 δ 9–10。</li>
+</ul>
+<div class="figure-grid">
+<figure class="ppt-figure"><img src="assets/lecture-27/aromatic-ring-current.webp" alt="苯环 π 电子环电流：环中央屏蔽，环外缘与 B0 叠加导致芳氢强烈去屏蔽（δ 7–8）" loading="lazy"><figcaption>苯环 π 电子环电流：环中央屏蔽，环外缘与 B0 叠加导致芳氢强烈去屏蔽（δ 7–8）</figcaption></figure>
+<figure class="ppt-figure"><img src="assets/lecture-27/alkene-anisotropy.webp" alt="烯烃 π 键磁各向异性：乙烯基氢位于感应磁场增强区（δ 5–6）" loading="lazy"><figcaption>烯烃 π 键磁各向异性：乙烯基氢位于感应磁场增强区（δ 5–6）</figcaption></figure>
+<figure class="ppt-figure"><img src="assets/lecture-27/alkyne-shielding-cone.webp" alt="端炔圆柱形 π 电子云：炔氢处于轴向抗磁屏蔽区，反常高场至 δ 2.5" loading="lazy"><figcaption>端炔圆柱形 π 电子云：炔氢处于轴向抗磁屏蔽区，反常高场至 δ 2.5</figcaption></figure>
+<figure class="ppt-figure"><img src="assets/lecture-27/aldehyde-deshielding.webp" alt="醛基质子：C=O 各向异性去屏蔽 + 羰基氧吸电子诱导双重叠加（δ 9–10）" loading="lazy"><figcaption>醛基质子：C=O 各向异性去屏蔽 + 羰基氧吸电子诱导双重叠加（δ 9–10）</figcaption></figure>
+</div>
+
+<h3>3. 氢键质子（O–H, N–H）与羧酸质子（–COOH）</h3>
+<p>醇羟基（R–OH）与胺基（R–NH<sub>2</sub>）质子的化学位移不是固定值，而是强烈依赖于<strong>溶液浓度、溶剂极性与温度</strong>：在浓溶液中，分子间氢键把氧/氮原子上的电子云进一步拉离质子，导致明显去屏蔽（醇 O–H 约 δ 4.5，胺 N–H 约 δ 3.5）；稀释后氢键解离，信号可高场移至 δ 2 左右（整体可变范围：醇 O–H δ 2–5、酚 Ar–OH δ 4–7、胺 N–H δ 1.5–4）。而<strong>羧酸质子（–COOH）</strong>既直接连在氧上又紧邻吸电子羰基，且极易形成牢固的氢键二聚体，质子带有显著正电性，强烈去屏蔽至 <strong>δ 10–12</strong>。</p>
+<div class="callout-card">
+<p><strong>记忆主轴 · 常见质子化学位移从低场到高场排序（δ ppm）：</strong></p>
+<p><strong>羧酸 –COOH (10–12) &gt; 醛 –CHO (9–10) &gt; 芳氢 Ar–H (7–8) &gt; 烯氢 =C–H (5–6) &gt; 醇酚羟基/卤代与烷氧基 α-H (3–5) &gt; 端炔 ≡C–H (2.5) &gt; 苄基 Ar–CH<sub>3</sub> (2.3) &gt; 羰基 α-H (2.1) &gt; 烯丙位 =C–CH<sub>3</sub> (1.7) &gt; 饱和烷烃 CH (1.4) &gt; CH<sub>2</sub> (1.3) &gt; CH<sub>3</sub> (0.9)</strong></p>
+</div>
+<figure class="ppt-figure"><img src="assets/lecture-27/chemical-shift-table.webp" alt="常见有机质子典型化学位移范围速查总表" loading="lazy"><figcaption>常见有机质子典型化学位移范围速查总表</figcaption></figure>
+</section>
+
+<section id="signal-count">
+<p class="section-kicker">27.4 · SIGNAL COUNT &amp; EQUIVALENCE</p>
+<h2>信号数目：化学等价性与偶然等价</h2>
+<p>一般而言，<sup>1</sup>H NMR 谱图中出现的独立吸收信号组数，等于分子中<strong>化学不等价质子的种类数</strong>。凡是处于完全相同化学环境、受相同电子屏蔽的质子（可通过对称操作或快速单键旋转互换），称为<strong>化学等价质子（chemically equivalent protons）</strong>，它们共享同一个化学位移。例如甲基叔丁基醚（CH<sub>3</sub>–O–C(CH<sub>3</sub>)<sub>3</sub>）中，叔丁基的 9 个甲基氢完全等价（δ 1.2），甲氧基的 3 个氢等价（δ 3.2），故整张谱图只有 2 组干脆利落的单峰。</p>
+<p>但在实际解谱中必须警惕一种重要特例：有时谱图中的信号组数<strong>少于</strong>理论上的不等价质子种类数。某些化学环境本来不同、但屏蔽程度碰巧极其接近的质子在有限磁场分辨率下重叠在同一 δ 值处，称为<strong>偶然等价（accidentally equivalent）</strong>。例如邻二甲苯苯环上存在两类不等价的芳氢，但受两个甲基影响微弱，常在 δ 7.1 处重叠为一个窄峰；提高波谱仪磁场（如从 60 MHz 升至 500 MHz）往往能将偶然等价峰重新拉开分辨。</p>
+<div class="figure-grid">
+<figure class="ppt-figure"><img src="assets/lecture-27/mtbe-signals.webp" alt="甲基叔丁基醚（MTBE）的 1H NMR：两类化学等价质子给出两组清晰单峰" loading="lazy"><figcaption>甲基叔丁基醚（MTBE）的 1H NMR：两类化学等价质子给出两组清晰单峰</figcaption></figure>
+<figure class="ppt-figure"><img src="assets/lecture-27/accidental-equivalence.webp" alt="叔丁基乙酰乙酸酯等体系中不同化学环境质子的信号分辨与偶然等价示例" loading="lazy"><figcaption>叔丁基乙酰乙酸酯等体系中不同化学环境质子的信号分辨与偶然等价示例</figcaption></figure>
+</div>
+</section>
+
+<section id="integration">
+<p class="section-kicker">27.5 · PEAK INTEGRATION &amp; WORKED EXAMPLES</p>
+<h2>峰面积积分与经典谱图匹配精讲</h2>
+<p>在 <sup>1</sup>H NMR 中，每一个吸收峰（或多重峰整体）曲线下方的<strong>积分面积（peak area / integration）</strong>严格正比于产生该信号的质子数目。注意积分曲线阶梯高度直接给出的是<strong>相对质子数之比</strong>，而非绝对质子数——必须结合分子式（或最简整数比）才能折算为绝对氢数。例如 MTBE 的积分高度比为 2 格 : 6 格 = 1 : 3，对应 3H (–OCH<sub>3</sub>) 与 9H (–C(CH<sub>3</sub>)<sub>3</sub>)；4-羟基-4-甲基-2-戊酮（双丙酮醇）四组信号积分高比为 0.57 : 1.0 : 1.5 : 3.0 = 1 : 2 : 3 : 6，完美对应 1H (–OH, δ 3.8)、2H (–CH<sub>2</sub>–, δ 2.6)、3H (CH<sub>3</sub>C=O, δ 2.2) 与 6H (–C(CH<sub>3</sub>)<sub>2</sub>–, δ 1.2)。</p>
+<div class="figure-grid">
+<figure class="ppt-figure"><img src="assets/lecture-27/mtbe-integration.webp" alt="甲基叔丁基醚积分曲线：阶梯高度比 2:6 揭示 3H:9H（1:3）质子比例" loading="lazy"><figcaption>甲基叔丁基醚积分曲线：阶梯高度比 2:6 揭示 3H:9H（1:3）质子比例</figcaption></figure>
+<figure class="ppt-figure"><img src="assets/lecture-27/diacetone-alcohol-integration.webp" alt="4-羟基-4-甲基-2-戊酮的四组信号积分比 1:2:3:6 与化学位移一一对应" loading="lazy"><figcaption>4-羟基-4-甲基-2-戊酮的四组信号积分比 1:2:3:6 与化学位移一一对应</figcaption></figure>
+</div>
+<h3>经典例题精讲（Problem 13-6：三张谱图的结构配对与归属）</h3>
+<p>给定六种候选分子（对二甲苯、1,4-二甲氧基苯、苯乙炔、3-甲基-1-丁炔-3-醇、2-溴丁烷、1,2-二溴-2-甲基丙烷），结合积分比与化学位移逐一锁定三张谱图的真实结构：</p>
+<ul>
+<li><strong>谱图 (a) → 3-甲基-1-丁炔-3-醇（(CH<sub>3</sub>)<sub>2</sub>C(OH)–C≡CH）</strong>：全谱 3 组单峰，且全部位于高场（无芳氢区 7–8 信号，直接排除三个含苯环候选物），积分比 1 : 1 : 6（对应 1H : 1H : 6H）。其中 δ 1.5 (6H) 为连在含氧叔碳上的两个等价甲基；δ 2.4 (1H) 为典型端炔质子 –C≡C–H；δ 2.6 (1H) 为醇羟基 –OH。</li>
+<li><strong>谱图 (b) → 1,4-二甲氧基苯（<i>p</i>-CH<sub>3</sub>O–C<sub>6</sub>H<sub>4</sub>–OCH<sub>3</sub>）</strong>：全谱仅 2 组单峰，积分比 2 : 3（即 4H : 6H）。δ 6.8 (4H) 位于典型芳氢区（对位对称四个芳氢完全等价，且受甲氧基给电子共振略高场移至 6.8）；δ 3.7 (6H) 位于氧相邻烷氧基甲基区（对比对二甲苯的苄基甲基仅在 δ 2.3，可立刻区分）。</li>
+<li><strong>谱图 (c) → 1,2-二溴-2-甲基丙烷（(CH<sub>3</sub>)<sub>2</sub>C(Br)–CH<sub>2</sub>Br）</strong>：全谱 2 组单峰，积分比 1 : 3（即 2H : 6H）。δ 3.9 (2H) 为连在溴原子上的孤立亚甲基 –CH<sub>2</sub>Br（邻碳无氢故不裂分）；δ 1.9 (6H) 为连在溴代叔碳上的两个等价甲基（β-Br 诱导使之从 0.9 低场移至 1.9）。</li>
+</ul>
+<div class="figure-grid">
+<figure class="ppt-figure"><img src="assets/lecture-27/prob-13-6a-spectrum.webp" alt="例题 (a) 谱图：δ 1.5 (6H)、2.4 (1H)、2.6 (1H) → 3-甲基-1-丁炔-3-醇" loading="lazy"><figcaption>例题 (a) 谱图：δ 1.5 (6H)、2.4 (1H)、2.6 (1H) → 3-甲基-1-丁炔-3-醇</figcaption></figure>
+<figure class="ppt-figure"><img src="assets/lecture-27/prob-13-6b-spectrum.webp" alt="例题 (b) 谱图：δ 6.8 (4H)、3.7 (6H) → 1,4-二甲氧基苯" loading="lazy"><figcaption>例题 (b) 谱图：δ 6.8 (4H)、3.7 (6H) → 1,4-二甲氧基苯</figcaption></figure>
+<figure class="ppt-figure"><img src="assets/lecture-27/prob-13-6c-spectrum.webp" alt="例题 (c) 谱图：δ 3.9 (2H)、1.9 (6H) → 1,2-二溴-2-甲基丙烷" loading="lazy"><figcaption>例题 (c) 谱图：δ 3.9 (2H)、1.9 (6H) → 1,2-二溴-2-甲基丙烷</figcaption></figure>
+</div>
+</section>
+
+<section id="spin-splitting">
+<p class="section-kicker">27.6 · SPIN–SPIN SPLITTING &amp; N+1 RULE</p>
+<h2>自旋—自旋裂分、N+1 规则与磁耦合键程</h2>
+<p>核磁共振中最具信息密度的现象是<strong>自旋—自旋裂分（spin–spin splitting）</strong>：质子不仅受外磁场与自身电子云屏蔽影响，当它附近存在<strong>化学不等价的邻近质子</strong>时，邻近质子微小的核磁矩会通过成键电子传递给它，使其真实有效磁场发生微小偏移，从而把原本的一条单峰裂分为<strong>多重峰（multiplet）</strong>。这种相互作用称为<strong>磁耦合（magnetic coupling）</strong>，且具有严格的<strong>互易性（reciprocal property）</strong>——如果 H<sup>a</sup> 裂分了 H<sup>b</sup>，H<sup>b</sup> 必然反过来裂分 H<sup>a</sup>。</p>
+<p>以经典的 <strong>1,1,2-三溴乙烷（Br<sub>2</sub>CH<sup>a</sup>–CH<sub>2</sub><sup>b</sup>Br）</strong>为例，拆解裂分的微观自旋组合：</p>
+<ul>
+<li><strong>观察 H<sup>a</sup>（δ 5.7，连接 2 个 Br，更低场）</strong>：其相邻碳上有 2 个等价质子 H<sup>b</sup>。这两枚 H<sup>b</sup> 在外磁场中共有 2<sup>2</sup> = 4 种等概率自旋排列：<code>↑↑</code>（协同增强外场，1 种）、<code>↑↓</code> 或 <code>↓↑</code>（相互抵消净场为零，2 种）、<code>↓↓</code>（协同削弱外场，1 种）。因此 H<sup>a</sup> 被裂分为面积比严格为 <strong>1 : 2 : 1 的三重峰（triplet, t）</strong>。</li>
+<li><strong>观察 H<sup>b</sup>（δ 4.1，连接 1 个 Br，较高场）</strong>：其相邻碳上仅有 1 个质子 H<sup>a</sup>，共有 <code>↑</code> 与 <code>↓</code> 2 种等概率排列，因此 H<sup>b</sup> 被裂分为面积比严格为 <strong>1 : 1 的双重峰（doublet, d）</strong>。</li>
+</ul>
+<div class="figure-grid">
+<figure class="ppt-figure"><img src="assets/lecture-27/tribromoethane-splitting.webp" alt="1,1,2-三溴乙烷的 1H NMR：Ha (δ 5.7, 三重峰 1H) 与 Hb (δ 4.1, 双重峰 2H)" loading="lazy"><figcaption>1,1,2-三溴乙烷的 1H NMR：Ha (δ 5.7, 三重峰 1H) 与 Hb (δ 4.1, 双重峰 2H)</figcaption></figure>
+<figure class="ppt-figure"><img src="assets/lecture-27/triplet-spin-states.webp" alt="两个邻近等效质子 Hb 的三种自旋净场组合产生 1:2:1 三重峰" loading="lazy"><figcaption>两个邻近等效质子 Hb 的三种自旋净场组合产生 1:2:1 三重峰</figcaption></figure>
+<figure class="ppt-figure"><img src="assets/lecture-27/doublet-spin-states.webp" alt="单个邻近质子 Ha 的两种自旋取向产生 1:1 双重峰" loading="lazy"><figcaption>单个邻近质子 Ha 的两种自旋取向产生 1:1 双重峰</figcaption></figure>
+</div>
+<p>推广到一般情况，便得到著名的 <strong><i>N</i> + 1 规则（The <i>N</i> + 1 Rule）</strong>：如果某组质子与 <i>N</i> 个<strong>化学等价的邻近质子</strong>发生耦合，它的信号将被裂分为 <strong><i>N</i> + 1 条峰</strong>，各裂分峰的相对面积严格服从二项式展开系数——<strong>帕斯卡三角形（Pascal's triangle）</strong>（单峰 s: 1；双重峰 d: 1:1；三重峰 t: 1:2:1；四重峰 q: 1:3:3:1；五重峰 quintet: 1:4:6:4:1；六重峰 sextet: 1:5:10:10:5:1；七重峰 septet: 1:6:15:20:15:6:1）。在乙苯（Ph–CH<sub>2</sub>–CH<sub>3</sub>）等含乙基分子的谱图中，高频出现的“高场 3H 三重峰 + 较底场 2H 四重峰”组合被称为<strong>特征乙基裂分图样</strong>，且内侧峰略高于外侧峰、彼此朝向对方倾斜（俗称<strong>屋顶效应，roofing effect</strong>），直观指向相互耦合的搭档。</p>
+<div class="figure-grid">
+<figure class="ppt-figure"><img src="assets/lecture-27/pascal-triangle-table.webp" alt="N+1 规则与对称多重峰的帕斯卡三角形相对面积比" loading="lazy"><figcaption>N+1 规则与对称多重峰的帕斯卡三角形相对面积比</figcaption></figure>
+<figure class="ppt-figure"><img src="assets/lecture-27/ethylbenzene-spectrum.webp" alt="乙苯的 1H NMR：典型的乙基“3H 三重峰 + 2H 四重峰”组合与芳环多重峰" loading="lazy"><figcaption>乙苯的 1H NMR：典型的乙基“3H 三重峰 + 2H 四重峰”组合与芳环多重峰</figcaption></figure>
+<figure class="ppt-figure"><img src="assets/lecture-27/coupling-bond-range.webp" alt="磁耦合的有效键程范围：同碳 2 键（不等价）与邻碳 3 键常见裂分，隔 4 键及以上通常不裂分" loading="lazy"><figcaption>磁耦合的有效键程范围：同碳 2 键（不等价）与邻碳 3 键常见裂分，隔 4 键及以上通常不裂分</figcaption></figure>
+</div>
+<p><strong>磁耦合的键程范围（Range of Magnetic Coupling）</strong>是运用 <i>N</i> + 1 规则时绝不可忽略的边界条件：</p>
+<ol>
+<li><strong>同碳两键耦合（<sup>2</sup><i>J</i>，geminal）</strong>：连在同一个碳上的两个氢若<strong>化学等价则互不裂分</strong>；但若因双键或手性中心而<strong>化学不等价</strong>，则会观察到同碳裂分。</li>
+<li><strong>邻碳三键耦合（<sup>3</sup><i>J</i>，vicinal）</strong>：连在相邻两个碳上的不等价氢（H–C–C–H，相隔 3 根共价键），是常规 <sup>1</sup>H NMR 中最主要的裂分来源。</li>
+<li><strong>隔四键及以上（<sup>4</sup><i>J</i> 及更远）</strong>：非相邻碳上的氢（H–C–C–C–H）在饱和体系中通常不发生可观测裂分（特殊长程 W-耦合或共轭体系除外）。</li>
+</ol>
+</section>
+
+<section id="nmr-lab">
+<p class="section-kicker">27.7 · INTERACTIVE LAB</p>
+<h2>互动实验台：<sup>1</sup>H NMR 化学位移与 <i>N</i>+1 裂分模拟器</h2>
+<p>自由切换质子的化学环境、邻近等效质子数 <i>N</i>、耦合常数 <i>J</i> 与波谱仪频率 ν<sub>0</sub>，实时观察化学位移（ppm）与绝对频率（Hz）的换算关系，以及帕斯卡三角形控制的多重峰相对强度分布。</p>
+<div class="nmr-lab-box" style="border:1px solid var(--border,#2d3748);border-radius:14px;padding:18px;background:var(--surface-2,rgba(15,23,42,.45));margin:16px 0;">
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin-bottom:14px;">
+    <label style="display:flex;flex-direction:column;gap:4px;font-size:13px;">
+      <strong>质子化学环境（典型 δ）</strong>
+      <select id="nmr27-env" style="padding:7px;border-radius:8px;background:var(--surface,#0f172a);color:inherit;border:1px solid var(--border,#334155);">
+        <option value="0.90">饱和烷烃甲基 –CH₃ (δ 0.90)</option>
+        <option value="1.30">饱和烷烃亚甲基 –CH₂– (δ 1.30)</option>
+        <option value="2.10">羰基 α-氢 CH₃–C=O (δ 2.10)</option>
+        <option value="2.50">端炔质子 –C≡C–H (δ 2.50)</option>
+        <option value="3.60" selected>卤代/烷氧基 α-H –CH₂–O/Cl (δ 3.60)</option>
+        <option value="5.50">烯烃乙烯基质子 =C–H (δ 5.50)</option>
+        <option value="7.25">芳香环质子 Ar–H (δ 7.25)</option>
+        <option value="9.75">醛基质子 –CHO (δ 9.75)</option>
+        <option value="11.50">羧酸质子 –COOH (δ 11.50)</option>
+      </select>
+    </label>
+    <label style="display:flex;flex-direction:column;gap:4px;font-size:13px;">
+      <strong>邻近等效质子数 <i>N</i>：<span id="nmr27-n-val">3</span></strong>
+      <input id="nmr27-n" type="range" min="0" max="6" value="3">
+    </label>
+    <label style="display:flex;flex-direction:column;gap:4px;font-size:13px;">
+      <strong>耦合常数 <i>J</i>：<span id="nmr27-j-val">7.0</span> Hz</strong>
+      <input id="nmr27-j" type="range" min="2" max="18" step="0.5" value="7">
+    </label>
+    <label style="display:flex;flex-direction:column;gap:4px;font-size:13px;">
+      <strong>波谱仪工作频率 ν₀</strong>
+      <select id="nmr27-freq" style="padding:7px;border-radius:8px;background:var(--surface,#0f172a);color:inherit;border:1px solid var(--border,#334155);">
+        <option value="60">60 MHz (1 ppm = 60 Hz)</option>
+        <option value="300" selected>300 MHz (1 ppm = 300 Hz)</option>
+        <option value="500">500 MHz (1 ppm = 500 Hz)</option>
+      </select>
+    </label>
+  </div>
+  <svg id="nmr27-svg" viewBox="0 0 640 210" style="width:100%;height:auto;background:rgba(2,6,23,.55);border-radius:10px;border:1px solid rgba(148,163,184,.2);"></svg>
+  <div id="nmr27-info" style="margin-top:10px;font-size:13.5px;line-height:1.65;"></div>
+</div>
+<script>
+(function(){
+  const envEl=document.getElementById('nmr27-env'), nEl=document.getElementById('nmr27-n'),
+        jEl=document.getElementById('nmr27-j'), fEl=document.getElementById('nmr27-freq'),
+        svg=document.getElementById('nmr27-svg'), info=document.getElementById('nmr27-info');
+  if(!svg) return;
+  const names=['单峰 (s)','双重峰 (d)','三重峰 (t)','四重峰 (q)','五重峰 (quintet)','六重峰 (sextet)','七重峰 (septet)'];
+  function pascal(n){ let r=[1]; for(let i=0;i<n;i++){ const nxt=[1]; for(let j=0;j<r.length-1;j++) nxt.push(r[j]+r[j+1]); nxt.push(1); r=nxt; } return r; }
+  function render(){
+    const delta=parseFloat(envEl.value), N=parseInt(nEl.value,10), J=parseFloat(jEl.value), MHz=parseFloat(fEl.value);
+    document.getElementById('nmr27-n-val').textContent=N;
+    document.getElementById('nmr27-j-val').textContent=J.toFixed(1);
+    const coeffs=pascal(N), maxC=Math.max(...coeffs), jPpm=J/MHz;
+    const centerHz=(delta*MHz).toFixed(1);
+    const spanPpm=Math.max(0.18, (N*jPpm)*2.2);
+    const leftPpm=delta+spanPpm/2, rightPpm=delta-spanPpm/2;
+    const toX=p=>60+((leftPpm-p)/(leftPpm-rightPpm))*520;
+    let out='<line x1="40" y1="170" x2="600" y2="170" stroke="#94a3b8" stroke-width="1.5"/>';
+    for(let k=0;k<=4;k++){
+      const p=leftPpm-(spanPpm*k/4), x=toX(p);
+      out+=`<line x1="${x}" y1="170" x2="${x}" y2="176" stroke="#94a3b8"/><text x="${x}" y="192" text-anchor="middle" fill="#cbd5e1" font-size="11">${p.toFixed(3)} ppm</text>`;
+    }
+    const pts=[];
+    for(let px=50;px<=590;px+=1.5){
+      const p=leftPpm-((px-60)/520)*(leftPpm-rightPpm);
+      let ySum=0;
+      for(let i=0;i<=N;i++){
+        const pk=delta+(N/2-i)*jPpm;
+        const w=spanPpm*0.011;
+        ySum+=(coeffs[i]/maxC)*120/(1+Math.pow((p-pk)/w,2));
+      }
+      pts.push(`${px.toFixed(1)},${(170-Math.min(135,ySum)).toFixed(1)}`);
+    }
+    out+=`<polyline fill="none" stroke="#38bdf8" stroke-width="2.2" points="${pts.join(' ')}"/>`;
+    for(let i=0;i<=N;i++){
+      const pk=delta+(N/2-i)*jPpm, x=toX(pk), h=(coeffs[i]/maxC)*120;
+      out+=`<text x="${x}" y="${162-h}" text-anchor="middle" fill="#fbbf24" font-size="11" font-weight="600">${coeffs[i]}</text>`;
+    }
+    svg.innerHTML=out;
+    info.innerHTML=`<strong>裂分结果：</strong>${names[N]}（<i>N</i>+1 = ${N+1} 条峰），帕斯卡相对面积比 <code>${coeffs.join(' : ')}</code>。<br><strong>中心位置：</strong>δ = ${delta.toFixed(2)} ppm（在 ${MHz} MHz 下距 TMS <strong>${centerHz} Hz</strong>）；相邻裂分峰间距 <i>J</i> = ${J.toFixed(1)} Hz（对应 <strong>${jPpm.toFixed(4)} ppm</strong> —— 注意提升磁场频率时 Hz 间距恒定不变，而 ppm 视宽变窄、分辨率提高！）。`;
+  }
+  [envEl,nEl,jEl,fEl].forEach(el=>el.addEventListener('input',render));
+  render();
+})();
+</script>
+</section>
+
+<section id="summary-27">
+<p class="section-kicker">27.8 · MASTER SUMMARY</p>
+<h2>第 27 课核心知识点对照总表</h2>
+<div class="table-wrap">
+<table>
+<thead><tr><th>解析维度</th><th>核心物理/数学规律</th><th>典型数值与案例</th><th>高频易错辨析</th></tr></thead>
+<tbody>
+<tr><td><strong>共振条件与仪器</strong></td><td>Δ<i>E</i> = <i>h</i>ν = γ(<i>h</i>/2π)<i>B</i><sub>0</sub>；奇质子数或奇质量数核具自旋</td><td><sup>1</sup>H, <sup>13</sup>C, <sup>19</sup>F, <sup>31</sup>P 活性；<sup>12</sup>C, <sup>16</sup>O 无信号</td><td>增强 <i>B</i><sub>0</sub> 使 Δ<i>E</i> 与分辨率增大，但 δ (ppm) 不变</td></tr>
+<tr><td><strong>电子屏蔽与 TMS</strong></td><td><i>B</i><sub>eff</sub> = <i>B</i><sub>0</sub> − <i>B</i><sub>ind</sub>；δ = Δν(Hz)/ν<sub>0</sub>(MHz)</td><td>TMS (δ 0.00)：Si 电负性低、12H 等价、惰性、低沸点</td><td>高场在右（屏蔽强、δ 小），低场在左（去屏蔽、δ 大）</td></tr>
+<tr><td><strong>诱导与各向异性</strong></td><td>吸电子基团沿 σ 键递减且可累加；π 环流决定空间屏蔽锥</td><td>–COOH 10–12；–CHO 9–10；Ar–H 7–8；=CH 5–6；≡CH 2.5</td><td>端炔氢因处屏蔽锥轴线，比烯氢反常高场 ~3 ppm</td></tr>
+<tr><td><strong>信号数与积分</strong></td><td>化学等价质子合为一组峰；积分面积 ∝ 质子数</td><td>MTBE 2 组单峰 (3:9 = 1:3)；对二甲氧基苯 2 组 (4:6)</td><td>积分只给相对比例，须结合分子式换算绝对氢数；警惕偶然等价</td></tr>
+<tr><td><strong>自旋裂分与键程</strong></td><td><i>N</i> 个邻近等效氢 → <i>N</i>+1 峰（帕斯卡系数）；<sup>2</sup><i>J</i>/<sup>3</sup><i>J</i> 常见</td><td>乙基：3H 三重峰 + 2H 四重峰；1,1,2-三溴乙烷 t + d</td><td>化学等价质子之间绝不相互裂分；<sup>4</sup><i>J</i> 饱和链一般不裂分</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<footer class="lesson-footer"><a href="lesson-26.html">← 上一课：红外光谱与质谱</a><a href="lesson-28.html">下一课：核磁共振Ⅱ →</a></footer>
+<section id="chapter-quiz"><h2>章节测验</h2><p><a href="https://quiz.chemistryatlas.xyz/index.html?quiz=ORG-L27">进入第 27 课测验（ORG-L27：15 题，含逐题解析）→</a></p></section>
+
+</article>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

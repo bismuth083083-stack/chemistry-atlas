@@ -1,0 +1,449 @@
+{
+  "id": "ORG-L28",
+  "title": "核磁共振Ⅱ：耦合常数、复杂裂分与解谱",
+  "description": "对应第28课的15题练习：四步预测法、耦合常数 J 场强无关性与顺反诊断、复杂裂分树、同位/对映/非对映异构氢判定与综合波谱解析。",
+  "subject": "organic",
+  "chapter": "Lecture 28 · 核磁共振Ⅱ：耦合常数、复杂裂分与解谱",
+  "version": "1.0.0",
+  "totalPoints": 20,
+  "selection": {
+    "mode": "fixed"
+  },
+  "sources": [
+    {
+      "title": "核磁共振Ⅱ：耦合常数、复杂裂分与解谱 · Chemistry Atlas 笔记",
+      "url": "https://organic.chemistryatlas.xyz/lesson-28.html",
+      "role": "章节知识体系"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "type": "single-choice",
+      "question": "若在 300 MHz 波谱仪上测得某反式烯烃两个烯氢的耦合常数 J = 15.0 Hz，改用 600 MHz 波谱仪测定同一化合物时，该耦合常数 J 将变为：",
+      "points": 1,
+      "explanation": "耦合常数 J (Hz) 仅取决于分子内部化学键与几何构型，与外磁场强度完全无关。",
+      "difficulty": "easy",
+      "tags": [
+        "核磁共振"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "30.0 Hz"
+        },
+        {
+          "id": "B",
+          "text": "7.5 Hz"
+        },
+        {
+          "id": "C",
+          "text": "仍为 15.0 Hz"
+        },
+        {
+          "id": "D",
+          "text": "0 Hz"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "q002",
+      "type": "single-choice",
+      "question": "要利用 ¹H NMR 明确区分二取代烯烃 RCH=CHR' 的顺式（cis）与反式（trans）异构体，最直接可靠的定量判据是：",
+      "points": 1,
+      "explanation": "Karplus 关系决定反式二面角 180° 的 ³J 显著大于顺式 0° 的 ³J。",
+      "difficulty": "easy",
+      "tags": [
+        "核磁共振"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "比较烯氢的积分面积"
+        },
+        {
+          "id": "B",
+          "text": "测量两烯氢之间的耦合常数：³J_trans ≈ 14–18 Hz 显著大于 ³J_cis ≈ 8–12 Hz"
+        },
+        {
+          "id": "C",
+          "text": "只看 TMS 峰是否移动"
+        },
+        {
+          "id": "D",
+          "text": "比较羟基峰随浓度偏移"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q003",
+      "type": "single-choice",
+      "question": "在 1,4-对位二取代苯（如对硝基甲苯、4-氯苯乙酮）的 ¹H NMR 芳氢区，最典型可识别的特征图样是：",
+      "points": 1,
+      "explanation": "对位二取代苯有两类各 2H 的芳氢，彼此邻位耦合（³J_ortho ≈ 8 Hz），呈现极具辨识度的两对双重峰。",
+      "difficulty": "easy",
+      "tags": [
+        "核磁共振"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "一个 5H 单峰"
+        },
+        {
+          "id": "B",
+          "text": "两组对称分布的 2H 双重峰，共享邻位耦合常数 J ≈ 8 Hz"
+        },
+        {
+          "id": "C",
+          "text": "两组 2H 四重峰，J ≈ 16 Hz"
+        },
+        {
+          "id": "D",
+          "text": "三组 1:1:2 单峰"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q004",
+      "type": "single-choice",
+      "question": "苯乙烯（Ph–CHᵃ=CHᵇHᶜ）中内部乙烯基质子 Hᵃ 同时与反式 Hᵇ (J = 17 Hz) 及顺式 Hᶜ (J = 11 Hz) 耦合，其裂分图样应为：",
+      "points": 1,
+      "explanation": "因 J_ab ≠ J_ac，先按 17 Hz 裂为双重峰，再各按 11 Hz 裂为双重峰，得 (1+1)(1+1)=4 条等高线（dd）。",
+      "difficulty": "medium",
+      "tags": [
+        "核磁共振"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "三重峰（1:2:1）"
+        },
+        {
+          "id": "B",
+          "text": "双双重峰（dd，4 条等高线）"
+        },
+        {
+          "id": "C",
+          "text": "四重峰（1:3:3:1）"
+        },
+        {
+          "id": "D",
+          "text": "单峰"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q005",
+      "type": "single-choice",
+      "question": "反-2-己烯酸（CH₃CH₂CH₂ᵈ–CHᶜ=CHᵇ–COOH）中烯氢 Hᶜ 与反式 Hᵇ（1H, J = 15 Hz）及邻位亚甲基 Hᵈ（2H, J = 8 Hz）耦合，按裂分树其理想峰形与总峰数为：",
+      "points": 2,
+      "explanation": "先按 15 Hz 裂为 2 组，再按 8 Hz 各裂为 1:2:1 三重峰，共 6 条线；由于 15 Hz 接近 2×8=16 Hz，最内侧两小线近乎重叠。",
+      "difficulty": "hard",
+      "tags": [
+        "核磁共振"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "双三重峰（dt），理论 2 × 3 = 6 条峰（因 15 ≈ 2×8 中间两小峰几乎重叠）"
+        },
+        {
+          "id": "B",
+          "text": "四重峰，4 条峰"
+        },
+        {
+          "id": "C",
+          "text": "双重峰，2 条峰"
+        },
+        {
+          "id": "D",
+          "text": "双四重峰，8 条峰"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "q006",
+      "type": "single-choice",
+      "question": "假想用探针原子 Z 依次分别取代乙醇（CH₃–CH₂–OH）亚甲基（–CH₂–）上的两个氢，得到一对互为镜像的对映异构体，则这两个氢属于：",
+      "points": 1,
+      "explanation": "替代得对映体 → 对映异构氢，在非手性环境中能量简并，呈现相同化学位移。",
+      "difficulty": "medium",
+      "tags": [
+        "核磁共振"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "同位质子（homotopic）"
+        },
+        {
+          "id": "B",
+          "text": "对映异构氢（enantiotopic），在普通非手性溶剂中化学位移相同"
+        },
+        {
+          "id": "C",
+          "text": "非对映异构氢（diastereotopic），在 CDCl₃ 中必定裂分为两组峰"
+        },
+        {
+          "id": "D",
+          "text": "偶然等价质子"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q007",
+      "type": "single-choice",
+      "question": "尽管单键可以快速旋转，1,2-二氯丙烷（ClCH₂–CH(Cl)–CH₃）C1 亚甲基上的两个氢在常规 CDCl₃ 的 ¹H NMR 中仍呈现不同的化学位移且相互裂分，原因是：",
+      "points": 1,
+      "explanation": "手性中心的存在使邻近 CH₂ 的两个氢经 Z-替代后生成一对非对映异构体，即使单键旋转也无法消除其环境差异。",
+      "difficulty": "medium",
+      "tags": [
+        "核磁共振"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "C1–C2 单键完全不能旋转"
+        },
+        {
+          "id": "B",
+          "text": "相邻 C2 手性中心使 C1 上的两个氢互为非对映异构氢（diastereotopic）"
+        },
+        {
+          "id": "C",
+          "text": "氯原子发生快速离解"
+        },
+        {
+          "id": "D",
+          "text": "C1 碳是 sp 杂化"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q008",
+      "type": "single-choice",
+      "question": "下列化合物中，理论上在 ¹H NMR 中含有**非对映异构氢**的分子共有几个？① 氯乙烯（CH₂=CHCl） ② 环丁醇 ③ 2-溴丁烷 ④ 丁二酸二乙酯",
+      "points": 2,
+      "explanation": "氯乙烯端烯两氢顺反异面、环丁醇环上 CH₂ 对 OH 顺反异面、2-溴丁烷 C3-CH₂ 紧邻 C2 手性中心，三者均含非对映异构氢；丁二酸二乙酯无手性中心与双键。",
+      "difficulty": "hard",
+      "tags": [
+        "核磁共振"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "仅 1 个"
+        },
+        {
+          "id": "B",
+          "text": "2 个"
+        },
+        {
+          "id": "C",
+          "text": "3 个（①、②、③）"
+        },
+        {
+          "id": "D",
+          "text": "全部 4 个"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "q009",
+      "type": "single-choice",
+      "question": "某未知物分子式为 C₃H₂NCl，IR 在 2200 cm⁻¹ 与 1650 cm⁻¹ 有中等强吸收，¹H NMR 仅在 δ 5.9 与 δ 7.1 出现两个双重峰且 J = 14 Hz。该化合物最可能的结构是：",
+      "points": 1,
+      "explanation": "IHD=3，2200 cm⁻¹ 为 –C≡N，1650 cm⁻¹ 为 C=C，J = 14 Hz 锁定反式二取代双键（若为 2-氯丙烯腈，同碳端烯 J 仅 ~2 Hz）。",
+      "difficulty": "medium",
+      "tags": [
+        "核磁共振"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "顺式-3-氯丙烯腈"
+        },
+        {
+          "id": "B",
+          "text": "反式-3-氯丙烯腈（(E)-Cl–CH=CH–C≡N）"
+        },
+        {
+          "id": "C",
+          "text": "2-氯丙烯腈（CH₂=C(Cl)CN）"
+        },
+        {
+          "id": "D",
+          "text": "3-氯丙炔胺"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q010",
+      "type": "single-choice",
+      "question": "某分子式为 C₆H₁₄O 的醚，其 ¹H NMR 谱图极其简洁，仅包含 δ 3.65（2H, 七重峰）与 δ 1.15（12H, 双重峰）两组信号，该化合物是：",
+      "points": 1,
+      "explanation": "2H 七重峰 + 12H 双重峰是高度对称的两个等价异丙基连在氧原子上的完美特征 → 二异丙醚。",
+      "difficulty": "easy",
+      "tags": [
+        "核磁共振"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "正己醇"
+        },
+        {
+          "id": "B",
+          "text": "二正丙醚"
+        },
+        {
+          "id": "C",
+          "text": "二异丙醚"
+        },
+        {
+          "id": "D",
+          "text": "甲基叔戊基醚"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "q011",
+      "type": "single-choice",
+      "question": "化合物 C₁₀H₁₂O₂（由 2-苯乙醇与乙酸酯化制得）的 ¹H NMR 显示：δ 7.25 (5H, m)、δ 4.30 (2H, t)、δ 2.95 (2H, t)、δ 2.05 (3H, s)。其中 δ 4.30 的三重峰归属于：",
+      "points": 1,
+      "explanation": "直接连在酯基单键氧上的 –CH₂O– 受氧强去屏蔽至 δ 4.3，而连苯环的 Ph–CH₂– 位于 δ 2.95。",
+      "difficulty": "easy",
+      "tags": [
+        "核磁共振"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "乙酰基甲基 –COCH₃"
+        },
+        {
+          "id": "B",
+          "text": "直接连接酯基氧原子的亚甲基 –CH₂–O–C=O"
+        },
+        {
+          "id": "C",
+          "text": "直接连接苯环的苄位亚甲基 Ph–CH₂–"
+        },
+        {
+          "id": "D",
+          "text": "苯环芳氢"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q012",
+      "type": "multiple-choice",
+      "question": "关于丁二酸二乙酯（CH₃CH₂O–CO–CH₂–CH₂–CO–OCH₂CH₃）的 ¹H NMR 预测，正确的有：",
+      "points": 2,
+      "explanation": "对称等价的邻近亚甲基质子之间不发生可观测的相互裂分，故中央 4H 呈锐单峰。",
+      "difficulty": "medium",
+      "tags": [
+        "核磁共振"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "分子具有高度对称性，全谱只有 3 组信号"
+        },
+        {
+          "id": "B",
+          "text": "中央两个 –CH₂– 的 4 个氢完全化学等价，彼此不发生裂分，表现为 4H 单峰"
+        },
+        {
+          "id": "C",
+          "text": "两个乙氧基给出 4H 四重峰（δ ~4.1）与 6H 三重峰（δ ~1.2）"
+        },
+        {
+          "id": "D",
+          "text": "中央四个氢会裂分为 4H 三重峰"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q013",
+      "type": "multiple-choice",
+      "question": "在复杂裂分树分析中，下列说法正确的有：",
+      "points": 2,
+      "explanation": "裂分树总宽度 = Σ NᵢJᵢ，仅决定峰展宽而不改变中心化学位移 δ。",
+      "difficulty": "medium",
+      "tags": [
+        "核磁共振"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "绘树时通常先按较大的耦合常数 J₁ 裂分，再将每条子线按较小的 J₂ 进一步裂分"
+        },
+        {
+          "id": "B",
+          "text": "当 J₁ = J₂ 时，复杂裂分树退化为普通的 N₁ + N₂ + 1 简单裂分"
+        },
+        {
+          "id": "C",
+          "text": "一个同时受 1 个 Hᵃ (J=18 Hz) 与 1 个 Hᵇ (J=8 Hz) 耦合的质子，其最外侧两峰总宽度等于 18 + 8 = 26 Hz"
+        },
+        {
+          "id": "D",
+          "text": "耦合常数 J₁ 越大，该多重峰中心化学位移 δ 必然越大"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q014",
+      "type": "true-false",
+      "question": "环戊醇分子中，由于环碳上朝向与羟基顺式和反式的氢互为非对映异构氢，理论上共有 6 种不同化学环境的质子。",
+      "points": 1,
+      "explanation": "正确：–OH (1)、C1–H (1)、C2/C5 顺式 (2) 与反式 (2)、C3/C4 顺式 (2) 与反式 (2)，合计 6 类。",
+      "difficulty": "medium",
+      "tags": [
+        "核磁共振"
+      ],
+      "answer": true
+    },
+    {
+      "id": "q015",
+      "type": "fill-in-the-blank",
+      "question": "当用假想基团 Z 分别替换分子中的两个质子得到一对非对映异构体时，这两个质子被称为______（中文术语）。",
+      "points": 2,
+      "explanation": "非对映异构氢（diastereotopic protons）在普通非手性溶剂中即可呈现不同的化学位移并彼此裂分。",
+      "difficulty": "medium",
+      "tags": [
+        "核磁共振"
+      ],
+      "answer": "非对映异构氢",
+      "acceptableAnswers": [
+        "非对映异构氢",
+        "非对映异位氢",
+        "非对映异构质子",
+        "diastereotopic"
+      ]
+    }
+  ]
+}

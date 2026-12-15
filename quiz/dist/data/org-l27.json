@@ -1,0 +1,448 @@
+{
+  "id": "ORG-L27",
+  "title": "核磁共振Ⅰ：化学位移、积分与裂分",
+  "description": "对应第27课的15题练习：核自旋活性核、拉莫尔共振条件、电子屏蔽与 TMS、电负性与磁各向异性、信号数目与积分及 N+1 自旋裂分。",
+  "subject": "organic",
+  "chapter": "Lecture 27 · 核磁共振Ⅰ：化学位移、积分与裂分",
+  "version": "1.0.0",
+  "totalPoints": 18,
+  "selection": {
+    "mode": "fixed"
+  },
+  "sources": [
+    {
+      "title": "核磁共振Ⅰ：化学位移、积分与裂分 · Chemistry Atlas 笔记",
+      "url": "https://organic.chemistryatlas.xyz/lesson-27.html",
+      "role": "章节知识体系"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "type": "single-choice",
+      "question": "下列原子核中，因质子数与中子数均为偶数而自旋量子数 I = 0、在常规核磁共振中**没有信号**的是：",
+      "points": 1,
+      "explanation": "具有奇数原子序数或奇数质量数的核才具核自旋；¹²C (6p,6n) 与 ¹⁶O (8p,8n) 自旋为零，对 NMR 透明。",
+      "difficulty": "easy",
+      "tags": [
+        "核磁共振"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "¹H"
+        },
+        {
+          "id": "B",
+          "text": "¹³C"
+        },
+        {
+          "id": "C",
+          "text": "¹²C 与 ¹⁶O"
+        },
+        {
+          "id": "D",
+          "text": "¹⁹F 与 ³¹P"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "q002",
+      "type": "single-choice",
+      "question": "将同一样品分别放在 60 MHz 与 300 MHz 两台核磁共振仪上测定，若某质子在 60 MHz 上距 TMS 低场 300 Hz，则在 300 MHz 仪器上它的化学位移 δ 与频移分别为：",
+      "points": 1,
+      "explanation": "化学位移 δ (ppm) 不随仪器磁场改变（300/60 = 5.0 ppm），但在 300 MHz 上 1 ppm = 300 Hz，故频移为 5.0 × 300 = 1500 Hz。",
+      "difficulty": "medium",
+      "tags": [
+        "核磁共振"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "δ = 5.0 ppm，频移 1500 Hz"
+        },
+        {
+          "id": "B",
+          "text": "δ = 25.0 ppm，频移 1500 Hz"
+        },
+        {
+          "id": "C",
+          "text": "δ = 5.0 ppm，频移 300 Hz"
+        },
+        {
+          "id": "D",
+          "text": "δ = 1.0 ppm，频移 300 Hz"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "q003",
+      "type": "single-choice",
+      "question": "下列关于选择四甲基硅烷（TMS）作为 ¹H NMR 化学位移零点（δ = 0.00 ppm）原因的叙述，错误的是：",
+      "points": 1,
+      "explanation": "恰恰相反，Si 电负性低于 C，使 TMS 质子处于高电子密度强屏蔽区（最右侧高场）。",
+      "difficulty": "easy",
+      "tags": [
+        "核磁共振"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "硅的电负性低于碳，使甲基质子受到高度电子屏蔽"
+        },
+        {
+          "id": "B",
+          "text": "12 个质子完全化学等价，给出单一锐强峰"
+        },
+        {
+          "id": "C",
+          "text": "化学惰性且沸点低（27 °C），易于测后挥发除去"
+        },
+        {
+          "id": "D",
+          "text": "硅原子强烈吸电子，使 TMS 位于最极端的低场位置"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "q004",
+      "type": "single-choice",
+      "question": "对比氯代甲烷系列的化学位移：CH₄ (δ 0.2)、CH₃Cl (δ 3.0)、CH₂Cl₂ (δ 5.3)、CHCl₃ (δ 7.2)，最主要体现了哪种电子效应规律？",
+      "points": 1,
+      "explanation": "每增加一个强电负性氯原子，剩余质子周围电子密度进一步下降，化学位移向低场累加移动约 2–3 ppm。",
+      "difficulty": "easy",
+      "tags": [
+        "核磁共振"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "磁各向异性屏蔽锥效应"
+        },
+        {
+          "id": "B",
+          "text": "吸电子诱导去屏蔽效应的近似累加性"
+        },
+        {
+          "id": "C",
+          "text": "分子间氢键缔合效应"
+        },
+        {
+          "id": "D",
+          "text": "环电流去屏蔽效应"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q005",
+      "type": "single-choice",
+      "question": "从杂化碳电负性看 sp > sp² > sp³，但端炔氢（–C≡C–H，δ ≈ 2.5）的化学位移反而显著低于（更偏高场于）烯烃乙烯基氢（=C–H，δ ≈ 5–6），其根本物理原因是：",
+      "points": 1,
+      "explanation": "磁各向异性屏蔽压倒了 sp 碳较高的电负性，使端炔氢反常高场移至 δ 2.5。",
+      "difficulty": "medium",
+      "tags": [
+        "核磁共振"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "端炔氢与碳之间的键更长"
+        },
+        {
+          "id": "B",
+          "text": "三键圆柱形 π 电子云在外磁场下产生的感应磁场在三键轴线上对抗外磁场，使端炔氢深陷抗磁屏蔽锥中"
+        },
+        {
+          "id": "C",
+          "text": "端炔氢不具备核自旋"
+        },
+        {
+          "id": "D",
+          "text": "端炔氢能形成分子内氢键"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q006",
+      "type": "single-choice",
+      "question": "下列哪一组质子化学位移从低场（大 δ）到高场（小 δ）的排序完全正确？",
+      "points": 1,
+      "explanation": "典型区间：–COOH (10–12) > –CHO (9–10) > Ar–H (7–8) > =C–H (5–6) > ≡C–H (2.5) > 烷烃 CH₃ (0.9)。",
+      "difficulty": "easy",
+      "tags": [
+        "核磁共振"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "–COOH > –CHO > Ar–H > =C–H > ≡C–H > 烷烃 CH₃"
+        },
+        {
+          "id": "B",
+          "text": "–CHO > –COOH > ≡C–H > Ar–H > =C–H > 烷烃 CH₃"
+        },
+        {
+          "id": "C",
+          "text": "Ar–H > –CHO > –COOH > =C–H > 烷烃 CH₃ > ≡C–H"
+        },
+        {
+          "id": "D",
+          "text": "–COOH > Ar–H > –CHO > ≡C–H > =C–H > 烷烃 CH₃"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "q007",
+      "type": "single-choice",
+      "question": "将高浓度乙醇溶液不断用 CDCl₃ 稀释时，乙醇羟基质子（–OH）的 ¹H NMR 信号位置通常会发生什么变化？",
+      "points": 1,
+      "explanation": "氢键使 O–H 电子云拉向氧原子造成去屏蔽；稀释破坏氢键后屏蔽恢复，信号向高场（小 δ）移动。",
+      "difficulty": "medium",
+      "tags": [
+        "核磁共振"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "持续向低场移动至 δ 12"
+        },
+        {
+          "id": "B",
+          "text": "因分子间氢键解离、去屏蔽减弱而向高场移动（由约 δ 4.5–5 移向 δ 1.5–2）"
+        },
+        {
+          "id": "C",
+          "text": "绝对固定在 δ 4.5 永不改变"
+        },
+        {
+          "id": "D",
+          "text": "裂分为七重峰"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q008",
+      "type": "single-choice",
+      "question": "甲基叔丁基醚（CH₃–O–C(CH₃)₃）的 ¹H NMR 谱图共有几组信号，其峰面积积分比与裂分形态为：",
+      "points": 1,
+      "explanation": "叔丁基 9H 与甲氧基 3H 各自等价，且中间隔着氧原子与无氢季碳，彼此无三键耦合，呈 1:3 两组单峰。",
+      "difficulty": "easy",
+      "tags": [
+        "核磁共振"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "2 组单峰，面积比 1 : 3（3H : 9H）"
+        },
+        {
+          "id": "B",
+          "text": "4 组三重峰，面积比 1 : 1 : 1 : 1"
+        },
+        {
+          "id": "C",
+          "text": "2 组双重峰，面积比 1 : 3"
+        },
+        {
+          "id": "D",
+          "text": "1 组宽单峰"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "q009",
+      "type": "single-choice",
+      "question": "在 1,1,2-三溴乙烷（Br₂CHᵃ–CH₂ᵇBr）的 ¹H NMR 中，Hᵃ 与 Hᵇ 的化学位移相对位置与裂分形态分别为：",
+      "points": 1,
+      "explanation": "Hᵃ 连 2 个 Br 更去屏蔽（低场），受邻碳 2 个 Hᵇ 裂分为 2+1=3 峰（1:2:1）；Hᵇ 受 1 个 Hᵃ 裂分为 1+1=2 峰（1:1）。",
+      "difficulty": "medium",
+      "tags": [
+        "核磁共振"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Hᵃ 在低场（δ 5.7）呈 1:2:1 三重峰；Hᵇ 在较高场（δ 4.1）呈 1:1 双重峰"
+        },
+        {
+          "id": "B",
+          "text": "Hᵃ 在高场呈双重峰；Hᵇ 在低场呈三重峰"
+        },
+        {
+          "id": "C",
+          "text": "两者均呈单峰"
+        },
+        {
+          "id": "D",
+          "text": "Hᵃ 呈四重峰；Hᵇ 呈三重峰"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "q010",
+      "type": "single-choice",
+      "question": "若某未知物 ¹H NMR 中存在一个特征孤立乙基（–CH₂–CH₃），它在谱图中最典型的裂分组合与积分比为：",
+      "points": 1,
+      "explanation": "–CH₃ 受相邻 2H 裂为 t (3H)，–CH₂– 受相邻 3H 裂为 q (2H)。",
+      "difficulty": "easy",
+      "tags": [
+        "核磁共振"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "高场 3H 三重峰（1:2:1）+ 较低场 2H 四重峰（1:3:3:1）"
+        },
+        {
+          "id": "B",
+          "text": "高场 3H 双重峰 + 较低场 2H 七重峰"
+        },
+        {
+          "id": "C",
+          "text": "两组 1:1 单峰"
+        },
+        {
+          "id": "D",
+          "text": "高场 2H 三重峰 + 较低场 3H 四重峰"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "q011",
+      "type": "single-choice",
+      "question": "当一个质子被邻近 4 个化学等价的质子裂分时，按 N+1 规则与帕斯卡三角形，它裂分为几条峰且面积比为：",
+      "points": 1,
+      "explanation": "N = 4 → N+1 = 5（五重峰），二项展开系数为 1:4:6:4:1。",
+      "difficulty": "easy",
+      "tags": [
+        "核磁共振"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "4 条峰，1 : 3 : 3 : 1"
+        },
+        {
+          "id": "B",
+          "text": "5 条峰（五重峰），1 : 4 : 6 : 4 : 1"
+        },
+        {
+          "id": "C",
+          "text": "6 条峰，1 : 5 : 10 : 10 : 5 : 1"
+        },
+        {
+          "id": "D",
+          "text": "5 条峰，1 : 2 : 3 : 2 : 1"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q012",
+      "type": "multiple-choice",
+      "question": "下列关于自旋—自旋裂分适用范围与基本性质的说法，正确的有：",
+      "points": 2,
+      "explanation": "化学等价质子之间绝不会相互裂分（如乙烷、1,2-二氯乙烷均仅给出单峰）。",
+      "difficulty": "medium",
+      "tags": [
+        "核磁共振"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "自旋—自旋裂分具有互易性：若 Hᵃ 裂分 Hᵇ，则 Hᵇ 必裂分 Hᵃ"
+        },
+        {
+          "id": "B",
+          "text": "常规饱和体系中最常见的裂分发生在相邻碳原子上相隔三根键的氢（³J）之间"
+        },
+        {
+          "id": "C",
+          "text": "同一个碳上的两个氢如果化学不等价，可产生同碳两键耦合（²J）"
+        },
+        {
+          "id": "D",
+          "text": "化学完全等价的一组质子之间会相互裂分成复杂多重峰"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q013",
+      "type": "multiple-choice",
+      "question": "某分子 ¹H NMR 谱图仅在 δ 6.8 (4H, s) 与 δ 3.7 (6H, s) 出现两组单峰，下列判断正确的有：",
+      "points": 2,
+      "explanation": "对二甲苯的两个苄基甲基位于 δ 2.3 而非 δ 3.7，只有连氧的 –OCH₃ 才会去屏蔽至 δ 3.7。",
+      "difficulty": "medium",
+      "tags": [
+        "核磁共振"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "δ 6.8 (4H) 提示高度对称的对位二取代苯环"
+        },
+        {
+          "id": "B",
+          "text": "δ 3.7 (6H) 提示两个等价的甲氧基（–OCH₃）"
+        },
+        {
+          "id": "C",
+          "text": "该化合物为 1,4-二甲氧基苯"
+        },
+        {
+          "id": "D",
+          "text": "该化合物也可以是对二甲苯"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q014",
+      "type": "true-false",
+      "question": "¹H NMR 峰面积积分曲线直接给出的是每组信号的绝对质子数，不需要分子式就能唯一确定分子中总共有几个氢。",
+      "points": 1,
+      "explanation": "积分面积严格正比于质子数，仅直接给出不同信号之间的相对质子个数比（如 1:3 既可能是 3H:9H，也可能是 2H:6H）。",
+      "difficulty": "easy",
+      "tags": [
+        "核磁共振"
+      ],
+      "answer": false
+    },
+    {
+      "id": "q015",
+      "type": "fill-in-the-blank",
+      "question": "在苯环的 ¹H NMR 中，外磁场诱导 6π 电子产生______，其感应磁力线在苯环外缘与外磁场同向叠加，使芳香质子强烈去屏蔽至 δ 7–8。",
+      "points": 2,
+      "explanation": "芳香环的 π 电子环电流（ring current）导致环内屏蔽、环外去屏蔽。",
+      "difficulty": "medium",
+      "tags": [
+        "核磁共振"
+      ],
+      "answer": "环电流",
+      "acceptableAnswers": [
+        "环电流",
+        "感应环电流",
+        "ring current"
+      ]
+    }
+  ]
+}

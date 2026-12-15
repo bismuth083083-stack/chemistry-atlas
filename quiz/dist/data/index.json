@@ -3488,6 +3488,60 @@
       ],
       "path": "bioc-l44.json",
       "mode": "fixed"
+    },
+    {
+      "id": "ORG-L27",
+      "title": "核磁共振Ⅰ：化学位移、积分与裂分",
+      "description": "对应第27课的15题练习：核自旋活性核、拉莫尔共振条件、电子屏蔽与 TMS、电负性与磁各向异性、信号数目与积分及 N+1 自旋裂分。",
+      "subject": "organic",
+      "type": "lesson",
+      "lessonNumber": 27,
+      "topicNumber": null,
+      "examNumber": null,
+      "chapter": "Lecture 27 · 1H NMR Basics",
+      "lesson": "核磁共振Ⅰ：化学位移、积分与裂分",
+      "questionCount": 15,
+      "difficulty": "intermediate",
+      "tags": [
+        "核磁共振"
+      ],
+      "knowledgePoints": [
+        "核磁共振Ⅰ：化学位移、积分与裂分"
+      ],
+      "createdAt": "2026-12-15",
+      "updatedAt": "2026-12-15",
+      "relatedNotes": [
+        "/organic/dist/lesson-27.html"
+      ],
+      "path": "org-l27.json",
+      "mode": "fixed"
+    },
+    {
+      "id": "ORG-L28",
+      "title": "核磁共振Ⅱ：耦合常数、复杂裂分与解谱",
+      "description": "对应第28课的15题练习：四步预测法、耦合常数 J 场强无关性与顺反诊断、复杂裂分树、同位/对映/非对映异构氢判定与综合波谱解析。",
+      "subject": "organic",
+      "type": "lesson",
+      "lessonNumber": 28,
+      "topicNumber": null,
+      "examNumber": null,
+      "chapter": "Lecture 28 · Advanced 1H NMR",
+      "lesson": "核磁共振Ⅱ：耦合常数、复杂裂分与解谱",
+      "questionCount": 15,
+      "difficulty": "intermediate",
+      "tags": [
+        "核磁共振"
+      ],
+      "knowledgePoints": [
+        "核磁共振Ⅱ：耦合常数、复杂裂分与解谱"
+      ],
+      "createdAt": "2026-12-15",
+      "updatedAt": "2026-12-15",
+      "relatedNotes": [
+        "/organic/dist/lesson-28.html"
+      ],
+      "path": "org-l28.json",
+      "mode": "fixed"
     }
   ]
 }

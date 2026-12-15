@@ -8,6 +8,8 @@
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="content.css">
 <link rel="stylesheet" href="biochem-labs.css">
+<meta name="theme-color" content="#131210">
+<link rel="stylesheet" href="editorial.css">
 </head>
 <body>
 <header class="topbar"><a class="brand" href="index.html"><span class="mark">B</span><span>生物化学 · Memory Atlas</span></a><label class="search">⌕ <input id="global-search" placeholder="搜索笔记、中文名或英文名…"><kbd>⌘ K</kbd></label><button id="theme">◐</button></header>
@@ -88,7 +90,7 @@
 <section>
 <h2 id="denaturation">2. 变性：只拆高级结构，不动肽键</h2>
 <p><a class="term-link" href="term.html?slug=protein-denaturation">变性（denaturation）</a>的定义是：蛋白质受某些理化因素作用后，<strong>高级结构被破坏、生物活性随之丧失</strong>的现象。这一概念由我国生化学家<a class="term-link" href="term.html?slug=wu-xian">吴宪</a>在 1931 年提出，是生物化学史上中国学者最重要的贡献之一。</p>
-<div class="figure-card"><img src="assets/protein-denaturation.webp" alt="折叠的蛋白质变性后变为松散的无规卷曲"><p>第4页。变性把紧密折叠的构象变成松散肽链。</p></div>
+<div class="figure-card"><img src="assets/protein-denaturation.webp" alt="折叠的蛋白质变性后变为松散的无规卷曲" loading="lazy" decoding="async"><p>第4页。变性把紧密折叠的构象变成松散肽链。</p></div>
 <p>变性的作用因素可以分成两类：</p>
 <div class="compare-table-wrap"><table class="compare-table"><thead><tr><th>类别</th><th>具体因素</th><th>作用机制</th></tr></thead><tbody><tr><td><b>物理因素</b></td><td>加热、冷却、机械作用、流体压力、辐射</td><td>提供能量，使维持高级结构的非共价键难以维持</td></tr><tr><td><b>化学因素</b></td><td>强酸、强碱、高浓度盐、尿素、重金属盐、疏水分子、有机溶剂</td><td>改变 pH、竞争氢键、插入疏水核心或与侧链配位</td></tr></tbody></table></div>
 <p>变性以后可以观察到五类变化，它们同时也是检测变性的指标：①溶解度降低；②黏度增加；③生物活性丧失（最重要）；④更容易被水解；⑤失去结晶能力。</p>
@@ -108,7 +110,7 @@
 <section>
 <h2 id="color">4. 呈色反应：每一管试剂都在挑一种侧链</h2>
 <p>呈色反应的原理是肽键或某些氨基酸侧链与特定试剂生成有色产物。它们的价值在于<strong>特异性不同</strong>：有的只认肽键（受氨基酸组成影响小），有的只认某个特定侧链。下表汇总了常用呈色反应的显色基团、特征颜色与适用场景。</p>
-<div class="figure-card"><img src="assets/protein-color-reactions.webp" alt="蛋白质各种呈色反应的试剂、颜色与用途汇总表"><p>第7页。</p></div>
+<div class="figure-card"><img src="assets/protein-color-reactions.webp" alt="蛋白质各种呈色反应的试剂、颜色与用途汇总表" loading="lazy" decoding="async"><p>第7页。</p></div>
 <div class="compare-table-wrap"><table class="compare-table"><thead><tr><th>反应</th><th>试剂</th><th>颜色</th><th>识别对象与用途</th></tr></thead><tbody><tr><td><b>双缩脲反应</b><small>Biuret</small></td><td>硫酸铜＋碱性溶液</td><td>紫红色（540 nm）</td><td>基于<b>肽键</b>，出现两个以上肽键即显色；受氨基酸组成影响小，适合毫克级定量测定蛋白质</td></tr><tr><td><b>黄色反应</b><small>Xanthoproteic</small></td><td>硝酸</td><td>先白色沉淀，加热变黄，加碱呈橙黄</td><td>鉴定含芳香族氨基酸的蛋白质</td></tr><tr><td><b>米伦氏反应</b><small>Millon</small></td><td>硝酸、硝酸汞、亚硝酸</td><td>先白色沉淀，加热后变红</td><td>鉴定含 <b>Tyr</b> 残基的蛋白质</td></tr><tr><td><b>乙醛酸反应</b><small>Hopkins-Cole</small></td><td>乙醛酸、浓硫酸</td><td>紫色环</td><td>鉴定含 <b>Trp</b> 残基的蛋白质</td></tr><tr><td><b>坂口反应</b><small>Sakaguchi</small></td><td>次氯酸钠、α-萘酚、NaOH</td><td>红色</td><td>鉴定含 <b>Arg</b> 的蛋白质</td></tr><tr><td><b>福林-酚反应</b><small>Folin-Ciocalteu</small></td><td>磷钼酸、磷钨酸</td><td>蓝色</td><td>Lowry 法，灵敏度高；但样品与标准蛋白的芳香族氨基酸组成差异大时有系统误差</td></tr><tr><td><b>醋酸铅反应</b></td><td>醋酸铅</td><td>黑色</td><td>含 <b>Cys</b>（巯基）的蛋白质</td></tr><tr><td><b>考马斯亮蓝结合反应</b><small>Bradford</small></td><td>考马斯亮蓝 G-250 酸性溶液</td><td>蓝色</td><td>Bradford 法，快速、操作简单、灵敏度高，是常用定量方法</td></tr></tbody></table></div>
 <p>选择定量方法时可以按这个顺序问：样品量有多少（决定灵敏度要求）、样品里芳香族氨基酸的比例是否与标准蛋白接近（决定福林-酚和 A280 是否可靠）、是否希望操作尽量简单（指向 Bradford）。</p>
 </section>
@@ -119,16 +121,16 @@
 <div class="compare-table-wrap"><table class="compare-table"><thead><tr><th>要回答的问题</th><th>对应技术</th><th>这一技术的测量原理</th></tr></thead><tbody><tr><td>如何得到这种蛋白质</td><td>分离、纯化技术</td><td>利用溶解性、质量、形状、表面电荷、疏水性、配体结合性质的差异</td></tr><tr><td>它有多大</td><td>SDS-PAGE、质谱</td><td>去污剂使蛋白带均匀负电，迁移率只反映分子量；质谱测精确质量</td></tr><tr><td>它的 pI 是多少</td><td>等电聚焦</td><td>在 pH 梯度中迁移到净电荷为零的位置停止</td></tr><tr><td>其他细胞或生物中是否存在</td><td>Western 印迹、免疫组化</td><td>用抗体识别特异抗原</td></tr><tr><td>其一级结构如何</td><td>序列分析</td><td>直接测序或由基因序列间接推导</td></tr><tr><td>其三维结构如何</td><td>X 射线晶体衍射、NMR、冷冻电镜</td><td>分别适合晶体、溶液中的小蛋白、难结晶的大复合物</td></tr><tr><td>其功能是什么</td><td>定点突变、基因敲除与过表达</td><td>通过扰动建立因果关系</td></tr></tbody></table></div>
 <div class="mechanism-chain"><span>破碎细胞</span><b>→</b><span>离心去残渣</span><b>→</b><span>沉淀／浓缩</span><b>→</b><span>层析纯化</span><b>→</b><span>鉴定</span></div>
 <p>纯化开始之前必须先解决三个问题，否则后面所有努力都可能白费：<strong>纯化的目的是什么</strong>（只要活性还是要均一蛋白）、<strong>目标蛋白用什么方法测活</strong>（没有测活方法就无法判断哪一管有目标蛋白）、<strong>用什么原料</strong>（表达量高、杂质少的原料能显著降低难度）。纯化效果通常用比活力、纯化倍数和回收率三个指标评价。</p>
-<div class="figure-card"><img src="assets/sds-page-mw-markers.webp" alt="SDS-PAGE电泳图与已知分子量标准蛋白质的条带位置"><p>第10页。以已知分子量标准蛋白作对照，可从未知条带的位置读出蛋白质 X 的分子量。</p></div>
+<div class="figure-card"><img src="assets/sds-page-mw-markers.webp" alt="SDS-PAGE电泳图与已知分子量标准蛋白质的条带位置" loading="lazy" decoding="async"><p>第10页。以已知分子量标准蛋白作对照，可从未知条带的位置读出蛋白质 X 的分子量。</p></div>
 <p>SDS-PAGE 的原理值得说清：SDS 与蛋白质结合后使所有蛋白带上<strong>与分子量成正比的均匀负电荷</strong>，消除了不同蛋白质之间电荷差异的影响；再加入还原剂打乱二硫键，蛋白质变成伸展的棒状。于是在凝胶中迁移率只由分子量决定，这是它比天然电泳更常用的原因。</p>
 </section>
 
 <section>
 <h2 id="ief">6. 等电聚焦与双向电泳：把电荷和大小分两步测</h2>
 <p>等电聚焦（isoelectric focusing）在凝胶中建立一个稳定的 pH 梯度，蛋白质在其中迁移，直到到达 pH 等于自身 pI 的位置就停止——因为此处净电荷为零，没有电场力驱使它继续移动。结果是每种蛋白质停在对应的 pI 位置，形成一系列清晰条带。</p>
-<div class="figure-card"><img src="assets/isoelectric-focusing.webp" alt="等电聚焦电泳中蛋白质在pH梯度中移动到各自pI位置形成条带"><p>第11页。蛋白质在 pH 梯度（低 pH 在正极侧）中向自己的 pI 位置汇聚。</p></div>
+<div class="figure-card"><img src="assets/isoelectric-focusing.webp" alt="等电聚焦电泳中蛋白质在pH梯度中移动到各自pI位置形成条带" loading="lazy" decoding="async"><p>第11页。蛋白质在 pH 梯度（低 pH 在正极侧）中向自己的 pI 位置汇聚。</p></div>
 <p>把等电聚焦与 SDS-PAGE 正交组合就是<a class="term-link" href="term.html?slug=two-dimensional-electrophoresis">双向电泳</a>：<strong>第一维按 pI 分离，第二维按分子量分离</strong>。一种蛋白质在二维图谱上对应一个点，因此谱图上的点数近似反映样品中蛋白质的种类数。</p>
-<div class="figure-card"><img src="assets/two-dimensional-electrophoresis.webp" alt="双向电泳示意图与真实二维凝胶图谱"><p>第12页。左为原理示意，右为实际凝胶图像。</p></div>
+<div class="figure-card"><img src="assets/two-dimensional-electrophoresis.webp" alt="双向电泳示意图与真实二维凝胶图谱" loading="lazy" decoding="async"><p>第12页。左为原理示意，右为实际凝胶图像。</p></div>
 <div class="note"><b>为什么双向电泳能比较蛋白质组</b><p>比较不同条件（如正常与病变组织）的两张二维图谱，同一个蛋白质在两张图上的位置相同，只有强度变化。位置相同这个性质来自 pI 和分子量两个正交维度，比单向电泳的可靠性高得多。唯一的主要限制是极碱、极酸和膜蛋白常常难以进入二维图谱。</p></div>
 </section>
 
@@ -153,6 +155,7 @@
 
 <section id="chapter-quiz"><p class="source">概念校对参考：<a href="https://web.expasy.org/compute_pi/pi_tool-doc.html">ExPASy Compute pI/Mw documentation</a>。</p><div class="note"><p><strong>本次测验的概念校正：</strong>pI可按序列和pKa模型预测；常规变性主要破坏高级结构，但还原剂可同时断开二硫键。SDS-PAGE给出的是表观质量，二维斑点与蛋白种类不一定一一对应。</p></div><h2>章节测验</h2><p><a href="https://quiz.chemistryatlas.xyz/index.html?quiz=BIOC-L05">第5章/课测验：22题，32分 →</a></p><p>15道单选、3道多选、2道判断、2道填空。按5道基础、10道中等、4道较难、3道拓展递进；交卷后查看答案与解析。</p></section></main>
 <script src="script.js"></script>
+<script src="editorial.js" defer></script>
 </body>
 </html>
 

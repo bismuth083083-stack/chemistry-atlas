@@ -8,6 +8,8 @@
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="content.css">
 <link rel="stylesheet" href="biochem-labs.css">
+<meta name="theme-color" content="#131210">
+<link rel="stylesheet" href="editorial.css">
 </head>
 <body>
 <header class="topbar"><a class="brand" href="index.html"><span class="mark">B</span><span>生物化学 · Memory Atlas</span></a><label class="search">⌕ <input id="global-search" placeholder="搜索笔记、中文名或英文名…"><kbd>⌘ K</kbd></label><button id="theme">◐</button></header>
@@ -87,7 +89,7 @@
 <h2 id="denaturation">2. DNA 的变性</h2>
 <h3 id="def">2.1 定义</h3>
 <p><strong>变性</strong>是指核酸受到<strong>加热、极端的 pH 或离子强度降低</strong>等因素，或特殊化学试剂的作用，其双螺旋区的<strong>氢键断裂，变成单链</strong>的过程。</p>
-<div class="figure-card"><img src="assets/08-denaturation.webp" alt="DNA变性过程的示意图，双螺旋解成单链"><p>第 4 页。DNA 的变性——双螺旋区的氢键断裂、解成单链，而磷酸二酯键骨架完好。</p></div>
+<div class="figure-card"><img src="assets/08-denaturation.webp" alt="DNA变性过程的示意图，双螺旋解成单链" loading="lazy" decoding="async"><p>第 4 页。DNA 的变性——双螺旋区的氢键断裂、解成单链，而磷酸二酯键骨架完好。</p></div>
 <div class="note"><b>最重要的一句话：变性不涉及共价键断裂</b><p>课程体系明确定义里就有这一句。变性的本质是<strong>维持双螺旋的氢键与碱基堆积力被破坏，而磷酸二酯键骨架完好</strong>。这直接决定了变性是可逆的（见第 4 节复性）——因为一级结构没被破坏，只要条件恢复，互补单链就能重新配对。<strong>如果共价键断裂了，那就叫降解或水解，不是变性</strong>（见第 5 节）。这个区分是整章的枢纽。</p></div>
 <h3 id="signs">2.2 变性的表征</h3>
 <div class="compare-table-wrap"><table class="compare-table"><thead><tr><th>指标</th><th>变性时变化</th><th>原因</th></tr></thead><tbody>
@@ -101,7 +103,7 @@
 <h3 id="tm">2.3 Tm：DNA 的「熔点」</h3>
 <p><strong>双链 DNA 的热变性是在很窄的温度范围内发生的</strong>，与晶体在熔点时突然熔化的情形相似，因此 DNA 也具有「熔点」，用 <strong>Tm</strong> 表示。</p>
 <p><strong>Tm 实际是 DNA 的双螺旋有一半发生热变性时相应的温度</strong>。也就是说，Tm 处双链与单链各占约一半，对应变性曲线（吸光度对温度作图）的拐点。</p>
-<div class="figure-card"><img src="assets/08-gc-tm-curve.webp" alt="DNA分子中的GC含量与DNA Tm之间的关系曲线，两条线分别为低盐和高盐条件"><p>第 6 页。DNA 分子中的 GC 含量与 Tm 之间的关系曲线。<strong>两条直线的差别揭示了离子强度的影响</strong>：上方蓝线为低盐条件（0.01 mol·L⁻¹ 磷酸 + 0.001 mol·L⁻¹ EDTA），下方黑线为高盐条件（0.15 mol·L⁻¹ NaCl + 0.015 mol·L⁻¹ 柠檬酸钠）。<strong>同样 GC 含量下，低离子强度使 Tm 显著降低</strong>——因为阳离子可以中和磷酸骨架的负电荷，屏蔽链间排斥；离子强度越低，两条链的排斥越强，双链越不稳定。</p></div>
+<div class="figure-card"><img src="assets/08-gc-tm-curve.webp" alt="DNA分子中的GC含量与DNA Tm之间的关系曲线，两条线分别为低盐和高盐条件" loading="lazy" decoding="async"><p>第 6 页。DNA 分子中的 GC 含量与 Tm 之间的关系曲线。<strong>两条直线的差别揭示了离子强度的影响</strong>：上方蓝线为低盐条件（0.01 mol·L⁻¹ 磷酸 + 0.001 mol·L⁻¹ EDTA），下方黑线为高盐条件（0.15 mol·L⁻¹ NaCl + 0.015 mol·L⁻¹ 柠檬酸钠）。<strong>同样 GC 含量下，低离子强度使 Tm 显著降低</strong>——因为阳离子可以中和磷酸骨架的负电荷，屏蔽链间排斥；离子强度越低，两条链的排斥越强，双链越不稳定。</p></div>
 <p>课程体系指出，DNA 的 Tm 值受<strong>四类因素</strong>影响：</p>
 <div class="property-grid">
 <article><b>① DNA 的均一性</b><p>样品中 DNA 序列越均一，变性发生的温度范围越窄，转变越「陡」；样品越杂，曲线越平缓。这是由「熔点时突然熔化」这一类比推出来的。</p></article>
@@ -120,9 +122,9 @@
 <div class="note"><b>为什么必须「缓慢」冷却</b><p>这一点是理解复性的关键。如果迅速冷却（淬火），单链来不及找到互补序列就已各自「冻结」成随机构象，无法重新配对；<strong>缓慢降温给互补链留出搜索与配对的时间</strong>。这也解释了 PCR 中退火步骤的温度设定——它是一个受控的、有目的地让引物与模板配对的复性过程。</p></div>
 <p>伴随 DNA 复性的表征变化<strong>恰好与变性相反</strong>：浮力密度和紫外吸收<strong>减少</strong>、黏度<strong>增加</strong>，生物活性<strong>恢复</strong>。其中紫外吸收减少的现象称为<strong>减色效应</strong>。</p>
 <p>影响 DNA 复性的因素有四个方面：<strong>温度、离子强度、DNA 浓度和 DNA 序列的复杂度</strong>。</p>
-<div class="figure-card"><img src="assets/08-renaturation-kinetics.webp" alt="DNA的复性历程曲线"><p>第 8 页。DNA 的复性历程——曲线反映单链随时间重新配对的进程。</p></div>
+<div class="figure-card"><img src="assets/08-renaturation-kinetics.webp" alt="DNA的复性历程曲线" loading="lazy" decoding="async"><p>第 8 页。DNA 的复性历程——曲线反映单链随时间重新配对的进程。</p></div>
 <h3 id="cot">3.2 复性动力学：Cot 曲线</h3>
-<div class="figure-card"><img src="assets/08-cot-curves.webp" alt="不同DNA的复性动力学曲线，反映序列复杂度差异"><p>第 9 页。<strong>不同 DNA 的复性动力学曲线</strong>——不同来源的 DNA 复性速率差别很大，这一差别正是「序列复杂度」的直接体现。</p></div>
+<div class="figure-card"><img src="assets/08-cot-curves.webp" alt="不同DNA的复性动力学曲线，反映序列复杂度差异" loading="lazy" decoding="async"><p>第 9 页。<strong>不同 DNA 的复性动力学曲线</strong>——不同来源的 DNA 复性速率差别很大，这一差别正是「序列复杂度」的直接体现。</p></div>
 <div class="note"><b>Cot 曲线为什么能测复杂度</b><p>复性的速率取决于<strong>互补序列彼此相遇的概率</strong>。基因组的序列复杂度越高（重复序列越少），要找到互补链就越难，复性就越慢。因此把复性程度对 <strong>Cot</strong>（浓度 × 时间的乘积）作图，曲线的位置直接反映序列复杂度。<br><br>这也是为什么真核基因组会出现<strong>多相曲线</strong>：高度重复序列（如卫星 DNA）复性极快，在中度重复序列之后，单拷贝序列需要很长的 Cot 才能复性。这个实验在测序技术出现之前，是了解基因组组成的主要手段——它不需要知道序列，只需要测「复性有多快」。</p></div>
 </section>
 
@@ -147,7 +149,7 @@
 </div>
 <div class="note"><b>结构差异导致了稳定性差异</b><p>RNA 易被碱水解的根本原因是其核糖 2′ 位有<strong>游离羟基</strong>，可以在碱性条件下作为亲核试剂进攻自身的磷酸二酯键，形成 2′,3′-环磷酸中间体，进而水解。<strong>DNA 的脱氧核糖没有 2′-OH，因此无法进行这个分子内进攻</strong>，所以抗碱。这与第 7 章讨论的「RNA 为什么不适合做遗传物质」是同一个化学事实的两个侧面——<strong>2′-OH 既是 RNA 能折叠催化的原因，也是它不稳定的原因</strong>。</p></div>
 <h3 id="enzyme">4.3 酶促水解与核酸酶的分类</h3>
-<div class="figure-card"><img src="assets/08-nuclease-table.webp" alt="不同性质的核酸酶分类表，Pu表示嘌呤，Py表示嘧啶"><p>第 11 页。不同性质的核酸酶（Pu 表示嘌呤，Py 表示嘧啶）。这张表把核酸酶按多个维度分类，是理解核酸酶工具的基础。</p></div>
+<div class="figure-card"><img src="assets/08-nuclease-table.webp" alt="不同性质的核酸酶分类表，Pu表示嘌呤，Py表示嘧啶" loading="lazy" decoding="async"><p>第 11 页。不同性质的核酸酶（Pu 表示嘌呤，Py 表示嘧啶）。这张表把核酸酶按多个维度分类，是理解核酸酶工具的基础。</p></div>
 <div class="compare-table-wrap"><table class="compare-table"><thead><tr><th>分类维度</th><th>类型</th><th>说明</th></tr></thead><tbody>
 <tr><td rowspan="2"><b>按底物</b></td><td>DNase</td><td>只水解 DNA</td></tr>
 <tr><td>RNase</td><td>只水解 RNA</td></tr>
@@ -197,9 +199,9 @@
 <li><strong>从凝胶的底部向上读出序列。</strong></li>
 <li>将读出的序列转化成<strong>互补链</strong>的序列。</li>
 </ol>
-<div class="figure-card"><img src="assets/08-sanger-sequencing.webp" alt="末端终止法测序原理图解"><p>第 15 页。末端终止法图解——四个泳道对应四种 ddNTP，从下往上读即得序列。</p></div>
+<div class="figure-card"><img src="assets/08-sanger-sequencing.webp" alt="末端终止法测序原理图解" loading="lazy" decoding="async"><p>第 15 页。末端终止法图解——四个泳道对应四种 ddNTP，从下往上读即得序列。</p></div>
 <div class="note"><b>»为什么「少量」是关键，以及为什么必须读互补链</b><p><strong>①「少量 ddNTP」的作用</strong>：如果 ddNTP 浓度高，链会在第一个位置就终止，只能得到一条带；只有让 ddNTP 以<strong>低概率随机掺入</strong>，才能在每个可能的位置都产生一部分终止的链，形成<strong>长度连续的一套片段</strong>。这是「末端终止法」能读出完整序列的数学前提。<br><br><strong>② 为什么最终要转化</strong>：测序反应合成的是<strong>新链</strong>，而新链与模板链互补。所以电泳读出的是新链的序列，<strong>真正的待测序列是它的互补序列</strong>。这一步是初学者最容易漏掉的。</p></div>
-<div class="figure-card"><img src="assets/08-auto-sequencer.webp" alt="DNA自动分析仪的组成示意"><p>第 16 页。DNA 自动分析仪的组成——把四组反应合并到一台仪器中，用荧光标记代替放射性同位素，实现自动化读取。这是 Sanger 法能够承担人类基因组计划的技术前提。</p></div>
+<div class="figure-card"><img src="assets/08-auto-sequencer.webp" alt="DNA自动分析仪的组成示意" loading="lazy" decoding="async"><p>第 16 页。DNA 自动分析仪的组成——把四组反应合并到一台仪器中，用荧光标记代替放射性同位素，实现自动化读取。这是 Sanger 法能够承担人类基因组计划的技术前提。</p></div>
 <h3 id="maxam">6.2 化学断裂法（Maxam-Gilbert 法）</h3>
 <p><strong>原理</strong>：用特殊的化学试剂处理待测的、具有末端放射性同位素（<strong>³²P</strong>）标记的单链 DNA（或只有一条链的末端被标记的双链 DNA 片段），造成<strong>特定碱基的修饰、脱落和戊糖-磷酸骨架被特异性切割</strong>，从而产生一组长度不同的 DNA 链降解产物，经聚丙烯酰胺凝胶电泳分离和放射自显影之后，可直接读出待测 DNA 片段的核苷酸序列。</p>
 <p><strong>步骤</strong>：进行四组平行的反应。</p>
@@ -210,10 +212,10 @@
 <tr><td><b>C 特异性剪切</b></td><td>在<strong>高盐</strong>下，先用肼处理，然后用哌啶处理</td></tr>
 </tbody></table></div>
 <p>最后进行聚丙烯酰胺凝胶电泳和放射自显影。<strong>比较 G、A+G、C+T 和 C 各个泳道，自下而上从自显影片上就可读出 DNA 序列。</strong></p>
-<div class="figure-card"><img src="assets/08-maxam-gilbert.webp" alt="化学断裂法测定DNA一级结构的原理图"><p>第 18 页。化学断裂法测定 DNA 一级结构的原理。</p></div>
+<div class="figure-card"><img src="assets/08-maxam-gilbert.webp" alt="化学断裂法测定DNA一级结构的原理图" loading="lazy" decoding="async"><p>第 18 页。化学断裂法测定 DNA 一级结构的原理。</p></div>
 <div class="note"><b>为什么用四组而不是两组，以及高盐的作用</b><p>注意四个泳道是 <strong>G、A+G、C+T、C</strong>，而不是简单的 A/G/C/T 四组。原因是化学试剂很难做到对单一碱基的绝对专一：<strong>「A+G」与「C+T」是粗分，「G」与「C」是细分</strong>。通过比较泳道之间的<strong>差集</strong>才能确定每个位置的确切碱基——某位置若出现在「A+G」但不出现在「G」泳道，那就是 A。<br><br><strong>高盐的作用</strong>是抑制肼对 T 的反应，从而把「C+T」变成只切 C。这是化学选择性的一个典型技巧：<strong>用反应条件而不是新试剂来实现专一性</strong>。<br><br>对比两种方法：<strong>Sanger 法靠酶（聚合酶 + ddNTP），Maxam-Gilbert 法靠化学试剂</strong>。后者需要放射性标记且操作繁琐、试剂有毒，因此在自动化竞争中落败，但它的原理（特定碱基修饰 → 骨架切割 → 电泳读出）在 DNA 足迹分析等领域仍在使用。</p></div>
 <h3 id="ngs">6.3 焦磷酸测序与高通量测序</h3>
-<div class="figure-card"><img src="assets/08-pyrosequencing.webp" alt="焦磷酸测序的级联化学发光反应原理"><p>第 19 页。焦磷酸测序原理。</p></div>
+<div class="figure-card"><img src="assets/08-pyrosequencing.webp" alt="焦磷酸测序的级联化学发光反应原理" loading="lazy" decoding="async"><p>第 19 页。焦磷酸测序原理。</p></div>
 <p><strong>焦磷酸测序的原理</strong>：需要在同一反应体系中发生由 <strong>4 种特异性酶催化的级联化学发光反应</strong>。在每一轮测序反应中，<strong>只加入一种 dNTP</strong>：</p>
 <ol>
 <li>若该 dNTP 与模板配对，聚合酶就可以将其掺入到引物链的 3′ 端，并<strong>释放出等量的 PPi（焦磷酸）</strong>。</li>
@@ -222,8 +224,8 @@
 <li>第一轮反应结束后，再加入下一种 dNTP，继续下一轮 DNA 链的合成。</li>
 </ol>
 <div class="note"><b>焦磷酸测序为什么能测「连续相同碱基」</b><p>这是它相对于 Sanger 法的独特优势。因为<strong>峰值高度正比于掺入的核苷酸数目</strong>，如果模板上有连续的 TTTT，一次加入 dTTP 就会有四个核苷酸同时掺入，产生一个<strong>四倍高的峰</strong>。所以焦磷酸测序不仅能读序列，还能直接读出<strong>同聚物（homopolymer）的长度</strong>。<br><br>代价是：同聚物过长时（通常超过 5–6 个），峰高与数目的线性关系会变差，容易读错长度——这是 454 测序平台的主要错误来源。这也解释了为什么后来发展的 Illumina 等平台采用了完全不同的「可逆终止 + 荧光成像」策略。</p></div>
-<div class="figure-card"><img src="assets/08-ion-torrent.webp" alt="离子流（ion torrent）测序原理"><p>第 20 页。离子流（Ion Torrent）测序——用半导体传感器直接检测掺入核苷酸时释放的<strong>氢离子</strong>引起的 pH 变化，把「化学信号 → 光信号」简化为「化学信号 → 电信号」，无需光学系统。</p></div>
-<div class="figure-card"><img src="assets/08-nanopore.webp" alt="纳米孔（nanopore）测序原理"><p>第 21 页。纳米孔（Nanopore）测序——单链 DNA 穿过纳米孔时，不同碱基引起特征性的电流变化，通过电流信号直接读出序列。<strong>它的优势是能测长读长（long reads）</strong>，可以跨越重复序列区域，弥补了短读长测序在基因组组装上的短板。</p></div>
+<div class="figure-card"><img src="assets/08-ion-torrent.webp" alt="离子流（ion torrent）测序原理" loading="lazy" decoding="async"><p>第 20 页。离子流（Ion Torrent）测序——用半导体传感器直接检测掺入核苷酸时释放的<strong>氢离子</strong>引起的 pH 变化，把「化学信号 → 光信号」简化为「化学信号 → 电信号」，无需光学系统。</p></div>
+<div class="figure-card"><img src="assets/08-nanopore.webp" alt="纳米孔（nanopore）测序原理" loading="lazy" decoding="async"><p>第 21 页。纳米孔（Nanopore）测序——单链 DNA 穿过纳米孔时，不同碱基引起特征性的电流变化，通过电流信号直接读出序列。<strong>它的优势是能测长读长（long reads）</strong>，可以跨越重复序列区域，弥补了短读长测序在基因组组装上的短板。</p></div>
 <div class="note"><b>测序技术的三代演进，以及每一代解决了什么问题</b><p><strong>第一代（Sanger、Maxam-Gilbert）</strong>：准确度极高，是「金标准」，但通量低、成本高，一次只能读一条序列。<br><br><strong>第二代（焦磷酸测序、Ion Torrent、Illumina）</strong>：核心突破是<strong>大规模并行</strong>——把测序反应分散到数百万个微小反应单元中同时进行。课程体系提到的<strong>深度测序（deep sequencing）</strong>正是建立在此基础上：高通量测序技术<strong>可以对数百万个 DNA 分子同时进行测序，操作极为简便，大大节约了成本和时间</strong>，使得对一个物种基因组和转录组进行细致全面的分析成为可能。<br><br><strong>第三代（纳米孔、单分子测序）</strong>：核心突破是<strong>长读长与单分子</strong>——不需要扩增，直接读单个分子，读长可达数十 kb，能够解决重复序列、结构变异等问题。</p></div>
 </section>
 
@@ -292,6 +294,7 @@
 
 <section id="chapter-quiz"><div class="note"><p><strong>本次测验的概念校正：</strong>去除末端磷酸通常用磷酸酶；Sanger读出的是新链。焦磷酸测序中模板T对应掺入A，必须区分模板与新链。紫外纯度比值正常不能单独证明无污染或完整无降解。</p></div><h2>章节测验</h2><p><a href="https://quiz.chemistryatlas.xyz/index.html?quiz=BIOC-L08">第8章/课测验：22题，32分 →</a></p><p>15道单选、3道多选、2道判断、2道填空。按5道基础、10道中等、4道较难、3道拓展递进；交卷后查看答案与解析。</p></section></main>
 <script src="script.js"></script>
+<script src="editorial.js" defer></script>
 </body>
 </html>
 

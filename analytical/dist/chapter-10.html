@@ -14,7 +14,9 @@
 <link href="redox.css" rel="stylesheet"/>
 <link href="manifest.webmanifest" rel="manifest"/>
 <link href="icon.svg" rel="icon" type="image/svg+xml"/>
-<link href="fractions.css" rel="stylesheet"/><link href="import-lessons.css" rel="stylesheet"/><link href="electroanalysis.css" rel="stylesheet"/></head>
+<link href="fractions.css" rel="stylesheet"/><link href="import-lessons.css" rel="stylesheet"/><link href="electroanalysis.css" rel="stylesheet"/><meta name="theme-color" content="#131210">
+<link rel="stylesheet" href="editorial.css">
+</head>
 <body>
 <header class="topbar">
 <a class="brand" href="index.html">
@@ -73,4 +75,6 @@
 <section id="equilibrium"><p class="section-kicker">10.7 · COURSE NOTES</p><h2>电池电压、自由能与平衡常数</h2><div class="equation">ΔG = −nFE<sub>cell</sub>，　ΔG° = −nFE°<sub>cell</sub> = −RT ln K<br/>lg K = <span class="math-frac"><span>nE°<sub>cell</sub></span><span>0.05916 V</span></span>　（298.15 K）</div><p>在所写方向上E<sub>cell</sub>&gt;0对应ΔG&lt;0。标准电位差只确定标准态驱动力；任意实际组成要代入Q。化学平衡时两电对电位相等，所以两者之差E<sub>cell</sub>=0；它们对SHE的共同电位通常不为零。平衡也不意味着所有反应物严格耗尽。</p><figure class="ppt-figure ppt-figure-light"><img alt="平衡时两电对电位相等" decoding="async" loading="lazy" src="assets/ch10/equilibrium.webp"/><figcaption>平衡时两电对电位相等<small>图源：10_Electrochemistry (1).pptx, slide 16</small></figcaption></figure><p>Fe/Sn例中lgK=<span class="math-frac"><span>2×0.617</span><span>0.05916</span></span>≈20.86，K≈7.23×10²⁰。电位差很大说明反应强烈偏向产物，但计算残余量时仍不能令对数中的浓度等于零。</p><p class="source">来源：10_Electrochemistry (1).pptx，第2–18页；例题经独立复算。</p></section>
 <section id="worked"><p class="section-kicker">10.8 · COURSE NOTES</p><h2>Ce⁴⁺–Fe²⁺混合例题与单位校订</h2><p>5.0 mL、0.10 mol·L<sup>−1</sup> Ce⁴⁺和5.0 mL、0.30 mol·L<sup>−1</sup> Fe²⁺混合，按Ce⁴⁺+Fe²⁺⇌Ce³⁺+Fe³⁺先计量。初始分别0.50和1.50 mmol，反应后Fe²⁺余1.00 mmol，Fe³⁺、Ce³⁺各0.50 mmol，总体积10.0 mL。</p><div class="equation">E ≈ 0.771 + 0.05916 lg <span class="math-frac"><span>0.50</span><span>1.00</span></span> = 0.7532 V</div><p>用课件E°<sub>Ce</sub>=1.61 V和E°<sub>Fe</sub>=0.771 V，K≈1.52×10¹⁴。若设残余Ce⁴⁺的物质的量为x mmol，则：</p><div class="equation">K = <span class="math-frac"><span>(0.50−x)²</span><span>(1.00+x)x</span></span>，　x ≈ 1.64×10<sup>−15</sup> mmol</div><p>相应残余浓度约1.64×10<sup>−16</sup> mol·L<sup>−1</sup>。课件中间量使用mmol，却将残余x标为M，存在单位混淆；0.50、1.00也不能直接当作混合后的摩尔浓度。用Fe电对计算稳定且简便。</p><figure class="ppt-figure ppt-figure-light"><img alt="混合体系计量与残余量模型" decoding="async" loading="lazy" src="assets/ch10/mixture-balance.webp"/><figcaption>混合体系计量与残余量模型<small>图源：10_Electrochemistry (1).pptx, slide 17</small></figcaption></figure><figure class="ppt-figure ppt-figure-light"><img alt="用过量Fe²⁺一侧电对计算共同电位" decoding="async" loading="lazy" src="assets/ch10/mixture-potential.webp"/><figcaption>用过量Fe²⁺一侧电对计算共同电位<small>图源：10_Electrochemistry (1).pptx, slide 18</small></figcaption></figure><p class="source">来源：10_Electrochemistry (1).pptx，第2–18页；例题经独立复算。</p></section>
 <section id="review"><p class="section-kicker">10.9 · COURSE NOTES</p><h2>应试步骤与配套测验</h2><p>固定顺序：配平半反应 → 标阳极和阴极 → 统一还原电位 → 写全活度反应商 → 计量反应后再求平衡 → 检查电子数、温度和单位。平衡电位、标准电位、计量点电位分别指不同概念。</p><p>本章与第8章氧化还原滴定衔接：第8章着重滴定曲线与操作，本章集中补齐电化学装置及电位标度。</p><p><a class="import-quiz" href="https://quiz.chemistryatlas.xyz/index.html?quiz=ANA-L10">第10章测验：22题，32分 →</a></p><p class="source">来源：10_Electrochemistry (1).pptx，第2–18页；例题经独立复算。</p></section>
-</article></main><script src="script.js"></script></body></html>
+</article></main><script src="script.js"></script>
+<script src="editorial.js" defer></script>
+</body></html>

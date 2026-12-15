@@ -12,7 +12,7 @@
 <link rel="stylesheet" href="import-lessons.css">
 <link rel="stylesheet" href="pchem23.css">
 <link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#171b1d">
+<meta name="theme-color" content="#131210">
 <style>
 .interactive-lab{margin:22px 0;padding:18px 20px;border:1px solid var(--line,#334155);border-radius:14px;background:var(--surface,#151c24)}
 .lab-card{padding:14px 16px;border:1px solid var(--line,#334155);border-radius:10px;background:rgba(128,128,128,.05);font-size:14px;line-height:1.7}
@@ -23,6 +23,7 @@
 .lesson-figure img{width:100%;height:auto;border-radius:6px;display:block;background:#fff}
 .lesson-figure figcaption{font-size:12.5px;opacity:.85;margin-top:8px;line-height:1.5}
 </style>
+<link rel="stylesheet" href="editorial.css">
 </head>
 <body>
 <header class="topbar">
@@ -85,14 +86,14 @@
 <p class="section-kicker">26.1 · GOALS, CLASSIFICATION &amp; COMBINATORICS</p>
 <h2>统计热力学的桥梁定位、体系分类与数学准备</h2>
 <p>经典热力学建立在宏观经验定律之上（处理 <i>p</i>, <i>V</i>, <i>T</i>, <i>H</i>, <i>S</i>, <i>G</i>, <i>K</i><sub>p</sub>），却不追问物质内部的微观结构；量子力学则通过薛定谔方程 <i>H</i>ψ = <i>E</i>ψ 精准求解单个原子或分子的能级，但面对 1 mol（~6×10<sup>23</sup> 个）高速碰撞的粒子（每秒刷新 ~10<sup>15</sup> 次状态），逐一追踪每个分子的轨迹既不可能也毫无必要。<strong>统计热力学（Statistical Thermodynamics）</strong>正是架设在微观量子世界与宏观热力学之间的桥梁：利用大数定律与“最可几平均”从分子微观能级直接推算出所有宏观热力学性质！</p>
-<figure class="lesson-figure"><img src="assets/lecture-26/macro-micro-bridge.webp" alt="统计热力学的核心使命：用微观量子能级（Hψ=Eψ）架桥推演宏观热力学量" loading="lazy"><figcaption>统计热力学的核心使命：用微观量子能级（Hψ=Eψ）架桥推演宏观热力学量</figcaption></figure>
+<figure class="lesson-figure"><img src="assets/lecture-26/macro-micro-bridge.webp" alt="统计热力学的核心使命：用微观量子能级（Hψ=Eψ）架桥推演宏观热力学量" loading="lazy" decoding="async"><figcaption>统计热力学的核心使命：用微观量子能级（Hψ=Eψ）架桥推演宏观热力学量</figcaption></figure>
 <p>按粒子间相互作用与可分辨性，统计体系划分为两对核心维度：</p>
 <ul>
 <li><strong>独立子系（Assembly of independent particles）</strong>：粒子间相互作用可忽略，体系总能等于各粒子能量之和 <strong><i>U</i> = Σ ε<sub><i>i</i></sub></strong>（如理想气体、爱因斯坦晶体）；反之则为<strong>相倚子系（interacting particles）</strong>，需计入势能项 <i>U</i> = Σ ε<sub><i>i</i></sub> + <i>U</i><sub>p</sub>。</li>
 <li><strong>定域子系（Localized system）</strong>：粒子束缚于晶格格点，凭空间坐标彼此<strong>可分辨（distinguishable）</strong>；<strong>离域子系（Non-localized system）</strong>：粒子在容器内自由穿梭，全同粒子<strong>不可分辨（indistinguishable）</strong>。理想气体即典型的<strong>独立、离域子系</strong>。</li>
 </ul>
 <p>推导微态数依赖三项组合数学工具与 <strong>Stirling 近似</strong>：① <i>N</i> 个不同物体分成 <i>k</i> 份（各含 <i>n</i><sub>1</sub>,…,<i>n</i><sub>k</sub> 个）的分组数 <i>N</i>! / ∏<i>n</i><sub>i</sub>!；② <strong>隔板法</strong>：将 <i>N</i> 个全同物体放入 <i>M</i> 个不同容器（容量不限）的放置方式数 <strong>(<i>M</i> − 1 + <i>N</i>)! / [(<i>M</i> − 1)! · <i>N</i>!]</strong>；③ 当 <i>N</i> 极大时，<strong>Stirling 近似：ln <i>N</i>! ≈ <i>N</i> ln <i>N</i> − <i>N</i></strong>。</p>
-<figure class="lesson-figure"><img src="assets/lecture-26/stars-and-bars.webp" alt="隔板法推导将 N 个不可分辨全同粒子放入 M 个不同量子态的方式数" loading="lazy"><figcaption>隔板法推导将 N 个不可分辨全同粒子放入 M 个不同量子态的方式数</figcaption></figure>
+<figure class="lesson-figure"><img src="assets/lecture-26/stars-and-bars.webp" alt="隔板法推导将 N 个不可分辨全同粒子放入 M 个不同量子态的方式数" loading="lazy" decoding="async"><figcaption>隔板法推导将 N 个不可分辨全同粒子放入 M 个不同量子态的方式数</figcaption></figure>
 </section>
 
 <section id="quantum-levels">
@@ -106,10 +107,10 @@
 <li><strong>电子与核运动</strong>：能级间距极大（<strong>Δε<sub>e</sub> &gt; 10<sup>2</sup> <i>kT</i></strong>，Δε<sub>n</sub> 更大），常温下分子几乎永远处于电子与核基态。</li>
 </ul>
 <div class="figure-grid">
-<figure class="lesson-figure"><img src="assets/lecture-26/translational-1d-3d.webp" alt="一维与三维势箱平动量子化能级公式：平动唯一显含宏观体积 V" loading="lazy"><figcaption>一维与三维势箱平动量子化能级公式：平动唯一显含宏观体积 V</figcaption></figure>
-<figure class="lesson-figure"><img src="assets/lecture-26/translational-degeneracy.webp" alt="三维平动能级简并度示意：不同 (nx, ny, nz) 组合对应同一能级" loading="lazy"><figcaption>三维平动能级简并度示意：不同 (nx, ny, nz) 组合对应同一能级</figcaption></figure>
-<figure class="lesson-figure"><img src="assets/lecture-26/rotational-levels.webp" alt="双原子刚性转子转动能级、折合质量 μ、简并度 2j+1 与间距数量级" loading="lazy"><figcaption>双原子刚性转子转动能级、折合质量 μ、简并度 2j+1 与间距数量级</figcaption></figure>
-<figure class="lesson-figure"><img src="assets/lecture-26/energy-level-scales.webp" alt="五种分子运动能级间距标度比较：平动/转动准连续 vs 振动/电子/核离散" loading="lazy"><figcaption>五种分子运动能级间距标度比较：平动/转动准连续 vs 振动/电子/核离散</figcaption></figure>
+<figure class="lesson-figure"><img src="assets/lecture-26/translational-1d-3d.webp" alt="一维与三维势箱平动量子化能级公式：平动唯一显含宏观体积 V" loading="lazy" decoding="async"><figcaption>一维与三维势箱平动量子化能级公式：平动唯一显含宏观体积 V</figcaption></figure>
+<figure class="lesson-figure"><img src="assets/lecture-26/translational-degeneracy.webp" alt="三维平动能级简并度示意：不同 (nx, ny, nz) 组合对应同一能级" loading="lazy" decoding="async"><figcaption>三维平动能级简并度示意：不同 (nx, ny, nz) 组合对应同一能级</figcaption></figure>
+<figure class="lesson-figure"><img src="assets/lecture-26/rotational-levels.webp" alt="双原子刚性转子转动能级、折合质量 μ、简并度 2j+1 与间距数量级" loading="lazy" decoding="async"><figcaption>双原子刚性转子转动能级、折合质量 μ、简并度 2j+1 与间距数量级</figcaption></figure>
+<figure class="lesson-figure"><img src="assets/lecture-26/energy-level-scales.webp" alt="五种分子运动能级间距标度比较：平动/转动准连续 vs 振动/电子/核离散" loading="lazy" decoding="async"><figcaption>五种分子运动能级间距标度比较：平动/转动准连续 vs 振动/电子/核离散</figcaption></figure>
 </div>
 </section>
 
@@ -124,9 +125,9 @@
   <br><strong><i>t</i><sub>离域</sub> = ∏ ( <i>g</i><sub><i>i</i></sub><sup><i>n</i><sub><i>i</i></sub></sup> / <i>n</i><sub><i>i</i></sub>! )</strong>，&nbsp; <strong>Ω<sub>离域</sub> = Σ ∏ ( <i>g</i><sub><i>i</i></sub><sup><i>n</i><sub><i>i</i></sub></sup> / <i>n</i><sub><i>i</i></sub>! ) = Ω<sub>定域</sub> / <i>N</i>!</strong>。</li>
 </ul>
 <div class="figure-grid">
-<figure class="lesson-figure"><img src="assets/lecture-26/distribution-configurations.webp" alt="恒定 U, V, N 下的分布 {ni}、最可几分布 {ni*} 与总微态数 Ω = Σt" loading="lazy"><figcaption>恒定 U, V, N 下的分布 {ni}、最可几分布 {ni*} 与总微态数 Ω = Σt</figcaption></figure>
-<figure class="lesson-figure"><img src="assets/lecture-26/localized-microstates.webp" alt="定域子系单种分布的微态数推导：分组组合 × 简并态占据" loading="lazy"><figcaption>定域子系单种分布的微态数推导：分组组合 × 简并态占据</figcaption></figure>
-<figure class="lesson-figure"><img src="assets/lecture-26/nonlocalized-microstates.webp" alt="离域子系在 Boltzmann 极限（gi ≫ ni）下约化为 ∏(gi^ni / ni!)" loading="lazy"><figcaption>离域子系在 Boltzmann 极限（gi ≫ ni）下约化为 ∏(gi^ni / ni!)</figcaption></figure>
+<figure class="lesson-figure"><img src="assets/lecture-26/distribution-configurations.webp" alt="恒定 U, V, N 下的分布 {ni}、最可几分布 {ni*} 与总微态数 Ω = Σt" loading="lazy" decoding="async"><figcaption>恒定 U, V, N 下的分布 {ni}、最可几分布 {ni*} 与总微态数 Ω = Σt</figcaption></figure>
+<figure class="lesson-figure"><img src="assets/lecture-26/localized-microstates.webp" alt="定域子系单种分布的微态数推导：分组组合 × 简并态占据" loading="lazy" decoding="async"><figcaption>定域子系单种分布的微态数推导：分组组合 × 简并态占据</figcaption></figure>
+<figure class="lesson-figure"><img src="assets/lecture-26/nonlocalized-microstates.webp" alt="离域子系在 Boltzmann 极限（gi ≫ ni）下约化为 ∏(gi^ni / ni!)" loading="lazy" decoding="async"><figcaption>离域子系在 Boltzmann 极限（gi ≫ ni）下约化为 ∏(gi^ni / ni!)</figcaption></figure>
 </div>
 </section>
 
@@ -139,7 +140,7 @@
 <p class="formula-note">其中 <i>k</i> = <i>R</i> / <i>L</i> = 1.3806 × 10<sup>−23</sup> J·K<sup>−1</sup> 为玻尔兹曼常数（铭刻在维也纳玻尔兹曼墓碑上的不朽方程 <i>S</i> = <i>k</i> log <i>W</i>）。熵的本质就是微观状态总数 Ω 的对数度量！</p>
 </div>
 <p>由此可一键透视经典热力学中一切熵变方向的微观机制：① <strong>升温 <i>T</i>↑</strong> → 可达能级数 <i>k</i>↑ → Ω↑ → <i>S</i>↑；② <strong>增大体积 <i>V</i>↑</strong> → 平动能级间距变密、可达平动量子态激增 → Ω↑ → <i>S</i>↑；③ <strong>分解反应 <i>N</i>↑</strong> → 粒子数增多 → Ω↑ → <i>S</i>↑；④ <strong>相态 <i>S</i><sub>m</sub>(g) &gt; <i>S</i><sub>m</sub>(l) &gt; <i>S</i><sub>m</sub>(s)</strong>；⑤ <strong>恒温恒压理想气体混合</strong> → 每种气体可活动体积增大 <i>V</i><sub>B</sub>↑ → <i>S</i><sub>B</sub>↑。</p>
-<figure class="lesson-figure"><img src="assets/lecture-26/boltzmann-entropy.webp" alt="Boltzmann 公式 S = k ln Ω 及其对升温、扩体、分解、混合等宏观熵变的微观解释" loading="lazy"><figcaption>Boltzmann 公式 S = k ln Ω 及其对升温、扩体、分解、混合等宏观熵变的微观解释</figcaption></figure>
+<figure class="lesson-figure"><img src="assets/lecture-26/boltzmann-entropy.webp" alt="Boltzmann 公式 S = k ln Ω 及其对升温、扩体、分解、混合等宏观熵变的微观解释" loading="lazy" decoding="async"><figcaption>Boltzmann 公式 S = k ln Ω 及其对升温、扩体、分解、混合等宏观熵变的微观解释</figcaption></figure>
 </section>
 
 <section id="boltzmann-dist">
@@ -155,8 +156,8 @@
 <p class="formula-note">任意两能级布居数之比：<strong><i>n</i><sub><i>j</i></sub>* / <i>n</i><sub><i>i</i></sub>* = (<i>g</i><sub><i>j</i></sub> / <i>g</i><sub><i>i</i></sub>) · e<sup>−(ε<sub><i>j</i></sub> − ε<sub><i>i</i></sub>)/(<i>kT</i>)</sup></strong>。注意：因离域子系仅与定域子系相差常数因子 <i>N</i>!，求偏导时常数项消失，故<strong>定域与离域独立子系服从完全相同的玻尔兹曼分布律</strong>！</p>
 </div>
 <div class="figure-grid">
-<figure class="lesson-figure"><img src="assets/lecture-26/lagrange-derivation.webp" alt="运用 Stirling 近似与拉格朗日未定乘数法推导最可几分布 ni*" loading="lazy"><figcaption>运用 Stirling 近似与拉格朗日未定乘数法推导最可几分布 ni*</figcaption></figure>
-<figure class="lesson-figure"><img src="assets/lecture-26/partition-function-q.webp" alt="由归一化与 β = −1/kT 导出玻尔兹曼分布律与分子配分函数 q 的定义" loading="lazy"><figcaption>由归一化与 β = −1/kT 导出玻尔兹曼分布律与分子配分函数 q 的定义</figcaption></figure>
+<figure class="lesson-figure"><img src="assets/lecture-26/lagrange-derivation.webp" alt="运用 Stirling 近似与拉格朗日未定乘数法推导最可几分布 ni*" loading="lazy" decoding="async"><figcaption>运用 Stirling 近似与拉格朗日未定乘数法推导最可几分布 ni*</figcaption></figure>
+<figure class="lesson-figure"><img src="assets/lecture-26/partition-function-q.webp" alt="由归一化与 β = −1/kT 导出玻尔兹曼分布律与分子配分函数 q 的定义" loading="lazy" decoding="async"><figcaption>由归一化与 β = −1/kT 导出玻尔兹曼分布律与分子配分函数 q 的定义</figcaption></figure>
 </div>
 </section>
 
@@ -260,5 +261,6 @@
 </article>
 </main>
 <script src="script.js"></script>
+<script src="editorial.js" defer></script>
 </body>
 </html>

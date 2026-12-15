@@ -8,6 +8,8 @@
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="content.css">
 <link rel="stylesheet" href="biochem-labs.css">
+<meta name="theme-color" content="#131210">
+<link rel="stylesheet" href="editorial.css">
 </head>
 <body>
 <header class="topbar">
@@ -82,13 +84,13 @@
 <section>
 <h2 id="capping-tailing-ctd">1. 与 CTD 耦合的 5′-m⁷G 加帽工程及 3′-Poly(A) 无需模板加尾</h2>
 <p>在细菌，绝大多数 mRNA 几乎完全不加额外修饰便边转录边上核糖体直接开译（仅 rRNA 与 tRNA 需大量剪切修饰）。而在真核细胞，仅仅由 <strong>RNAP II</strong> 转录出来的 pre-mRNA 才得享“5′-加帽、3′-加尾、内部剪接”这全套三连奢华精装——根源正在于唯有 RNAP II 的 RPB1 拥有独一无二的磷酸化 <strong>CTD 长尾</strong>充当招募加工机器的专属挂钩！Pol I 与 Pol III 因为毫无这条尾巴，旗下产物（rRNA 与 tRNA）绝不会误戴 mRNA 专属帽子与尾巴。</p>
-<div class="figure-card"><img src="assets/39-premrna-processing-map.webp" alt="真核pre-mRNA在转录进行中协同完成5'-7甲基鸟苷加帽、内含子切除拼接和3'-剪切加Poly(A)尾的全流程全景图"><p>真核基因精修工程总图：由同一套基因组序列经过 5′ 加帽防护、去除长篇无编码内含子并将外显子精密拼接、再以 3′ 加多聚腺苷酸尾巴压阵后，方才被准许通过核孔放行去胞质翻译。</p></div>
+<div class="figure-card"><img src="assets/39-premrna-processing-map.webp" alt="真核pre-mRNA在转录进行中协同完成5'-7甲基鸟苷加帽、内含子切除拼接和3'-剪切加Poly(A)尾的全流程全景图" loading="lazy" decoding="async"><p>真核基因精修工程总图：由同一套基因组序列经过 5′ 加帽防护、去除长篇无编码内含子并将外显子精密拼接、再以 3′ 加多聚腺苷酸尾巴压阵后，方才被准许通过核孔放行去胞质翻译。</p></div>
 <ul>
 <li><strong>5′-端倒装三磷酸锁甲：m⁷GpppN 帽子（Cap 0 / Cap 1 / Cap 2）</strong>：当新生 RNA 刚刚钻出 Pol II 出口通道 20–30 nt，CTD（尤其 Ser5 高度磷酸化态）立刻召来三大加帽酶接力作业：① RNA 三磷酸酶剥去最末端 5′-γ 磷酸；② <strong>鸟苷酸转移酶（Guanylyltransferase）</strong>抓一颗 GTP 并吐出 PPᵢ，破天荒以极罕见的 <strong>5′–5′ 反向三磷酸桥（5′-GpppN-3′）</strong> 把新鸟苷逆向焊在首位；③ <strong>鸟嘌呤-N7 甲基转移酶</strong>耗费 SAM 给那颗反装鸟苷 N7 位打上带正电荷的甲基制成基础 <strong>Cap 0</strong>（随后在 2′-O-核糖进一步甲基化第 1 位或第 2 位即升级为更隐蔽抗干扰的真核常见 <strong>Cap 1 与 Cap 2</strong>）。由于没有常规暴露的游离 5′-磷酸端，细胞质内疯狂吞噬 RNA 的 5′→3′ 核酸外切酶完全“下不了嘴”，同时它又是细胞质翻译起始因子 <strong>eIF4E（帽结合蛋白）</strong>认门拉拢核糖体开工的必要头号通行证！</li>
 <li><strong>3′-端先剪后接的 Poly(A) 长尾</strong>：真核 mRNA 的真实终点并不一定精准对应聚合酶从 DNA 彻底脱落的点！当 RNAP II 跨过基因编码末段，位于 CTD 上随行的核心传感器 <strong>CPSF（切割与多聚腺苷酸化特异因子）</strong> 准确咬住 RNA 上的保守六碱基信号 <strong><code>5′-AAUAAA-3′</code></strong>（配合下游 GU/U 富区结合蛋白 CstF），招来切割因子 <strong>CFI / CFII</strong> 就在信号下游 <strong>10–30 nt</strong> 处一刀咔嚓剪断释放游离新 <strong>3′-OH</strong>（而 Pol II 后方露出的无帽裸头迅速遭 Xrn2 外切酶“鱼雷追杀”逼使聚合酶脱落终止转录！）；紧接着完全<strong>不依赖任何 DNA 模板</strong>的<strong>多聚(A)聚合酶（PAP）</strong>一口气往该 3′-OH 连砸上 <strong>100–250 颗腺苷酸 A</strong>，上面立马扑满<strong>多聚 A 结合蛋白（PABP）</strong>。PABP 更绕过 mRNA 另一头与挂在 5′ 帽上的 eIF4G 紧紧互锁抱团成“闭环”，既严密防 3′ 外切酶偷袭，又剧烈加速核糖体反复循环开译（甚至靠<strong>可变加尾位点</strong>把同一个基因切出如甲状腺降钙素 vs 脑 CGRP 两种全然不同的激素蛋白！）。</li>
 </ul>
-<div class="figure-card"><img src="assets/39-cap-0-1-2.webp" alt="真核5'-端罕见5'对5'三磷酸倒装的7-甲基鸟苷帽子结构并展现Cap 0、Cap 1和Cap 2的2'-O甲基化递进"><p>极不寻常的 5′-5′ 反向桥梁：让任何普通 5′-外切酶完全迷失识别手脚；从 Cap 0 到 Cap 1/2 不断往后加涂的 2′-O-甲基（浅红标记）正是高等动物区分自家信使与病毒裸 RNA 的核心防伪印戳。</p></div>
-<div class="figure-card"><img src="assets/39-polyadenylation-complex.webp" alt="CPSF识别3'UTR信号AAUAAA招募CFI/CFII切开RNA暴露3'-OH再由无需模板的PAP加上一两百个A尾巴"><p>无需模板的尾巴延伸：先精准识别 AAUAAA 并在下方 ~20 nt 处由 CFI/CFII 切断露出裸 3′-OH，再由 PAP 自由连缀一长串腺苷酸供 PABP 护航。</p></div>
+<div class="figure-card"><img src="assets/39-cap-0-1-2.webp" alt="真核5'-端罕见5'对5'三磷酸倒装的7-甲基鸟苷帽子结构并展现Cap 0、Cap 1和Cap 2的2'-O甲基化递进" loading="lazy" decoding="async"><p>极不寻常的 5′-5′ 反向桥梁：让任何普通 5′-外切酶完全迷失识别手脚；从 Cap 0 到 Cap 1/2 不断往后加涂的 2′-O-甲基（浅红标记）正是高等动物区分自家信使与病毒裸 RNA 的核心防伪印戳。</p></div>
+<div class="figure-card"><img src="assets/39-polyadenylation-complex.webp" alt="CPSF识别3'UTR信号AAUAAA招募CFI/CFII切开RNA暴露3'-OH再由无需模板的PAP加上一两百个A尾巴" loading="lazy" decoding="async"><p>无需模板的尾巴延伸：先精准识别 AAUAAA 并在下方 ~20 nt 处由 CFI/CFII 切断露出裸 3′-OH，再由 PAP 自由连缀一长串腺苷酸供 PABP 护航。</p></div>
 </section>
 
 <section>
@@ -104,12 +106,12 @@
   ④ <strong>第一记转酯</strong>（实质由 snRNA 充当真正的<strong>催化核酶实体</strong>！）：凸出的分支点 <code>A</code> 那枚 <strong>2′-OH</strong> 直接亲核攻击 5′ 切点 <code>G</code> 的磷酸基，一刀斩落外显子 1（其游离 3′-OH 绝不可飞走，必须牢牢靠 <strong>U5 snRNP</strong> 扣紧在原位！）并瞬间将内含子 5′ 端折成一条带 2′–5′ 奇特磷酸键的<strong>套索（Lariat）</strong>！<br>
   ⑤ <strong>第二记转酯</strong>：被 U5 死拉住的外显子 1 游离 3′-OH 毫不犹豫即刻反扑外显子 2 前方 3′ 剪接点 <code>G</code> 的磷酸基，<strong>一举缝合外显子 1 与外显子 2</strong> 同时干净踢飞那个即将迅速被核内酶降碎的完整套索内含子，随后组件全数拆散复位等待下一个循环！（少数占约 0.5% 特殊内含子改由含 <strong>U11 / U12</strong> 的次要剪接体切去常见的 <code>AT-AC</code> 等非经典两端。）</li>
 </ul>
-<div class="figure-card"><img src="assets/39-splice-transesterifications.webp" alt="pre-mRNA内含子切除的两步无净耗能转酯化学机制：第1步分支点A的2'-OH进攻5'端G形成2'-5'套索，第2步5'外显子3'-OH进攻3'端G缝合外显子释放套索"><p>零额外共价能耗的两连转酯刀法：第 1 步借内含子自己怀里的 2′-OH 动手结出 2′–5′ 套索并把外显子 1 留给 U5 看管；第 2 步游离外显子 1 反手一接踢飞完整套索。</p></div>
-<div class="figure-card"><img src="assets/39-spliceosome-assembly.webp" alt="U1、U2及U4/U6·U5三聚体按精确时序耗ATP逐一进场配对定位、踢除U1和U4激活U6-U2催化套索拼接再解体循环"><p>比核糖体还精巧的动态装配体剪接体：不像核糖体固定死结构，剪接体每遇一个新内含子才由 U1 → U2 → U4/U6·U5 现场从零组阁、耗 ATP 重排剔除 U4 曝光 U6/U2 催化中心，完事即拆伙散去。</p></div>
-<div class="figure-card"><img src="assets/39-u1-u2-u6-pairing.webp" alt="U1/U2和U5/U6小核RNA在剪接过程内部互相以及同pre-mRNA 5'剪接位、分支点A、3'剪接位精准互补配对的RNA网络示意图"><p>snRNA 分子内与分子间配对精微画卷：正是因为有这套多级 RNA–RNA 相互换伴验证锁死机制（如 U6 接替 U1 再吻合 U2），哪怕高达数万 nt 的长内含子也能实现单碱基零误差精确拼合。</p></div>
+<div class="figure-card"><img src="assets/39-splice-transesterifications.webp" alt="pre-mRNA内含子切除的两步无净耗能转酯化学机制：第1步分支点A的2'-OH进攻5'端G形成2'-5'套索，第2步5'外显子3'-OH进攻3'端G缝合外显子释放套索" loading="lazy" decoding="async"><p>零额外共价能耗的两连转酯刀法：第 1 步借内含子自己怀里的 2′-OH 动手结出 2′–5′ 套索并把外显子 1 留给 U5 看管；第 2 步游离外显子 1 反手一接踢飞完整套索。</p></div>
+<div class="figure-card"><img src="assets/39-spliceosome-assembly.webp" alt="U1、U2及U4/U6·U5三聚体按精确时序耗ATP逐一进场配对定位、踢除U1和U4激活U6-U2催化套索拼接再解体循环" loading="lazy" decoding="async"><p>比核糖体还精巧的动态装配体剪接体：不像核糖体固定死结构，剪接体每遇一个新内含子才由 U1 → U2 → U4/U6·U5 现场从零组阁、耗 ATP 重排剔除 U4 曝光 U6/U2 催化中心，完事即拆伙散去。</p></div>
+<div class="figure-card"><img src="assets/39-u1-u2-u6-pairing.webp" alt="U1/U2和U5/U6小核RNA在剪接过程内部互相以及同pre-mRNA 5'剪接位、分支点A、3'剪接位精准互补配对的RNA网络示意图" loading="lazy" decoding="async"><p>snRNA 分子内与分子间配对精微画卷：正是因为有这套多级 RNA–RNA 相互换伴验证锁死机制（如 U6 接替 U1 再吻合 U2），哪怕高达数万 nt 的长内含子也能实现单碱基零误差精确拼合。</p></div>
 <p>正由于同一条长长前体 pre-mRNA 并非永远死板保留全部外显子，生命借<strong>可变剪接（Alternative splicing）</strong>和极少见的反式跨分子连接（<strong>Trans-splicing</strong>，线虫与锥虫普遍用 SL-RNA 给多顺反子分家！）实现区区 2 万多个编码基因爆发成数十万种不同蛋白（例如人类骨骼肌肌钙蛋白基因就能拼出多达 64 种异构体；果蝇性别决定更直接由雄/雌截然不同的 <em>Sxl → tra → dsx</em> 级联剪接外显子 3 终止密码子开关一手定夺雌雄外观！）。更加惊人的修饰魔术是 <strong>RNA 编辑（RNA editing）</strong>——居然敢在转录完了以后直接偷偷改写编码区序列字面！典型三大绝技为：① <strong>线虫/锥虫线粒体借助向导 RNA（gRNA）大片插入或剔除 U</strong> 重造可读框；② <strong>哺乳动物 <em>apoB</em> mRNA 上的脱氨基酶定点将小肠内的 <code>CAA</code>（谷氨酰胺）第 6666 位 C→U 暴变为终止密码子 <code>UAA</code></strong>！致使同一条基因在<strong>肝脏稳稳翻译全长 4536 aa 的 VLDL 核心 ApoB-100</strong>，在<strong>小肠却刚好腰斩变出 2152 aa 专造乳糜微粒的 ApoB-48</strong>；③ <strong>神经系统谷氨酸受体通道 pre-mRNA 由 ADAR 酶把特定腺苷酸 <code>A</code> 脱氨成次黄苷 <code>I</code>（被核糖体当成 G 读取！）</strong>——将 <code>CAG (Gln)</code> 篡改为 <code>CIG (Arg)</code>，这枚额外塞进孔道墙壁的带正电精氨酸当场把 Ca²⁺ 挡在神经细胞门外，精准掌控脑突触电生理生死门控！</p>
-<div class="figure-card"><img src="assets/39-alternative-splicing-sex.webp" alt="果蝇性别决定基因Sxl通过可变剪接选择是否保留含提前终止密码子的外显子3从而分化雌雄两套发育轨迹"><p>可变剪接定雌雄：果蝇借助有/无提前终止密码外显子的精密剪接选择，同一套初始性别调控基因分化出完全迥异的两套发育路径。</p></div>
-<div class="figure-card"><img src="assets/39-rna-editing-apob.webp" alt="哺乳动物同一条apoB基因在肝细胞翻译全长ApoB-100（CAA），在小肠细胞C6666被特异脱氨基为UAA（终止密码）产出截半ApoB-48"><p>一石二鸟的器官编辑神术：小肠细胞专一派出脱氨酶把一个 C 改成 U，瞬间捏造出合法停止密码子，省下一整个额外载脂蛋白基因。</p></div>
+<div class="figure-card"><img src="assets/39-alternative-splicing-sex.webp" alt="果蝇性别决定基因Sxl通过可变剪接选择是否保留含提前终止密码子的外显子3从而分化雌雄两套发育轨迹" loading="lazy" decoding="async"><p>可变剪接定雌雄：果蝇借助有/无提前终止密码外显子的精密剪接选择，同一套初始性别调控基因分化出完全迥异的两套发育路径。</p></div>
+<div class="figure-card"><img src="assets/39-rna-editing-apob.webp" alt="哺乳动物同一条apoB基因在肝细胞翻译全长ApoB-100（CAA），在小肠细胞C6666被特异脱氨基为UAA（终止密码）产出截半ApoB-48" loading="lazy" decoding="async"><p>一石二鸟的器官编辑神术：小肠细胞专一派出脱氨酶把一个 C 改成 U，瞬间捏造出合法停止密码子，省下一整个额外载脂蛋白基因。</p></div>
 </section>
 
 <section>
@@ -120,9 +122,9 @@
 <li><strong>tRNA 裁剪成熟与著名纯 RNA 核酶 RNase P</strong>：每条新鲜 pre-tRNA 均须剥除多余的 5′ 前导段与 3′ 拖尾、加上高度统一充当氨基酸接头插座的 <strong><code>3′-CCA</code></strong> 序列（若真核 tRNA 含极少数小内含子，竟然根本<strong>不走剪接体，也不走套索</strong>，而是老老实实依靠一套内切酶先切出 <strong>2′,3′-环磷酸末端</strong>再经激酶+连接酶+磷酸转移酶的纯蛋白流水线稳步缝好！），还要顺便把高达近四分之一的碱基魔改出二氢尿嘧啶（D）、次黄嘌呤（I）、假尿苷（Ψ）与核糖胸苷（T）。其中负责一刀齐齐斩去 5′-多余前导序列的内切酶——<strong>核糖核酸酶 P（RNase P）</strong> 更是由 <strong>Sidney Altman（1989 诺贝尔奖）</strong>震撼证实：<strong>哪怕彻底剥走它身旁唯一的 14 kDa 小蛋白，只要高浓度 Mg²⁺ 下只留那条 377 nt 的 M1 RNA 自己就能独自精准认识底物催化切断反应</strong>！（蛋白亚基纯粹起屏蔽负电荷使之能在低浓度生理 Mg²⁺ 顺畅提速的辅助脚手架作用。）</li>
 <li><strong>四膜虫 I 组内含子的无蛋白“自剪接（Self-splicing）”核酶传奇</strong>：几乎在同一时期，<strong>Thomas Cech（与 Altman 共享 1989 诺贝尔奖）</strong>惊呆全世界地发现：四膜虫（<em>Tetrahymena</em>）26S rRNA 前体体内藏着一段 413 nt 的 <strong>I 组内含子</strong>——甚至把所有蛋白洗涤一空，只要试管里投入一点点游离的 <strong>鸟苷辅助因子（GTP、GDP、GMP 甚至游离鸟苷 G-OH，全都不需看高能磷键仅借其 3′-OH！）</strong>，这段 RNA 自己折叠出催化立体口袋，拿游离 G-OH 当武器发难劈开 5′ 切口、再由外显子 1 尾端 3′-OH 回攻 3′ 切口连成完整 26S rRNA 并吐出自行成环的 L-19 线状催化酶！这与上一节里仅靠 <strong>snRNA 核心协同催化</strong>的剪接体及随后第41章由 <strong>23S rRNA</strong> 催化的肽酰转移酶一道，彻底重塑了生命起源“<strong>RNA 世界（RNA world）</strong>”的宏阔世界观。</li>
 </ul>
-<div class="figure-card"><img src="assets/39-group1-self-splicing.webp" alt="四膜虫26S rRNA I组内含子完全无需任何蛋白酶，只借游离鸟苷（pGOH）亲核发起两步磷酸酯转移自行剪下并成环释放的核酶机理"><p>没有一粒蛋白参与的魔术（I 组自剪接）：游离单核苷酸 G-OH 替代套索充当首攻武器接在被丢弃的内含子 5′ 端，全程零能耗一气呵成精准缝合 rRNA 自身。</p></div>
-<div class="figure-card"><img src="assets/39-pretrna-rnasep.webp" alt="pre-tRNA成熟全景：由核酶RNase P精准一刀齐切5'前导链、RNase D修剪3'端、添加通用CCA插座、碱基大幅魔改与剪接"><p>多功能三叶草适配器 tRNA 诞生成熟流水线：以纯 RNA 催化剂 RNase P（5′ 去头）开局，经 3′ 修尾、强行接附通用 CCA 插头与丰富修饰碱基定型。</p></div>
-<div class="figure-card"><img src="assets/39-euk-trna-splicing.webp" alt="真核pre-tRNA中少数内含子走纯粹蛋白酶切-连路径：先切割产生特征2',3'-环磷酸末端经激酶和连接酶合拢后再用2'-磷酸转移酶剥去多余磷酸"><p>tRNA 的“纯蛋白切焊”特例路径：不同于 mRNA 剪接体也不同于 I 组核酶，真核 tRNA 内含子老实采用蛋白内切酶制造独特 2′,3′-环磷酸过渡体再耗费 NTP 用传统连接酶接回。</p></div>
+<div class="figure-card"><img src="assets/39-group1-self-splicing.webp" alt="四膜虫26S rRNA I组内含子完全无需任何蛋白酶，只借游离鸟苷（pGOH）亲核发起两步磷酸酯转移自行剪下并成环释放的核酶机理" loading="lazy" decoding="async"><p>没有一粒蛋白参与的魔术（I 组自剪接）：游离单核苷酸 G-OH 替代套索充当首攻武器接在被丢弃的内含子 5′ 端，全程零能耗一气呵成精准缝合 rRNA 自身。</p></div>
+<div class="figure-card"><img src="assets/39-pretrna-rnasep.webp" alt="pre-tRNA成熟全景：由核酶RNase P精准一刀齐切5'前导链、RNase D修剪3'端、添加通用CCA插座、碱基大幅魔改与剪接" loading="lazy" decoding="async"><p>多功能三叶草适配器 tRNA 诞生成熟流水线：以纯 RNA 催化剂 RNase P（5′ 去头）开局，经 3′ 修尾、强行接附通用 CCA 插头与丰富修饰碱基定型。</p></div>
+<div class="figure-card"><img src="assets/39-euk-trna-splicing.webp" alt="真核pre-tRNA中少数内含子走纯粹蛋白酶切-连路径：先切割产生特征2',3'-环磷酸末端经激酶和连接酶合拢后再用2'-磷酸转移酶剥去多余磷酸" loading="lazy" decoding="async"><p>tRNA 的“纯蛋白切焊”特例路径：不同于 mRNA 剪接体也不同于 I 组核酶，真核 tRNA 内含子老实采用蛋白内切酶制造独特 2′,3′-环磷酸过渡体再耗费 NTP 用传统连接酶接回。</p></div>
 
 <div class="compare-table-wrap"><table class="compare-table">
 <thead><tr><th>转录后剪接 / 加工路径</th><th>主导催化实体</th><th>第一攻手与释放/连接末端标志</th></tr></thead>
@@ -147,5 +149,6 @@
 </section>
 </main>
 <script src="script.js"></script>
+<script src="editorial.js" defer></script>
 </body>
 </html>

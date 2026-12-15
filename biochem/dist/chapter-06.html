@@ -8,6 +8,8 @@
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="content.css">
 <link rel="stylesheet" href="biochem-labs.css">
+<meta name="theme-color" content="#131210">
+<link rel="stylesheet" href="editorial.css">
 </head>
 <body>
 <header class="topbar"><a class="brand" href="index.html"><span class="mark">B</span><span>生物化学 · Memory Atlas</span></a><label class="search">⌕ <input id="global-search" placeholder="搜索笔记、中文名或英文名…"><kbd>⌘ K</kbd></label><button id="theme">◐</button></header>
@@ -83,7 +85,7 @@
 <section>
 <h2 id="bases">2. 碱基：五种主要碱基的编号与结构</h2>
 <p>核酸中的碱基都是含氮的芳香杂环。嘧啶类有胞嘧啶（C）、尿嘧啶（U）、胸腺嘧啶（T）；嘌呤类有腺嘌呤（A）和鸟嘌呤（G）。其中 <strong>C 同时存在于 RNA 和 DNA，U 只存在于 RNA，T 只存在于 DNA</strong>，A 和 G 两者都有。</p>
-<div class="figure-card"><img src="assets/base-structures.webp" alt="嘧啶环和嘌呤环的原子编号以及各种碱基的化学结构"><p>第2页。注意嘧啶环编号 1~6、嘌呤环编号 1~9，糖的取代位置分别是嘧啶的 N1 和嘌呤的 N9。</p></div>
+<div class="figure-card"><img src="assets/base-structures.webp" alt="嘧啶环和嘌呤环的原子编号以及各种碱基的化学结构" loading="lazy" decoding="async"><p>第2页。注意嘧啶环编号 1~6、嘌呤环编号 1~9，糖的取代位置分别是嘧啶的 N1 和嘌呤的 N9。</p></div>
 <p>编号规则必须掌握，因为它决定了碱基和糖连接的位置，也是理解氢键配对方向和互变异构的基础：</p>
 <div class="compare-table-wrap"><table class="compare-table"><thead><tr><th>骨架</th><th>原子编号</th><th>糖的连接位点</th><th>成员</th></tr></thead><tbody><tr><td><b>嘧啶环</b></td><td>1 ~ 6（两个 N 为 1 和 3）</td><td><b>N1</b></td><td>胞嘧啶 C、尿嘧啶 U、胸腺嘧啶 T</td></tr><tr><td><b>嘌呤环</b></td><td>1 ~ 9（四个 N 为 1、3、7、9）</td><td><b>N9</b></td><td>腺嘌呤 A、鸟嘌呤 G</td></tr></tbody></table></div>
 <p>糖环上的原子则加一撇（prime）区分，写作 C1′、C2′、C3′、C4′、C5′。这一约定在下面讲核苷和磷酸酯位置时反复要用。</p>
@@ -93,7 +95,7 @@
 <article><b>互变异构</b><p>酮式与烯醇式、氨基式与亚氨基式可以互变，但平衡强烈偏向酮式和氨基式。</p></article>
 <article><b>260 nm 强吸收</b><p>共轭杂环使其在 <a class="term-link" href="term.html?slug=uv-absorbance-260">260 nm</a> 有强吸收。这是核酸定量和检测杂交的基础。</p></article>
 </div>
-<div class="figure-card"><img src="assets/base-tautomerism.webp" alt="碱基的酮式烯醇式互变异构与氨基式亚氨基式互变异构"><p>第4页。热力学平衡常数深刻揭示了互变异构的生物学意义：酮式占 99.99%，烯醇式仅 0.01%；氨基式占 99.99%，亚氨基式仅 0.01%。</p></div>
+<div class="figure-card"><img src="assets/base-tautomerism.webp" alt="碱基的酮式烯醇式互变异构与氨基式亚氨基式互变异构" loading="lazy" decoding="async"><p>第4页。热力学平衡常数深刻揭示了互变异构的生物学意义：酮式占 99.99%，烯醇式仅 0.01%；氨基式占 99.99%，亚氨基式仅 0.01%。</p></div>
 <p>互变异构比例如此极端，原因在于酮式和氨基式更稳定。这个看似枯燥的数字有一个重要推论：<strong>正因为平衡几乎完全偏在一侧，碱基的配对才具有确定性</strong>。如果烯醇式占比可观，A 就有可能和 G 配对，遗传信息的忠实传递就无从谈起。第 7 章讲 DNA 双螺旋的稳定性时会回到这一点。</p>
 <p>不过这里有一个容易被忽略的推论：正因为互变异构体的比例极低而不是零，<strong>它们才恰好构成自发突变的一个内源来源</strong>。在复制的那一瞬间，如果模板上的碱基恰好处于稀有的烯醇式，聚合酶就可能认错而掺入错误的碱基。比例只有万分之一，但基因组每复制一次涉及的碱基数以十亿计，这些稀有构象就会被捕捉到。所以“99.99%”这个数字同时说明了两个相反的结论：它保证了配对的确定性，又给突变留下了极小的概率。生物学的精度与变异性往往就藏在这种数量级里。</p>
 <h3 id="uv">2.1 碱基的溶解性与紫外吸收</h3>
@@ -104,7 +106,7 @@
 <section>
 <h2 id="nucleoside">3. 核苷：β-糖苷键与顺反两种构象</h2>
 <p>核苷由戊糖和碱基通过 <a class="term-link" href="term.html?slug=glycosidic-bond">β-N-糖苷键</a>连接而成。<a class="term-link" href="term.html?slug=ribose">D-核糖</a>（存在于 RNA）与 2-脱氧-D-核糖（存在于 DNA）的差别只在 2′ 位——一个是羟基，一个是氢。这个看似微小的差别对核酸的高级结构和稳定性影响极大，第 7 章会详细展开。</p>
-<div class="figure-card"><img src="assets/nucleoside-structures.webp" alt="嘧啶核苷和嘌呤核苷的化学结构以及顺式反式构象"><p>第5页。下方标出了腺苷和尿苷的顺式（syn）与反式（anti）两种糖苷键构象。</p></div>
+<div class="figure-card"><img src="assets/nucleoside-structures.webp" alt="嘧啶核苷和嘌呤核苷的化学结构以及顺式反式构象" loading="lazy" decoding="async"><p>第5页。下方标出了腺苷和尿苷的顺式（syn）与反式（anti）两种糖苷键构象。</p></div>
 <p>糖苷键的旋转受到阻碍，因此核苷存在两种稳定的构象异构体：</p>
 <div class="compare-table-wrap"><table class="compare-table"><thead><tr><th>构象</th><th>定义</th><th>谁容易采取</th></tr></thead><tbody><tr><td><b>反式</b><small>anti</small></td><td>碱基平面远离糖环</td><td>嘧啶核苷通常采取反式，因为顺式会与 O2 和 C5′ 之间产生空间位阻</td></tr><tr><td><b>顺式</b><small>syn</small></td><td>碱基平面转回到糖环上方</td><td>游离的嘌呤核苷（尤其鸟苷）容易采取顺式</td></tr></tbody></table></div>
 <p>这里有一个很重要的限定条件：<strong>游离核苷的构象偏好不能直接搬到核酸链中</strong>。在 DNA 或 RNA 双螺旋里，嘌呤核苷也主要是反式构象。原因是链中的构象还受到碱基堆叠和骨架走向的约束，单体状态下的空间位阻考虑退居次要地位。理解“单体偏好”与“聚合物偏好”可能不同，是读懂构象讨论的关键。</p>
@@ -113,17 +115,17 @@
 <section>
 <h2 id="nucleotide">4. 核苷酸：磷酸连在哪里，为什么是 5′</h2>
 <p>核苷酸是核苷的磷酸酯。磷酸可以连在糖环的不同羟基上，自然界主要使用 <strong>5′-核苷酸</strong>，即磷酸连在 C5′ 上。这个选择贯穿整个核酸化学。</p>
-<div class="figure-card"><img src="assets/nucleotide-monophosphates.webp" alt="5′-磷酸腺苷、5′-磷酸鸟苷、5′-磷酸尿苷、5′-磷酸胞苷及3′-磷酸腺苷的结构"><p>第8页。课程体系把 AMP、GMP、UMP、CMP 与 3′-AMP 并列，正说明了磷酸位置不同就是不同的化合物。</p></div>
+<div class="figure-card"><img src="assets/nucleotide-monophosphates.webp" alt="5′-磷酸腺苷、5′-磷酸鸟苷、5′-磷酸尿苷、5′-磷酸胞苷及3′-磷酸腺苷的结构" loading="lazy" decoding="async"><p>第8页。课程体系把 AMP、GMP、UMP、CMP 与 3′-AMP 并列，正说明了磷酸位置不同就是不同的化合物。</p></div>
 <p>按磷酸基团数量，5′-核苷酸依次是 NMP（一磷酸）、NDP（二磷酸）、NTP（三磷酸）。它们之间通过<a class="term-link" href="term.html?slug=phosphoanhydride-bond">磷酸酐键</a>连接，从糖一侧向外依次记为 α、β、γ。</p>
 <p>“为什么自然界主要用 5′-核苷酸”这个问题值得想一想。答案与聚合反应的化学方向有关：核酸链的延伸是把新核苷酸的 5′-磷酸加到已有链的 3′-OH 上，因此参与聚合的原料必须是<strong>5′ 位带磷酸</strong>的核苷三磷酸。如果原料的磷酸连在 3′ 位，这套聚合机制就无法工作。所以 5′-核苷酸占主导不是随机的选择，而是由复制和转录的化学机制决定的。</p>
-<div class="figure-card"><img src="assets/amp-adp-atp.webp" alt="AMP、ADP与ATP的结构及磷酸酐键的水解过程"><p>第9页。AMP 的 5′-磷酸与无机磷酸缩合形成磷酸酐键，得到 ADP；ADP 再与一分子无机磷酸缩合得到 ATP。α、β、γ 从糖侧向外编号。</p></div>
+<div class="figure-card"><img src="assets/amp-adp-atp.webp" alt="AMP、ADP与ATP的结构及磷酸酐键的水解过程" loading="lazy" decoding="async"><p>第9页。AMP 的 5′-磷酸与无机磷酸缩合形成磷酸酐键，得到 ADP；ADP 再与一分子无机磷酸缩合得到 ATP。α、β、γ 从糖侧向外编号。</p></div>
 <div class="note"><b>为什么 ATP 是高能化合物</b><p>两个磷酰基之间的磷酸酐键水解时释放较多自由能。课程体系特意标出了“磷酸酐”这个结构名称，因为<strong>高能性来自结构，不是来自某个神秘的标记</strong>。同理，ATP 之所以能作为通用能量货币，是因为它的水解产物 ADP 和 Pi 都很稳定、可以反复再生，而中间那个磷酸酐键恰好落在“既不太稳定也不太惰性”的合适区间。</p></div>
 </section>
 
 <section>
 <h2 id="cyclic">5. 环核苷酸：3′,5′-环化与第二信使</h2>
 <p>磷酸同时与糖环上的两个羟基成酯，就形成环核苷酸。最典型的是 <a class="term-link" href="term.html?slug=camp">cAMP</a> 和 cGMP，都是 3′,5′-环化。</p>
-<div class="figure-card"><img src="assets/cyclic-nucleotides.webp" alt="3′,5′-cAMP、3′,5′-cGMP与c-di-GMP的化学结构"><p>第10页。除了经典的 3′,5′-环化形式，还给出了环二鸟苷酸（c-di-GMP）。</p></div>
+<div class="figure-card"><img src="assets/cyclic-nucleotides.webp" alt="3′,5′-cAMP、3′,5′-cGMP与c-di-GMP的化学结构" loading="lazy" decoding="async"><p>第10页。除了经典的 3′,5′-环化形式，还给出了环二鸟苷酸（c-di-GMP）。</p></div>
 <p>环核苷酸的意义在于它们是<strong>信号分子而非结构单元</strong>。cAMP 和 cGMP 作为第二信使，把细胞外的信号（激素、神经递质）转成细胞内的响应。这一点与它们作为核酸单体的“本职工作”完全不同，是核苷酸功能多样性的最直接体现。课程体系提到核苷酸还能通过 G 蛋白对 GMP 的调节参与信号转导，说明这条通路不止一个层面。</p>
 </section>
 
@@ -145,6 +147,7 @@
 
 <section id="chapter-quiz"><div class="note"><p><strong>本次测验的概念校正：</strong>“RNA常用U、DNA常用T”是主要组成规律，修饰核苷等存在例外。ATP水解释放的净自由能来自完整反应的自由能差，不能理解为断键本身放能。</p></div><h2>章节测验</h2><p><a href="https://quiz.chemistryatlas.xyz/index.html?quiz=BIOC-L06">第6章/课测验：22题，32分 →</a></p><p>15道单选、3道多选、2道判断、2道填空。按5道基础、10道中等、4道较难、3道拓展递进；交卷后查看答案与解析。</p></section></main>
 <script src="script.js"></script>
+<script src="editorial.js" defer></script>
 </body>
 </html>
 

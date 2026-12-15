@@ -12,7 +12,7 @@
 <link rel="stylesheet" href="import-lessons.css">
 <link rel="stylesheet" href="pchem23.css">
 <link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#171b1d">
+<meta name="theme-color" content="#131210">
 <style>
 .interactive-lab{margin:22px 0;padding:18px 20px;border:1px solid var(--line,#334155);border-radius:14px;background:var(--surface,#151c24)}
 .lab-card{padding:14px 16px;border:1px solid var(--line,#334155);border-radius:10px;background:rgba(128,128,128,.05);font-size:14px;line-height:1.7}
@@ -23,6 +23,7 @@
 .lesson-figure img{width:100%;height:auto;border-radius:6px;display:block;background:#fff}
 .lesson-figure figcaption{font-size:12.5px;opacity:.85;margin-top:8px;line-height:1.5}
 </style>
+<link rel="stylesheet" href="editorial.css">
 </head>
 <body>
 <header class="topbar">
@@ -101,7 +102,7 @@
 <p><strong>瑞利散射公式（Rayleigh Equation）：</strong> &nbsp; <i>I</i> = <i>k</i> · <i>I</i><sub>0</sub> · [ 24π<sup>3</sup> <i>N</i> <i>V</i><sup>2</sup> / λ<sup>4</sup> ] · [ (<i>n</i><sup>2</sup> − <i>n</i><sub>0</sub><sup>2</sup>) / (<i>n</i><sup>2</sup> + 2<i>n</i><sub>0</sub><sup>2</sup>) ]<sup>2</sup></p>
 <p class="formula-note">其中 <i>N</i> 为单位体积胶粒数，<i>V</i> 为单粒体积，λ 为入射光波长。关键标度律：<strong><i>I</i> ∝ 1 / λ<sup>4</sup></strong>（波长越短的蓝紫光散射强度远高于红橙光）且 <strong><i>I</i> ∝ <i>V</i><sup>2</sup></strong>（粒子越大散射剧增）。</p>
 </div>
-<figure class="lesson-figure"><img src="assets/lecture-25/rayleigh-optical.webp" alt="胶体光学性质：丁达尔效应物理前提与瑞利散射公式" loading="lazy"><figcaption>胶体光学性质：丁达尔效应物理前提与瑞利散射公式</figcaption></figure>
+<figure class="lesson-figure"><img src="assets/lecture-25/rayleigh-optical.webp" alt="胶体光学性质：丁达尔效应物理前提与瑞利散射公式" loading="lazy" decoding="async"><figcaption>胶体光学性质：丁达尔效应物理前提与瑞利散射公式</figcaption></figure>
 <p>在<strong>动力学性质</strong>方面，胶粒持续受到溶剂分子不均衡撞击，在微观上呈现永不停息的<strong>布朗运动（Brownian motion）</strong>，在宏观上体现为由高浓度向低浓度的<strong>扩散（diffusion）</strong>。在重力或离心力场中，向下沉降与向上扩散最终达到动态平衡（<strong>沉降平衡，sedimentation equilibrium</strong>），粒子浓度随高度呈指数分布；测定沉降速率 <i>v</i> = <i>f</i>(<i>r</i>, η, ρ − ρ<sub>0</sub>) 即可反推胶粒半径 <i>r</i>（超速离心法）。溶胶同样表现出依数性渗透压，而油漆、血液及高分子溶液的流动变形（黏度 η）则归属<strong>流变学性质（rheological properties）</strong>。</p>
 </section>
 
@@ -116,10 +117,10 @@
 <li><strong>FeCl<sub>3</sub> 热水解制 Fe(OH)<sub>3</sub> 正溶胶</strong>：部分水解生成 FeOCl ⇌ FeO<sup>+</sup> + Cl<sup>−</sup>，胶核优先吸附 FeO<sup>+</sup>，胶团式为 <strong>[(Fe(OH)<sub>3</sub>)<sub><i>m</i></sub> · <i>n</i>FeO<sup>+</sup> · (<i>n</i>−<i>x</i>)Cl<sup>−</sup>]<sup><i>x</i>+</sup> · <i>x</i>Cl<sup>−</sup></strong>。</li>
 </ul>
 <div class="figure-grid">
-<figure class="lesson-figure"><img src="assets/lecture-25/agi-sol-structure.webp" alt="AgI 正负溶胶的双电层结构示意图：胶核、Stern 紧密层、滑移面与扩散层" loading="lazy"><figcaption>AgI 正负溶胶的双电层结构示意图：胶核、Stern 紧密层、滑移面与扩散层</figcaption></figure>
-<figure class="lesson-figure"><img src="assets/lecture-25/agi-micelle-ki.webp" alt="过量 KI 稳定的 AgI 负溶胶胶团结构式与分层图示" loading="lazy"><figcaption>过量 KI 稳定的 AgI 负溶胶胶团结构式与分层图示</figcaption></figure>
-<figure class="lesson-figure"><img src="assets/lecture-25/agi-micelle-agno3.webp" alt="过量 AgNO3 稳定的 AgI 正溶胶胶团结构式" loading="lazy"><figcaption>过量 AgNO3 稳定的 AgI 正溶胶胶团结构式</figcaption></figure>
-<figure class="lesson-figure"><img src="assets/lecture-25/zeta-potential-profile.webp" alt="ζ 电势的大小与正负号物理意义：直接表征胶粒有效带电量与极性" loading="lazy"><figcaption>ζ 电势的大小与正负号物理意义：直接表征胶粒有效带电量与极性</figcaption></figure>
+<figure class="lesson-figure"><img src="assets/lecture-25/agi-sol-structure.webp" alt="AgI 正负溶胶的双电层结构示意图：胶核、Stern 紧密层、滑移面与扩散层" loading="lazy" decoding="async"><figcaption>AgI 正负溶胶的双电层结构示意图：胶核、Stern 紧密层、滑移面与扩散层</figcaption></figure>
+<figure class="lesson-figure"><img src="assets/lecture-25/agi-micelle-ki.webp" alt="过量 KI 稳定的 AgI 负溶胶胶团结构式与分层图示" loading="lazy" decoding="async"><figcaption>过量 KI 稳定的 AgI 负溶胶胶团结构式与分层图示</figcaption></figure>
+<figure class="lesson-figure"><img src="assets/lecture-25/agi-micelle-agno3.webp" alt="过量 AgNO3 稳定的 AgI 正溶胶胶团结构式" loading="lazy" decoding="async"><figcaption>过量 AgNO3 稳定的 AgI 正溶胶胶团结构式</figcaption></figure>
+<figure class="lesson-figure"><img src="assets/lecture-25/zeta-potential-profile.webp" alt="ζ 电势的大小与正负号物理意义：直接表征胶粒有效带电量与极性" loading="lazy" decoding="async"><figcaption>ζ 电势的大小与正负号物理意义：直接表征胶粒有效带电量与极性</figcaption></figure>
 </div>
 <p>关于固—液界面<strong>双电层（Electrical Double Layer, EDL）</strong>的结构，物理化学历经三次里程碑式修正：</p>
 <ol>
@@ -129,9 +130,9 @@
 </ol>
 <p><strong>电动电势（Electrokinetic Potential / Zeta Potential, ζ）</strong>定义为<strong>滑移切动面与溶液本体之间的电势差</strong>。必须牢记三条核心性质：① |ζ| 永远小于热力学电势 |φ<sub>0</sub>|；② 只有在胶粒与介质发生相对运动时才显现 ζ 电势；③ 外加电解质可强烈压缩扩散层，使 |ζ| 迅速减小、归零（等电点，触发聚沉），过量高价反离子甚至可使 ζ 电势变号！</p>
 <div class="figure-grid">
-<figure class="lesson-figure"><img src="assets/lecture-25/helmholtz-edl.webp" alt="Helmholtz 平板电容器双电层模型：电势随距离线性下降" loading="lazy"><figcaption>Helmholtz 平板电容器双电层模型：电势随距离线性下降</figcaption></figure>
-<figure class="lesson-figure"><img src="assets/lecture-25/gouy-chapman-edl.webp" alt="Gouy–Chapman 扩散双电层模型：静电吸引与热运动平衡形成切动面" loading="lazy"><figcaption>Gouy–Chapman 扩散双电层模型：静电吸引与热运动平衡形成切动面</figcaption></figure>
-<figure class="lesson-figure"><img src="assets/lecture-25/gcs-stern-model.webp" alt="Gouy–Chapman–Stern (GCS) 修正模型：Stern 层线性降落 + 溶剂化滑移面定义 ζ 电势" loading="lazy"><figcaption>Gouy–Chapman–Stern (GCS) 修正模型：Stern 层线性降落 + 溶剂化滑移面定义 ζ 电势</figcaption></figure>
+<figure class="lesson-figure"><img src="assets/lecture-25/helmholtz-edl.webp" alt="Helmholtz 平板电容器双电层模型：电势随距离线性下降" loading="lazy" decoding="async"><figcaption>Helmholtz 平板电容器双电层模型：电势随距离线性下降</figcaption></figure>
+<figure class="lesson-figure"><img src="assets/lecture-25/gouy-chapman-edl.webp" alt="Gouy–Chapman 扩散双电层模型：静电吸引与热运动平衡形成切动面" loading="lazy" decoding="async"><figcaption>Gouy–Chapman 扩散双电层模型：静电吸引与热运动平衡形成切动面</figcaption></figure>
+<figure class="lesson-figure"><img src="assets/lecture-25/gcs-stern-model.webp" alt="Gouy–Chapman–Stern (GCS) 修正模型：Stern 层线性降落 + 溶剂化滑移面定义 ζ 电势" loading="lazy" decoding="async"><figcaption>Gouy–Chapman–Stern (GCS) 修正模型：Stern 层线性降落 + 溶剂化滑移面定义 ζ 电势</figcaption></figure>
 </div>
 </section>
 
@@ -144,14 +145,14 @@
 <li><strong>电渗</strong>：当多孔固体（或毛细管壁）固定不动时，外加电场驱动扩散层内的分散介质定向流动，电渗迁移率为 <strong><i>v</i> / <i>E</i> = ε · ζ / η</strong>。</li>
 <li><strong>流动电势（streaming potential）</strong>：电渗的逆过程——外加压差迫使含双电层的液体高速流过管道时，扩散层电荷被冲刷分离，在管壁与液体间积累起极高的静电电压。这正是<strong>输油管道与有机溶剂输送管必须可靠接地</strong>（或添加有机电解质提高电导以泄放电荷）防止火花爆炸的物理根源！</li>
 </ul>
-<figure class="lesson-figure"><img src="assets/lecture-25/electrophoresis-osmosis.webp" alt="电泳速率与电渗速率方程：均正比于 εζ/η 且由 ζ 电势直接控制" loading="lazy"><figcaption>电泳速率与电渗速率方程：均正比于 εζ/η 且由 ζ 电势直接控制</figcaption></figure>
+<figure class="lesson-figure"><img src="assets/lecture-25/electrophoresis-osmosis.webp" alt="电泳速率与电渗速率方程：均正比于 εζ/η 且由 ζ 电势直接控制" loading="lazy" decoding="async"><figcaption>电泳速率与电渗速率方程：均正比于 εζ/η 且由 ζ 电势直接控制</figcaption></figure>
 </section>
 
 <section id="stability-coagulation">
 <p class="section-kicker">25.5 · COLLOIDAL STABILITY &amp; SCHULZE–HARDY RULE</p>
 <h2>溶胶的动力学稳定机制、电解质聚沉与 Schulze–Hardy 规则</h2>
 <p>尽管溶胶在热力学上不稳定（随时间老化、聚结沉淀），但许多溶胶可以稳定保存数年之久，全靠三大稳定屏障共同托举：① <strong>同号电荷静电排斥</strong>（最主要因素，|ζ| 越大越难碰撞合并）；② <strong>扩散双电层水化离子形成的厚水化溶剂膜</strong>（提供空间位阻）；③ <strong>布朗运动对抗重力沉降</strong>（动力学稳定）。因此降低温度 <i>T</i> 或提高 |ζ| 可增强溶胶稳定性。</p>
-<figure class="lesson-figure"><img src="assets/lecture-25/sol-stability-factors.webp" alt="溶胶相对稳定的三大微观机制：同性电荷排斥、水化膜屏障与布朗运动" loading="lazy"><figcaption>溶胶相对稳定的三大微观机制：同性电荷排斥、水化膜屏障与布朗运动</figcaption></figure>
+<figure class="lesson-figure"><img src="assets/lecture-25/sol-stability-factors.webp" alt="溶胶相对稳定的三大微观机制：同性电荷排斥、水化膜屏障与布朗运动" loading="lazy" decoding="async"><figcaption>溶胶相对稳定的三大微观机制：同性电荷排斥、水化膜屏障与布朗运动</figcaption></figure>
 <p><strong>外加电解质对溶胶稳定性的双重影响与聚沉规律</strong>：加入极微量稳定剂电解质可补充吸附使 |ζ|↑、稳定性↑；但一旦超过吸附饱和，过量反离子涌入 Stern 层大幅压缩扩散层、中和电荷，使 |ζ|↓ 触发快速<strong>聚沉（coagulation）</strong>。定义引发溶胶明显聚沉所需的最低电解质浓度为<strong>聚沉值（coagulation value / CCC）</strong>，其倒数为<strong>聚沉能力（coagulating power = 1 / 聚沉值）</strong>。聚沉严格遵循两大普适规则：</p>
 <ol>
 <li><strong>Schulze–Hardy 规则</strong>：起主导聚沉作用的是与胶粒电性相反的<strong>反离子（counterions）</strong>；<strong>反离子价数 <i>z</i> 越高，聚沉值急剧下降、聚沉能力呈指数级增强</strong>（DLVO 理论给出 聚沉值 ∝ <i>z</i><sup>−6</sup>，一价 : 二价 : 三价反离子聚沉能力粗略达 1 : 64 : 729！）。</li>
@@ -170,8 +171,8 @@
 </div>
 <p>半径小于 <i>r</i>* 的晶胚会自发重溶，唯有跨过能垒 Δ<i>G</i>* 达到 <i>r</i> &gt; <i>r</i>* 的晶核方能稳定长大。为了合成尺寸高度均一（单分散）的纳米晶，<strong>LaMer 模型（1950）</strong>指出必须把成核与生长在时间上彻底分离：先在极短时间内维持高过饱和度触发<strong>一次爆发式成核（burst nucleation）</strong>，随后浓度骤降至成核阈值以下进入漫长的<strong>纯生长阶段</strong>（总物料守恒下，爆发晶核数越多，最终粒径越小）。进入熟化后期，曲率更大的小颗粒溶解度高于大颗粒（Kelvin / Ostwald–Freundlich 效应），导致小颗粒不断溶解、溶质扩散沉积到大颗粒表面——即 <strong>Ostwald 熟化（Ostwald ripening，1901）</strong>，由 Lifshitz–Slyozov–Wagner（<strong>LSW 理论，1961</strong>）定量刻画。</p>
 <div class="figure-grid">
-<figure class="lesson-figure"><img src="assets/lecture-25/homogeneous-nucleation.webp" alt="均相成核自由能 ΔG(r) 随半径 r 演化曲线：临界核半径 r* 与成核势垒 ΔG*" loading="lazy"><figcaption>均相成核自由能 ΔG(r) 随半径 r 演化曲线：临界核半径 r* 与成核势垒 ΔG*</figcaption></figure>
-<figure class="lesson-figure"><img src="assets/lecture-25/lamer-ostwald-ripening.webp" alt="LaMer 爆发成核模型（1950）与 Ostwald 熟化（1901）/ LSW 理论对比" loading="lazy"><figcaption>LaMer 爆发成核模型（1950）与 Ostwald 熟化（1901）/ LSW 理论对比</figcaption></figure>
+<figure class="lesson-figure"><img src="assets/lecture-25/homogeneous-nucleation.webp" alt="均相成核自由能 ΔG(r) 随半径 r 演化曲线：临界核半径 r* 与成核势垒 ΔG*" loading="lazy" decoding="async"><figcaption>均相成核自由能 ΔG(r) 随半径 r 演化曲线：临界核半径 r* 与成核势垒 ΔG*</figcaption></figure>
+<figure class="lesson-figure"><img src="assets/lecture-25/lamer-ostwald-ripening.webp" alt="LaMer 爆发成核模型（1950）与 Ostwald 熟化（1901）/ LSW 理论对比" loading="lazy" decoding="async"><figcaption>LaMer 爆发成核模型（1950）与 Ostwald 熟化（1901）/ LSW 理论对比</figcaption></figure>
 </div>
 </section>
 
@@ -261,5 +262,6 @@
 </article>
 </main>
 <script src="script.js"></script>
+<script src="editorial.js" defer></script>
 </body>
 </html>

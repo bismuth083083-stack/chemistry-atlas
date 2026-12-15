@@ -8,6 +8,8 @@
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="content.css">
 <link rel="stylesheet" href="biochem-labs.css">
+<meta name="theme-color" content="#131210">
+<link rel="stylesheet" href="editorial.css">
 </head>
 <body>
 <header class="topbar">
@@ -97,16 +99,16 @@
 <h2 id="allostery">2. 别构调节：代谢通量最敏捷的“模拟开关”</h2>
 <p><strong>别构酶（allosteric enzymes）</strong>除了直接迎纳底物的活性中心（catalytic site），还在空间远端另辟一个或多个<strong>别构中心（allosteric / regulatory site）</strong>。当小分子代谢物（别构效应物）可逆嵌合到别构中心时，非共价相互作用力通过亚基界面多米诺骨牌式地传递构象扰动，从而远程调高或调低活性中心的催化效率或底物亲和力。若别构效应物就是底物分子本身，称为<strong>同促效应（homotropic effect）</strong>，通常表现为典型的 S 形动力学曲线；若由另一种异类分子发挥调节，则称为<strong>异促效应（heterotropic effect）</strong>。值得注意的是，别构调节并不局限于具备亚基正协同的寡聚酶，部分单体酶或无协同的酶同样可以被别构激活剂或抑制剂调节。</p>
 <p>在复杂的细胞代谢网络中，别构调节最普遍的功能布局是<strong>终产物反馈抑制（feedback inhibition）</strong>：长链合成途径的最终产物 D（或分支途径中各自的独立终产物 F、Y）作为别构抑制剂回过头来精确扼制途径入口处第一个不可逆的<strong>限速酶（committed step enzyme）</strong>；反之，上游积累的关键代谢中间体也可实施<strong>前馈激活（feed-forward activation）</strong>（例如糖酵解中果糖-1,6-二磷酸前馈激活丙酮酸激酶），促使下游畅通消纳洪峰。</p>
-<div class="figure-card"><img src="assets/13-feedback-inhibition.webp" alt="线性途径与分支代谢途径中的终产物反馈抑制模式"><p>代谢反馈抑制网络：直链终产物 D 抑制入口酶 E₁；分支路径中各自终产物 F、Y 分别抑制分支点后的专职限速酶 E₄、E₅，防止单一产物累积拖垮共用前体合成。</p></div>
+<div class="figure-card"><img src="assets/13-feedback-inhibition.webp" alt="线性途径与分支代谢途径中的终产物反馈抑制模式" loading="lazy" decoding="async"><p>代谢反馈抑制网络：直链终产物 D 抑制入口酶 E₁；分支路径中各自终产物 F、Y 分别抑制分支点后的专职限速酶 E₄、E₅，防止单一产物累积拖垮共用前体合成。</p></div>
 
 <h3 id="mwc-knf">2.1 解释协同与别构转换的两大经典模型</h3>
 <p>为何别构酶能够在 T 态（tense，紧凑低活性/低亲和）与 R 态（relaxed，松弛高活性/高亲和）之间敏锐换挡？1965 年 Monod、Wyman 和 Changeux 提出<strong>齐变模型（MWC 模型 / 对称模型）</strong>：核心假设在于一个寡聚体内部所有亚基在任一瞬间必须严格保持<strong>高度对称的同一种构象</strong>（要么全 T<sub>4</sub>，要么全 R<sub>4</sub>，绝无混合状态），两者在无底物时早已存在动态平衡 <em>L</em>₀ = [T₀]/[R₀]。底物与别构激活剂更青睐绑定 R 态，从而靠质量作用定律把平衡整体拔向高亲和力 R 态；抑制剂则反向锁死 T 态。</p>
-<div class="figure-card"><img src="assets/13-mwc-model.webp" alt="MWC齐变模型全T态与全R态同步翻转示意图"><p>MWC 齐变模型（对称模型）：寡聚体内部不存在 T/R 混合四聚体；所有亚基必须同步整体切换状态，配体凭借高亲和偏好拉偏 T<sub>4</sub> ⇌ R<sub>4</sub> 平衡。</p></div>
+<div class="figure-card"><img src="assets/13-mwc-model.webp" alt="MWC齐变模型全T态与全R态同步翻转示意图" loading="lazy" decoding="async"><p>MWC 齐变模型（对称模型）：寡聚体内部不存在 T/R 混合四聚体；所有亚基必须同步整体切换状态，配体凭借高亲和偏好拉偏 T<sub>4</sub> ⇌ R<sub>4</sub> 平衡。</p></div>
 <p>一年后 Koshland、Némethy 和 Filmer 提出<strong>序变模型（KNF 模型 / 诱导契合序贯模型）</strong>：无配体时酶几乎纯居于低亲和 T₄ 态；然而当第一个底物靠“诱导契合”强行把所结合的那个亚基扳成 R 态后，产生了 T₃R₁、T₂R₂、T₁R₃ 等一连串<strong>非对称混合中间态</strong>，并借助相邻亚基的界面耦合逐步改写邻居对下一个底物的结合亲和力。值得一提的是，只有 KNF 序变模型（通过允许诱发负向构象阻滞）能自洽解释<strong>负协同效应（<em>h</em> &lt; 1）</strong>，而真实蛋白质往往兼具齐变与序变的混合特征。</p>
-<div class="figure-card"><img src="assets/13-knf-model.webp" alt="KNF序变模型允许R/T混合中间态按序逐步诱导转变"><p>KNF 序变模型：允许存在 T₃R₁、T₂R₂、T₁R₃ 等混合过渡态，底物逐个结合并经亚基界面逐级影响下一亚基的构象倾向。</p></div>
-<div class="figure-card"><img src="assets/13-allosteric-regulation.webp" alt="别构激活剂与别构抑制剂对活性中心和别构中心耦合平衡的作用机制"><p>别构酶双状态平衡与效应物耦合：激活剂结合稳态 R 型别构中心促进高亲和结合，抑制剂结合 T 型别构中心降低活性。</p></div>
+<div class="figure-card"><img src="assets/13-knf-model.webp" alt="KNF序变模型允许R/T混合中间态按序逐步诱导转变" loading="lazy" decoding="async"><p>KNF 序变模型：允许存在 T₃R₁、T₂R₂、T₁R₃ 等混合过渡态，底物逐个结合并经亚基界面逐级影响下一亚基的构象倾向。</p></div>
+<div class="figure-card"><img src="assets/13-allosteric-regulation.webp" alt="别构激活剂与别构抑制剂对活性中心和别构中心耦合平衡的作用机制" loading="lazy" decoding="async"><p>别构酶双状态平衡与效应物耦合：激活剂结合稳态 R 型别构中心促进高亲和结合，抑制剂结合 T 型别构中心降低活性。</p></div>
 <p>反映在宏观酶动力学图谱上，正协同（S 形曲线）的别构酶在加入别构激活剂后 <em>K</em><sub>0.5</sub> 显著左移（低底物即可飙出高活性，曲线甚至向双曲线靠拢）；加入抑制剂后 <em>K</em><sub>0.5</sub> 右移且 S 形愈发陡峭（需更高浓度底物方能冲开抑制）。相比之下，无协同效应的别构酶虽保留双曲线形状，激活剂与抑制剂仍能直接改变其表观 <em>V</em><sub>max</sub> 或 <em>K</em><sub>m</sub>。请利用下方互动模拟台亲手调节 <em>L</em>₀ 与正负效应物偏移量验证这一规律！</p>
-<div class="figure-card"><img src="assets/13-allosteric-kinetics.webp" alt="有协同效应与无协同效应别构酶受激活剂和抑制剂调节的动力学曲线对比"><p>左：正协同别构酶（K 型主流）受激活剂左移、抑制剂右移的 S 形响应；右：无协同别构酶维持经典双曲线轮廓。</p></div>
+<div class="figure-card"><img src="assets/13-allosteric-kinetics.webp" alt="有协同效应与无协同效应别构酶受激活剂和抑制剂调节的动力学曲线对比" loading="lazy" decoding="async"><p>左：正协同别构酶（K 型主流）受激活剂左移、抑制剂右移的 S 形响应；右：无协同别构酶维持经典双曲线轮廓。</p></div>
 <div data-biochem-lab="allostery-mwc" class="lab-box"></div>
 </section>
 
@@ -122,24 +124,24 @@
 <tr><td><b>甲基化 / 乙酰化</b></td><td>SAM / Acetyl-CoA</td><td>Lys, Arg, Asp, Glu 等</td><td>染色质组蛋白表观遗传修饰、趋化受体与代谢酶长效微调</td></tr>
 <tr><td><b>二硫键转换</b><small>Disulfide switch</small></td><td>硫氧还蛋白（Thioredoxin）</td><td>一对邻近 Cys 巯基</td><td>植物叶绿体中光反应还原力直接唤醒暗反应（Calvin 循环）关键酶</td></tr>
 </tbody></table></div>
-<div class="figure-card"><img src="assets/13-reversible-phosphorylation.webp" alt="蛋白激酶利用ATP与磷蛋白磷酸酶水解形成的可逆磷酸化循环"><p>可逆磷酸化双开关循环：蛋白激酶耗费 1 分子 ATP 嫁接强负电磷酸基团引起构象剧变；蛋白磷酸酶则通过简单水解脱磷逆转活性。注意：磷酸化并非总是“激活”——如糖原磷酸化酶磷酸化激活，而糖原合酶磷酸化反而失活！</p></div>
+<div class="figure-card"><img src="assets/13-reversible-phosphorylation.webp" alt="蛋白激酶利用ATP与磷蛋白磷酸酶水解形成的可逆磷酸化循环" loading="lazy" decoding="async"><p>可逆磷酸化双开关循环：蛋白激酶耗费 1 分子 ATP 嫁接强负电磷酸基团引起构象剧变；蛋白磷酸酶则通过简单水解脱磷逆转活性。注意：磷酸化并非总是“激活”——如糖原磷酸化酶磷酸化激活，而糖原合酶磷酸化反而失活！</p></div>
 </section>
 
 <section>
 <h2 id="zymogen">4. 酶原的水解激活：不可逆的“一次性保险栓”</h2>
 <p>许多极具破坏力的酶（若在合成地提前开工就会把自身消化殆尽！）以完全没有活性的前体——<strong>酶原（zymogen / proenzyme）</strong>形态合成并储存，直到运抵目标安全隔室后，才由上游蛋白酶或自身在特定肽键处精准一刀剪除封闭 N 端或局部环肽，诱发活性中心与氧阴离子穴立即就位折叠。不同于别构与可逆磷酸化，<strong>酶原水解激活是彻底不可逆的全或无过程</strong>；想要再次熄灭已激活的酶，只能靠专职抑制蛋白把它死死套牢或彻底降解。</p>
 <p>这一策略统御着人体三大生死攸关的生理级联：① <strong>消化道蛋白酶级联</strong>：小肠上皮细胞膜上的肠肽酶（enteropeptidase）切开无活性胰蛋白酶原 N 端六肽 Val-(Asp)₄-Lys-Ile↓Val 产生少量活性<strong>胰蛋白酶（trypsin）</strong>；后者不仅自我放大激活更多胰蛋白酶原，更充当总开关一并激活胰凝乳蛋白酶原、弹性蛋白酶原和羧肽酶原；其中<strong>胰凝乳蛋白酶原（245 aa）</strong>先被胰蛋白酶在 Arg15–Ile16 切开形成仍有完整二硫键系连的活性 <strong>π-胰凝乳蛋白酶</strong>，随后自我切割掉两段二肽（Ser14-Arg15 与 Thr147-Asn148）转为最稳定的成熟 <strong>α-胰凝乳蛋白酶（A/B/C 三链二硫交联）</strong>。② <strong>血浆凝血级联</strong>：微弱的血管损伤信号（内源接触表面或外源组织因子）经一连串丝氨酸蛋白酶酶原连续剪切，将信号指数级放大直至凝血酶（IIa）切开纤维蛋白原交联血栓。③ <strong>细胞凋亡胱天蛋白酶（Caspases）级联</strong>：启动型 Caspase 切割效应型 Caspase，在几分钟内不可逆拆解细胞骨架与基因组。</p>
-<div class="figure-card"><img src="assets/13-zymogen-activation.webp" alt="肠肽酶激活胰蛋白酶并引发全套消化道酶原连锁激活"><p>消化道酶原逐级引爆机制：位于小肠壁的肠肽酶扮演“首颗扳机”，激活后的胰蛋白酶随即将信号并行广播给所有胰腺消化酶原。</p></div>
-<div class="figure-card"><img src="assets/13-chymotrypsin-activation.webp" alt="胰凝乳蛋白酶原经Arg15切开变为π型再经自切转化为α型成熟酶"><p>胰凝乳蛋白酶的分子成熟史：Arg15↓Ile16 的一刀解放出新 N 端 Ile16–NH₃⁺，折回分子内部形成关键盐桥才使活性中心的氧阴离子穴准确成型。</p></div>
-<div class="figure-card"><img src="assets/13-coagulation-cascade.webp" alt="内源途径与外源途径汇合至共同凝血途径的水解激活瀑布"><p>凝血瀑布级联：极少量的初始创伤因子经过每级 10–100 倍的催化放大，迅速令血液由液态转为交联的纤维蛋白凝块。</p></div>
+<div class="figure-card"><img src="assets/13-zymogen-activation.webp" alt="肠肽酶激活胰蛋白酶并引发全套消化道酶原连锁激活" loading="lazy" decoding="async"><p>消化道酶原逐级引爆机制：位于小肠壁的肠肽酶扮演“首颗扳机”，激活后的胰蛋白酶随即将信号并行广播给所有胰腺消化酶原。</p></div>
+<div class="figure-card"><img src="assets/13-chymotrypsin-activation.webp" alt="胰凝乳蛋白酶原经Arg15切开变为π型再经自切转化为α型成熟酶" loading="lazy" decoding="async"><p>胰凝乳蛋白酶的分子成熟史：Arg15↓Ile16 的一刀解放出新 N 端 Ile16–NH₃⁺，折回分子内部形成关键盐桥才使活性中心的氧阴离子穴准确成型。</p></div>
+<div class="figure-card"><img src="assets/13-coagulation-cascade.webp" alt="内源途径与外源途径汇合至共同凝血途径的水解激活瀑布" loading="lazy" decoding="async"><p>凝血瀑布级联：极少量的初始创伤因子经过每级 10–100 倍的催化放大，迅速令血液由液态转为交联的纤维蛋白凝块。</p></div>
 </section>
 
 <section>
 <h2 id="reg-proteins-llps">5. 调节蛋白的结合与相分离“生物凝聚物”前沿</h2>
 <p>除了剪切与化学修饰，另一条极常见的“质变”通路是<strong>调节蛋白（regulatory proteins）的直接蛋白–蛋白结合调控</strong>：激活蛋白（如驱动真核细胞周期的<strong>周期蛋白 Cyclins 与各自伴侣蛋白激酶 CDK1–CDK11</strong>）结合后撬开催化域激活环（T-loop）；而<strong>抑制蛋白（如丝氨酸蛋白酶抑制剂 Serpins）</strong>则像严丝合缝的“假底物诱饵”直接堵死蛋白酶的活性裂隙以收尾酶原激活。<strong>α₁-抗胰蛋白酶（α₁-antitrypsin）</strong>在肺泡中的保护作用便是最震撼的病理教训：它专职抑制中性粒细胞释放的弹性蛋白酶以防止肺泡壁被自溶；长期吸烟释放的活性氧会把 α₁-抗胰蛋白酶活性中心关键残基 <strong>Met358</strong> 氧化成无结合力的甲硫氨酸亚砜，失去制衡的弹性蛋白酶狂乱啃噬肺泡弹性纤维，最终诱发严重的<strong>肺气肿</strong>。</p>
-<div class="figure-card"><img src="assets/13-antitrypsin-smoking.webp" alt="α1-抗胰蛋白酶结合弹性蛋白酶及吸烟氧化Met358导致肺气肿机理"><p>分子级病理机制：正常状态下 α₁-抗胰蛋白酶死死卡住弹性蛋白酶；香烟烟雾氧化关键的 Met358 残基后抑制崩溃，导致肺组织破坏。</p></div>
+<div class="figure-card"><img src="assets/13-antitrypsin-smoking.webp" alt="α1-抗胰蛋白酶结合弹性蛋白酶及吸烟氧化Met358导致肺气肿机理" loading="lazy" decoding="async"><p>分子级病理机制：正常状态下 α₁-抗胰蛋白酶死死卡住弹性蛋白酶；香烟烟雾氧化关键的 Met358 残基后抑制崩溃，导致肺组织破坏。</p></div>
 <p>近年来细胞生物学与生物化学的重大前沿突破揭示：酶无需膜囊泡包裹，也能通过局部蛋白高浓度触发<strong>液–液相分离（liquid-liquid phase separation, LLPS）</strong>可逆凝聚成无膜细胞器——<strong>生物凝聚物（biological condensates）</strong>来陡然切换活性。典型的真核脂肪酸合成限速酶<strong>乙酰 CoA 羧化酶 1（ACC1）</strong>平时以孤立紧密的<strong>无活性二聚体</strong>分散在胞质；一旦能量充沛、胞内<strong>柠檬酸（citrate）</strong>浓度攀升，柠檬酸促使成百上千个 ACC1 二聚体沿轴线聚合成丝状生物凝聚物（聚合物形态将酶活抬升数十倍）；反之，若终产物<strong>长链脂酰 CoA（acyl-CoA）</strong>囤积，则会像拉链一样迅速将该丝状凝聚物解聚回无活性二聚体。</p>
-<div class="figure-card"><img src="assets/13-acc1-phase-separation.webp" alt="柠檬酸诱导ACC1二聚体聚合成有活性凝聚物、脂酰CoA促进解离"><p>相分离开关（ACC1）：无活性二聚体（左）受上游代谢物柠檬酸驱使聚合为高活性的生物凝聚物细丝（右），受脂酰 CoA 负反馈迅速解聚。</p></div>
+<div class="figure-card"><img src="assets/13-acc1-phase-separation.webp" alt="柠檬酸诱导ACC1二聚体聚合成有活性凝聚物、脂酰CoA促进解离" loading="lazy" decoding="async"><p>相分离开关（ACC1）：无活性二聚体（左）受上游代谢物柠檬酸驱使聚合为高活性的生物凝聚物细丝（右），受脂酰 CoA 负反馈迅速解聚。</p></div>
 </section>
 
 <section id="ch13-summary">
@@ -170,5 +172,6 @@
 </main>
 <script src="script.js"></script>
 <script src="biochem-labs.js"></script>
+<script src="editorial.js" defer></script>
 </body>
 </html>

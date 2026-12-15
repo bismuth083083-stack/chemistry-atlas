@@ -14,7 +14,9 @@
 <link href="redox.css" rel="stylesheet"/>
 <link href="manifest.webmanifest" rel="manifest"/>
 <link href="icon.svg" rel="icon" type="image/svg+xml"/>
-<link href="fractions.css" rel="stylesheet"/><link href="import-lessons.css" rel="stylesheet"/><link href="electroanalysis.css" rel="stylesheet"/></head>
+<link href="fractions.css" rel="stylesheet"/><link href="import-lessons.css" rel="stylesheet"/><link href="electroanalysis.css" rel="stylesheet"/><meta name="theme-color" content="#131210">
+<link rel="stylesheet" href="editorial.css">
+</head>
 <body>
 <header class="topbar">
 <a class="brand" href="index.html">
@@ -73,4 +75,6 @@
 <section id="qcm"><p class="section-kicker">9.7 · COURSE NOTES</p><h2>QCM的压电响应与Sauerbrey方程</h2><p>石英晶体的压电效应使机械振荡与电信号互相耦合。电极表面增加薄的刚性质量负载，谐振频率降低。QCM把频率差转换为质量变化，QCM-D还记录耗散，用于判断层的黏弹性质。</p><div class="equation">Δf = −<span class="math-frac"><span>2f₀²</span><span>A√(ρ<sub>q</sub>μ<sub>q</sub>)</span></span> Δm = −C<sub>f</sub> <span class="math-frac"><span>Δm</span><span>A</span></span></div><p>f₀是基频，A为有效面积，ρ<sub>q</sub>为石英密度，μ<sub>q</sub>为剪切模量。此处Δf取基频变化；泛音数据先按所用仪器约定归一化。C<sub>f</sub>必须与频率和质量面密度单位配套。负号表示增重降频，不能把负频移解释为负质量。</p><figure class="ppt-figure ppt-figure-light"><img alt="石英晶片、电极与有效工作区" decoding="async" loading="lazy" src="assets/ch09/qcm-structure.webp"/><figcaption>石英晶片、电极与有效工作区<small>图源：9_Instrumental analysis &amp; QCM.pptx, slide 40</small></figcaption></figure><figure class="ppt-figure ppt-figure-light"><img alt="Sauerbrey质量换算及条件" decoding="async" loading="lazy" src="assets/ch09/sauerbrey.webp"/><figcaption>Sauerbrey质量换算及条件<small>图源：9_Instrumental analysis &amp; QCM.pptx, slide 43</small></figcaption></figure><p class="source">来源：9_Instrumental analysis &amp; QCM.pptx，第1–56页；正文注明校订与推导条件。</p></section>
 <section id="qcm-limits"><p class="section-kicker">9.8 · COURSE NOTES</p><h2>刚性薄膜条件、耗散与计算</h2><p>Sauerbrey关系适用于少量、均匀、刚性且与晶体紧密耦合的吸附层。软膜、黏弹层、液体黏度/密度改变、溶胀和非均匀覆盖都可能使频移不再只代表干质量。表面附着层携带的水也可能成为声学耦合质量的一部分。</p><div class="equation">Δm = −<span class="math-frac"><span>AΔf</span><span>C<sub>f</sub></span></span></div><p>例题给定C<sub>f</sub>=56.6 Hz·μg<sup>−1</sup>·cm²、A=0.200 cm²、Δf=−28.3 Hz，则Δm=0.100 μg。该系数是例题指定的校准参数，不能脱离晶体基频与单位通用套用。</p><figure class="ppt-figure ppt-figure-light"><img alt="质量负载与刚性/软层响应比较" decoding="async" loading="lazy" src="assets/ch09/qcm-response.webp"/><figcaption>质量负载与刚性/软层响应比较<small>图源：9_Instrumental analysis &amp; QCM.pptx, slide 41</small></figcaption></figure><p>课件后半段以生物分子、核酸/酶相关研究展示表面过程监测。对案例先识别识别层、结合或反应过程、频移方向和耗散变化，再解释响应；“无需标记”不代表没有非特异性吸附。</p><p class="source">来源：9_Instrumental analysis &amp; QCM.pptx，第1–56页；正文注明校订与推导条件。</p></section>
 <section id="review"><p class="section-kicker">9.9 · COURSE NOTES</p><h2>复习、校订与自测</h2><p>复习顺序：确定被测量 → 选择适合基体的校准 → 区分斜率、噪声与偏倚 → 检查检出/定量范围 → 对QCM再核对薄膜条件与液体影响。</p><p>课件校订：precision统一译为精密度；bias是偏倚而不是准确度本身；质谱依据质荷比；不能把所有仪器分析的误差写成固定5%；QCM课件的1 pg是特定性能示例，不是全部实验的保证。</p><p><a class="import-quiz" href="https://quiz.chemistryatlas.xyz/index.html?quiz=ANA-L09">第9章测验：22题，32分 →</a></p><p class="source">来源：9_Instrumental analysis &amp; QCM.pptx，第1–56页；正文注明校订与推导条件。</p></section>
-</article></main><script src="script.js"></script></body></html>
+</article></main><script src="script.js"></script>
+<script src="editorial.js" defer></script>
+</body></html>

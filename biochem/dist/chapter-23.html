@@ -8,6 +8,8 @@
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="content.css">
 <link rel="stylesheet" href="biochem-labs.css">
+<meta name="theme-color" content="#131210">
+<link rel="stylesheet" href="editorial.css">
 </head>
 <body>
 <header class="topbar">
@@ -84,7 +86,7 @@
 <p><strong>糖酵解（glycolysis，又名 Embden–Meyerhof–Parnas 途径）</strong>在一切生物的<strong>细胞质（cytosol）</strong>内进行，把一分子 6 碳的 D-葡萄糖不耗氧气一分为二转化为两分子 3 碳的<strong>丙酮酸（pyruvate）</strong>。为了看清森林而非迷失于化学式细节，务必第一时间锚定全通路最骨干的量化骨架：<strong>“一步氧化还原（Step 6）、两步底物水平磷酸化（Steps 7, 10）、三个不可逆调控限速步（Steps 1, 3, 10，均用激酶且 Δ<em>G</em> 为较大负值）与两位经典毒理抑制靶点（碘乙酸狙击 Step 6 GAPDH、氟化物 F⁻ 螯合 Mg²⁺ 狙击 Step 9 烯醇化酶）”</strong>！</p>
 <p>整条十步路径在能量账本上分为鲜明的两半场：① <strong>准备/能量投资阶段（Steps 1–5）</strong>：不仅不产任何 ATP，反而先后<strong>砸入 2 分子 ATP</strong> 把稳定对称的己糖环拆装磷酸化为极易一劈两半的对称双磷酸己糖 F-1,6-BP，切开后借异构化把 1 份葡萄糖全部归宗为 <strong>2 分子 3-磷酸甘油醛（GAP）</strong>；② <strong>收获/偿付阶段（Steps 6–10）</strong>：两分子 GAP 并发向前奔跑，先通过唯一一次氧化收割 2 分子 NADH 并顺势制造出高能磷酸混合酸酐 1,3-BPG，继而连续借两步底物水平磷酸化收获 <strong>4 分子 ATP</strong>——因此 1 分子葡萄糖经糖酵解净反应写为：</p>
 <div class="formula">Glucose + 2 NAD⁺ + 2 ADP + 2 P<sub>i</sub> → 2 Pyruvate + 2 NADH + 2 H⁺ + 2 ATP + 2 H₂O &nbsp;（总净收 <strong>2 ATP + 2 NADH</strong>）</div>
-<div class="figure-card"><img src="assets/23-glycolysis-overview-10.webp" alt="糖酵解十步全部反应化学式、酶名与能量收支总览图"><p>糖酵解十步化学全图：上半场投资 2 ATP 激活并对称裂解 C₆→2×C₃，下半场 2×C₃ 并发收割 2 NADH 与 4 ATP。</p></div>
+<div class="figure-card"><img src="assets/23-glycolysis-overview-10.webp" alt="糖酵解十步全部反应化学式、酶名与能量收支总览图" loading="lazy" decoding="async"><p>糖酵解十步化学全图：上半场投资 2 ATP 激活并对称裂解 C₆→2×C₃，下半场 2×C₃ 并发收割 2 NADH 与 4 ATP。</p></div>
 </section>
 
 <section>
@@ -98,13 +100,13 @@
 </div>
 
 <p><strong>第一步（不可逆）：葡萄糖磷酸化</strong>。由<strong>己糖激酶（Hexokinase，HK）</strong>或肝脏/胰腺特化的<strong>葡糖激酶（Glucokinase，即 HK IV）</strong>耗 1 ATP 将 C6–OH 磷酸化生成 G6P（Δ<em>G</em>°′ = −16.7 kJ/mol）。其双重精妙用意在于：带负电的磷酸基团使 G6P 彻底丧失穿透非极性脂双层（及 GLUT 转运体逆出）的能力而被牢牢<strong>“捕获在胞内”</strong>，同时压低胞内游离葡萄糖以维持浓度梯度持续吸糖；此外 HK 对葡萄糖 <em>K</em><sub>m</sub> 仅 ~0.1 mM（生理血糖 4–5 mM 下全速运转且<strong>受自身产物 G6P 强力变构反馈抑制</strong>），而肝脏葡糖激酶 <em>K</em><sub>m</sub> 高达 ~10 mM 且不受 G6P 抑制——专门在饱餐血糖狂飙时才开机扫荡储糖而不致在饥饿期与大脑抢糖！在结构机制上，HK 还是<strong>诱导契合模型</strong>最教科书的展示：当未结合葡萄糖时活性裂隙大大敞开；一旦葡萄糖滑入，酶的两大结构叶夹角猛地合拢 12 Å 把水分子彻底挤出门外，令 C6–OH 紧贴 ATP γ-磷酸而令水分子无从插足引起“ATP 空转无效水解”！（有趣的是，若人为喂入少一个 –CH₂OH 的五碳木糖，虽诱导闭合却留有水缝，果真诱发了浪费的 ATP 水解活性！）</p>
-<div class="figure-card"><img src="assets/23-hk-induced-fit.webp" alt="己糖激酶结合葡萄糖后两结构叶大幅合拢排干水分子防止ATP无效水解"><p>己糖激酶诱导契合动画帧定格：葡萄糖嵌入裂隙诱导酶叶闭合排挤溶剂水，保护高能 ATP 仅专一转移给糖 C6 羟基而不发生无用的直接水解。</p></div>
+<div class="figure-card"><img src="assets/23-hk-induced-fit.webp" alt="己糖激酶结合葡萄糖后两结构叶大幅合拢排干水分子防止ATP无效水解" loading="lazy" decoding="async"><p>己糖激酶诱导契合动画帧定格：葡萄糖嵌入裂隙诱导酶叶闭合排挤溶剂水，保护高能 ATP 仅专一转移给糖 C6 羟基而不发生无用的直接水解。</p></div>
 
 <p><strong>第二步与第三步（磷酸果糖激酶-1 承诺步）</strong>：G6P 是五元还是六元？为何先靠兼职蛋白<strong>磷酸葡萄糖异构酶</strong>（在胞外又兼具神经营养因子功能）经烯二醇中间体把 6 员醛糖环 G6P 转成 5 员呋喃酮糖环 F6P？两大化学考虑使然：第一，原 G6P 的 C1 处是难以磷酸化的半缩醛，翻成酮糖后恰好让 C1 伸出成为极易进攻的伯醇 –CH<sub>2</sub>OH；第二，C2 羰基的定位恰好把电子吸向 C2，为第四步 C3–C4 键的“逆羟醛缩合”大断裂做好活化铺垫！随后<strong>磷酸果糖激酶-1（PFK-1）</strong>耗费第二枚 ATP 不可逆生成 <strong>果糖-1,6-二磷酸（F-1,6-BP）</strong>——由于 G6P 还要分流去糖原合成和磷酸戊糖途径（PPP），一旦跨过 F-1,6-BP 这道门槛糖分子便彻底“承诺（committed）”专一走完糖酵解拆解，故 <strong>PFK-1 是糖酵解全通路最核心的总控限速阀</strong>（受 ATP/柠檬酸强烈抑制，受 AMP 以及超强激活剂果糖-2,6-二磷酸 F-2,6-BP 极力激活）。</p>
-<div class="figure-card"><img src="assets/23-pfk1-committed.webp" alt="PFK-1耗费第二分子ATP不可逆磷酸化F6P为F-1,6-BP构成糖酵解承诺步"><p>承诺限速步（PFK-1）：虽然此步标准自由能仅 −14.2 kJ/mol 且处于细胞高浓负 Δ<em>G</em> 区，却是一旦发生便彻底断绝回头路的总闸门。</p></div>
+<div class="figure-card"><img src="assets/23-pfk1-committed.webp" alt="PFK-1耗费第二分子ATP不可逆磷酸化F6P为F-1,6-BP构成糖酵解承诺步" loading="lazy" decoding="async"><p>承诺限速步（PFK-1）：虽然此步标准自由能仅 −14.2 kJ/mol 且处于细胞高浓负 Δ<em>G</em> 区，却是一旦发生便彻底断绝回头路的总闸门。</p></div>
 
 <p><strong>第四步与第五步（六碳切两半并统一汇流）</strong>：<strong>醛缩酶</strong>将 F-1,6-BP 对称劈成二羟丙酮磷酸（DHAP）与 3-磷酸甘油醛（GAP）。动物体内的 I 类醛缩酶利用活性中心 <strong>Lys</strong> 与底物 C2 酮基生成<strong>质子化席夫碱（Schiff base）</strong>作为“电子穴”接纳 C3–C4 断裂电子（对比真菌等 II 类醛缩酶采用 Zn²⁺ 极化羰基）。虽然直接劈解 Δ<em>G</em>°′ 高达 +23.8 kJ/mol，但细胞内极低的产物浓度（加上随后第五步及高放能收割步不断迅速抽空 GAP）令反应实际自发向右流畅进行！随后的<strong>磷酸丙糖异构酶（TIM）</strong>借助保守 Glu 广义碱与烯二醇中间体极速将 DHAP 转为 GAP——它的 <em>k</em><sub>cat</sub>/<em>K</em><sub>m</sub> 高达 ~10⁸–10⁹ M⁻¹·s⁻¹，催化速度已经顶到分子在水中扩散碰撞的物理上限，堪称进化完美的催化机器。</p>
-<div class="figure-card"><img src="assets/23-aldolase-schiff-base.webp" alt="动物I类醛缩酶利用活性中心Lys229生成质子化席夫碱完成C3-C4可逆切割"><p>动物 I 类醛缩酶共价席夫碱机制：Lys229 缩合酮糖 C2 形成质子化亚胺，精准稳定逆羟醛断裂后生成的烯胺碳负离子中间体并率先释放 GAP。</p></div>
+<div class="figure-card"><img src="assets/23-aldolase-schiff-base.webp" alt="动物I类醛缩酶利用活性中心Lys229生成质子化席夫碱完成C3-C4可逆切割" loading="lazy" decoding="async"><p>动物 I 类醛缩酶共价席夫碱机制：Lys229 缩合酮糖 C2 形成质子化亚胺，精准稳定逆羟醛断裂后生成的烯胺碳负离子中间体并率先释放 GAP。</p></div>
 </section>
 
 <section>
@@ -119,14 +121,14 @@
 
 <p><strong>第六步（GAPDH 的共价化学魔法与两大毒理机制）</strong>：这是糖酵解全程<strong>唯一一步氧化还原反应</strong>！为什么把一个普通的醛直接氧化成酸会白白浪费近 −50 kJ/mol 热量，而 <strong>GAPDH</strong> 却能凭空不用消耗任何 ATP 便强行把一粒低能无机磷酸 P<sub>i</sub> 装上去造出超高能的 <strong>1,3-二磷酸甘油酸（1,3-BPG, −49.4 kJ/mol）</strong>？奥秘就在于它绝不允许生成自由羧酸：底物醛基先与活性中心 <strong>Cys</strong> 亲核缩合生成<strong>半硫缩醛</strong> → NAD⁺ 夺取氢负离子将其氧化为仍连在酶上的高能<strong>酰基硫酯共价中间体</strong>（释放的能量顺理成章全数锁死在了硫酯键里！）→ 新滑入的无机磷酸 <strong>HPO<sub>4</sub><sup>2−</sup></strong> 直接对硫酯发动磷酸解，一举换下 Cys 并直接捧走超高能混合酸酐产物 1,3-BPG！</p>
 <p>这一步隐藏着生物化学与毒理学史上两个绝妙考点：① <strong>碘乙酸 / 碘乙酰胺（iodoacetate）不可逆抑制</strong>：直接烷化封闭活性中心关键 Cys–SH，立即全盘截停糖酵解并导致 GAP 大量堆积；② <strong>剧毒砷酸盐（Arsenate, AsO<sub>4</sub><sup>3−</sup>）解偶联中毒</strong>：亚砷酸/砷酸盐结构酷似无机磷酸根，骗过 GAPDH 上前替代 HPO<sub>4</sub><sup>2−</sup> 发动亲核解离——生成极不稳定的 <strong>1-砷酸-3-磷酸甘油酸</strong>，它刚脱离活性中心就被水分子在毫秒内瞬间自发水解崩塌成 3-PG 释放纯热！结果糖酵解不仅一步步照常消耗糖和 NAD⁺，还把第七步应得的 2 ATP 彻底白白挥发归零，使细胞陷入“空烧糖不产净 ATP”的致命绝境！</p>
-<div class="figure-card"><img src="assets/23-gapdh-covalent-mechanism.webp" alt="GAPDH通过Cys活性中心经历半硫缩醛、高能酰基硫酯和磷酸解生成1,3-BPG与NADH"><p>GAPDH 能量保存精髓：用 Cys 硫醇把氧化释放自由能紧锁在高能硫酯键中，再借无机磷酸 P<sub>i</sub> 直接切下造出混合酸酐 1,3-BPG（若 P<sub>i</sub> 被砷酸盐篡位则直接水解自毁、ATP 归零）。</p></div>
-<div class="figure-card"><img src="assets/23-gapdh-iodoacetate.webp" alt="碘乙酸共价修饰GAPDH活性中心关键半胱氨酸巯基导致酶不可逆失活"><p>碘乙酸（ICH₂COO⁻）烷化封闭 GAPDH 的活性亲核 Cys–SH，属于典型的基团特异性不可逆抑制。</p></div>
+<div class="figure-card"><img src="assets/23-gapdh-covalent-mechanism.webp" alt="GAPDH通过Cys活性中心经历半硫缩醛、高能酰基硫酯和磷酸解生成1,3-BPG与NADH" loading="lazy" decoding="async"><p>GAPDH 能量保存精髓：用 Cys 硫醇把氧化释放自由能紧锁在高能硫酯键中，再借无机磷酸 P<sub>i</sub> 直接切下造出混合酸酐 1,3-BPG（若 P<sub>i</sub> 被砷酸盐篡位则直接水解自毁、ATP 归零）。</p></div>
+<div class="figure-card"><img src="assets/23-gapdh-iodoacetate.webp" alt="碘乙酸共价修饰GAPDH活性中心关键半胱氨酸巯基导致酶不可逆失活" loading="lazy" decoding="async"><p>碘乙酸（ICH₂COO⁻）烷化封闭 GAPDH 的活性亲核 Cys–SH，属于典型的基团特异性不可逆抑制。</p></div>
 
 <p><strong>第七步至第十步（连续高能收割）</strong>：紧接着<strong>磷酸甘油酸激酶（PGK）</strong>把 1,3-BPG 的高能酰基磷酸直接顺水推舟转给 ADP 造出第 1 批 2 ATP（正好抵消投资阶段本钱；注意红细胞偏偏借变位酶绕行把 1,3-BPG 改制成高浓度 <strong>2,3-BPG</strong> 去调控血红蛋白卸氧！）。为了从剩余低能的 3-PG（仅 −13 kJ/mol）榨出第二对 ATP，细胞必须走一招“借壳增势”组合拳：<strong>第 8 步磷酸甘油酸变位酶（PGM）</strong>借活性中心 <strong>磷酸组氨酸（phosphohistidine）</strong>先把 2-P-甘油酸垫出微量 2,3-BPG 过渡中间体把磷酸移回 C2 生成 2-PG（同样需痕量 2,3-BPG 维持酶磷酸化活性！）；随后<strong>第 9 步烯醇化酶（Enolase）</strong>（需 Mg²⁺，<strong>氟化钠 F⁻ 与磷酸盐形成氟磷酸镁塞死该酶！临床采血糖管常加 NaF 防红细胞体外吞光血糖</strong>）干脆拔掉一分子水，一瞬间将平平无奇的 2-PG 重塑为生物界磷酰转移势能之巅的 <strong>磷酸烯醇式丙酮酸（PEP, −61.9 kJ/mol）</strong>！为什么一分子水离去会让磷酸能量瞬间暴涨五倍？因为<strong>第 10 步丙酮酸激酶（PK, 不可逆）</strong>把磷酸一拔走，新生的极不稳定烯醇式丙酮酸立刻不可阻挡地大幅放能互变为极其稳定的<strong>酮式丙酮酸（keto pyruvate）</strong>——正是后面一步巨大的酮–烯醇互变热力学拉力，驱动这一步爆赚净产的最后 2 分子 ATP！</p>
-<div class="figure-card"><img src="assets/23-pgk-slp1.webp" alt="磷酸甘油酸激酶PGK将1,3-BPG高能混合酸酐磷酸转移至ADP完成第一次底物磷酸化"><p>第一次底物水平磷酸化（PGK）：两份 3-碳流各自造出 1 分子 ATP，正好偿还第 1 步和第 3 步投入的两枚 ATP 本金。</p></div>
-<div class="figure-card"><img src="assets/23-pgm-phosphohistidine.webp" alt="磷酸甘油酸变位酶借助磷酸化His与2,3-BPG双磷酸中间体将磷酸由C3倒换到C2"><p>PGM 磷酸化组氨酸“先给后拿”机理：已磷酸化的酶先把自己的磷酸捐给 3-PG 的 C2 生成 2,3-BPG 中间体，随后再拔走 C3 磷酸复原自身。</p></div>
-<div class="figure-card"><img src="assets/23-enolase-pep.webp" alt="烯醇化酶脱水将低能2-PG重排拔升为高能磷酸烯醇式丙酮酸PEP"><p>第 9 步烯醇化酶：看似仅仅脱去一分子水（Δ<em>G</em>°′ 仅 +1.8 kJ/mol），却锁死酮–烯醇互变通路从而暗中把磷酰势能推高至 −61.9 kJ/mol 巅峰。</p></div>
-<div class="figure-card"><img src="assets/23-pk-tautomerization.webp" alt="丙酮酸激酶催化PEP放能生成ATP并靠后续自发烯醇式转向酮式推动全反应"><p>第 10 步丙酮酸激酶不可逆大放能真相：磷酰基剥离瞬间解放出极不稳定的烯醇丙酮酸，其骤然互变为酮式丙酮酸贡献了绝大多数自由能推力（Δ<em>G</em>°′ = −31.4 kJ/mol，糖酵解图标记为 −51.7 kJ/mol 视标准与质子状态）。</p></div>
+<div class="figure-card"><img src="assets/23-pgk-slp1.webp" alt="磷酸甘油酸激酶PGK将1,3-BPG高能混合酸酐磷酸转移至ADP完成第一次底物磷酸化" loading="lazy" decoding="async"><p>第一次底物水平磷酸化（PGK）：两份 3-碳流各自造出 1 分子 ATP，正好偿还第 1 步和第 3 步投入的两枚 ATP 本金。</p></div>
+<div class="figure-card"><img src="assets/23-pgm-phosphohistidine.webp" alt="磷酸甘油酸变位酶借助磷酸化His与2,3-BPG双磷酸中间体将磷酸由C3倒换到C2" loading="lazy" decoding="async"><p>PGM 磷酸化组氨酸“先给后拿”机理：已磷酸化的酶先把自己的磷酸捐给 3-PG 的 C2 生成 2,3-BPG 中间体，随后再拔走 C3 磷酸复原自身。</p></div>
+<div class="figure-card"><img src="assets/23-enolase-pep.webp" alt="烯醇化酶脱水将低能2-PG重排拔升为高能磷酸烯醇式丙酮酸PEP" loading="lazy" decoding="async"><p>第 9 步烯醇化酶：看似仅仅脱去一分子水（Δ<em>G</em>°′ 仅 +1.8 kJ/mol），却锁死酮–烯醇互变通路从而暗中把磷酰势能推高至 −61.9 kJ/mol 巅峰。</p></div>
+<div class="figure-card"><img src="assets/23-pk-tautomerization.webp" alt="丙酮酸激酶催化PEP放能生成ATP并靠后续自发烯醇式转向酮式推动全反应" loading="lazy" decoding="async"><p>第 10 步丙酮酸激酶不可逆大放能真相：磷酰基剥离瞬间解放出极不稳定的烯醇丙酮酸，其骤然互变为酮式丙酮酸贡献了绝大多数自由能推力（Δ<em>G</em>°′ = −31.4 kJ/mol，糖酵解图标记为 −51.7 kJ/mol 视标准与质子状态）。</p></div>
 </section>
 
 <section>
@@ -136,14 +138,14 @@
 <li><strong>无氧或急速缺氧条件下（发酵再生 NAD⁺）</strong>：动物骨骼肌短跑冲刺、无氧红细胞选择由<strong>乳酸脱氢酶（LDH）</strong>把 NADH 的电子原地拍给丙酮酸生成<strong>L-乳酸</strong>并回收宝贵 NAD⁺（净产能依然保留珍贵的 2 ATP；<strong>Cori 循环</strong>随后送回肝脏糖异生再生糖）；酵母等微生物则脱羧生成乙醛再由乙醇脱氢酶还原为<strong>乙醇 + CO<sub>2</sub></strong>（同样只为回收 NAD⁺！）。</li>
 <li><strong>有氧条件下（送入线粒体大赚 30 或 32 ATP）</strong>：丙酮酸通过线粒体内膜专职转运体进基质经 PDH 转成乙酰 CoA 直扑 TCA；而<strong>胞质中的 NADH 自身绝对穿不过紧闭的线粒体内膜</strong>，必须靠传递“还原当量电子”的两座代谢穿梭机送货上门：① <strong>磷酸甘油穿梭（Glycerol-3-phosphate shuttle，主见于骨骼肌与大脑）</strong>——胞质 G3P 脱氢酶用 NADH 把 DHAP 还原成 3-磷酸甘油，穿过外膜后由镶嵌在内膜外侧的 <strong>FAD 依赖性</strong>线粒体酶将电子直接交给 <strong>CoQ（绕开复合体 I）</strong>，故每枚胞质 NADH 仅折换 <strong>1.5 ATP</strong>；② <strong>苹果酸–天冬氨酸穿梭（Malate–aspartate shuttle，主见于肝、心、肾）</strong>——用 NADH 将草酰乙酸还原为苹果酸穿越内膜进基质，再通过基质苹果酸脱氢酶原封不动还原出基质 <strong>NADH</strong>（同时绕回转氨天冬氨酸完成氮碳循环），因此每枚胞质 NADH 毫发无损地换回完整 <strong>2.5 ATP</strong>！</li>
 </ul>
-<div class="figure-card"><img src="assets/23-pyruvate-fates.webp" alt="丙酮酸在有氧彻底氧化（TCA）与无氧乳酸/乙醇发酵间的三条代谢出路与能量落差"><p>丙酮酸代谢三岔路口：无氧发酵仅榨取葡萄糖总化学能的 5%–8%（仅仅救急再生 NAD⁺）；唯有进入线粒体彻底有氧焚烧才能释放出全部潜能。</p></div>
-<div class="figure-card"><img src="assets/23-glycerol-phosphate-shuttle.webp" alt="骨骼肌和脑常用的磷酸甘油穿梭将胞质NADH电子绕过Complex I直接送至线粒体FAD/CoQ"><p>磷酸甘油穿梭（不可逆但单向迅猛）：牺牲了复合体 I 的 4 H⁺ 份额（故得 1.5 ATP），换取哪怕胞质 [NADH] 极低也能狠狠拉进线粒体氧化的高速度。</p></div>
-<div class="figure-card"><img src="assets/23-malate-aspartate-shuttle.webp" alt="肝心肾利用苹果酸与天冬氨酸双向协同穿梭无损将胞质NADH转变为线粒体基质NADH"><p>苹果酸–天冬氨酸穿梭：通过跨膜逆向转运体闭合四步可逆循环，完美保留全额还原势能每份换取 2.5 ATP。</p></div>
+<div class="figure-card"><img src="assets/23-pyruvate-fates.webp" alt="丙酮酸在有氧彻底氧化（TCA）与无氧乳酸/乙醇发酵间的三条代谢出路与能量落差" loading="lazy" decoding="async"><p>丙酮酸代谢三岔路口：无氧发酵仅榨取葡萄糖总化学能的 5%–8%（仅仅救急再生 NAD⁺）；唯有进入线粒体彻底有氧焚烧才能释放出全部潜能。</p></div>
+<div class="figure-card"><img src="assets/23-glycerol-phosphate-shuttle.webp" alt="骨骼肌和脑常用的磷酸甘油穿梭将胞质NADH电子绕过Complex I直接送至线粒体FAD/CoQ" loading="lazy" decoding="async"><p>磷酸甘油穿梭（不可逆但单向迅猛）：牺牲了复合体 I 的 4 H⁺ 份额（故得 1.5 ATP），换取哪怕胞质 [NADH] 极低也能狠狠拉进线粒体氧化的高速度。</p></div>
+<div class="figure-card"><img src="assets/23-malate-aspartate-shuttle.webp" alt="肝心肾利用苹果酸与天冬氨酸双向协同穿梭无损将胞质NADH转变为线粒体基质NADH" loading="lazy" decoding="async"><p>苹果酸–天冬氨酸穿梭：通过跨膜逆向转运体闭合四步可逆循环，完美保留全额还原势能每份换取 2.5 ATP。</p></div>
 
 <p>除了供应 ATP，糖酵解中段分支（G6P→PPP/糖原、F6P→氨基糖、DHAP→脂质甘油骨架、3-PG→丝氨酸、PEP→芳香族氨基酸、丙酮酸→Ala）亦为细胞提供海量的合成原料；同时许多糖酵解酶具备意想不到的<strong>兼职蛋白</strong>核内功能（如 GAPDH、PKM2、HK）。值得一提的是与肿瘤与神经科学息息相关的两大现代发现：其一，德国科学家发现几乎所有实体恶性肿瘤哪怕身处氧气充沛的动脉血旁也贪婪狂吞葡萄糖并大量分泌乳酸而非全部走 TCA——即著名的<strong>有氧糖酵解 / Warburg 效应（经低氧诱导因子 HIF-1α 等癌基因重编程）</strong>，目的是快速囤积大量磷酸戊糖、丝氨酸等生物合成碳砖块疯狂分裂增殖！其二，近年突破发现代谢产物<strong>乳酸（lactate）</strong>绝非无用代谢废物——它不仅充当线粒体跨区室 Mg²⁺ 与能量动员信使，更能直接通过辅酶 A 活化对组蛋白和蛋白赖氨酸施加新型表观遗传修饰——<strong>蛋白质乳酸化（lactylation）</strong>，调控巨噬细胞修复和神经兴奋基因表达！</p>
 <p>最后，其余几种主要食物己糖与丙糖也各自有精巧入口并入糖酵解主干：<strong>甘油</strong>经磷酸化/脱氢直变成 DHAP；<strong>甘露糖</strong>磷酸化后再异构为 F6P；<strong>果糖</strong>在肌肉由己糖激酶直接转 F6P（在肝脏则先经果糖激酶生 F-1-P 劈为 GAP + 甘油醛再磷酸化绕过 PFK-1 限速步，因此过量果糖饮食极易导致脂肪肝！）；而 <strong>D-半乳糖</strong>无法直接异构为 G6P，必须走一条极富创意的<strong>Leloir 途径（Leloir pathway）</strong>——先磷酸化为 Gal-1-P，再与高能尿苷二磷酸葡萄糖（UDP-Glc）发生核糖置换换出 <strong>G-1-P</strong>（转为 G6P 进主干）和 UDP-Gal，最后借 NAD⁺ 依赖的 <strong>UDP-半乳糖 4-差向异构酶</strong>原地把 C4 羟基翻转再生回 UDP-Glc 循环再利用！（缺半乳糖-1-磷酸尿苷酰转移酶即引起严重的半乳糖血症）。</p>
-<div class="figure-card"><img src="assets/23-glycolysis-biosynthesis.webp" alt="糖酵解各个中间体向外分流提供核苷酸、糖原、甘油脂、丝氨酸和芳香氨基酸碳骨架全景"><p>糖酵解不仅是产能走廊，更是横跨核糖、脂类与多种氨基酸合成的中枢原料分配干道。</p></div>
-<div class="figure-card"><img src="assets/23-leloir-galactose.webp" alt="半乳糖经过半乳糖激酶、尿苷酰转移酶与UDP-半乳糖-4-差向异构酶进入糖酵解的Leloir途径"><p>半乳糖代谢 Leloir 循环途径：借 UDP-葡萄糖为“周转底盘”接纳 Gal-1-P，将难以直接异构的 C4 羟基挂在 UDP 载体上翻面完成转化。</p></div>
+<div class="figure-card"><img src="assets/23-glycolysis-biosynthesis.webp" alt="糖酵解各个中间体向外分流提供核苷酸、糖原、甘油脂、丝氨酸和芳香氨基酸碳骨架全景" loading="lazy" decoding="async"><p>糖酵解不仅是产能走廊，更是横跨核糖、脂类与多种氨基酸合成的中枢原料分配干道。</p></div>
+<div class="figure-card"><img src="assets/23-leloir-galactose.webp" alt="半乳糖经过半乳糖激酶、尿苷酰转移酶与UDP-半乳糖-4-差向异构酶进入糖酵解的Leloir途径" loading="lazy" decoding="async"><p>半乳糖代谢 Leloir 循环途径：借 UDP-葡萄糖为“周转底盘”接纳 Gal-1-P，将难以直接异构的 C4 羟基挂在 UDP 载体上翻面完成转化。</p></div>
 <div data-biochem-lab="glycolysis-tca-atp" class="lab-box"></div>
 </section>
 
@@ -174,5 +176,6 @@
 </main>
 <script src="script.js"></script>
 <script src="biochem-labs.js"></script>
+<script src="editorial.js" defer></script>
 </body>
 </html>

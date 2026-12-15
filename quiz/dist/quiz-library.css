@@ -9,9 +9,7 @@
   --library-orange: #ffc277;
 }
 body { position: relative; overflow-x: hidden; }
-body::before, body::after { content: ''; position: fixed; z-index: 0; width: 420px; height: 420px; border-radius: 50%; pointer-events: none; filter: blur(115px); opacity: .1; }
-body::before { top: 10%; left: -170px; background: #8097ff; animation: library-glow-a 21s ease-in-out infinite alternate; }
-body::after { right: -180px; bottom: 4%; background: #ffc277; animation: library-glow-b 25s ease-in-out infinite alternate; }
+body::before, body::after { content: ''; position: fixed; z-index: 0; width: 420px; height: 420px; border-radius: 50%; pointer-events: none;  opacity: .1; }
 .quiz-app { position: relative; z-index: 1; }
 .library-main { width: min(1180px, calc(100% - 64px)); margin: 0 auto; padding: 72px 0 110px; }
 .library-hero { display: grid; grid-template-columns: 1.15fr .85fr; align-items: end; gap: 60px; min-height: 300px; padding-bottom: 58px; border-bottom: 1px solid var(--library-line); }
@@ -69,8 +67,6 @@ body::after { right: -180px; bottom: 4%; background: #ffc277; animation: library
 .library-load-sentinel .loading-orbit { width: 22px; height: 22px; margin: 0; border-color: rgba(128,151,255,.28); border-top-color: var(--library-blue); animation-duration: .8s; }
 .library-load-sentinel:not(.is-loading) .loading-orbit { opacity: .45; animation-duration: 2.4s; }
 @keyframes library-card-in { from { opacity: 0; transform: translateY(18px) scale(.985); } to { opacity: 1; transform: translateY(0) scale(1); } }
-@keyframes library-glow-a { from { transform: translate(-5vw,-3vh) scale(.8); } to { transform: translate(24vw,15vh) scale(1.25); } }
-@keyframes library-glow-b { from { transform: translate(4vw,5vh) scale(1.15); } to { transform: translate(-18vw,-15vh) scale(.82); } }
 @media (max-width: 900px) {
   .library-main { width: calc(100% - 36px); padding-top: 52px; }
   .library-hero { grid-template-columns: 1fr; gap: 32px; min-height: 0; }
@@ -105,3 +101,49 @@ body::after { right: -180px; bottom: 4%; background: #ffc277; animation: library
 /* Progress occupies the card's former arrow slot: no card height change. */
 .library-card-progress { display: inline-flex; width: 17px; height: 17px; align-items: center; justify-content: center; vertical-align: -3px; }
 .library-progress-circle { display: block; box-sizing: border-box; flex: 0 0 13px; width: 13px; height: 13px; border: 1px solid var(--card-accent); border-radius: 50%; background: conic-gradient(var(--card-accent) var(--quiz-progress, 0%), transparent 0); }
+
+/* Midnight Editorial Override for Quiz Library (Zero Blur, Immediate Card Paint) */
+:root {
+  --library-ink: #ede7dc;
+  --library-muted: #9c9488;
+  --library-line: #2e2a23;
+  --library-paper: #131210;
+  --library-panel: #1d1b17;
+  --library-panel-2: #25221d;
+  --library-blue: #bd7d6a;
+  --library-orange: #c29b6c;
+}
+.library-hero h1, .library-card h3, .library-empty h2, .library-error h1 {
+  font-family: Georgia, "Noto Serif SC", "Source Han Serif SC", "Songti SC", serif !important;
+  letter-spacing: -0.015em !important;
+}
+.library-kicker, .library-stat span, .library-select, .library-result-label, .library-reset, .quiz-code, .subject-badge, .library-card-meta, .library-load-sentinel {
+  font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace !important;
+}
+.library-stat, .library-search-wrap, .library-select {
+  background: #1d1b17;
+  border-color: #2e2a23;
+  border-radius: 8px;
+}
+.library-search-wrap:focus-within { border-color: #bd7d6a; box-shadow: none; background: #25221d; }
+.library-card {
+  opacity: 1 !important;
+  animation: none !important;
+  background: #1d1b17 !important;
+  border: 1px solid #2e2a23 !important;
+  border-radius: 8px !important;
+  transition: transform 150ms ease-out, border-color 150ms ease-out, background-color 150ms ease-out !important;
+}
+.library-card::before { display: none !important; }
+.library-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--card-accent) !important;
+  background: #25221d !important;
+  box-shadow: none !important;
+}
+.library-card.theme-organic { --card-accent: #bd7d6a; }
+.library-card.theme-inorganic { --card-accent: #9c93b5; }
+.library-card.theme-physical { --card-accent: #7fa0b0; }
+.library-card.theme-analytical { --card-accent: #7ea394; }
+.library-card.theme-biochem { --card-accent: #b38b96; }
+.library-card.theme-general { --card-accent: #c29b6c; }

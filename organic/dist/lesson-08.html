@@ -10,7 +10,7 @@
 <link rel="stylesheet" href="lecture-02.css">
 <link rel="stylesheet" href="custom.css">
 <link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#07111f">
+<meta name="theme-color" content="#131210">
 <style>
 .isomer-map{display:grid;gap:12px;margin:22px 0;max-width:960px}
 .isomer-map>div{border:1px solid var(--line);border-radius:14px;background:linear-gradient(145deg,rgba(13,28,45,.96),rgba(9,23,38,.9));padding:18px 20px}
@@ -27,6 +27,7 @@
 .struct-row figcaption b{display:block;margin-bottom:2px;color:var(--text);font-size:14px}
 .struct-note{margin:-8px 0 24px;color:var(--muted);font-size:12.5px;line-height:1.6;max-width:78ch}
 </style>
+<link rel="stylesheet" href="editorial.css">
 </head>
 <body>
 <header class="topbar">
@@ -107,12 +108,12 @@
 <p>标准分类常把手性称为“自然界的基本性质”。它的理论基础来自 1874 年 LeBel 与 van’t Hoff 提出的<b>碳原子四面体结构</b>——正因为碳的四个键指向四面体的四个顶点，四个不同的基团才可能有两种不同的空间排布。</p>
 <p>判断两个物体是否“相同”，标准是能否<b>完全重叠</b>（superimposable）。<a class="term-link" href="term.html?slug=chirality">手性</a>（chirality）的定义就建立在这个操作上：一个物体如果有左手形式和右手形式，它就是手性的；<b>手性物体具有与自身不同的镜像</b>。反过来，如果镜像可以通过平移与旋转和原物完全重合，该物体就是<b>非手性的</b>（achiral）。</p>
 <figure class="ppt-figure ppt-figure-light">
-<img src="assets/lecture-08/chirality-hands.webp" alt="左手与右手在镜面两侧互为镜像，无法通过旋转重叠" loading="eager" decoding="async">
+<img src="assets/lecture-08/chirality-hands.webp" alt="左手与右手在镜面两侧互为镜像，无法通过旋转重叠" loading="lazy" decoding="async">
 <figcaption>左右手是手性最直观的模型：镜中的左手无法通过平移和旋转与真实的左手重合。<small>图源：课程结构与机理图解</small></figcaption>
 </figure>
 <p>把这一判据用在分子上，就得到<a class="term-link" href="term.html?slug=enantiomer">对映体</a>（enantiomers）的定义：互为镜像但<b>不能</b>完全重叠的一对立体异构体。可通过两个动作概括了区分：把两个分子“平行移动—重叠”，能重合的就不是对映体；需要“旋转 180°—重叠”的，才是同一分子的不同取向。对映体之间的唯一差别是三维取向，因此它们所有非手性环境下的物理性质都相同——这正是分离它们如此困难的原因。</p>
 <figure class="ppt-figure ppt-figure-light">
-<img src="assets/lecture-08/enantiomer-mirror.webp" alt="中心碳连有四个不同基团，其镜像与自身不能重叠，构成一对对映体" loading="eager" decoding="async">
+<img src="assets/lecture-08/enantiomer-mirror.webp" alt="中心碳连有四个不同基团，其镜像与自身不能重叠，构成一对对映体" loading="lazy" decoding="async">
 <figcaption>中心碳连有四个不同基团时，分子与其镜像不能重叠，二者构成一对对映体。<small>图源：课程结构与机理图解</small></figcaption>
 </figure>
 <figure class="ppt-figure ppt-figure-light">
@@ -401,6 +402,7 @@
 
 </main>
 <script src="script.js"></script>
+<script src="editorial.js" defer></script>
 </body>
 </html>
 

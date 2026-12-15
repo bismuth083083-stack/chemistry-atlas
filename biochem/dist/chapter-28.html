@@ -8,6 +8,8 @@
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="content.css">
 <link rel="stylesheet" href="biochem-labs.css">
+<meta name="theme-color" content="#131210">
+<link rel="stylesheet" href="editorial.css">
 </head>
 <body>
 <header class="topbar">
@@ -82,7 +84,7 @@
 <section>
 <h2 id="glycogen-breakdown">1. 为什么动物需要糖原，以及精巧省钱的“磷酸解”三步分解</h2>
 <p>既然 1 g 干重三酰甘油能量比含水糖原高出整整六倍，为什么哺乳动物进化过程中依旧在肝脏（占湿重高达 10%）和骨骼肌（1%–2%）保留了硕大的<strong>糖原（glycogen）</strong>分子颗粒？三条硬核生化学限制给出了答案：① <strong>极限动员速率碾压脂肪</strong>——肌肉爆发短跑瞬间释放葡萄糖的速度比动员脂肪快得多；② <strong>无氧应急存活能力</strong>——缺氧短跑骨骼肌（及绝无线粒体的红细胞）依靠糖原分解走无氧糖酵解照样迅速爆产 ATP，而脂肪酸 β-氧化在无氧状态下寸步难行；③ <strong>维护血糖底线防脑死亡</strong>——动物缺乏乙醛酸循环，绝对无法将乙酰 CoA 净转化为血糖，而脑组织每天铁定消耗约 120 g 葡萄糖！此外，极繁茂的 α(1→6) 分支结构确保颗粒表面布满上百个<strong>非还原端</strong>供磷酸化酶全线同时开工。</p>
-<div class="figure-card"><img src="assets/28-glycogen-branching-arch.webp" alt="高度分枝的糖原颗粒拥有唯一还原端（常连接糖原蛋白）和海量可供酶并发切下的非还原端"><p>糖原三维架构：整棵糖原只有 1 个藏在核心连着引物蛋白的还原端，表面四面八方伸出海量 α(1→4) 末梢非还原端，大幅缩短爆发供能响应延迟。</p></div>
+<div class="figure-card"><img src="assets/28-glycogen-branching-arch.webp" alt="高度分枝的糖原颗粒拥有唯一还原端（常连接糖原蛋白）和海量可供酶并发切下的非还原端" loading="lazy" decoding="async"><p>糖原三维架构：整棵糖原只有 1 个藏在核心连着引物蛋白的还原端，表面四面八方伸出海量 α(1→4) 末梢非还原端，大幅缩短爆发供能响应延迟。</p></div>
 
 <p>糖原动用绝不是请胃肠道里那种浪费能量的水解酶来砍（如果用 H₂O 水解出游离葡萄糖，肌肉细胞立刻还得花掉 1 分子宝贵的 ATP 用己糖激酶磷酸化它！），细胞内聪明的分解仅依赖三位成员协同实施<strong>“磷酸解（phosphorolysis）”直接省下 1 枚 ATP</strong>：</p>
 <ul>
@@ -90,10 +92,10 @@
 <li><strong>② 双功能糖原脱支酶（Glycogen-debranching enzyme）</strong>：单一多肽链身兼两处独立活性口袋拯救剩余的 4 颗障碍糖：首先利用 <strong>α(1→4) 葡聚糖转移酶活性</strong>把分枝末端紧挨分支点的那块<strong>三糖（trisaccharide）完整搬运拼接到另一根相邻主链的非还原端</strong>，让磷酸化酶继续往下大啃；然后动用第二处的 <strong>α(1→6) 糖苷酶水解活性</strong>一刀切下残余留在分枝根部的最后一粒葡萄糖直接释放为<strong>游离葡萄糖</strong>（注意：糖原分解约 90% 产物直接省钱变 Glc-1-P，约 10% 来自于分支根部释放的自由葡萄糖！）。</li>
 <li><strong>③ 磷酸葡萄糖变位酶（Phosphoglucomutase）</strong>：完全仿照糖酵解第 8 步变位酶机理——用酶活性中心<strong>磷酸化的 Ser</strong> 先给 Glc-1-P 垫上第二个磷酸制成 <strong>Glc-1,6-二磷酸</strong>中间体再拆下 C1 磷酸，顺利产出通用大宗货币 <strong>6-磷酸葡萄糖（G6P）</strong>！随后在肌肉直接拐进糖酵解冲刺放能，而在<strong>肝脏</strong>则进一步经内质网腔 G6Pase 切掉磷酸变成自由葡萄糖释放入血救济大脑。（另外约极少量出错纠缠成死结的糖原被吞入溶酶体靠<strong>酸性 α-1,4-葡萄糖苷酶/酸性麦芽糖酶</strong>清理——缺少此溶酶体酶即引起致命婴儿型糖原病 <strong>II 型庞贝病 Pompe’s disease</strong>！）。</li>
 </ul>
-<div class="figure-card"><img src="assets/28-phosphorylase-plp.webp" alt="磷酸吡哆醛PLP通过席夫碱共价绑在糖原磷酸化酶Lys679位点暴露磷酸参与酸碱催化"><p>糖原磷酸化酶中稀罕的 PLP 用法：PLP 醛基永久与 Lys679 锁成死席夫碱，唯一干活的是末端伸向底物裂隙的 5′-磷酸基团充当广义酸碱质子穿梭。</p></div>
-<div class="figure-card"><img src="assets/28-phosphorylase-mechanism.webp" alt="糖原磷酸化酶催化无机磷酸Pi经半椅式氧碳正离子中间体保持α构型切下Glc-1-P"><p>磷酸解立体保型原理：通过非还原端糖苷氧受质子离去生成平面半椅式氧碳正离子中间体，无机磷酸从同面（正面）迅速攻入完美保留 α-(C1) 构型。</p></div>
-<div class="figure-card"><img src="assets/28-debranching-enzyme.webp" alt="双功能脱支酶先转移α(1→4)三糖再水解α(1→6)单糖彻底铲平极限分支"><p>双功能脱支酶接力解围：当分支缩短至 4 个残基“极限支链”卡死磷酸化酶时，脱支酶一把抓走外端三糖甩给邻链延展，随后就地水解放出最后 1 颗分支单糖。</p></div>
-<div class="figure-card"><img src="assets/28-phosphoglucomutase.webp" alt="磷酸葡萄糖变位酶借磷酸丝氨酸形成Glc-1,6-BP中间体把Glc-1-P转为G6P"><p>磷酸葡萄糖变位酶：依靠酶 Ser-OPO₃²⁻ 形成瞬态 Glc-1,6-BP 双磷酸中间体完成磷酸位点互换（若双磷酸偶尔脱离可由磷酸葡糖激酶补充维持活化）。</p></div>
+<div class="figure-card"><img src="assets/28-phosphorylase-plp.webp" alt="磷酸吡哆醛PLP通过席夫碱共价绑在糖原磷酸化酶Lys679位点暴露磷酸参与酸碱催化" loading="lazy" decoding="async"><p>糖原磷酸化酶中稀罕的 PLP 用法：PLP 醛基永久与 Lys679 锁成死席夫碱，唯一干活的是末端伸向底物裂隙的 5′-磷酸基团充当广义酸碱质子穿梭。</p></div>
+<div class="figure-card"><img src="assets/28-phosphorylase-mechanism.webp" alt="糖原磷酸化酶催化无机磷酸Pi经半椅式氧碳正离子中间体保持α构型切下Glc-1-P" loading="lazy" decoding="async"><p>磷酸解立体保型原理：通过非还原端糖苷氧受质子离去生成平面半椅式氧碳正离子中间体，无机磷酸从同面（正面）迅速攻入完美保留 α-(C1) 构型。</p></div>
+<div class="figure-card"><img src="assets/28-debranching-enzyme.webp" alt="双功能脱支酶先转移α(1→4)三糖再水解α(1→6)单糖彻底铲平极限分支" loading="lazy" decoding="async"><p>双功能脱支酶接力解围：当分支缩短至 4 个残基“极限支链”卡死磷酸化酶时，脱支酶一把抓走外端三糖甩给邻链延展，随后就地水解放出最后 1 颗分支单糖。</p></div>
+<div class="figure-card"><img src="assets/28-phosphoglucomutase.webp" alt="磷酸葡萄糖变位酶借磷酸丝氨酸形成Glc-1,6-BP中间体把Glc-1-P转为G6P" loading="lazy" decoding="async"><p>磷酸葡萄糖变位酶：依靠酶 Ser-OPO₃²⁻ 形成瞬态 Glc-1,6-BP 双磷酸中间体完成磷酸位点互换（若双磷酸偶尔脱离可由磷酸葡糖激酶补充维持活化）。</p></div>
 </section>
 
 <section>
@@ -106,17 +108,17 @@
 <div class="pf-step pf-reg"><small>STEP 4 · 限速延伸</small><b>糖原合酶（Glycogen synthase）</b><span>将 UDP-Glc 的葡萄糖逐颗以 α(1→4) 键嫁接至引物/糖原的非还原端，放出 UDP</span></div>
 <div class="pf-step"><small>STEP 5 · 分支建库</small><b>糖原分支酶（Branching enzyme）</b><span>从至少含 11 残基的老链末端剪下一段约 7 糖寡糖块，以 α(1→6) 键重新安插到至少隔开 4 糖的分支节点</span></div>
 </div>
-<div class="figure-card"><img src="assets/28-udp-glc-synthesis.webp" alt="G1P亲核进攻UTP的α-磷酸生成UDP-Glc并借无机焦磷酸酶水解PPi拉动整体强烈放能"><p>UDP-葡萄糖合成驱动奥秘：单看 UDPG 生成步本身 Δ<em>G</em>°′ ≈ 0 几乎可逆；全靠随后焦磷酸酶狂暴水解 PP<sub>i</sub> 释放 −19.2 kJ/mol 瞬间消除产物把总反应彻底焊死不可逆。</p></div>
-<div class="figure-card"><img src="assets/28-glycogen-synthase-mech.webp" alt="糖原合酶催化UDP-Glc通过氧碳正离子过渡态把葡萄糖转移至糖原非还原端形成α(1→4)键"><p>糖原合酶延伸化学：同样经过半椅式氧碳正离子中间体把活化的糖基塞进不断长大的非还原端，换出高能载体 UDP（再经 NDPK 用 1 ATP 充回 UTP，总体每存 1 糖等价耗 2 ATP）。</p></div>
-<div class="figure-card"><img src="assets/28-glycogenin-primer.webp" alt="糖原蛋白Glycogenin利用Tyr194羟基从UDP-Glc自催化糖基化延伸出约7残基引物链"><p>解决“先有鸡还是先有蛋”引物难题：二聚体蛋白 Glycogenin 既是催化剂也是底物——往自己链上的 Tyr194 接枝第一颗葡萄糖并自延伸出最多 7 糖短链引物底座，方可召唤糖原合酶全面开工。</p></div>
-<div class="figure-card"><img src="assets/28-branching-enzyme.webp" alt="糖原分支酶将至少11糖长的末端7糖段转移并嫁接成距邻支不少于4残基的α(1→6)新分支"><p>分支酶空间尺规法则：从 ≥11 糖直链剪下一段寡糖转嫁成 α(1→6) 分枝，新支点与既有节点至少隔开 4 颗葡萄糖以保留最适酶切空间密度。</p></div>
+<div class="figure-card"><img src="assets/28-udp-glc-synthesis.webp" alt="G1P亲核进攻UTP的α-磷酸生成UDP-Glc并借无机焦磷酸酶水解PPi拉动整体强烈放能" loading="lazy" decoding="async"><p>UDP-葡萄糖合成驱动奥秘：单看 UDPG 生成步本身 Δ<em>G</em>°′ ≈ 0 几乎可逆；全靠随后焦磷酸酶狂暴水解 PP<sub>i</sub> 释放 −19.2 kJ/mol 瞬间消除产物把总反应彻底焊死不可逆。</p></div>
+<div class="figure-card"><img src="assets/28-glycogen-synthase-mech.webp" alt="糖原合酶催化UDP-Glc通过氧碳正离子过渡态把葡萄糖转移至糖原非还原端形成α(1→4)键" loading="lazy" decoding="async"><p>糖原合酶延伸化学：同样经过半椅式氧碳正离子中间体把活化的糖基塞进不断长大的非还原端，换出高能载体 UDP（再经 NDPK 用 1 ATP 充回 UTP，总体每存 1 糖等价耗 2 ATP）。</p></div>
+<div class="figure-card"><img src="assets/28-glycogenin-primer.webp" alt="糖原蛋白Glycogenin利用Tyr194羟基从UDP-Glc自催化糖基化延伸出约7残基引物链" loading="lazy" decoding="async"><p>解决“先有鸡还是先有蛋”引物难题：二聚体蛋白 Glycogenin 既是催化剂也是底物——往自己链上的 Tyr194 接枝第一颗葡萄糖并自延伸出最多 7 糖短链引物底座，方可召唤糖原合酶全面开工。</p></div>
+<div class="figure-card"><img src="assets/28-branching-enzyme.webp" alt="糖原分支酶将至少11糖长的末端7糖段转移并嫁接成距邻支不少于4残基的α(1→6)新分支" loading="lazy" decoding="async"><p>分支酶空间尺规法则：从 ≥11 糖直链剪下一段寡糖转嫁成 α(1→6) 分枝，新支点与既有节点至少隔开 4 颗葡萄糖以保留最适酶切空间密度。</p></div>
 </section>
 
 <section>
 <h2 id="glycogen-regulation-gsd">3. 糖原分解与合成的镜像互逆调控及糖原累积症（GSD）</h2>
 <p>同为糖原调节核心，<strong>糖原磷酸化酶（分解主闸）与糖原合酶（合成主闸）</strong>必须受制于绝不并存的镜像双向开关：在<strong>共价磷酸化</strong>层面上，饱餐后高<strong>胰岛素</strong>激活 PP1 蛋白磷酸酶，脱去两酶磷酸集团——结果<strong>糖原合酶被开启激活（a 态），糖原磷酸化酶同步被去磷关闭（b 态）</strong>；反之在饥饿受惊吓时，<strong>胰高血糖素（作用于肝）/ 肾上腺素（作用于肝和肌肉）</strong>通过 cAMP–PKA 磷酸化激活磷酸化酶激酶（兼感肌肉收缩涌出的 Ca²⁺ 借 CaM 激活！），把两者双双磷酸化——结果<strong>磷酸化酶飙向全活性 a 态大举拆糖，合酶同步落入无活性 b 态熄火停产！</strong>而在局部<strong>别构微调</strong>层面，肌肉缺能飙升的 <strong>AMP</strong> 强力拉高无活性磷酸化酶 b 态活性急产 ATP，高浓度 <strong>ATP 与 G6P</strong> 强力刹车磷酸化酶并同时激活糖原合酶把多余血糖存起来！</p>
 <p>一旦这一精密机器的任何酶因遗传突变失效，即在肝细胞或肌纤维内部酿成九大类临床特征各异的<strong>糖原累积症（Glycogen Storage Diseases, GSD）</strong>（如 <strong>I 型 von Gierke 病</strong>缺肝肾 G6Pase 造成严重空腹低血糖、高尿酸乳酸与肝肿大；<strong>II 型 Pompe 病</strong>缺溶酶体酸性麦芽糖酶破坏心肺肌纤维致婴儿早夭；<strong>V 型 McArdle 病</strong>缺肌糖原磷酸化酶引起运动后痛苦肌痉挛与肌红蛋白尿但肝脏完全正常）。</p>
-<div class="figure-card"><img src="assets/28-gsd-table.webp" alt="I至VI型常见人类遗传性糖原累积症（GSD）缺失酶、病变器官与临床症状总表"><p>临床糖原累积症（GSD）病理谱：清晰映照肝脏 G6Pase、溶酶体麦芽糖酶、脱支酶、分支酶及肌肉/肝脏型磷酸化酶在全身生理代谢里的不可替代分工。</p></div>
+<div class="figure-card"><img src="assets/28-gsd-table.webp" alt="I至VI型常见人类遗传性糖原累积症（GSD）缺失酶、病变器官与临床症状总表" loading="lazy" decoding="async"><p>临床糖原累积症（GSD）病理谱：清晰映照肝脏 G6Pase、溶酶体麦芽糖酶、脱支酶、分支酶及肌肉/肝脏型磷酸化酶在全身生理代谢里的不可替代分工。</p></div>
 </section>
 
 <section id="ch28-summary">
@@ -143,5 +145,6 @@
 </section>
 </main>
 <script src="script.js"></script>
+<script src="editorial.js" defer></script>
 </body>
 </html>

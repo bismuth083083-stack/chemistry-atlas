@@ -10,7 +10,8 @@
   <link rel="stylesheet" href="pchem.css">
   <link rel="stylesheet" href="math.css">
   <link rel="manifest" href="manifest.webmanifest">
-  <meta name="theme-color" content="#171b1d">
+  <meta name="theme-color" content="#131210">
+<link rel="stylesheet" href="editorial.css">
 </head>
 <body>
 <header class="topbar"><a class="brand" href="index.html"><span class="mark">物</span><span>物理化学知识库</span></a><label class="search"><span>⌕</span><input id="global-search" placeholder="搜索知识库…" aria-label="搜索知识库"><kbd>⌘ K</kbd></label><button id="theme" class="icon-button">◐</button></header>
@@ -64,7 +65,7 @@
   <section>
     <h2>3. 为什么真实气体会偏离？</h2>
     <div class="comparison-grid"><article><p class="eyebrow">ATTRACTION</p><h3>吸引作用</h3><p>分子接近但尚未接触时显著。它把分子向气体内部拉回，使撞壁动量传递减小，实际压力低于理想预测。</p></article><article><p class="eyebrow">REPULSION</p><h3>排斥与有限体积</h3><p>分子几乎接触时急剧增强。分子不能相互穿透，可供分子质心运动的体积小于容器体积。</p></article></div>
-    <figure><img src="assets/molecular-interactions.png" alt="分子势能随分子间距变化以及吸引和排斥区域"><figcaption>课程体系 PDF 第 18 页上半页：中程距离由吸引主导，接触附近势能陡升，短程排斥占主导。</figcaption></figure>
+    <figure><img src="assets/molecular-interactions.png" alt="分子势能随分子间距变化以及吸引和排斥区域" loading="lazy" decoding="async"><figcaption>课程体系 PDF 第 18 页上半页：中程距离由吸引主导，接触附近势能陡升，短程排斥占主导。</figcaption></figure>
     <p>降低压力会增大平均分子间距，使两种作用都逐渐可以忽略。这解释了为什么所有真实气体都有：</p>
     <div class="formula">lim<sub>p→0</sub> pV<sub>m</sub> = RT</div>
   </section>
@@ -74,7 +75,7 @@
     <p><a class="term-link" href="term.html?slug=compression-factor">压缩因子</a>把真实气体的摩尔体积与同温同压下理想气体的摩尔体积作比较：</p>
     <div class="formula">Z = <span class="frac"><span>pV<sub>m</sub></span><span>RT</span></span> = <span class="frac"><span>V<sub>m,real</sub></span><span>V<sub>m,ideal</sub></span></span></div>
     <div class="law-grid"><article><b>Z = 1</b><div>理想行为</div><p>低压极限必有 Z → 1。</p></article><article><b>Z &lt; 1</b><div>吸引占主导</div><p>真实气体比理想预测更易被压缩。</p></article><article><b>Z &gt; 1</b><div>排斥占主导</div><p>常见于高压，有限体积效应显著。</p></article><article><b>Z 的判读</b><div>先看 1 的上下</div><p>不要把曲线斜率正负直接等同于吸引或排斥。</p></article></div>
-    <figure><img src="assets/compression-factor.png" alt="多种气体在零摄氏度时压缩因子随压力的变化"><figcaption>课程体系 PDF 第 19 页上半页：不同气体的 Z-p 曲线。中压区常出现 Z&lt;1，高压区最终因排斥作用转为 Z&gt;1。</figcaption></figure>
+    <figure><img src="assets/compression-factor.png" alt="多种气体在零摄氏度时压缩因子随压力的变化" loading="lazy" decoding="async"><figcaption>课程体系 PDF 第 19 页上半页：不同气体的 Z-p 曲线。中压区常出现 Z&lt;1，高压区最终因排斥作用转为 Z&gt;1。</figcaption></figure>
   </section>
 
   <section>
@@ -99,7 +100,7 @@
   <section>
     <h2>6. 液化、蒸气压与临界点</h2>
     <p>低于临界温度压缩气体时，等温线上会出现水平段。开始出现液滴后，继续压缩主要使气体转化为液体，而不是显著提高压力；此时气液两相共存，平台压力就是该温度下的蒸气压。</p>
-    <figure><img src="assets/condensation-isotherms.png" alt="二氧化碳不同温度下的实验等温线和气液共存平台"><figcaption>课程体系 PDF 第 23 页上半页：CO₂ 实验等温线。C-E 为气液共存平台；E 点后样品完全液化。</figcaption></figure>
+    <figure><img src="assets/condensation-isotherms.png" alt="二氧化碳不同温度下的实验等温线和气液共存平台" loading="lazy" decoding="async"><figcaption>课程体系 PDF 第 23 页上半页：CO₂ 实验等温线。C-E 为气液共存平台；E 点后样品完全液化。</figcaption></figure>
     <p>平台随温度升高而缩短，最终在<a class="term-link" href="term.html?slug=critical-point">临界点</a>消失。临界等温线在临界点具有水平拐点：</p>
     <div class="formula"><span class="derivative">(<span class="frac"><span>∂p</span><span>∂V<sub>m</sub></span></span>)<sub>T<sub>c</sub></sub></span> = 0　　<span class="derivative">(<span class="frac"><span>∂<sup>2</sup>p</span><span>∂V<sub>m</sub><sup>2</sup></span></span>)<sub>T<sub>c</sub></sub></span> = 0</div>
     <p>T ≥ T<sub>c</sub> 时，仅靠加压不能形成独立液相；临界点对应的 T<sub>c</sub>、p<sub>c</sub>、V<sub>c</sub> 称为临界常数。</p>
@@ -121,7 +122,7 @@
   <section>
     <h2>8. van der Waals 回线与 Maxwell 构造</h2>
     <p>T &lt; T<sub>c</sub> 时，van der Waals 等温线会产生振荡回线，其中一段甚至预测 <span class="frac"><span>∂p</span><span>∂V</span></span> &gt; 0，即加压反而膨胀，物理上不稳定。真实体系以恒定压力下的气液两相共存取代该回线。</p>
-    <figure><img src="assets/vdw-loops.png" alt="van der Waals 回线以及 Maxwell 等面积构造示意"><figcaption>课程体系 PDF 第 28 页下半页：van der Waals 回线。水平线按上下两块面积相等确定，这就是 Maxwell 等面积构造。</figcaption></figure>
+    <figure><img src="assets/vdw-loops.png" alt="van der Waals 回线以及 Maxwell 等面积构造示意" loading="lazy" decoding="async"><figcaption>课程体系 PDF 第 28 页下半页：van der Waals 回线。水平线按上下两块面积相等确定，这就是 Maxwell 等面积构造。</figcaption></figure>
     <aside class="qa-card" aria-label="课堂问答：回环怎样形成，Maxwell 如何修正">
       <div class="qa-question"><span>问</span><p>Loop area 是怎么形成的？Maxwell 如何修正？</p></div>
       <div class="qa-answer"><span>答</span><div><p><b>回环来自把均匀单相方程延伸进本应气液分相的区域。</b>对 van der Waals 等温线求导：</p><div class="formula compact"><span class="derivative">(<span class="frac"><span>∂p</span><span>∂V<sub>m</sub></span></span>)<sub>T</sub></span>=−<span class="frac"><span>RT</span><span>(V<sub>m</sub>−b)<sup>2</sup></span></span>+<span class="frac"><span>2a</span><span>V<sub>m</sub><sup>3</sup></span></span></div><p>低于临界温度时，吸引修正足够强，使导数两次经过零点，曲线出现“下降—上升—下降”的 S 形。中间段满足 <span class="derivative">(<span class="frac"><span>∂p</span><span>∂V<sub>m</sub></span></span>)<sub>T</sub></span>&gt;0，因而等温压缩系数</p><div class="formula compact">κ<sub>T</sub>=−<span class="frac"><span>1</span><span>V<sub>m</sub></span></span><span class="derivative">(<span class="frac"><span>∂V<sub>m</sub></span><span>∂p</span></span>)<sub>T</sub></span>&lt;0</div><p>这是机械不稳定状态：微小密度涨落会被放大，真实体系会分成高密度液相和低密度气相。</p><p><a class="term-link" href="term.html?slug=maxwell-construction">Maxwell 等面积构造</a>用共存压力 p<sub>eq</sub> 的水平线替换回环，并要求</p><div class="formula compact">∫<sub>V<sub>l</sub></sub><sup>V<sub>g</sub></sup>[p(V<sub>m</sub>,T)−p<sub>eq</sub>] dV<sub>m</sub>=0</div><p>即水平线上、下两块面积相等。这个条件保证同温同压下液相与气相的化学势相等；V<sub>l</sub> 到 V<sub>g</sub> 之间不是均匀的中间相，而是两相比例随总体积改变。</p></div></div>
@@ -163,6 +164,7 @@
   
 </main>
 <script src="script.js"></script>
+<script src="editorial.js" defer></script>
 </body>
 </html>
 

@@ -8,6 +8,8 @@
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="content.css">
 <link rel="stylesheet" href="biochem-labs.css">
+<meta name="theme-color" content="#131210">
+<link rel="stylesheet" href="editorial.css">
 </head>
 <body>
 <header class="topbar"><a class="brand" href="index.html"><span class="mark">B</span><span>生物化学 · Memory Atlas</span></a><label class="search">⌕ <input id="global-search" placeholder="搜索笔记、中文名或英文名…"><kbd>⌘ K</kbd></label><button id="theme">◐</button></header>
@@ -81,17 +83,17 @@
 <article><p><b>反应介质的 pH 与离子强度</b> pH 呈钟形曲线，存在<strong>最适 pH</strong>。离子强度影响活性中心的静电环境与底物结合。</p></article>
 <article><p><b>有无抑制剂存在</b> 抑制剂是本章第 5–6 节的主题，也是药物设计的核心。</p></article>
 </div>
-<div class="figure-card"><img src="assets/10-enzyme-conc.webp" alt="酶浓度对反应速率的影响，呈线性关系"><p>第 4 页。酶浓度对反应速率的影响——在底物过量的条件下呈直线。</p></div>
-<div class="figure-card"><img src="assets/10-temperature-opt.webp" alt="温度对酶促反应速率的影响曲线，显示最适温度"><p>第 5 页。最适温度。</p></div>
-<div class="figure-card"><img src="assets/10-ph-opt.webp" alt="pH对酶促反应速率的影响曲线，显示最适pH"><p>第 6 页。最适 pH。</p></div>
-<div class="figure-card"><img src="assets/10-substrate-curves.webp" alt="底物浓度对酶促反应速率的影响：米氏酶的双曲线与别构酶的S形曲线"><p>第 7 页。左：大多数酶（米氏酶）的动力学曲线为<strong>双曲线</strong>；右：少数酶（别构酶）为 <strong>S 形曲线</strong>。<strong>这一页是整章的入口</strong>——两种曲线形状对应两套完全不同的数学描述。</p></div>
+<div class="figure-card"><img src="assets/10-enzyme-conc.webp" alt="酶浓度对反应速率的影响，呈线性关系" loading="lazy" decoding="async"><p>第 4 页。酶浓度对反应速率的影响——在底物过量的条件下呈直线。</p></div>
+<div class="figure-card"><img src="assets/10-temperature-opt.webp" alt="温度对酶促反应速率的影响曲线，显示最适温度" loading="lazy" decoding="async"><p>第 5 页。最适温度。</p></div>
+<div class="figure-card"><img src="assets/10-ph-opt.webp" alt="pH对酶促反应速率的影响曲线，显示最适pH" loading="lazy" decoding="async"><p>第 6 页。最适 pH。</p></div>
+<div class="figure-card"><img src="assets/10-substrate-curves.webp" alt="底物浓度对酶促反应速率的影响：米氏酶的双曲线与别构酶的S形曲线" loading="lazy" decoding="async"><p>第 7 页。左：大多数酶（米氏酶）的动力学曲线为<strong>双曲线</strong>；右：少数酶（别构酶）为 <strong>S 形曲线</strong>。<strong>这一页是整章的入口</strong>——两种曲线形状对应两套完全不同的数学描述。</p></div>
 <div class="note"><b>[S] 曲线的形状本身就是信息</b><p>把 [S] 曲线当成“测出来的一条线”是浪费。<strong>曲线的形状直接告诉你这个酶属于哪一类</strong>：双曲线意味着各底物结合位点相互独立（米氏酶），S 形曲线意味着位点之间存在正协同（别构酶）。所以实验上第一件事不是算 Km，而是<strong>先看曲线长什么样</strong>。</p></div>
 </section>
 
 <section>
 <h2 id="derivation">2. 米氏方程的推导</h2>
 <p>酶反应动力学最简单的模型由 <strong>Leonor Michaelis 和 Maud Menten 于 1913 年</strong>提出，因此又名 Michaelis-Menten 模型或 M-M 模型。当年 Michaelis 的论文合作者 Menten 是一位女性科学家，她在实验技术上贡献极大。</p>
-<div class="figure-card"><img src="assets/10-mm-params.webp" alt="几种酶的动力学参数表"><p>第 12 页。几种酶的动力学参数——不同酶的 Km 值可以相差几个数量级，这个差异本身就是生理意义的来源。</p></div>
+<div class="figure-card"><img src="assets/10-mm-params.webp" alt="几种酶的动力学参数表" loading="lazy" decoding="async"><p>第 12 页。几种酶的动力学参数——不同酶的 Km 值可以相差几个数量级，这个差异本身就是生理意义的来源。</p></div>
 <h3 id="assumptions">2.1 推导前的三个前提</h3>
 <div class="property-grid">
 <article><b>① 反应速率为初速率</b><p>只测反应刚开始的速率（v₀），此时<strong>[S] 的变化可以忽略</strong>，而且没有产物积累造成的逆反应与产物抑制。这是所有酶动力学测量的标准做法。</p></article>
@@ -157,7 +159,7 @@
 <tr><td><strong>[S] ≪ Km</strong></td><td>v = (Vmax/Km)[S]</td><td><strong>一级动力学</strong></td><td>速率与底物浓度成正比。<strong>酶远未饱和</strong>，游离酶充足，速率受“底物多久碰到酶”限制</td></tr>
 <tr><td><strong>[S] ≫ Km</strong></td><td>v = Vmax</td><td><strong>零级动力学</strong></td><td>速率接近最大值，继续增加 [S] 也不能再提高。<strong>酶已被底物饱和</strong>，速率受“酶处理一个底物需要多久”限制</td></tr>
 </tbody></table></div>
-<div class="figure-card"><img src="assets/10-substrate-curves.webp" alt="米氏酶的双曲线动力学"><p>第 7 页（同第 1 节）。曲线的左下段近似直线（一级），右上段趋于水平（零级）——<strong>双曲线本身就是两种极端动力学的连接</strong>。</p></div>
+<div class="figure-card"><img src="assets/10-substrate-curves.webp" alt="米氏酶的双曲线动力学" loading="lazy" decoding="async"><p>第 7 页（同第 1 节）。曲线的左下段近似直线（一级），右上段趋于水平（零级）——<strong>双曲线本身就是两种极端动力学的连接</strong>。</p></div>
 <div class="note"><b>为什么要区分这两种极限</b><p>这不是数学游戏，而是实验设计的基础。<strong>想比较不同酶的 kcat/Km，必须在 [S] ≪ Km 的条件下测；想比较 Vmax，必须在 [S] ≫ Km（饱和）条件下测。</strong>选错浓度区间，得到的“动力学参数”就没有意义。同样的区分在临床检验中也很实用：<strong>测定血清酶活时通常让底物过量（零级条件），这样测得的速率才正比于酶量</strong>，从而反映组织损伤程度——这正是第 9 章诊断指标能够成立的前提。</p></div>
 </section>
 
@@ -176,7 +178,7 @@
 <tr><td><strong>横截距</strong></td><td>−1/Km</td><td>取绝对值倒数得 Km</td></tr>
 <tr><td><strong>斜率</strong></td><td>Km/Vmax</td><td>由斜率与截距可交叉验证 Km</td></tr>
 </tbody></table></div>
-<div class="figure-card"><img src="assets/10-lineweaver-burk.webp" alt="米氏酶的双倒数作图，标注纵截距1/Vmax、横截距-1/Km、斜率Km/Vmax"><p>第 15 页。米氏酶的双倒数作图——<strong>三个参数全部落在坐标轴截距和斜率上，可以一次读出</strong>。</p></div>
+<div class="figure-card"><img src="assets/10-lineweaver-burk.webp" alt="米氏酶的双倒数作图，标注纵截距1/Vmax、横截距-1/Km、斜率Km/Vmax" loading="lazy" decoding="async"><p>第 15 页。米氏酶的双倒数作图——<strong>三个参数全部落在坐标轴截距和斜率上，可以一次读出</strong>。</p></div>
 <div class="note"><b>双倒数作图的优雅之处，以及它的代价</b><p><strong>优雅之处</strong>：Km 和 Vmax 不再需要外推到无穷远，而是变成两个坐标轴上的截距，直接读出。<br><br><strong>代价</strong>：取倒数会<strong>放大低 [S] 数据的误差</strong>。因为 1/[S] 在 [S] 小时会变得很大，而小 [S] 下的速率测量本来误差就大；取倒数后这些点被推到图的最右端，对直线斜率的影响被放大。所以严格做法应使用 Eadie-Hofstee 或 Hanes 作图，或用非线性回归直接拟合米氏方程。但双倒数作图<strong>在判断抑制类型时不可替代</strong>——因为不同抑制类型给出的直线位置变化非常有特征（见下一节）。</p></div>
 </section>
 
@@ -194,12 +196,12 @@
 <tr><td><b>非竞争性</b><br><small>noncompetitive</small></td><td><strong>既能与 ES 结合，又能与游离酶 E 结合</strong></td><td><strong>不变</strong></td><td><strong>降低</strong></td><td>横截距不变（−1/Km 不变），纵截距增大（1/Vmax 变大），<strong>直线绕横轴交点旋转</strong></td></tr>
 <tr><td><b>反竞争性</b><br><small>uncompetitive</small></td><td><strong>只能与 ES 结合，不能与游离酶结合</strong></td><td><strong>降低</strong></td><td><strong>降低</strong></td><td>横纵截距<strong>同时按相同比例变化</strong>，得到一组<strong>平行线</strong></td></tr>
 </tbody></table></div>
-<div class="figure-card"><img src="assets/10-competitive.webp" alt="竞争性抑制的双倒数作图与直接作图，Km升高Vmax不变"><p>第 20 页。竞争性抑制剂：<strong>Km 升高，Vmax 不变</strong>。有抑制剂时表观 Km 变为 Km(1 + [I]/K_I)，斜率相应变为 Km(1 + [I]/K_I)/Vmax，但纵截距 1/Vmax 不变。</p></div>
-<div class="figure-card"><img src="assets/10-noncompetitive.webp" alt="非竞争性抑制的双倒数作图，Km不变Vmax降低"><p>第 21 页。非竞争性抑制剂：<strong>Km 不变，Vmax 降低</strong>。</p></div>
-<div class="figure-card"><img src="assets/10-uncompetitive.webp" alt="反竞争性抑制的双倒数作图，Km降低Vmax降低，平行线"><p>第 22 页。反竞争性抑制剂：<strong>Km 降低，Vmax 降低</strong>。表观 Km 变为 Km/(1 + [I]/K_I′)，表观 Vmax 变为 Vmax/(1 + [I]/K_I′)，两者按同一因子变化，因此双倒数图给出一组平行线。</p></div>
-<div class="figure-card"><img src="assets/10-succinate-competitive.webp" alt="琥珀酸脱氢酶的竞争性抑制，丙二酸与琥珀酸结构相似"><p>第 19 页。琥珀酸脱氢酶的竞争性抑制——<strong>丙二酸与琥珀酸结构相似</strong>，因此能占据同一活性中心。这是“与底物结构相似”这一类竞争性抑制剂的经典例子。</p></div>
+<div class="figure-card"><img src="assets/10-competitive.webp" alt="竞争性抑制的双倒数作图与直接作图，Km升高Vmax不变" loading="lazy" decoding="async"><p>第 20 页。竞争性抑制剂：<strong>Km 升高，Vmax 不变</strong>。有抑制剂时表观 Km 变为 Km(1 + [I]/K_I)，斜率相应变为 Km(1 + [I]/K_I)/Vmax，但纵截距 1/Vmax 不变。</p></div>
+<div class="figure-card"><img src="assets/10-noncompetitive.webp" alt="非竞争性抑制的双倒数作图，Km不变Vmax降低" loading="lazy" decoding="async"><p>第 21 页。非竞争性抑制剂：<strong>Km 不变，Vmax 降低</strong>。</p></div>
+<div class="figure-card"><img src="assets/10-uncompetitive.webp" alt="反竞争性抑制的双倒数作图，Km降低Vmax降低，平行线" loading="lazy" decoding="async"><p>第 22 页。反竞争性抑制剂：<strong>Km 降低，Vmax 降低</strong>。表观 Km 变为 Km/(1 + [I]/K_I′)，表观 Vmax 变为 Vmax/(1 + [I]/K_I′)，两者按同一因子变化，因此双倒数图给出一组平行线。</p></div>
+<div class="figure-card"><img src="assets/10-succinate-competitive.webp" alt="琥珀酸脱氢酶的竞争性抑制，丙二酸与琥珀酸结构相似" loading="lazy" decoding="async"><p>第 19 页。琥珀酸脱氢酶的竞争性抑制——<strong>丙二酸与琥珀酸结构相似</strong>，因此能占据同一活性中心。这是“与底物结构相似”这一类竞争性抑制剂的经典例子。</p></div>
 <div class="note"><b>怎样三次记住这三张图</b><p>不要背图，<strong>从“抑制剂结合谁”推出参数变化</strong>：<br><br>① <strong>竞争性——只结合 E</strong>：抑制剂和底物抢同一个位点。<strong>提高 [S] 就能把抑制剂挤掉</strong>，所以只要底物足够多，Vmax 仍然能达到 ⇒ <strong>Vmax 不变</strong>。但在同样的 [S] 下速率降低了，相当于需要更多底物才能到半速 ⇒ <strong>Km 升高</strong>。<br><br>② <strong>非竞争性——E 和 ES 都能结合</strong>：抑制剂不抢位点，所以<strong>加多少底物都救不回来</strong>，一部分酶被永久性（在本次实验中）封住 ⇒ <strong>Vmax 降低</strong>。但由于剩余酶与底物的结合不受影响 ⇒ <strong>Km 不变</strong>。<br><br>③ <strong>反竞争性——只结合 ES</strong>：抑制剂只抓住已经结合的 ES，形成 ESI 三元复合物，<strong>相当于把 ES“吸走”</strong>。这会拉动 E + S ⇌ ES 平衡右移，因此 <strong>Km 表观降低</strong>；同时被封住的 ES 不能产生产物 ⇒ <strong>Vmax 降低</strong>。<br><br>记住这个推法，三张图和六个数都不用背。</p></div>
-<div class="figure-card"><img src="assets/10-inhibitor-drugs.webp" alt="几种常见的酶抑制剂药物表"><p>第 17 页。几种常见的酶抑制剂药物——抑制剂动力学不是理论游戏，而是药物设计的基础。</p></div>
+<div class="figure-card"><img src="assets/10-inhibitor-drugs.webp" alt="几种常见的酶抑制剂药物表" loading="lazy" decoding="async"><p>第 17 页。几种常见的酶抑制剂药物——抑制剂动力学不是理论游戏，而是药物设计的基础。</p></div>
 </section>
 
 <section>
@@ -211,9 +213,9 @@
 <tr><td><b>③ 过渡态类似物抑制剂</b></td><td>与酶促反应的<strong>过渡态极为相似</strong></td><td>在化学结构和分子形状上与活性中心<strong>十分般配</strong>，能以<strong>极高的亲和力</strong>与活性中心结合，阻止底物有效结合或转化；可为紧密可逆抑制，不能仅凭高亲和力归为不可逆</td></tr>
 <tr><td><b>④ 自杀型抑制剂</b><br><small>机制类比：“农夫与蛇”自杀底物</small></td><td>本身不具反应性</td><td><strong>受酶本身的激活</strong>：与酶结合后，<strong>受到酶的催化发生几步反应，但并不形成产物，而是变成高度反应性的化合物</strong>，转而修饰酶的必需基团，导致酶活性丧失</td></tr>
 </tbody></table></div>
-<div class="figure-card"><img src="assets/10-ache-inhibitor.webp" alt="乙酰胆碱酯酶的基团特异性抑制剂的作用机制"><p>第 24 页。乙酰胆碱酯酶的基团特异性抑制剂的作用。</p></div>
-<div class="figure-card"><img src="assets/10-tpck.webp" alt="TPCK对糜蛋白酶活性中心组氨酸的修饰"><p>第 25 页。TPCK 对糜蛋白酶活性中心 His 的修饰——底物类似物型不可逆抑制剂：先像底物一样结合，再共价修饰。</p></div>
-<div class="figure-card"><img src="assets/10-suicide-mao.webp" alt="N,N-二甲基炔丙胺对单胺氧化酶的自杀型抑制机制"><p>第 26 页。N,N-二甲基炔丙胺对单胺氧化酶的自杀型抑制——酶亲自把抑制剂“加工”成了灭活自己的武器。</p></div>
+<div class="figure-card"><img src="assets/10-ache-inhibitor.webp" alt="乙酰胆碱酯酶的基团特异性抑制剂的作用机制" loading="lazy" decoding="async"><p>第 24 页。乙酰胆碱酯酶的基团特异性抑制剂的作用。</p></div>
+<div class="figure-card"><img src="assets/10-tpck.webp" alt="TPCK对糜蛋白酶活性中心组氨酸的修饰" loading="lazy" decoding="async"><p>第 25 页。TPCK 对糜蛋白酶活性中心 His 的修饰——底物类似物型不可逆抑制剂：先像底物一样结合，再共价修饰。</p></div>
+<div class="figure-card"><img src="assets/10-suicide-mao.webp" alt="N,N-二甲基炔丙胺对单胺氧化酶的自杀型抑制机制" loading="lazy" decoding="async"><p>第 26 页。N,N-二甲基炔丙胺对单胺氧化酶的自杀型抑制——酶亲自把抑制剂“加工”成了灭活自己的武器。</p></div>
 <div class="note"><b>为什么“自杀型”这个比喻很准确</b><p>机制基础性（自杀型）抑制剂经过靶酶催化被转成活性形式，进而使酶失活，其选择性取决于识别、活化及后续反应。过渡态类似物则利用与过渡态相似的结构取得高亲和力，并不要求本身有化学反应性；高亲和力也不自动保证不可逆或低副作用。</p></div>
 </section>
 
@@ -229,8 +231,8 @@
 <tr><td><b>通常是寡聚酶</b></td><td>由多个亚基组成——<strong>协同性需要亚基之间传递构象变化</strong>，这是结构基础</td></tr>
 <tr><td><b>与非别构酶相比占少数</b></td><td>别构酶是特例，但常常是关键调控点</td></tr>
 </tbody></table></div>
-<div class="figure-card"><img src="assets/10-allosteric-sigmoid.webp" alt="典型的别构酶催化反应速率与底物浓度的S型曲线"><p>第 28 页。典型的别构酶 S 型曲线——注意它<strong>在一段浓度区间内非常陡峭</strong>，这正是协同性的意义所在。</p></div>
-<div class="figure-card"><img src="assets/10-allosteric-effectors.webp" alt="激活剂或抑制剂对别构酶活性的影响"><p>第 29 页。激活剂使曲线更陡、向低 [S] 方向移动；抑制剂则相反。</p></div>
+<div class="figure-card"><img src="assets/10-allosteric-sigmoid.webp" alt="典型的别构酶催化反应速率与底物浓度的S型曲线" loading="lazy" decoding="async"><p>第 28 页。典型的别构酶 S 型曲线——注意它<strong>在一段浓度区间内非常陡峭</strong>，这正是协同性的意义所在。</p></div>
+<div class="figure-card"><img src="assets/10-allosteric-effectors.webp" alt="激活剂或抑制剂对别构酶活性的影响" loading="lazy" decoding="async"><p>第 29 页。激活剂使曲线更陡、向低 [S] 方向移动；抑制剂则相反。</p></div>
 <h3 id="hill">8.2 Hill 方程</h3>
 <p>Hill 方程能够很好地说明别构酶的动力学：</p>
 <div class="formula">v = Vmax[S]ʰ / (K₀.₅ʰ + [S]ʰ)</div>
@@ -245,7 +247,7 @@
 <tr><td><strong>h &gt; 1</strong></td><td><strong>正</strong>底物协同性</td><td><strong>S 形</strong>曲线</td><td>米氏方程无法描述</td></tr>
 <tr><td><strong>h &lt; 1</strong></td><td><strong>负</strong>底物协同性</td><td>比双曲线更平缓</td><td>米氏方程无法描述</td></tr>
 </tbody></table></div>
-<div class="figure-card"><img src="assets/10-hill-curves.webp" alt="Hill系数不同的酶反应速率与底物浓度关系曲线，h=4、2、1、0.5"><p>第 31 页。<strong>这四条曲线共用同一个 K₀.₅（都交于 v = Vmax/2 处）</strong>，唯一变量是 h。h=4 呈明显 S 形，h=1 是标准双曲线，h=0.5 则比双曲线更平缓。这张图是理解 Hill 系数的最好工具。</p></div>
+<div class="figure-card"><img src="assets/10-hill-curves.webp" alt="Hill系数不同的酶反应速率与底物浓度关系曲线，h=4、2、1、0.5" loading="lazy" decoding="async"><p>第 31 页。<strong>这四条曲线共用同一个 K₀.₅（都交于 v = Vmax/2 处）</strong>，唯一变量是 h。h=4 呈明显 S 形，h=1 是标准双曲线，h=0.5 则比双曲线更平缓。这张图是理解 Hill 系数的最好工具。</p></div>
 <h3 id="hillplot">8.3 Hill 作图</h3>
 <p>把 Hill 方程重新整理并两边取对数：</p>
 <div class="formula">lg[v/(Vmax − v)] = h·lg[S] − h·lg K₀.₅</div>
@@ -255,7 +257,7 @@
 <tr><td><strong>纵截距</strong></td><td>−h·lg K₀.₅</td></tr>
 <tr><td><strong>横截距</strong></td><td>lg K₀.₅</td></tr>
 </tbody></table></div>
-<div class="figure-card"><img src="assets/10-hill-plot.webp" alt="Hill作图法，以lg[v/(Vmax-v)]对lg[S]作图"><p>第 33 页。Hill 作图——与双倒数作图同样的思路：<strong>把曲线转成直线，让参数落在斜率和截距上</strong>。</p></div>
+<div class="figure-card"><img src="assets/10-hill-plot.webp" alt="Hill作图法，以lg[v/(Vmax-v)]对lg[S]作图" loading="lazy" decoding="async"><p>第 33 页。Hill 作图——与双倒数作图同样的思路：<strong>把曲线转成直线，让参数落在斜率和截距上</strong>。</p></div>
 <div class="note"><b>两个作图的共同逻辑</b><p>双倒数作图和 Hill 作图做的是同一件事：<strong>通过代数变换把非线性方程变成线性方程，使参数可以从斜率与截距直接读出</strong>。区别只在于变换的目的不同——双倒数是为了让 Km 和 Vmax 可测，Hill 作图是为了让 h 和 K₀.₅ 可测。把这个统一逻辑记住，两套公式就不必分别死记。<br><br>另外要注意，Hill 作图在实测中<strong>直线往往只在中间一段成立</strong>，两端会偏离。原因是：极低 [S] 时协同性尚未启动，极高 [S] 时已全部饱和。所以 <strong>h 是“表观协同性系数”，通常小于真实的结合位点数 n</strong>——它反映的是协同作用的强度，而不是位点数目。</p></div>
 <h3 id="advantage">8.4 协同性的优点</h3>
 <p>通过定量倍数可以直观对比协同性带来的开关灵敏度差距。</p>
@@ -319,6 +321,7 @@
 
 <section id="chapter-quiz"><p class="source">概念校对参考：<a href="https://pubmed.ncbi.nlm.nih.gov/16766115/">Relations between biochemical thermodynamics and biochemical kinetics</a>。</p><div class="note"><p><strong>本次测验的概念校正：</strong>Km仅在特定条件下近似解离常数，单独比较正逆反应的Km不能确定净方向。过渡态类似物的高亲和结合不自动等于不可逆抑制；需区分紧密可逆结合与化学失活。</p></div><h2>章节测验</h2><p><a href="https://quiz.chemistryatlas.xyz/index.html?quiz=BIOC-L10">第10章/课测验：22题，32分 →</a></p><p>15道单选、3道多选、2道判断、2道填空。按5道基础、10道中等、4道较难、3道拓展递进；交卷后查看答案与解析。</p></section></main>
 <script src="script.js"></script>
+<script src="editorial.js" defer></script>
 </body>
 </html>
 

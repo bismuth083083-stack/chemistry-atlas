@@ -8,6 +8,8 @@
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="content.css">
 <link rel="stylesheet" href="biochem-labs.css">
+<meta name="theme-color" content="#131210">
+<link rel="stylesheet" href="editorial.css">
 </head>
 <body>
 <header class="topbar">
@@ -83,7 +85,7 @@
 <h2 id="gng-logic-substrates">1. 为什么不能原路倒车与动物的生糖前体边界</h2>
 <p><strong>糖异生（gluconeogenesis）</strong>是指在生物体内（哺乳动物几乎<strong>约 80% 在肝脏、约 20% 在肾脏皮质</strong>，而肌肉和大脑均无法净生成释放入血的游离葡萄糖）以非糖物质为碳骨架净合成新葡萄糖的过程。必须打破“糖异生只是把糖酵解倒着念一遍”的错觉，原因有二：其一，<strong>热力学悬崖</strong>——糖酵解整体 Δ<em>G</em> 高达 −74 kJ/mol（由第 1 步 HK、第 3 步 PFK-1、第 10 步 PK 三大不可逆强放能反应锁死），若原路强推每合成 1 葡萄糖要付出净亏损 +74 kJ/mol 的天价逆差绝对走不通；其二，<strong>双向互逆开关要求</strong>——如果正逆使用同一批酶，饥饿时刚想生糖自己又当场把葡萄糖酵解拆光（ATP → ADP + 热，即<strong>无效循环 futile cycle</strong>），必须换上另一批受相反激素/别构信号调控的独立绕行酶！于是策略绝顶简洁：“<strong>借七步、换三步（Something Borrowed, Something New）</strong>”——完全借用糖酵解中 7 步接近平衡的可逆反应（Steps 2 及 4–9），唯独动用 4 个专门的绕行旁路酶替代掉第 10、第 3 和第 1 步！</p>
 <p>哺乳动物细胞究竟能拿哪些非糖前体生糖？核心合法原料只有：<strong>丙酮酸、乳酸、生糖氨基酸（尤其是肌肉送来的丙氨酸）、甘油</strong>（由脂肪水解释放，经激酶与脱氢转变为 DHAP 进中段）以及<strong>一切 TCA 循环中间体（外加极少量的奇数碳脂肪酸末端产出的 3 碳丙酰 CoA 经 Vit B₁₂ 转琥珀酰 CoA）</strong>。而<strong>绝大多数天然偶数碳脂肪酸在动物体内绝对不能净合成为葡萄糖</strong>！为什么？虽然理论上偶数脂肪酸降解出的乙酰 CoA 投入 TCA 循环，貌似会流出带有这些碳标记的苹果酸——但由于 PDH（Pyr → Acetyl-CoA）彻底不可逆，且乙酰 CoA（2C）投进 TCA 转半圈抵达 α-KG 与琥珀酸前早已放出了等当量的 <strong>2 分子 CO₂</strong>！一进两出净碳增量为零，绝不可能净增加哪怕半颗草酰乙酸去制造葡萄糖（植物与细菌借助独有的乙醛酸循环避开两次脱羧才得以用脂肪发芽生糖！）。</p>
-<div class="figure-card"><img src="assets/26-glycolysis-vs-gng.webp" alt="糖酵解十步与糖异生绕行三大不可逆旁路的酶系、能量收支全图对比"><p>糖酵解（下行）与糖异生（上行）平行对位总表：借用中间 7 步可逆酶，精准绕开己糖激酶、PFK-1 与丙酮酸激酶三道关卡。</p></div>
+<div class="figure-card"><img src="assets/26-glycolysis-vs-gng.webp" alt="糖酵解十步与糖异生绕行三大不可逆旁路的酶系、能量收支全图对比" loading="lazy" decoding="async"><p>糖酵解（下行）与糖异生（上行）平行对位总表：借用中间 7 步可逆酶，精准绕开己糖激酶、PFK-1 与丙酮酸激酶三道关卡。</p></div>
 </section>
 
 <section>
@@ -96,8 +98,8 @@
 <li><strong>Step 1B：磷酸烯醇式丙酮酸羧激酶（PEPCK）</strong>耗费 <strong>1 分子 GTP</strong> 将 OAA 的激活脱羧和磷酸化耦合一气呵成：刚才借生物素费尽九牛二虎之力装上去的那颗 CO₂ 此时摇身一变成为极优秀的离去基团（“<strong>用暂时装上的 CO₂ 作为活化手柄，再借脱羧瞬间暴露的高能碳负离子直接夺取 GTP 的 γ-磷酸</strong>”！因此全程<strong>没有任何净 CO₂ 被固定消耗掉！</strong>）生成超高能 <strong>PEP</strong>（两步合算耗费 1 ATP + 1 GTP，总体实际胞内 Δ<em>G</em> ≈ −22.6 kJ/mol，畅通无比！）。</li>
 </ol>
 <p>值得一提的是微妙的<strong>亚细胞区室跨膜运输技巧</strong>：丙酮酸羧化酶只住在<strong>线粒体基质</strong>，人类肝脏 PEPCK 大约一半在胞质一半在线粒体；如果细胞决定走线粒体基质内合成 PEP 路径，PEP 可由专职转运体直接穿膜送往胞质；如果走胞质 PEPCK 路线，由于线粒体内膜根本不存在 OAA 载体，基质里的 OAA 只得暂时被苹果酸脱氢酶还原成<strong>苹果酸</strong>（顺便把线粒体深处珍贵的还原力 NADH 一并偷渡送到胞质去供给 GAPDH 逆向步使用！尤其当以乳酸为原料生糖时胞质本来不缺 NADH，则改走转氨成天冬氨酸穿梭出线粒体！），跨膜出去后再变回 OAA 交给胞质 PEPCK 转成 PEP。</p>
-<div class="figure-card"><img src="assets/26-pyruvate-carboxylase-mech.webp" alt="丙酮酸羧化酶两阶段机制：生物素耗ATP先活化HCO3-再转移羧基给丙酮酸生成OAA"><p>丙酮酸羧化酶两阶段生物素摆臂机制：第 I 阶段用 ATP 在生物素上活化碳酸氢盐；第 II 阶段转入另一催化口袋将活化 CO₂ 压在丙酮酸上制成高反应性“预活化前体” OAA。</p></div>
-<div class="figure-card"><img src="assets/26-mitochondrial-pep-oaa-shuttle.webp" alt="线粒体OAA与PEP通过苹果酸或天冬氨酸穿梭体运出至细胞质参与糖异生"><p>跨膜物流智慧：以丙酮酸生糖时走“OAA → 苹果酸出膜 → 再还原 OAA”顺便借来线粒体 NADH 应付胞质逆向脱氢所需还原当量；若直接用富含还原当量的乳酸原料，则改走天冬氨酸/PEP 直达通道平衡胞质 [NADH]。</p></div>
+<div class="figure-card"><img src="assets/26-pyruvate-carboxylase-mech.webp" alt="丙酮酸羧化酶两阶段机制：生物素耗ATP先活化HCO3-再转移羧基给丙酮酸生成OAA" loading="lazy" decoding="async"><p>丙酮酸羧化酶两阶段生物素摆臂机制：第 I 阶段用 ATP 在生物素上活化碳酸氢盐；第 II 阶段转入另一催化口袋将活化 CO₂ 压在丙酮酸上制成高反应性“预活化前体” OAA。</p></div>
+<div class="figure-card"><img src="assets/26-mitochondrial-pep-oaa-shuttle.webp" alt="线粒体OAA与PEP通过苹果酸或天冬氨酸穿梭体运出至细胞质参与糖异生" loading="lazy" decoding="async"><p>跨膜物流智慧：以丙酮酸生糖时走“OAA → 苹果酸出膜 → 再还原 OAA”顺便借来线粒体 NADH 应付胞质逆向脱氢所需还原当量；若直接用富含还原当量的乳酸原料，则改走天冬氨酸/PEP 直达通道平衡胞质 [NADH]。</p></div>
 
 <h3 id="bypass-2-3">2.2 第二、三道绕行：纯粹省事却暗藏绝妙隔离的磷酸酯水解酶</h3>
 <p>跨越 Step 3（PFK-1）与 Step 1（己糖激酶）则简单明快得多——不用高价强迫 ADP 反吸磷酸，干脆<strong>换上两位专职水解酶直接切掉磷酸根放掉无机 P<sub>i</sub></strong>，借磷酸单酯自身极负的水解自由能即可彻底不可逆完成倒流！</p>
@@ -105,17 +107,17 @@
 <li><strong>第二道绕行：果糖-1,6-二磷酸酶（FBPase-1）</strong>（F-1,6-BP + H₂O → F6P + P<sub>i</sub>，胞内 Δ<em>G</em> ≈ −8.6 kJ/mol）：全路径真正调控糖异生速度的主总开关！受到高能信号 <strong>柠檬酸</strong> 强烈激活，受到低能标志 <strong>AMP</strong> 及 <strong>果糖-2,6-二磷酸（F-2,6-BP）</strong> 强力抑制。</li>
 <li><strong>第三道绕行：6-磷酸葡萄糖酶（G6Pase）</strong>（G6P + H₂O → 游离葡萄糖 + P<sub>i</sub>）：绝妙的区室安全设计在于<strong>该酶只存在于肝脏和肾脏细胞的光面内质网（ER）膜腔内侧</strong>（经专职转运体 T1 把胞质 G6P 送进内质网腔水解，再用 T2/T3 把生成的游离葡萄糖和磷酸分别吐回胞质借 GLUT2 出血）！正因肌肉、大脑和脂肪细胞统统严禁表达 G6Pase，它们千方百计锁进胞内的 G6P 绝不会变回自由葡萄糖漏跑出去，而唯一全心全意负责维持全身血糖基准的肝脏得以履行血糖中枢补给站神圣天职！</li>
 </ul>
-<div class="figure-card"><img src="assets/26-g6pase-er-lumen.webp" alt="定居肝肾内质网膜内侧的G6Pase复合体与T1/T2/T3转运体协同水解释放游离葡萄糖"><p>内质网区室隔离机制（G6Pase）：仅肝肾细胞具备“胞质 G6P → 内质网 T1 → 腔内 G6Pase 水解 → T2 放游离葡萄糖入血”的专享出口。</p></div>
+<div class="figure-card"><img src="assets/26-g6pase-er-lumen.webp" alt="定居肝肾内质网膜内侧的G6Pase复合体与T1/T2/T3转运体协同水解释放游离葡萄糖" loading="lazy" decoding="async"><p>内质网区室隔离机制（G6Pase）：仅肝肾细胞具备“胞质 G6P → 内质网 T1 → 腔内 G6Pase 水解 → T2 放游离葡萄糖入血”的专享出口。</p></div>
 <p>最后加总一次惊人却绝对划得来的能源成本账：每拿两分子丙酮酸倒造 1 分子葡萄糖，必须支付 <strong>4 ATP + 2 GTP（合计 6 份高能磷酸键！）+ 2 NADH + 4 H₂O</strong>（比糖酵解顺流净产出的 2 ATP 足足多烧掉 4 份额外 NTP 来为整个逆行买下不可逆保险！）。</p>
 </section>
 
 <section>
 <h2 id="cycles-reciprocal">3. Cori/丙氨酸跨器官分工与“果糖-2,6-二磷酸”双向互逆魔术</h2>
 <p>生命借空间分工优雅解决了极端供需矛盾。当骨骼肌剧烈冲刺无氧糖酵解涌出大量乳酸（或红细胞整日靠糖酵解制造乳酸）且无力自我再生时，乳酸穿入血液奔向肝脏，由肝脏糖异生消耗 6 ATP 重新组装回鲜活葡萄糖再经血液返送回肌肉和红细胞消费——这一跨越器官的协作即著名的 <strong>Cori 循环（乳酸循环）</strong>；同理，饥饿或长时间运动肌肉降解蛋白时把极具氮毒性的氨基酸氨转移到丙酮酸上制成安全中性的 <strong>丙氨酸（Alanine）</strong>，随血流运往肝脏转氨（氨进尿素循环安全解毒排尿，碳骨架丙酮酸原地生糖回输给肌肉），构成一箭双雕的 <strong>葡萄糖–丙氨酸循环</strong>，同时替肝肾维持酸碱稳态减轻饥饿/乳酸酸中毒！</p>
-<div class="figure-card"><img src="assets/26-cori-alanine-cycles.webp" alt="骨骼肌无氧产乳酸（Cori循环）与氨基转丙氨酸（葡萄糖-丙氨酸循环）送往肝脏糖异生回流全景"><p>跨器官肝–肌协作网：肝脏扛起 6 ATP 高耗能糖异生重担，把红细胞和冲刺肌排出的乳酸及氨垃圾变废为宝重新泵出高能血糖。</p></div>
+<div class="figure-card"><img src="assets/26-cori-alanine-cycles.webp" alt="骨骼肌无氧产乳酸（Cori循环）与氨基转丙氨酸（葡萄糖-丙氨酸循环）送往肝脏糖异生回流全景" loading="lazy" decoding="async"><p>跨器官肝–肌协作网：肝脏扛起 6 ATP 高耗能糖异生重担，把红细胞和冲刺肌排出的乳酸及氨垃圾变废为宝重新泵出高能血糖。</p></div>
 
 <p>那么肝脏究竟如何做到“绝不让 PFK-1 和 FBPase-1 在同一秒钟双双开门空烧 ATP”？秘诀全在全身代谢调节最华丽的协同开关：<strong>果糖-2,6-二磷酸（F-2,6-BP，注意不是 1,6-BP！它不进糖酵解主线而是纯粹的高级别构调节信使！）</strong>。<strong>F-2,6-BP 对糖酵解 PFK-1 是超级激活剂，对糖异生 FBPase-1 则是超级抑制剂！</strong>更神奇的是合成并拆解它的竟是同一条双功能单肽链串联酶（<strong>PFK-2 / FBPase-2 双功能酶</strong>）：① 当饱餐后<strong>胰岛素</strong>占优，蛋白磷酸酶脱掉双功能酶的磷酸基 → 激活 PFK-2 激酶域狂造大量 <strong>F-2,6-BP</strong> → 瞬间打开 PFK-1 大门放行糖酵解并彻底锁死糖异生 FBPase-1！② 当饥饿运动<strong>胰高血糖素（Glucagon）</strong>激增 → cAMP/PKA 一刀磷酸化该双功能酶 → 瞬间激活其 FBPase-2 磷酸酶域将 F-2,6-BP 清零，同时同步磷酸化失活下端丙酮酸激酶（PK）！于是糖酵解全面紧急熄火、FBPase-1 与糖异生瞬间轰鸣全开向血液大举供糖！</p>
-<div class="figure-card"><img src="assets/26-reciprocal-regulation.webp" alt="糖酵解（左）与糖异生（右）受F-2,6-BP、AMP、ATP、柠檬酸与乙酰CoA的镜像相反调控网络"><p>互逆调控完美镜像图：在 F6P/F-1,6-BP 节点与 Pyr/PEP 节点，激活一边（绿色 +）的同一信号往往恰好精准灭活对侧引擎（红色 −），严防无效空转浪费 ATP。</p></div>
+<div class="figure-card"><img src="assets/26-reciprocal-regulation.webp" alt="糖酵解（左）与糖异生（右）受F-2,6-BP、AMP、ATP、柠檬酸与乙酰CoA的镜像相反调控网络" loading="lazy" decoding="async"><p>互逆调控完美镜像图：在 F6P/F-1,6-BP 节点与 Pyr/PEP 节点，激活一边（绿色 +）的同一信号往往恰好精准灭活对侧引擎（红色 −），严防无效空转浪费 ATP。</p></div>
 </section>
 
 <section id="ch26-summary">
@@ -143,5 +145,6 @@
 </section>
 </main>
 <script src="script.js"></script>
+<script src="editorial.js" defer></script>
 </body>
 </html>

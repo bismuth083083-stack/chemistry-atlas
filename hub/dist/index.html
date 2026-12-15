@@ -1,99 +1,136 @@
 <!doctype html>
 <html lang="zh-CN">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width,initial-scale=1">
-    <meta name="theme-color" content="#07111f">
-    <meta name="description" content="Chemistry Atlas：化学知识库与 Quiz Lab 的统一入口">
-    <title>Chemistry Atlas · Learn in layers</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-  </head>
-  <body>
-    <div class="ambient-lights" aria-hidden="true">
-      <span class="ambient-spot"></span><span class="ambient-spot"></span><span class="ambient-spot"></span><span class="ambient-spot"></span>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#131210">
+<meta name="description" content="Chemistry Atlas：本科化学课程笔记知识库与 Quiz Lab 统一入口">
+<title>Chemistry Atlas · 本科化学课程知识库</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#top" aria-label="Chemistry Atlas home">
+      <span class="brand-mark">CA</span>
+      <span>Chemistry Atlas</span>
+    </a>
+    <nav class="main-nav" aria-label="全站导航">
+      <a href="#spaces">学科空间</a>
+      <a href="#recent">最近更新</a>
+      <a class="nav-pill" href="https://quiz.chemistryatlas.xyz">Quiz Lab ↗</a>
+    </nav>
+    <label class="hub-search">
+      <span>⌕</span>
+      <input id="hub-filter" type="search" placeholder="筛选学科或最近讲义… (Ctrl+K)" aria-label="筛选课程空间">
+      <kbd>Ctrl K</kbd>
+    </label>
+  </div>
+</header>
+
+<main id="top" class="shell">
+  <section class="hub-head">
+    <div>
+      <p class="eyebrow">CHEMISTRY ATLAS · SCHOLARLY KNOWLEDGE WORKSPACE</p>
+      <h1>本科化学课程知识库</h1>
+      <p class="hub-lede">五门核心化学课程的深度中文讲义、双语词条库与互动实验台——采用暗夜书卷排版与零模糊极速渲染管线。</p>
     </div>
-    <div class="site-noise" aria-hidden="true"></div>
-    <header class="site-header shell">
-      <a class="brand" href="#top" aria-label="Chemistry Atlas home">
-        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
-        <span>Chemistry Atlas</span>
+    <div class="hub-stats" aria-label="知识库概览">
+      <div class="stat-box"><b>119+</b><span>深度讲义</span></div>
+      <div class="stat-box"><b>112</b><span>配套测验</span></div>
+      <div class="stat-box"><b>5</b><span>化学主干课</span></div>
+    </div>
+  </section>
+
+  <section id="spaces" aria-label="化学学科空间">
+    <div class="section-bar">
+      <h2>学科空间</h2>
+      <span>选择一门课程进入完整章节与词条目录</span>
+    </div>
+    <div class="space-grid" id="space-grid">
+      <a class="space-card" style="--card-accent:#bd7d6a" href="https://organic.chemistryatlas.xyz" data-search="有机化学 organic 机理 波谱 nmr ir ms 立体化学">
+        <div class="space-top"><span class="space-code">01 / ORGANIC</span><span class="space-badge">28 讲 · 201 词条</span></div>
+        <h3><span class="dot"></span>有机化学</h3>
+        <p>结构与杂化、立体化学、取代消除与烯炔醇反应机理、IR / MS / ¹H NMR 波谱解析。</p>
+        <span class="space-foot">进入有机化学空间 →</span>
       </a>
-      <nav class="main-nav" aria-label="Main navigation">
-        <a href="#approach">Approach</a>
-        <a href="#atlas">Atlas</a>
-        <a class="nav-active" href="https://quiz.chemistryatlas.xyz">Quiz lab <span>↗</span></a>
-      </nav>
-    </header>
+      <a class="space-card" style="--card-accent:#9c93b5" href="https://inorganic.chemistryatlas.xyz" data-search="无机化学 inorganic 分子轨道 点群 配位场 光谱 镧系">
+        <div class="space-top"><span class="space-code">02 / INORGANIC</span><span class="space-badge">11 讲</span></div>
+        <h3><span class="dot"></span>无机化学</h3>
+        <p>原子结构与周期性、MO 理论、对称性与点群、配位场理论、电子光谱与发光天线效应。</p>
+        <span class="space-foot">进入无机化学空间 →</span>
+      </a>
+      <a class="space-card" style="--card-accent:#7fa0b0" href="https://physical.chemistryatlas.xyz" data-search="物理化学 physical 热力学 相图 电化学 胶体 统计热力学">
+        <div class="space-top"><span class="space-code">03 / PHYSICAL</span><span class="space-badge">26 讲 · 142 词条</span></div>
+        <h3><span class="dot"></span>物理化学</h3>
+        <p>热力学三大定律、多组分相平衡、电化学、表面与胶体双电层、统计热力学微态与配分函数。</p>
+        <span class="space-foot">进入物理化学空间 →</span>
+      </a>
+      <a class="space-card" style="--card-accent:#7ea394" href="https://analytical.chemistryatlas.xyz" data-search="分析化学 analytical 滴定 平衡 电位 伏安 光谱">
+        <div class="space-top"><span class="space-code">04 / ANALYTICAL</span><span class="space-badge">20 章</span></div>
+        <h3><span class="dot"></span>分析化学</h3>
+        <p>误差与数据处理、四大滴定平衡、电化学传感与电位/伏安分析、紫外-红外-拉曼-发光光谱。</p>
+        <span class="space-foot">进入分析化学空间 →</span>
+      </a>
+      <a class="space-card" style="--card-accent:#b38b96" href="https://biochem.chemistryatlas.xyz" data-search="生物化学 biochem 蛋白质 酶 代谢 中心法则 基因">
+        <div class="space-top"><span class="space-code">05 / BIOCHEM</span><span class="space-badge">44 章</span></div>
+        <h3><span class="dot"></span>生物化学</h3>
+        <p>蛋白质折叠与酶动力学、糖脂氮代谢网络、信号转导、DNA 复制修复与中心法则调控。</p>
+        <span class="space-foot">进入生物化学空间 →</span>
+      </a>
+      <a class="space-card" style="--card-accent:#c29b6c" href="https://quiz.chemistryatlas.xyz" data-search="quiz lab 测验 刷题 错题 解析">
+        <div class="space-top"><span class="space-code">06 / QUIZ LAB</span><span class="space-badge">112 套题</span></div>
+        <h3><span class="dot"></span>Quiz Lab 测验中心</h3>
+        <p>覆盖五大学科分课与综合测试，支持即时批改、逐题解析与本地作答进度记录。</p>
+        <span class="space-foot">进入测验中心 →</span>
+      </a>
+    </div>
+  </section>
 
-    <main id="top">
-      <section class="hero shell">
-        <div class="hero-copy">
-          <p class="eyebrow"><span class="eyebrow-dot"></span>A LIVING MAP OF CHEMISTRY</p>
-          <h1>Make sense of<br><em>the invisible.</em></h1>
-          <p class="hero-lede">Chemistry Atlas turns complex molecules, mechanisms, and ideas into a learning path you can actually follow.</p>
-        </div>
-        <div class="hero-visual" aria-label="Abstract molecular illustration" role="img">
-          <div class="orb orb-large"></div><div class="orb orb-small orb-one"></div><div class="orb orb-small orb-two"></div>
-          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-          <div class="visual-label label-top"><span>01</span> structure</div><div class="visual-label label-bottom"><span>02</span> reaction</div>
-          <svg class="molecule molecule-one" viewBox="0 0 160 120" fill="none" aria-hidden="true"><path d="M15 82L65 47L126 67" stroke="currentColor" stroke-width="1"/><circle cx="15" cy="82" r="6" fill="currentColor"/><circle cx="65" cy="47" r="9" fill="currentColor"/><circle cx="126" cy="67" r="12" fill="currentColor"/><circle cx="65" cy="47" r="3" fill="#f4f6f4"/></svg>
-          <svg class="molecule molecule-two" viewBox="0 0 160 120" fill="none" aria-hidden="true"><path d="M25 28L76 71L130 30" stroke="currentColor" stroke-width="1"/><circle cx="25" cy="28" r="5" fill="currentColor"/><circle cx="76" cy="71" r="10" fill="currentColor"/><circle cx="130" cy="30" r="6" fill="currentColor"/></svg>
-          <div class="hero-index"><span>CA / 01</span><span>2026</span></div>
-        </div>
-      </section>
+  <section id="recent" class="recent-section" aria-label="最近更新讲义">
+    <div class="section-bar">
+      <h2>最近更新</h2>
+      <span>直达最新整理的高清图解讲义与互动实验台</span>
+    </div>
+    <div class="recent-list" id="recent-list">
+      <a class="recent-row" href="https://organic.chemistryatlas.xyz/lesson-28.html" data-search="有机 28 核磁共振 耦合常数 裂分树 非对映异构氢">
+        <span class="recent-tag" style="color:#bd7d6a">ORG · L28</span>
+        <span class="recent-title">核磁共振Ⅱ：耦合常数 J、分层裂分树与立体化学不等价性</span>
+        <span class="recent-meta">28 图 · 互动裂分树 →</span>
+      </a>
+      <a class="recent-row" href="https://organic.chemistryatlas.xyz/lesson-27.html" data-search="有机 27 核磁共振 化学位移 屏蔽 积分 N+1">
+        <span class="recent-tag" style="color:#bd7d6a">ORG · L27</span>
+        <span class="recent-title">核磁共振Ⅰ：核自旋、电子屏蔽、磁各向异性与 N+1 规则</span>
+        <span class="recent-meta">28 图 · 互动 NMR 台 →</span>
+      </a>
+      <a class="recent-row" href="https://inorganic.chemistryatlas.xyz/lesson-11.html" data-search="无机 11 配位化学 电子光谱 Tanabe Sugano 天线效应">
+        <span class="recent-tag" style="color:#9c93b5">INORG · L11</span>
+        <span class="recent-title">配位化学（三）：电子光谱、电荷跃迁、Stern–Volmer 与镧系天线效应</span>
+        <span class="recent-meta">18 图 · 猝灭实验台 →</span>
+      </a>
+      <a class="recent-row" href="https://physical.chemistryatlas.xyz/lesson-26.html" data-search="物理化学 26 统计热力学 微态数 Boltzmann 配分函数">
+        <span class="recent-tag" style="color:#7fa0b0">PCHEM · L26</span>
+        <span class="recent-title">统计热力学（一）：微态数 Ω、Boltzmann 分布律与分子配分函数</span>
+        <span class="recent-meta">12 图 · 布居模拟台 →</span>
+      </a>
+      <a class="recent-row" href="https://physical.chemistryatlas.xyz/lesson-25.html" data-search="物理化学 25 胶体 双电层 聚沉 成核">
+        <span class="recent-tag" style="color:#7fa0b0">PCHEM · L25</span>
+        <span class="recent-title">胶体化学：双电层结构、动电现象、Schulze–Hardy 聚沉与成核</span>
+        <span class="recent-meta">12 图 · 成核模拟台 →</span>
+      </a>
+      <a class="recent-row" href="https://biochem.chemistryatlas.xyz/chapter-44.html" data-search="生物化学 44 重组DNA PCR CRISPR">
+        <span class="recent-tag" style="color:#b38b96">BIOCHEM · 44</span>
+        <span class="recent-title">分子生物学技术：PCR、文库筛选、基因编辑与蛋白质工程</span>
+        <span class="recent-meta">13 图 · 习题解析 →</span>
+      </a>
+    </div>
+  </section>
+</main>
 
-      <section class="ticker" aria-label="Chemistry topics"><div class="ticker-track"><span>organic chemistry</span><b>✦</b><span>molecular biology</span><b>✦</b><span>inorganic chemistry</span><b>✦</b><span>physical chemistry</span><b>✦</b><span>analytical chemistry</span><b>✦</b><span>quiz lab</span><b>✦</b></div></section>
-
-      <section class="approach shell" id="approach">
-        <div class="section-intro"><p class="eyebrow">Choose a coordinate</p><h2>Learn the pattern,<br><span>not just the answer.</span></h2></div>
-        <div class="feature-grid">
-          <a class="feature-card feature-card-organic" href="https://organic.chemistryatlas.xyz"><span class="card-shape card-shape-square" aria-hidden="true"></span><span class="feature-number">01</span><h3>有机化学</h3><p>结构、电子流、反应机理与合成逻辑。</p><span class="feature-link">Enter space <b>↗</b></span></a>
-          <a class="feature-card feature-card-inorganic" href="https://inorganic.chemistryatlas.xyz"><span class="card-shape card-shape-grid" aria-hidden="true"></span><span class="feature-number">02</span><h3>无机化学</h3><p>元素周期性、配位结构与无机反应。</p><span class="feature-link">Enter space <b>↗</b></span></a>
-          <a class="feature-card feature-card-physical" href="https://physical.chemistryatlas.xyz"><span class="card-shape card-shape-ring" aria-hidden="true"></span><span class="feature-number">03</span><h3>物理化学</h3><p>热力学、动力学与微观模型。</p><span class="feature-link">Enter space <b>↗</b></span></a>
-          <a class="feature-card feature-card-analytical" href="https://analytical.chemistryatlas.xyz"><span class="card-shape card-shape-cross" aria-hidden="true"></span><span class="feature-number">04</span><h3>分析化学</h3><p>测量、平衡、信号与定量推断。</p><span class="feature-link">Enter space <b>↗</b></span></a>
-          <a class="feature-card feature-card-biochem" href="https://biochem.chemistryatlas.xyz"><span class="card-shape card-shape-diamond" aria-hidden="true"></span><span class="feature-number">05</span><h3>生物化学</h3><p>结构—功能—调控与主动回忆。</p><span class="feature-link">Enter space <b>↗</b></span></a>
-          <a class="feature-card feature-card-quiz" href="https://quiz.chemistryatlas.xyz"><span class="card-shape card-shape-orbit" aria-hidden="true"></span><span class="feature-number">06</span><h3>Quiz Lab</h3><p>数据驱动测验、即时批改与逐题解析。</p><span class="feature-link">Start testing <b>↗</b></span></a>
-        </div>
-      </section>
-
-      <section class="atlas-preview shell" id="atlas">
-        <div class="atlas-heading"><p class="eyebrow">The atlas</p><h2>Start anywhere.<br><em>Go deeper.</em></h2><p class="atlas-note">每个空间独立运行，但共享同一套学习节奏。</p></div>
-        <div class="chapter-list"><a class="chapter-row" href="https://quiz.chemistryatlas.xyz"><span class="chapter-code">06</span><span class="chapter-name">Retrieval practice / Quiz Lab</span><span class="chapter-meta">7 demo questions <b>↗</b></span></a><div class="chapter-row chapter-muted"><span class="chapter-code">—</span><span class="chapter-name">More atlas spaces are coming into focus</span><span class="chapter-meta">Connected <b>·</b></span></div></div>
-      </section>
-    </main>
-
-    <footer class="site-footer shell"><span>CHEMISTRY ATLAS / 2026</span><span>Keep asking better questions.</span></footer>
-    <script>
-      document.querySelectorAll('.feature-card').forEach((card) => {
-        const release = () => window.setTimeout(() => card.classList.remove('is-pressed'), 280);
-        card.addEventListener('pointerdown', () => card.classList.add('is-pressed'));
-        card.addEventListener('pointerup', release);
-        card.addEventListener('pointercancel', release);
-        card.addEventListener('keydown', (event) => {
-          if (event.key === 'Enter' || event.key === ' ') card.classList.add('is-pressed');
-        });
-        card.addEventListener('keyup', (event) => {
-          if (event.key === 'Enter' || event.key === ' ') release();
-        });
-      });
-
-      const spots = [...document.querySelectorAll('.ambient-spot')];
-      const random = (min, max) => Math.random() * (max - min) + min;
-      const updateSpot = (spot) => {
-        const hue = Math.round(random(185, 265));
-        spot.style.setProperty('--spot-x', `${random(-8, 108)}%`);
-        spot.style.setProperty('--spot-y', `${random(-12, 112)}%`);
-        spot.style.setProperty('--spot-size', `${Math.round(random(170, 430))}px`);
-        spot.style.setProperty('--spot-color', `hsla(${hue}, ${Math.round(random(55, 82))}%, ${Math.round(random(52, 70))}%, ${random(.045, .11).toFixed(3)})`);
-        spot.style.setProperty('--spot-blur', `${Math.round(random(70, 125))}px`);
-      };
-      spots.forEach((spot, index) => {
-        window.setTimeout(() => updateSpot(spot), index * 420);
-        window.setInterval(() => updateSpot(spot), Math.round(random(6200, 9800)));
-      });
-    </script>
-  </body>
+<footer class="shell site-footer">
+  <span>CHEMISTRY ATLAS · 2026</span>
+  <span>Midnight Editorial · 零模糊轻量化管线</span>
+</footer>
+<script src="script.js" defer></script>
+</body>
 </html>

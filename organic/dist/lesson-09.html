@@ -11,7 +11,8 @@
 <link rel="stylesheet" href="lecture-02.css">
 <link rel="stylesheet" href="custom.css">
 <link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#07111f">
+<meta name="theme-color" content="#131210">
+<link rel="stylesheet" href="editorial.css">
 </head>
 <body>
 <header class="topbar">
@@ -64,7 +65,7 @@
 <p>Fischer 投影式由德国化学家 <b>Hermann Emil Fischer</b>（1852.10.09–1919.07.15）提出，他因嘌呤与糖类的合成研究获得 1902 年诺贝尔化学奖。糖类分子往往有多个手性中心，透视式画起来会变成一团线，Fischer 投影式就是为了让这类分子一眼看清而发明的。</p>
 <p>它的约定只有一句话：<b>“horizontal lines forward, vertical lines back”——水平键向前，竖直键向后</b>。十字交叉处的碳就是手性碳，通常不写出。也就是说，横线上两个基团朝向观察者（楔形键），竖线上两个基团背离观察者（虚线键）。</p>
 <figure class="ppt-figure ppt-figure-light">
-<img src="assets/lecture-09/fischer-definition.webp" alt="Fischer 投影式的约定：水平键向前、竖直键向后，十字中心为手性碳，以乳酸为例" loading="eager" decoding="async">
+<img src="assets/lecture-09/fischer-definition.webp" alt="Fischer 投影式的约定：水平键向前、竖直键向后，十字中心为手性碳，以乳酸为例" loading="lazy" decoding="async">
 <figcaption>水平键向前、竖直键向后；十字中心是手性碳。体系以乳酸为例给出 Fischer 投影式与透视式的对应关系。<small>图源：课程结构与机理图解</small></figcaption>
 </figure>
 <p>这里最容易犯的错误是把它当成普通的平面结构式来旋转。普通结构式可以任意旋转、翻转，Fischer 投影式不能，因为它已经用横竖两个方向编码了前后关系。旋转会让编码失效。</p>
@@ -90,7 +91,7 @@
 </div>
 </div>
 <figure class="ppt-figure ppt-figure-light">
-<img src="assets/lecture-09/fischer-rules-180-vs-90.webp" alt="上：纸面内旋转 180° 后仍是同一化合物同一种构型；下：旋转 90° 会把 R 变成 S，不被允许" loading="eager" decoding="async">
+<img src="assets/lecture-09/fischer-rules-180-vs-90.webp" alt="上：纸面内旋转 180° 后仍是同一化合物同一种构型；下：旋转 90° 会把 R 变成 S，不被允许" loading="lazy" decoding="async">
 <figcaption>上：旋转 180° 允许，<i>R</i> 仍是 <i>R</i>。下：旋转 90° 不允许，等价于把 <i>R</i> 变成 <i>S</i>。英文表述标准为：“The Fischer projection must be kept in the plane of the paper, and it may be rotated only by 180°.”<small>图源：课程结构与机理图解</small></figcaption>
 </figure>
 <div class="note"><b>一句话记住方向性</b><p>Fischer 投影式只有一个自由度：<b>在纸面内转 180°</b>。任何把分子“提出纸面”或“转过 90°”的操作都会改变构型。判断两个 Fischer 投影式是否代表同一化合物时，只能反复用“转 180°”和“交换两次”这两种手段，看能不能把一个变成另一个。</p></div>
@@ -512,6 +513,7 @@
 
 <section id="chapter-quiz"><h2>章节测验</h2><p><a href="https://quiz.chemistryatlas.xyz/index.html?quiz=ORG-L09">第9章/课测验：22题，32分 →</a></p><p>15道单选、3道多选、2道判断、2道填空。按5道基础、10道中等、4道较难、3道拓展递进；交卷后查看答案与解析。</p></section></main>
 <script src="script.js"></script>
+<script src="editorial.js" defer></script>
 </body>
 </html>
 

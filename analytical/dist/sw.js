@@ -1,8 +1,21 @@
-const CACHE='chemistry-atlas-analytical-electrochem-v7-notes-20261125';
-const SHELL=['classroom-notes.css','assets/classroom-notes/17-uv-vis.svg','chapter-17.html','assets/classroom-notes/18-ir.svg','chapter-18.html','assets/classroom-notes/19-raman.svg','chapter-19.html','assets/classroom-notes/20-luminescence.svg','chapter-20.html','nov19-notes.css','assets/nov19/beer.svg','chapter-15.html','assets/nov19/instrument.svg','chapter-16.html','import-lessons.css','chapter-9.html','chapter-10.html','assets/ch09/addition.webp','assets/ch09/detection.webp','assets/ch09/external.webp','assets/ch09/precision.webp','assets/ch09/qcm-response.webp','assets/ch09/qcm-structure.webp','assets/ch09/range.webp','assets/ch09/sauerbrey.webp','assets/ch10/cells.webp','assets/ch10/equilibrium.webp','assets/ch10/mixture-balance.webp','assets/ch10/mixture-potential.webp','assets/ch10/nernst.webp','assets/ch10/notation.webp','assets/ch10/salt-bridge.webp','assets/ch10/she.webp','fractions.css','./','index.html','chapter-1.html','chapter-2.html','chapter-3.html','chapter-4.html','chapter-5.html','chapter-6.html','chapter-7.html','chapter-8.html','redox.css','topic-formulas.html','terms.html','term.html','style.css','content.css','lesson.css','course-extra.css','ppt-figures.css','topic-formulas.css','script.js','icon.svg','manifest.webmanifest','data/terms.json','data/notes.json','electroanalysis.css','chapter-11.html','chapter-12.html','chapter-13.html','chapter-14.html','assets/ch11/glass-membrane.webp','assets/ch11/valinomycin.webp','assets/ch12/cyclic-peaks.webp','assets/ch12/stripping.webp','assets/ch12/three-electrode.webp','assets/ch13/bulk-decay.webp','assets/ch13/cerium-cycle.webp','assets/ch14/glucose-electrode.webp','assets/ch14/mediator-cycle.webp','assets/ch14/microfabricated.webp'];
-self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(SHELL)).then(()=>self.skipWaiting())));
-self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key!==CACHE).map(key=>caches.delete(key)))).then(()=>self.clients.claim())));
-self.addEventListener('fetch',event=>{
-  if(event.request.method!=='GET'||new URL(event.request.url).origin!==location.origin)return;
-  event.respondWith((async()=>{const cached=await caches.match(event.request);try{const response=await fetch(event.request);if(response.ok){const cache=await caches.open(CACHE);await cache.put(event.request,response.clone())}return response}catch{if(cached)return cached;if(event.request.mode==='navigate')return (await caches.match('index.html'))||new Response('<h1>暂时离线</h1><p>联网访问一次后即可离线阅读已缓存内容。</p>',{status:503,headers:{'Content-Type':'text/html; charset=utf-8'}});return new Response('',{status:503,statusText:'Offline'})}})());
+const CACHE="chemistry-atlas-editorial-v1-analytical-20261215";
+const SHELL=["./", "index.html", "style.css", "content.css", "editorial.css", "script.js", "editorial.js", "manifest.webmanifest", "icon.svg"];
+self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting())));
+self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
+self.addEventListener('fetch',e=>{
+  if(e.request.method!=='GET')return;
+  const url=new URL(e.request.url);
+  if(url.origin!==location.origin)return;
+  if(url.pathname.includes('/assets/')){
+    e.respondWith((async()=>{
+      const hit=await caches.match(e.request);
+      if(hit)return hit;
+      try{const res=await fetch(e.request);if(res.ok){const c=await caches.open(CACHE);c.put(e.request,res.clone());}return res;}catch{return new Response('',{status:503});}
+    })());
+    return;
+  }
+  e.respondWith((async()=>{
+    try{const res=await fetch(e.request);if(res.ok){const c=await caches.open(CACHE);c.put(e.request,res.clone());}return res;}
+    catch{return (await caches.match(e.request))||(e.request.mode==='navigate'?(await caches.match('index.html'))||new Response('<h1>暂时离线</h1><p>联网访问一次后即可离线阅读已缓存内容。</p>',{status:503,headers:{'Content-Type':'text/html; charset=utf-8'}}):new Response('',{status:503}));}
+  })());
 });

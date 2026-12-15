@@ -8,6 +8,8 @@
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="content.css">
 <link rel="stylesheet" href="biochem-labs.css">
+<meta name="theme-color" content="#131210">
+<link rel="stylesheet" href="editorial.css">
 </head>
 <body>
 <header class="topbar">
@@ -82,7 +84,7 @@
 <section>
 <h2 id="ppp-overview-ox">1. 定位与定位哲学：只产 NADPH 与 R-5-P，绝不触碰 ATP</h2>
 <p>进入细胞被磷酸化困住的 6-磷酸葡萄糖（G6P）在正常生理下约有 70% 直奔糖酵解，另约 <strong>30% 在细胞质（cytosol；植物兼在质体 plastids）中分流闯入磷酸戊糖途径（Pentose Phosphate Pathway, PPP / 磷酸己糖支路）</strong>（尤其脂肪组织、泌乳期乳腺、肾上腺皮质和专职吞噬防氧化的红细胞比例极高！）。请第一眼牢记这条通道最鲜明的热力学名片：<strong>PPP 全程既不消耗也不直接产生哪怕一分子 ATP</strong>！它的全部使命仅仅聚焦于两件事——产出用于还原性合成及护膜的 <strong>NADPH</strong>，以及用于核酸与辅酶构建的 <strong>5-磷酸核糖（Ribose-5-P）</strong>。</p>
-<div class="figure-card"><img src="assets/25-ppp-flux-split.webp" alt="胞内6-磷酸葡萄糖向糖原、糖酵解与磷酸戊糖途径分流比例示意"><p>G6P 代谢大十字路口：作为非直接耗能产 ATP 的支路，PPP 通常分流约 30%（脂肪和肝等高合成组织甚至更高）的 G6P 专职供应 NADPH 与五碳核糖。</p></div>
+<div class="figure-card"><img src="assets/25-ppp-flux-split.webp" alt="胞内6-磷酸葡萄糖向糖原、糖酵解与磷酸戊糖途径分流比例示意" loading="lazy" decoding="async"><p>G6P 代谢大十字路口：作为非直接耗能产 ATP 的支路，PPP 通常分流约 30%（脂肪和肝等高合成组织甚至更高）的 G6P 专职供应 NADPH 与五碳核糖。</p></div>
 
 <p>途径整齐地切分为前段不可逆的<strong>氧化阶段（Oxidative Phase）</strong>与后段高度可逆的<strong>非氧化阶段（Non-oxidative Phase）</strong>。氧化阶段共 3 步，直接把 1 分子 6 碳的 G6P 变成 1 分子 5 碳的 <strong>5-磷酸核酮糖（Ribulose-5-P）</strong> + 1 CO₂，同时狂赚 <strong>2 分子 NADPH</strong>：</p>
 <ul>
@@ -90,7 +92,7 @@
 <li><strong>Step 2：内酯酶（Gluconolactonase）</strong>水解开环内酯为 <strong>6-磷酸葡萄糖酸</strong>（该步无酶自发也能进行，加酶极其高速防内酯误修饰蛋白）。</li>
 <li><strong>Step 3：6-磷酸葡萄糖酸脱氢酶</strong>完成一次经典氧化脱羧，脱掉 C1 化为 <strong>CO₂</strong> 并产出第 2 份 <strong>NADPH</strong>，剩下五碳酮糖 <strong>5-磷酸核酮糖（Ru5P）</strong>。</li>
 </ul>
-<div class="figure-card"><img src="assets/25-g6pd-nadph.webp" alt="G6PD催化G6P生成6-磷酸葡萄糖酸-δ-内酯与第1分子NADPH（高度专一认NADP+）"><p>PPP 入口阀门（G6PD）：决定碳流是否拨进抗氧化和还原合成渠道的总开关，对 NADP⁺ 拥有千倍以上的超高选择专一性。</p></div>
+<div class="figure-card"><img src="assets/25-g6pd-nadph.webp" alt="G6PD催化G6P生成6-磷酸葡萄糖酸-δ-内酯与第1分子NADPH（高度专一认NADP+）" loading="lazy" decoding="async"><p>PPP 入口阀门（G6PD）：决定碳流是否拨进抗氧化和还原合成渠道的总开关，对 NADP⁺ 拥有千倍以上的超高选择专一性。</p></div>
 </section>
 
 <section>
@@ -98,15 +100,15 @@
 <p>如果细胞正处在快速分裂阶段急需大量核糖却不怎么需要多余 NADPH，或者红细胞疯狂索要 NADPH 去抵抗双氧水却根本不需要合成新 DNA（堆积过多 5-磷酸核糖简直有害！），细胞怎么解决这一对产物的供求剪刀差？答案全部藏在极富弹性且<strong>完全可逆的非氧化阶段（Non-oxidative phase）</strong>里——像玩乐高积木般把 3 分子 5 碳糖（3×C₅ = 15C）毫厘不差地倒腾重组成 2 分子 6 碳果糖 F6P 与 1 分子 3 碳 GAP（2×C₆ + C₃ = 15C）无缝退回糖酵解（甚至从糖酵解逆推回来只取 C₅ 不开氧化段）！</p>
 <p>首先通过<strong>5-磷酸核酮糖异构酶</strong>（生 R-5-P 供核酸合成）和 <strong>5-磷酸核酮糖 3-差向异构酶</strong>（翻 C3 羟基生 <strong>5-磷酸木酮糖 Xu5P</strong>），把 Ru5P 一分为二调配就位；紧接着只需两位极其聪明的碳块搬运工交替出手三步即可大功告成：① <strong>转酮酶（Transketolase，绝对依赖维生素 B₁ 辅酶 TPP！）</strong>永远从酮糖（供体）剪下一块<strong>两碳（2C）乙醛单元</strong>搬给醛糖；② <strong>转醛酶（Transaldolase，利用活性中心 Lys 形成席夫碱，不需辅助因子！）</strong>永远搬运一块<strong>三碳（3C）二羟丙酮单元</strong>！看这三步完美数字魔术：</p>
 <div class="formula">① C₅(Xu5P) + C₅(R5P) ⇌[转酮酶, TPP] <strong>C₇</strong>(7-磷酸景天庚酮糖) + <strong>C₃</strong>(GAP)<br>② C₇ + C₃ ⇌[转醛酶, Lys] <strong>C₆</strong>(F6P) + <strong>C₄</strong>(4-磷酸赤藓糖, E4P，芳香族氨基酸原料！)<br>③ C₅(Xu5P) + C₄(E4P) ⇌[转酮酶, TPP] <strong>C₆</strong>(F6P) + <strong>C₃</strong>(GAP) &nbsp;⇒&nbsp; <strong>总计 3 C₅ ⇌ 2 C₆ + 1 C₃</strong></div>
-<div class="figure-card"><img src="assets/25-nonox-carbon-map.webp" alt="PPP非氧化阶段转酮酶搬运2C与转醛酶搬运3C完成3C5转换为2C6+1C3积木重排图"><p>PPP 非氧化碳原子算术魔方（3×5 = 2×6 + 3）：仅靠专职搬 2 碳的 TPP 转酮酶与搬 3 碳的席夫碱转醛酶三回合交互，五碳糖库与糖酵解己糖/丙糖库实现双向无缝接轨。</p></div>
-<div class="figure-card"><img src="assets/25-ppp-ribulose-isomer.webp" alt="5-磷酸核酮糖分别经差向异构酶和异构酶生成5-磷酸木酮糖和5-磷酸核糖"><p>非氧化启动前奏：5-磷酸核酮糖一部分变身 5-磷酸核糖（直接用于合成核苷酸），另一部分反转 C3 为 5-磷酸木酮糖作为转酮酶“2C 捐献者”。</p></div>
+<div class="figure-card"><img src="assets/25-nonox-carbon-map.webp" alt="PPP非氧化阶段转酮酶搬运2C与转醛酶搬运3C完成3C5转换为2C6+1C3积木重排图" loading="lazy" decoding="async"><p>PPP 非氧化碳原子算术魔方（3×5 = 2×6 + 3）：仅靠专职搬 2 碳的 TPP 转酮酶与搬 3 碳的席夫碱转醛酶三回合交互，五碳糖库与糖酵解己糖/丙糖库实现双向无缝接轨。</p></div>
+<div class="figure-card"><img src="assets/25-ppp-ribulose-isomer.webp" alt="5-磷酸核酮糖分别经差向异构酶和异构酶生成5-磷酸木酮糖和5-磷酸核糖" loading="lazy" decoding="async"><p>非氧化启动前奏：5-磷酸核酮糖一部分变身 5-磷酸核糖（直接用于合成核苷酸），另一部分反转 C3 为 5-磷酸木酮糖作为转酮酶“2C 捐献者”。</p></div>
 </section>
 
 <section>
 <h2 id="ppp-physiology-regulation">3. 生理功能、G6PD 缺乏症（蚕豆病）与抑癌基因 p53 调控</h2>
 <p>把氧化端与非氧化端合在一起看，PPP 的三大核心生理价值和医学机制显得极其清晰：第一，制造高还原力 <strong>NADPH</strong> 用于还原性生物合成（脂肪酸、胆固醇、类固醇激素、脱氧核糖核苷酸及肝脏细胞色素 P450 解毒）；第二，<strong>捍卫红细胞对抗活性氧爆发（ROS）的唯一生命线</strong>——成熟红细胞抛弃了线粒体，5%–10% 葡萄糖全走 PPP 获取唯一源头的 NADPH，供谷胱甘肽还原酶将氧化型 GSSG 重新还原为活跃的 <strong>还原型谷胱甘肽（GSH）</strong>，由谷胱甘肽过氧化物酶不断扫除把血红蛋白 Fe²⁺ 氧化成高铁、把细胞膜撕碎的 H₂O₂！一旦患者携带遗传性 <strong>G6PD 酶活性缺陷（X 连锁不完全显性遗传病，即俗称的“蚕豆病 Fabism”）</strong>，平时尚勉强够用，但一旦食入富含氧化性苷类（蚕豆嘧啶葡糖苷）的新鲜蚕豆或服用伯氨喹抗疟药/磺胺类药，红细胞瞬间耗尽 GSH 造成膜脂交联与血红蛋白变性沉积（海因茨小体），引发剧烈<strong>急性血管内溶血性贫血</strong>！（而温和 G6PD 缺陷在非洲/地中海疟疾区反而令寄生红细胞的恶性疟原虫无法耐受高氧化应激而享有自然选择生存优势，酷似镰状细胞杂合子！）</p>
 <p>第三，PPP 产出核酸基本骨架 <strong>R-5-P</strong> 与苯丙氨酸/酪氨酸/色氨酸共同前体 <strong>E4P</strong>，并且完美展现细胞生长与肿瘤抑制调控对代谢的直接统治——经典肿瘤抑制蛋白 <strong>p53（人类肿瘤中最常突变的“基因组卫士”）</strong>在细胞质能直接绑定 G6PD 阻止其形成有活性的二聚体/四聚体，狠狠踩下 PPP 刹车从而断绝癌细胞扩张急需的 NADPH 与核糖原料！当肿瘤细胞丢失或突变 p53 后，G6PD 脱缰狂飙协助癌细胞通过 Warburg 效应加 PPP 双重通路疯狂生长。</p>
-<div class="figure-card"><img src="assets/25-ppp-functions-network.webp" alt="磷酸戊糖途径氧化阶段提供NADPH护膜与合成、非氧化阶段产出R5P/E4P及与糖酵解互相调节网络"><p>PPP 全生理网络协调：根据细胞不同生理状态对 NADPH 和 R-5-P 的比例需求，氧化端与可逆非氧化端可独立组合出高达四种灵活运转模式。</p></div>
+<div class="figure-card"><img src="assets/25-ppp-functions-network.webp" alt="磷酸戊糖途径氧化阶段提供NADPH护膜与合成、非氧化阶段产出R5P/E4P及与糖酵解互相调节网络" loading="lazy" decoding="async"><p>PPP 全生理网络协调：根据细胞不同生理状态对 NADPH 和 R-5-P 的比例需求，氧化端与可逆非氧化端可独立组合出高达四种灵活运转模式。</p></div>
 </section>
 
 <section id="ch25-summary">
@@ -133,5 +135,6 @@
 </section>
 </main>
 <script src="script.js"></script>
+<script src="editorial.js" defer></script>
 </body>
 </html>

@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="第11课 配位化学（三）：电子光谱、微态与自由离子光谱项、自旋与Laporte选择定则、Tanabe–Sugano定量解谱、LMCT/MLCT荷移跃迁、混合价配合物、Jablonski发光、Stern–Volmer猝灭与镧系天线效应。">
+<title>11 配位化学（三） · 电子光谱与光物理 · 无机化学知识库</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="content.css">
+<link rel="stylesheet" href="lesson.css">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#171b1d">
+<link rel="stylesheet" href="classroom-notes.css">
+<link rel="stylesheet" href="nov19-notes.css">
+<style>
+.cft-lab{margin:24px 0;padding:18px 20px;border:1px solid var(--line,#334155);border-radius:14px;background:var(--surface,#151c24)}
+.cft-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;align-items:stretch}
+.cft-panel{padding:14px 16px;border:1px solid var(--line,#334155);border-radius:10px;background:rgba(128,128,128,.05)}
+.cft-metrics p{margin:.45em 0;font-size:13.5px;line-height:1.65}
+.figure-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:14px;margin:16px 0}
+.lesson-figure{margin:0;padding:10px;border:1px solid var(--line,#2d3748);border-radius:10px;background:rgba(255,255,255,.03)}
+.lesson-figure img{width:100%;height:auto;border-radius:6px;display:block;background:#fff}
+.lesson-figure figcaption{font-size:12.5px;opacity:.85;margin-top:8px;line-height:1.5}
+</style>
+</head>
+<body>
+<header class="topbar">
+<a class="brand" href="index.html"><span class="mark">无</span><span>无机化学知识库</span></a>
+<label class="search"><span>⌕</span><input id="global-search" placeholder="搜索笔记、中文名或英文名…" aria-label="搜索知识库"><kbd>⌘ K</kbd></label>
+<button id="theme" class="icon-button" aria-label="切换明暗主题">◐</button>
+</header>
+<aside class="sidebar"><nav>
+<p class="nav-label">知识库</p>
+<a href="index.html"><span>◫</span>课程笔记</a>
+<a href="terms.html"><span>Aa</span>双语词条库</a>
+<p class="nav-label">无机化学 I</p>
+<a href="lesson-01.html"><span>01</span>课程导论</a>
+<a href="lesson-02.html"><span>02</span>原子结构</a>
+<a href="lesson-03.html"><span>03</span>简单成键理论</a>
+<a href="lesson-04.html"><span>04</span>对称性与点群</a>
+<a href="lesson-04-matrices.html"><span>04+</span>操作矩阵专题</a>
+<a href="lesson-05.html"><span>05</span>分子轨道理论</a>
+<a href="lesson-05-1.html"><span>05.1</span>配体场理论的分子轨道解释</a>
+<a href="lesson-06.html"><span>06</span>酸碱与给体—受体化学</a>
+<a href="lesson-07.html"><span>07</span>晶态固体：堆积、结构、晶格能与能带</a>
+<a href="lesson-08.html"><span>08</span>主族元素化学</a>
+<a href="lesson-08-1.html"><span>08.1</span>主族氧化还原：Latimer 与 Frost 图</a>
+<a href="lesson-09.html"><span>09</span>配位化学（一） · 结构与异构</a>
+<a href="lesson-10.html"><span>10</span>配位化学（二） · 成键、晶体场与磁性</a>
+<a class="active" href="lesson-11.html"><span>11</span>配位化学（三） · 电子光谱与光物理</a>
+<div class="lesson-outline nov19-outline" aria-label="本课章节">
+<a href="#uvvis-basics"><span>11.1</span>电子光谱基础与跃迁分类</a>
+<a href="#microstates-terms"><span>11.2</span>电子排斥、微态与光谱项</a>
+<a href="#selection-rules"><span>11.3</span>选择定则与破缺机制</a>
+<a href="#tanabe-sugano"><span>11.4</span>Tanabe–Sugano 图与定量解谱</a>
+<a href="#charge-transfer"><span>11.5</span>荷移跃迁与混合价配合物</a>
+<a href="#photophysics"><span>11.6</span>发光过程、Stern–Volmer 与天线效应</a>
+<a href="#spectra-lab"><span>11.7</span>互动实验台：光谱与猝灭模拟</a>
+<a href="#summary-11"><span>11.8</span>第 11 课核心规律总表与测验</a>
+</div>
+</nav><div class="privacy"><span>●</span><div><b>私人知识库</b><small>仅所有者可访问</small></div></div></aside>
+<main class="workspace">
+<article class="lesson-article">
+<header class="lesson-header">
+<p class="eyebrow">LECTURE 11 · COORDINATION CHEMISTRY PART III · ELECTRONIC SPECTRA &amp; PHOTOPHYSICS</p>
+<h1>配位化学（三） · 电子光谱、Tanabe–Sugano 图与光物理</h1>
+<p class="lede">从微态与自由离子光谱项出发，建立配合物电子吸收的选择定则、Tanabe–Sugano 定量解谱、LMCT/MLCT 荷移规律、混合价态分类，以及 Jablonski 发光、Stern–Volmer 猝灭与镧系天线效应的完整物理图景。</p>
+<div class="tag-row"><span>微态与光谱项</span><span>选择定则</span><span>Tanabe–Sugano 图</span><span>LMCT / MLCT</span><span>Stern–Volmer</span><span>天线效应</span></div>
+</header>
+
+<section id="uvvis-basics">
+<p class="section-kicker">11.1 · ELECTRONIC SPECTROSCOPY FUNDAMENTALS</p>
+<h2>过渡金属配合物的电子光谱基础与跃迁分类</h2>
+<p>红宝石（~1% Cr<sup>3+</sup> 掺杂 Al<sub>2</sub>O<sub>3</sub>）之所以呈现深邃迷人的红色，硫酸铜水溶液呈蔚蓝色，高锰酸钾呈浓烈紫红色，根源都在于过渡金属配合物吸收了可见光（UV-Vis 波段）中的特定波长光子，使电子从基态跃迁至激发态，同时伴随电偶极矩的变化。我们肉眼看到的色彩，正是白光减去被吸收波段后余下的<strong>互补色（complementary color）</strong>——例如 [Fe(CN)<sub>6</sub>]<sup>4−</sup>（强场低自旋 d<sup>6</sup>）吸收 480–490 nm 蓝光而显黄色，[Fe(H<sub>2</sub>O)<sub>6</sub>]<sup>2+</sup>（弱场高自旋 d<sup>6</sup>）吸收 ~600 nm 橙红光而显浅绿色。</p>
+<div class="formula-box">
+<p><strong>朗伯—比尔定律（Beer–Lambert Law）：</strong> &nbsp; <i>A</i> = −log <i>T</i> = log(<i>I</i><sub>0</sub> / <i>I</i>) = ε · <i>c</i> · <i>l</i></p>
+<p class="formula-note">其中 <i>A</i> 为吸光度，<i>c</i> 为摩尔浓度（mol·dm<sup>−3</sup>），<i>l</i> 为光程（cm），<strong>ε 为摩尔吸光系数（molar extinction coefficient，dm<sup>3</sup>·mol<sup>−1</sup>·cm<sup>−1</sup>）</strong>。ε 不仅衡量吸收强弱，更是直接探测电子跃迁是否满足量子力学对称性选择定则的定量标尺。</p>
+</div>
+<figure class="lesson-figure"><img src="assets/lecture-11/color-wheel-complementary.webp" alt="可见光波长、吸收色与互补观察色轮及朗伯—比尔定律对照" loading="lazy"><figcaption>可见光波长、吸收色与互补观察色轮及朗伯—比尔定律对照</figcaption></figure>
+<p>过渡金属配合物的紫外—可见电子吸收峰可系统划分为四大类型：</p>
+<ol>
+<li><strong>配体场跃迁 / d–d 跃迁（Ligand-Field / d–d transitions）</strong>：电子在主要具有金属 d 轨道特征的能级间重新排布（如八面体 t<sub>2g</sub> → e<sub>g</sub>），通常吸收极弱（ε &lt; 20–100）。</li>
+<li><strong>电荷转移跃迁（Charge-Transfer, CT）</strong>：电子在金属主导轨道与配体主导轨道之间迁移，分为<strong>配体到金属（LMCT）</strong>与<strong>金属到配体（MLCT）</strong>，对称性完全允许，吸收极强（ε &gt; 1,000–50,000），且吸收波长对溶剂极性高度敏感（溶剂致变色效应，solvatochromism）。</li>
+<li><strong>配体内跃迁（Intraligand, IL / LC）</strong>：局域在本身为发色团的配体内部的 π → π* 或 n → π* 跃迁，通常位于较高能量区且峰形与游离配体相近。</li>
+<li><strong>其他跃迁</strong>：如金属—金属键（M–M）配合物与混合价态配合物的价间荷移跃迁（IVCT）。</li>
+</ol>
+<p>决定 d–d 跃迁核心能隙 Δ<sub>O</sub>（由静电微扰近似 Δ = (1/6)(<i>Z</i>·<i>e</i><sup>2</sup>/<i>a</i><sup>5</sup>)⟨<i>r</i><sup>4</sup>⟩ 给出直觉）的四大结构因素贯穿整个配位化学：① <strong>几何构型</strong>（同配体下 平面正方形 &gt; 八面体 &gt; 四面体，Δ<sub>tet</sub> = (4/9)Δ<sub>O</sub>）；② <strong>金属氧化态</strong>（不含强 π 受体时，氧化态升高使 <i>Z</i> 增大、键长 <i>a</i> 缩短，Δ 显著增大，如 [V(H<sub>2</sub>O)<sub>6</sub>]<sup>2+</sup> 11,800 cm<sup>−1</sup> → [V(H<sub>2</sub>O)<sub>6</sub>]<sup>3+</sup> 17,850 cm<sup>−1</sup>）；③ <strong>主量子数 3d / 4d / 5d</strong>（同族自上而下 d 轨道更弥散、与配体轨道重叠积分剧增，每下一周期 Δ 跃升 30–50%：[Co(NH<sub>3</sub>)<sub>6</sub>]<sup>3+</sup> 23,000 → [Rh(NH<sub>3</sub>)<sub>6</sub>]<sup>3+</sup> 34,000 → [Ir(NH<sub>3</sub>)<sub>6</sub>]<sup>3+</sup> 41,000 cm<sup>−1</sup>）；④ <strong>配体光谱化学序列</strong>（σ 给体增强 Δ↑；π 给体推高 t<sub>2g</sub> 使 Δ↓；π 受体拉低 t<sub>2g</sub> 使 Δ↑）。</p>
+</section>
+
+<section id="microstates-terms">
+<p class="section-kicker">11.2 · ELECTRON REPULSION, MICROSTATES &amp; TERM SYMBOLS</p>
+<h2>多电子排斥、微态表与自由离子光谱项（Term Symbols）</h2>
+<p>对于单电子 d<sup>1</sup> 配合物 [Ti(H<sub>2</sub>O)<sub>6</sub>]<sup>3+</sup>，不存在 d 电子间相互排斥，电子从 (t<sub>2g</sub>)<sup>1</sup> 跃迁至 (e<sub>g</sub>)<sup>1</sup>（即 <sup>2</sup>T<sub>2g</sub> → <sup>2</sup>E<sub>g</sub>）只产生<strong>唯一一条宽吸收带</strong>（ν<sub>max</sub> = 20,300 cm<sup>−1</sup> ≈ 243 kJ·mol<sup>−1</sup>，直接读出 Δ<sub>O</sub>）。但一旦进入 d<sup>2</sup>、d<sup>3</sup>（如 [Cr(NH<sub>3</sub>)<sub>6</sub>]<sup>3+</sup>）及更多 d 电子体系，光谱中立刻出现<strong>多条吸收带</strong>！原因在于<strong>电子—电子排斥（inter-electron repulsion）</strong>打破了同一构型内不同占据方式的简并：例如将 d<sub>xy</sub> 电子激发至 d<sub>z²</sub>，是把 xy 平面电子塞入本已被 d<sub>xz</sub>/d<sub>yz</sub> 拥挤占据的 z 轴方向（排斥大、能量高）；而将 d<sub>xz</sub> 激发至 d<sub>z²</sub> 只是沿 z 轴重新分布（排斥小、能量低）。</p>
+<figure class="lesson-figure"><img src="assets/lecture-11/d-orbital-repulsion.webp" alt="dxy → dz2（强排斥）与 dxz → dz2（弱排斥）的电子云空间重排差异导致多条吸收带" loading="lazy"><figcaption>dxy → dz2（强排斥）与 dxz → dz2（弱排斥）的电子云空间重排差异导致多条吸收带</figcaption></figure>
+<p>为了严谨描述多电子体系的所有能态，必须先枚举给定构型下遵守泡利不相容原理的全部<strong>微态（microstates）</strong>。若共有 <i>i</i> 个可选 (<i>m</i><sub>l</sub>, <i>m</i><sub>s</sub>) 轨道自旋态、填入 <i>j</i> 个电子，则总微态数为组合数 <strong><i>C</i>(<i>i</i>, <i>j</i>) = <i>i</i>! / [<i>j</i>!(<i>i</i> − <i>j</i>)!]</strong>（例如 p<sup>2</sup> 为 6!/(2!4!) = 15 个微态；d<sup>2</sup> 为 10!/(2!8!) = 45 个微态；p<sup>1</sup>d<sup>1</sup> 为 6 × 10 = 60 个微态）。在轻、中元素主导的 <strong>Russell–Saunders（LS）耦合</strong>模型下，各电子的轨道与自旋角动量分量分别叠加为 <i>M</i><sub>L</sub> = Σ<i>m</i><sub>l</sub> 与 <i>M</i><sub>S</sub> = Σ<i>m</i><sub>s</sub>，再将整个微态表逐层剥离归并为一个个以总轨道角动量量子数 <i>L</i>（0,1,2,3,4… 记作 S, P, D, F, G…）与自旋多重度 <strong>2<i>S</i> + 1</strong> 标记的<strong>自由离子光谱项（free-ion term symbol: <sup>2<i>S</i>+1</sup><i>L</i>）</strong>：</p>
+<ul>
+<li><strong>p<sup>2</sup>（15 微态）</strong>分解为 <strong><sup>1</sup>D (5) + <sup>3</sup>P (9) + <sup>1</sup>S (1)</strong>；</li>
+<li><strong>d<sup>2</sup>（45 微态）</strong>分解为 <strong><sup>1</sup>G (9) + <sup>3</sup>F (21) + <sup>1</sup>D (5) + <sup>3</sup>P (9) + <sup>1</sup>S (1)</strong>；</li>
+<li><strong>p<sup>1</sup>d<sup>1</sup>（60 微态）</strong>分解为 <strong><sup>3</sup>F (21) + <sup>1</sup>F (7) + <sup>3</sup>D (15) + <sup>1</sup>D (5) + <sup>3</sup>P (9) + <sup>1</sup>P (3)</strong>。</li>
+</ul>
+<div class="figure-grid">
+<figure class="lesson-figure"><img src="assets/lecture-11/microstate-p2-table.webp" alt="p2 构型 15 个微态的 (ML, MS) 排布表" loading="lazy"><figcaption>p2 构型 15 个微态的 (ML, MS) 排布表</figcaption></figure>
+<figure class="lesson-figure"><img src="assets/lecture-11/microstate-d2-terms.webp" alt="d2 构型 45 个微态归并为 1G、3F、1D、3P、1S 五个自由离子光谱项" loading="lazy"><figcaption>d2 构型 45 个微态归并为 1G、3F、1D、3P、1S 五个自由离子光谱项</figcaption></figure>
+</div>
+<p><strong>洪特规则（Hund's Rules）快速锁定基态光谱项</strong>：① 自旋多重度 (2<i>S</i> + 1 = <i>n</i> + 1) 最大者能量最低（如 p<sup>2</sup> 为 <sup>3</sup>P；d<sup>2</sup> 在 <sup>3</sup>F 与 <sup>3</sup>P 间竞争）；② 多重度相同时，总轨道角动量 <i>L</i> 最大者最低（如 d<sup>2</sup> 基态为 <sup>3</sup>F；高自旋 d<sup>6</sup> 为 <sup>5</sup>D，低自旋 d<sup>6</sup> 为 <sup>1</sup>I）；③ 进一步计入<strong>自旋—轨道耦合（spin–orbit coupling）</strong>，总角动量量子数 <i>J</i> = <i>L</i> + <i>S</i>, <i>L</i> + <i>S</i> − 1, …, |<i>L</i> − <i>S</i>|：<strong>未满半充满时最小 <i>J</i> 最稳定</strong>（如 p<sup>2</sup> <sup>3</sup>P<sub>0</sub>；镧系 Eu<sup>3+</sup> 4f<sup>6</sup> 基态为 <strong><sup>7</sup>F<sub>0</sub></strong>），<strong>超过半充满时最大 <i>J</i> 最稳定</strong>（如 Tb<sup>3+</sup> 4f<sup>8</sup> 基态为 <strong><sup>7</sup>F<sub>6</sub></strong>），半充满最大 <i>S</i> 时 <i>L</i> = 0、<i>J</i> = <i>S</i>。</p>
+</section>
+
+<section id="selection-rules">
+<p class="section-kicker">11.3 · CORRELATION DIAGRAMS &amp; SELECTION RULES</p>
+<h2>能级相关图、量子选择定则与破缺机制</h2>
+<p>将自由离子置入八面体（<i>O</i><sub>h</sub>）配体场后，球对称的自由离子光谱项会按群论不可约表示进一步分裂（S → A<sub>1g</sub>；P → T<sub>1g</sub>；D → E<sub>g</sub> + T<sub>2g</sub>；F → A<sub>2g</sub> + T<sub>1g</sub> + T<sub>2g</sub>；G → A<sub>1g</sub> + E<sub>g</sub> + T<sub>1g</sub> + T<sub>2g</sub>）。左端描绘仅含电子排斥的<strong>零场自由离子项</strong>，右端描绘仅含配体场能差的<strong>强场极限构型</strong>（如 d<sup>2</sup> 的 (t<sub>2g</sub>)<sup>2</sup> : (t<sub>2g</sub>)<sup>1</sup>(e<sub>g</sub>)<sup>1</sup> : (e<sub>g</sub>)<sup>2</sup> 相对能量为 0 : Δ<sub>O</sub> : 2Δ<sub>O</sub>），按对称性守恒与同对称能级不交叉原则连接左右两端，便得到<strong>能级相关图（correlation diagram）</strong>。</p>
+<div class="figure-grid">
+<figure class="lesson-figure"><img src="assets/lecture-11/d2-correlation-diagram.webp" alt="八面体 d2 构型的零场自由离子项—强场极限能级相关图（加粗为与基态同自旋的三重态）" loading="lazy"><figcaption>八面体 d2 构型的零场自由离子项—强场极限能级相关图（加粗为与基态同自旋的三重态）</figcaption></figure>
+<figure class="lesson-figure"><img src="assets/lecture-11/selection-rules-epsilon.webp" alt="Laporte 宇称定则、各类跃迁的典型摩尔吸光系数 ε_max 与典型配合物对照" loading="lazy"><figcaption>Laporte 宇称定则、各类跃迁的典型摩尔吸光系数 ε_max 与典型配合物对照</figcaption></figure>
+</div>
+<p>光谱跃迁的强度由两条基本<strong>选择定则（Selection Rules）</strong>支配：</p>
+<ol>
+<li><strong>自旋选择定则（Spin Selection Rule：Δ<i>S</i> = 0）</strong>：电子跃迁前后自旋多重度必须保持不变（如 <sup>4</sup>A<sub>2</sub> → <sup>4</sup>T<sub>1</sub> 自旋允许；高自旋 d<sup>5</sup> [Mn(H<sub>2</sub>O)<sub>6</sub>]<sup>2+</sup> 任何 d–d 跃迁都必须翻转自旋，全部<strong>自旋禁阻</strong>，故 ε &lt; 1，溶液几近无色/极淡粉红）。</li>
+<li><strong>拉波特选择定则（Laporte Selection Rule：g ↔ u，即 Δ<i>l</i> = ±1）</strong>：在具有反演中心（<i>i</i>）的配合物（如八面体 <i>O</i><sub>h</sub>）中，跃迁必须伴随宇称翻转（s→p、p→d、d→f 允许；所有 <strong>d→d 与 f→f 均为 g↔g / u↔u，严格 Laporte 禁阻</strong>！）。</li>
+</ol>
+<p>既然八面体 d–d 跃迁是 Laporte 禁阻的，为何 [Ti(H<sub>2</sub>O)<sub>6</sub>]<sup>3+</sup>、[Cu(H<sub>2</sub>O)<sub>6</sub>]<sup>2+</sup> 依然有颜色？这归功于<strong>选择定则的三大弛豫（破缺）机制</strong>：① <strong>振电耦合（vibronic coupling）与 Jahn–Teller 畸变</strong>：不对称金属—配体伸缩/弯曲振动瞬时破坏反演中心 <i>i</i>，部分放宽 Laporte 禁阻（八面体 d–d 典型 ε ≈ 1–100）；② <strong>无反演中心的几何构型（如四面体 <i>T</i><sub>d</sub>）</strong>：天生缺乏反演中心且发生 d–p 轨道混杂（掺入 u 宇称成分），使四面体配合物如 [NiCl<sub>4</sub>]<sup>2−</sup>、[CoCl<sub>4</sub>]<sup>2−</sup> 颜色比八面体深得多（ε ≈ 250–600）；③ <strong>重原子自旋—轨道耦合</strong>：第二、三过渡系重金属因强 LS 耦合混合不同自旋态，使自旋禁阻跃迁显著增强。</p>
+</section>
+
+<section id="tanabe-sugano">
+<p class="section-kicker">11.4 · TANABE–SUGANO DIAGRAMS</p>
+<h2>Tanabe–Sugano 图与 Δ<sub>O</sub>、Racah 参数 <i>B</i> 的定量测定</h2>
+<p><strong>田边—菅野图（Tanabe–Sugano diagram）</strong>是把能级相关图转化为精密定量解谱工具的巅峰之作：其<strong>横轴为无量纲配体场强度 Δ<sub>O</sub> / <i>B</i></strong>（<i>B</i> 为衡量同多重度电子排斥的 Racah 参数），<strong>纵轴为各激发态高出基态的相对能量 <i>E</i> / <i>B</i></strong>，并始终把<strong>基态能量钉死在横轴零线上</strong>（因此对存在高低自旋转换的 d<sup>4</sup>–d<sup>7</sup> 构型，图中会出现一条醒目的竖直分界线，左侧弱场高自旋、右侧强场低自旋，各能级线在分界线处发生斜率折转！）。</p>
+<div class="figure-grid">
+<figure class="lesson-figure"><img src="assets/lecture-11/ts-d2-vh2o6.webp" alt="d2 构型 Tanabe–Sugano 图及 [V(H2O)6]3+ 三条自旋允许跃迁示意" loading="lazy"><figcaption>d2 构型 Tanabe–Sugano 图及 [V(H2O)6]3+ 三条自旋允许跃迁示意</figcaption></figure>
+<figure class="lesson-figure"><img src="assets/lecture-11/ts-band-widths.webp" alt="Tanabe–Sugano 图斜率与谱带半峰宽的关系：不平行跃迁（3T1→3T2, 3A2）呈宽带，平行跃迁（3T1→1T2）呈尖锐窄峰" loading="lazy"><figcaption>Tanabe–Sugano 图斜率与谱带半峰宽的关系：不平行跃迁（3T1→3T2, 3A2）呈宽带，平行跃迁（3T1→1T2）呈尖锐窄峰</figcaption></figure>
+<figure class="lesson-figure"><img src="assets/lecture-11/ts-d4-d5-diagrams.webp" alt="d4 与 d5 八面体 Tanabe–Sugano 图（竖直分界线标示高自旋—低自旋基态切换）" loading="lazy"><figcaption>d4 与 d5 八面体 Tanabe–Sugano 图（竖直分界线标示高自旋—低自旋基态切换）</figcaption></figure>
+<figure class="lesson-figure"><img src="assets/lecture-11/ts-d6-d7-diagrams.webp" alt="d6 与 d7 八面体 Tanabe–Sugano 图" loading="lazy"><figcaption>d6 与 d7 八面体 Tanabe–Sugano 图</figcaption></figure>
+</div>
+<p><strong>核心定量解谱范例：测定 [V(H<sub>2</sub>O)<sub>6</sub>]<sup>3+</sup>（d<sup>2</sup>）的 Δ<sub>O</sub> 与 <i>B</i></strong></p>
+<p>溶液实测 [V(H<sub>2</sub>O)<sub>6</sub>]<sup>3+</sup> 在可见区给出两条自旋允许吸收带：ν<sub>1</sub> = 17,800 cm<sup>−1</sup>（<sup>3</sup>T<sub>1g</sub> → <sup>3</sup>T<sub>2g</sub>）与 ν<sub>2</sub> = 25,700 cm<sup>−1</sup>（<sup>3</sup>T<sub>1g</sub> → <sup>3</sup>T<sub>1g</sub>(P)），第三条高能带 ν<sub>3</sub>（→ <sup>3</sup>A<sub>2g</sub>）被荷移带掩盖仅固态可见。计算能量比 <strong>ν<sub>2</sub> / ν<sub>1</sub> = 25,700 / 17,800 = 1.44</strong>（消去未知参数 <i>B</i>！）。在 d<sup>2</sup> Tanabe–Sugano 图上试差或作 ν<sub>2</sub>/ν<sub>1</sub> 对 Δ<sub>O</sub>/<i>B</i> 曲线：当 Δ<sub>O</sub>/<i>B</i> = 20 时 ν<sub>2</sub>/ν<sub>1</sub> ≈ 1.78；当 Δ<sub>O</sub>/<i>B</i> = 30 时 ≈ 1.46；精准匹配 1.44 对应 <strong>Δ<sub>O</sub> / <i>B</i> = 31</strong>。在该横坐标读出纵轴：ν<sub>1</sub> 对应 <i>E</i>/<i>B</i> ≈ 29，ν<sub>2</sub> 对应 <i>E</i>/<i>B</i> ≈ 42 → 算得 <strong><i>B</i> = 17,800 / 29 ≈ 610 cm<sup>−1</sup></strong>（显著低于自由 V<sup>3+</sup> 的 860 cm<sup>−1</sup>，体现配位共价性导致的电子云膨胀效应 nephelauxetic effect），最终求得 <strong>Δ<sub>O</sub> = 31 × 610 ≈ 19,000 cm<sup>−1</sup></strong>！</p>
+<p><strong>谱带宽度物理读图律</strong>：分子振动使键长实时脉动，从而令 Δ<sub>O</sub> 在平衡值附近左右抖动。若激发态能级线与基态横轴<strong>斜率差越大（越不平行）</strong>，微小 Δ<sub>O</sub> 抖动就会引起巨大的跃迁能量展宽，表现为<strong>宽吸收带</strong>（如 <sup>3</sup>T<sub>1g</sub> → <sup>3</sup>A<sub>2g</sub> 最宽，<sup>3</sup>T<sub>1g</sub> → <sup>3</sup>T<sub>2g</sub> 次之）；反之，若激发态与基态<strong>几乎平行</strong>（源自同一强场构型、电子排布未跨越 t<sub>2g</sub>/e<sub>g</sub>，如 <sup>3</sup>T<sub>1g</sub> → <sup>1</sup>T<sub>2g</sub> 或红宝石 Cr<sup>3+</sup> 的 <sup>4</sup>A<sub>2g</sub> → <sup>2</sup>E<sub>g</sub> 发射），则给出<strong>极尖锐的窄峰</strong>！</p>
+</section>
+
+<section id="charge-transfer">
+<p class="section-kicker">11.5 · CHARGE TRANSFER &amp; MIXED-VALENCE COMPLEXES</p>
+<h2>荷移跃迁（LMCT / MLCT）、配体内跃迁与混合价态配合物</h2>
+<p>为什么 d<sup>0</sup> 构型（完全没有 d 电子！）的 MnO<sub>4</sub><sup>−</sup> 却呈现极其浓烈的深紫色（ε ≈ 2,000–50,000），CrO<sub>4</sub><sup>2−</sup> 呈现鲜艳柠檬黄？答案是<strong>对称性完全允许的电荷转移跃迁（Charge-Transfer Transitions）</strong>：</p>
+<ul>
+<li><strong>配体到金属荷移（LMCT：L–M → L<sup>+</sup>–M<sup>−</sup>）</strong>：相当于光诱导“配体氧化、金属还原”。当<strong>金属处于高氧化态（低能量空 d 轨道、强氧化性）</strong>且<strong>配体富含高能孤对电子（强还原性/低电负性，如 O<sup>2−</sup>, S<sup>2−</sup>, Se<sup>2−</sup>, I<sup>−</sup>）</strong>时，LMCT 能量降至可见区。两大周期趋势一目了然：① 同周期/同族金属氧化性越强，LMCT 能量越低（吸收红移、颜色越深）：<strong>Mn<sup>VII</sup>O<sub>4</sub><sup>−</sup>（19,000 cm<sup>−1</sup>，紫）&lt; Cr<sup>VI</sup>O<sub>4</sub><sup>2−</sup>（26,000 cm<sup>−1</sup>，黄）&lt; V<sup>V</sup>O<sub>4</sub><sup>3−</sup>（36,000 cm<sup>−1</sup>，无色）</strong>；且 3d &lt; 4d &lt; 5d（MnO<sub>4</sub><sup>−</sup> &lt; TcO<sub>4</sub><sup>−</sup> &lt; ReO<sub>4</sub><sup>−</sup>）；② 同一金属下配体越易被氧化（轨道能级越高），LMCT 能量越低：<strong>WSe<sub>4</sub><sup>2−</sup> &lt; WS<sub>4</sub><sup>2−</sup> &lt; WO<sub>4</sub><sup>2−</sup></strong>。</li>
+<li><strong>金属到配体荷移（MLCT：L–M → L<sup>−</sup>–M<sup>+</sup>）</strong>：相当于光诱导“金属氧化、配体还原”。当<strong>金属处于低氧化态（高能满 d 轨道、易失电子）</strong>且<strong>配体带有低能空 π* 轨道（如 CO, CN<sup>−</sup>, 2,2′-联吡啶 bipy, 桥联 bpm/2,3-dpp）</strong>时显著发生。等电子 d<sup>6</sup> 羰基配合物中，随着金属负电荷减少、d 轨道能级下降，MLCT 能量蓝移攀升：<strong>[V(CO)<sub>6</sub>]<sup>−</sup> (28,000) &lt; [Cr(CO)<sub>6</sub>] (35,000) &lt; [Mn(CO)<sub>6</sub>]<sup>+</sup> (45,000 cm<sup>−1</sup>)</strong>。在经典光敏剂 <strong>[Ru<sup>II</sup>(bpy)<sub>3</sub>]<sup>2+</sup></strong>（橙红）及其双核桥联配合物 [Ru(bpy)<sub>2</sub>(bpm)Ru(bpy)<sub>2</sub>]<sup>4+</sup> 中，桥联配体同时连上两个带正电的 Ru<sup>II</sup> 中心变得更加缺电子、π* 能级大幅拉低，使 MLCT 吸收从 480 nm 显著<strong>红移（bathochromic shift）至 606 nm</strong>！</li>
+</ul>
+<div class="figure-grid">
+<figure class="lesson-figure"><img src="assets/lecture-11/lmct-mno4-mo.webp" alt="MnO4−（d0）的 LMCT 分子轨道图：O2−(pπ) 孤对电子跃迁至低能 Mn(VII) 空 3d(e) 轨道" loading="lazy"><figcaption>MnO4−（d0）的 LMCT 分子轨道图：O2−(pπ) 孤对电子跃迁至低能 Mn(VII) 空 3d(e) 轨道</figcaption></figure>
+<figure class="lesson-figure"><img src="assets/lecture-11/lmct-trends-table.webp" alt="四氧合高价金属酸根 LMCT 能量趋势：随金属氧化性增强及配体还原性增强而红移" loading="lazy"><figcaption>四氧合高价金属酸根 LMCT 能量趋势：随金属氧化性增强及配体还原性增强而红移</figcaption></figure>
+<figure class="lesson-figure"><img src="assets/lecture-11/mlct-cr-co6.webp" alt="等电子 d6 羰基配合物 [V(CO)6]− / [Cr(CO)6] / [Mn(CO)6]+ 的 MLCT 能量递增趋势" loading="lazy"><figcaption>等电子 d6 羰基配合物 [V(CO)6]− / [Cr(CO)6] / [Mn(CO)6]+ 的 MLCT 能量递增趋势</figcaption></figure>
+<figure class="lesson-figure"><img src="assets/lecture-11/optical-transitions-map.webp" alt="八面体过渡金属配合物全部光学跃迁通道总览：d–d、LMCT、MLCT 与配体内 IL" loading="lazy"><figcaption>八面体过渡金属配合物全部光学跃迁通道总览：d–d、LMCT、MLCT 与配体内 IL</figcaption></figure>
+</div>
+<p><strong>混合价态配合物（Mixed-Valence Complexes，Robin–Day 三类划分）</strong>：含同一金属两种不同氧化态的化合物按电子离域程度分为三类——<strong>Class I（完全定域）</strong>如红丹 Pb<sub>3</sub>O<sub>4</sub>（Pb<sup>II</sup> 与 Pb<sup>IV</sup> 互不沟通）；<strong>Class II（中等耦合、可发生价间荷移 IVCT）</strong>如经典 <strong>Creutz–Taube 离子</strong> [(NH<sub>3</sub>)<sub>5</sub>Ru<sup>II</sup>(pyz)Ru<sup>III</sup>(NH<sub>3</sub>)<sub>5</sub>]<sup>5+</sup> 与深蓝颜料<strong>普鲁士蓝</strong> Fe<sup>III</sup><sub>4</sub>[Fe<sup>II</sup>(CN)<sub>6</sub>]<sub>3</sub>·xH<sub>2</sub>O（Fe<sup>II</sup> → Fe<sup>III</sup> 价间跃迁吸收红光呈极深蓝）；<strong>Class III（完全离域）</strong>如 Ag<sub>2</sub>F（金属键合层状青铜色良导体）。</p>
+</section>
+
+<section id="photophysics">
+<p class="section-kicker">11.6 · LUMINESCENCE, STERN–VOLMER &amp; LANTHANIDES</p>
+<h2>激发态失活、Jablonski 图、Stern–Volmer 猝灭与镧系天线效应</h2>
+<p>配合物吸收光子跃迁至激发态后，通过辐射与非辐射两条竞争途径返回基态，全貌浓缩在 <strong>Jablonski 能级图</strong>中：</p>
+<ul>
+<li><strong>辐射跃迁</strong>：同自旋多重度间发光（S<sub>1</sub> → S<sub>0</sub>，速率常数 <i>k</i><sub>f</sub>）为<strong>荧光（fluorescence，自旋允许、纳秒级极快）</strong>；不同自旋多重度间发光（T<sub>1</sub> → S<sub>0</sub>，速率常数 <i>k</i><sub>p</sub>）为<strong>磷光（phosphorescence，自旋禁阻、微秒至毫秒级长寿命，波长长于吸收与荧光）</strong>。</li>
+<li><strong>非辐射弛豫</strong>：振动弛豫（快速落至激发态最低振动能级 ν<sub>0</sub>）、同多重度内转换（internal conversion, <i>k</i><sub>ic</sub>）与跨多重度系间窜越（intersystem crossing, <i>k</i><sub>isc</sub>，重金属自旋—轨道耦合强烈加速 ISC）。</li>
+</ul>
+<p>无猝灭剂时激发态自然寿命 <strong>τ<sub>0</sub> = 1 / (<i>k</i><sub>r</sub> + <i>k</i><sub>nr</sub> + <i>k</i><sub>u</sub>)</strong>。加入双分子猝灭剂 Q（猝灭速率常数 <i>k</i><sub>q</sub>）后，τ = 1 / (<i>k</i><sub>r</sub> + <i>k</i><sub>nr</sub> + <i>k</i><sub>u</sub> + <i>k</i><sub>q</sub>[Q])，由此导出经典的 <strong>Stern–Volmer 方程</strong>：</p>
+<div class="formula-box">
+<p><strong>动态猝灭：</strong> &nbsp; τ<sub>0</sub> / τ = Φ<sub>0</sub> / Φ = <i>F</i><sub>0</sub> / <i>F</i> = 1 + <i>k</i><sub>q</sub> τ<sub>0</sub> [Q] = 1 + <i>K</i><sub>D</sub> [Q]</p>
+<p><strong>动态 + 静态联合猝灭：</strong> &nbsp; <i>F</i><sub>0</sub> / <i>F</i> = (1 + <i>K</i><sub>S</sub> [Q])(1 + <i>K</i><sub>D</sub> [Q]) = 1 + (<i>K</i><sub>D</sub> + <i>K</i><sub>S</sub>)[Q] + <i>K</i><sub>D</sub><i>K</i><sub>S</sub> [Q]<sup>2</sup></p>
+<p class="formula-note">纯动态（碰撞）猝灭下 <i>F</i><sub>0</sub>/<i>F</i> 与 τ<sub>0</sub>/τ 对 [Q] 均为同斜率直线且随升温加速扩散；若基态先与 Q 形成不发光复合物（静态猝灭 <i>K</i><sub>S</sub>），则 <i>F</i><sub>0</sub>/<i>F</i> 出现特征<strong>向上弯曲</strong>，而寿命比 τ<sub>0</sub>/τ 不受静态猝灭影响，借此一举区分两种机理！</p>
+</div>
+<div class="figure-grid">
+<figure class="lesson-figure"><img src="assets/lecture-11/jablonski-diagram.webp" alt="Jablonski 光物理过程图：吸收、振动弛豫、内转换、系间窜越、荧光与磷光" loading="lazy"><figcaption>Jablonski 光物理过程图：吸收、振动弛豫、内转换、系间窜越、荧光与磷光</figcaption></figure>
+<figure class="lesson-figure"><img src="assets/lecture-11/stern-volmer-combined.webp" alt="动态与静态联合猝灭导致的 Stern–Volmer 曲线向上弯曲解析" loading="lazy"><figcaption>动态与静态联合猝灭导致的 Stern–Volmer 曲线向上弯曲解析</figcaption></figure>
+<figure class="lesson-figure"><img src="assets/lecture-11/vibronic-stokes-shift.webp" alt="振电精细结构、吸收—发射镜像关系、Stokes 位移与 Huang–Rhys 因子" loading="lazy"><figcaption>振电精细结构、吸收—发射镜像关系、Stokes 位移与 Huang–Rhys 因子</figcaption></figure>
+<figure class="lesson-figure"><img src="assets/lecture-11/lanthanide-antenna-effect.webp" alt="镧系离子（Eu3+, Tb3+）因 f–f 跃迁 Laporte 禁阻需借助有机配体“天线效应”敏化发光" loading="lazy"><figcaption>镧系离子（Eu3+, Tb3+）因 f–f 跃迁 Laporte 禁阻需借助有机配体“天线效应”敏化发光</figcaption></figure>
+</div>
+<p><strong>振电精细结构、Stokes 位移与黄昆—里斯因子（Huang–Rhys Factor）</strong>：室温下吸收总起于基态最低振动能级 (S<sub>0</sub>, ν<sub>0</sub>) → (S<sub>1</sub>, ν<sub>n</sub>)（峰间距反映激发态振动频率），而发射起于弛豫后的 (S<sub>1</sub>, ν<sub>0</sub>) → (S<sub>0</sub>, ν<sub>n</sub>)（峰间距反映基态振动频率，可与红外光谱直接印证！），因而吸收谱与发射谱常呈优美的<strong>镜像对称</strong>，两者的 0–0 交叉点标定激发态零点能 <i>E</i><sub>0–0</sub>，峰顶之差为 <strong>Stokes 位移</strong>；黄昆—里斯因子（近似由 <i>A</i><sub>0–1</sub>/<i>A</i><sub>0–0</sub> 或 <i>I</i><sub>0–1</sub>/<i>I</i><sub>0–0</sub> 衡量）定量表征激发态平衡核间距相对基态的几何畸变程度。</p>
+<p><strong>镧系发光与天线效应（Antenna Effect）</strong>：Eu<sup>3+</sup>（4f<sup>6</sup>，基态 <sup>7</sup>F<sub>0</sub>，特征红光 <sup>5</sup>D<sub>0</sub> → <sup>7</sup>F<sub>J</sub>）与 Tb<sup>3+</sup>（4f<sup>8</sup>，基态 <sup>7</sup>F<sub>6</sub>，特征绿光 <sup>5</sup>D<sub>4</sub> → <sup>7</sup>F<sub>J</sub>）的 4f 轨道被外层 5s<sup>2</sup>5p<sup>6</sup> 严密屏蔽，因而发光呈现极窄锐的线状峰与毫秒级超长磷光寿命。但因 f–f 跃迁严格 Laporte 禁阻（ε &lt; 1），直接光激发效率极低；通过将强吸光有机发色团作为配体配位到 Ln<sup>3+</sup> 旁，先由有机配体高效吸光经 ISC 到达三线态，再将能量高效传递给 Ln<sup>3+</sup> 激发态实现超亮发光——这就是著名的<strong>天线效应</strong>。</p>
+</section>
+
+<section id="spectra-lab">
+<p class="section-kicker">11.7 · INTERACTIVE LAB</p>
+<h2>互动实验台：d<sup>2</sup> Tanabe–Sugano 解谱计算器 &amp; Stern–Volmer 猝灭曲线</h2>
+<div class="cft-lab">
+  <div class="cft-grid">
+    <div class="cft-panel">
+      <h3 style="margin-top:0;">① 八面体 d<sup>2</sup> Tanabe–Sugano 精确求解</h3>
+      <label style="display:block;margin:8px 0;font-size:13.5px;"><strong>Δ<sub>O</sub> / <i>B</i> = <span id="in11-db-v">31.0</span></strong><input id="in11-db" type="range" min="10" max="45" step="0.5" value="31" style="width:100%;"></label>
+      <label style="display:block;margin:8px 0;font-size:13.5px;"><strong>Racah 参数 <i>B</i> = <span id="in11-b-v">610</span> cm<sup>−1</sup></strong><input id="in11-b" type="range" min="450" max="900" step="10" value="610" style="width:100%;"></label>
+      <div id="in11-ts-out" class="cft-metrics"></div>
+    </div>
+    <div class="cft-panel">
+      <h3 style="margin-top:0;">② 动态 vs 联合 Stern–Volmer 曲线</h3>
+      <label style="display:block;margin:6px 0;font-size:13px;"><strong>动态常数 <i>K</i><sub>D</sub> = <i>k</i><sub>q</sub>τ<sub>0</sub> = <span id="in11-kd-v">40</span> M<sup>−1</sup></strong><input id="in11-kd" type="range" min="10" max="100" step="5" value="40" style="width:100%;"></label>
+      <label style="display:block;margin:6px 0;font-size:13px;"><strong>静态结合常数 <i>K</i><sub>S</sub> = <span id="in11-ks-v">25</span> M<sup>−1</sup></strong><input id="in11-ks" type="range" min="0" max="80" step="5" value="25" style="width:100%;"></label>
+      <svg id="in11-sv-svg" viewBox="0 0 600 225" style="width:100%;height:auto;background:rgba(2,6,23,.5);border-radius:8px;"></svg>
+      <div id="in11-sv-out" class="cft-metrics"></div>
+    </div>
+  </div>
+</div>
+<script>
+(function(){
+  const dbEl=document.getElementById('in11-db'), bEl=document.getElementById('in11-b'),
+        outTS=document.getElementById('in11-ts-out');
+  const kdEl=document.getElementById('in11-kd'), ksEl=document.getElementById('in11-ks'),
+        svSvg=document.getElementById('in11-sv-svg'), svOut=document.getElementById('in11-sv-out');
+  function colorFromNm(nm){
+    if(nm<380) return ['紫外区 (UV)', '无色（吸收在紫外）'];
+    if(nm<435) return ['紫光', '黄绿色'];
+    if(nm<480) return ['蓝光', '黄色'];
+    if(nm<490) return ['绿蓝光', '橙色'];
+    if(nm<500) return ['蓝绿光', '红色'];
+    if(nm<560) return ['绿光', '紫红色'];
+    if(nm<580) return ['黄绿光', '紫色'];
+    if(nm<595) return ['黄光', '蓝色'];
+    if(nm<605) return ['橙光', '绿蓝色'];
+    if(nm<750) return ['红光', '蓝绿色'];
+    return ['近红外区 (NIR)', '无色/浅色'];
+  }
+  function renderTS(){
+    const db=parseFloat(dbEl.value), B=parseFloat(bEl.value);
+    document.getElementById('in11-db-v').textContent=db.toFixed(1);
+    document.getElementById('in11-b-v').textContent=B.toFixed(0);
+    // Exact analytical eigenvalues for d2 Oh 3T1g(F) -> 3T2g(F), 3T1g(P), 3A2g(F)
+    // E(3T1g) roots of: E^2 - (15B + 6Dq)E + ... in units of B with Dq/B = db/10:
+    const x = db; // Delta_o / B
+    const root = Math.sqrt(Math.pow(15 - 0.6*x, 2) + 4*0.6*x*15 - 4*(0)); // Wait exact d2 secular eq:
+    // Secular det for 3T1g(F) & 3T1g(P): [[-0.6x, 0.4x?]] Better exact standard energies (in B):
+    // Ground 3T1g(F): E0 = 0.5*(15 - 0.6x - sqrt(225 + 18x + x^2))  (Wait: let's verify at x=0: E0=0, E(3P)=15; at x->inf: (-0.8x, +0.2x))
+    // Standard Tanabe-Sugano d2 secular matrix:
+    // Basis |3T1g(F)> (E=-0.6x), |3T1g(P)> (E=15), off-diag = 0.4x -> wait check trace = 15 - 0.6x, det = -9x - 0.16x^2?
+    // Check x->inf: eigenvalues of [[-0.6x, 0.4x],[0.4x, 0]] are (-0.8x, +0.2x)!! Trace=-0.6x, Det=-0.16x^2 => roots (-0.8x, +0.2x)! EXACT!
+    const disc = Math.sqrt(Math.pow(15 + 0.6*x, 2) + 0.64*x*x);
+    const eG = 0.5*(15 - 0.6*x - disc); // 3T1g(F)
+    const eP = 0.5*(15 - 0.6*x + disc); // 3T1g(P)
+    const eT2 = 0.2*x; // 3T2g(F)
+    const eA2 = 1.2*x; // 3A2g(F)
+    const v1B = eT2 - eG, v2B = eP - eG, v3B = eA2 - eG;
+    const v1 = v1B * B, v2 = v2B * B, v3 = v3B * B;
+    const deltaO = x * B;
+    const nm1 = 1e7 / v1, nm2 = 1e7 / v2;
+    const [abs1, comp1] = colorFromNm(nm1);
+    const [abs2, comp2] = colorFromNm(nm2);
+    outTS.innerHTML =
+      `<p><strong>八面体分裂能 Δ<sub>O</sub> = (Δ<sub>O</sub>/<i>B</i>)·<i>B</i> = ${deltaO.toFixed(0)} cm<sup>−1</sup></strong>（${(deltaO*0.01196).toFixed(1)} kJ·mol<sup>−1</sup>）</p>`+
+      `<p>ν₁ (<sup>3</sup>T<sub>1g</sub>→<sup>3</sup>T<sub>2g</sub>)：<i>E</i>/<i>B</i> = <strong>${v1B.toFixed(2)}</strong> ⇒ <strong>${v1.toFixed(0)} cm<sup>−1</sup></strong>（${nm1.toFixed(0)} nm，吸收${abs1} → 互补色${comp1}）</p>`+
+      `<p>ν₂ (<sup>3</sup>T<sub>1g</sub>→<sup>3</sup>T<sub>1g</sub>(P))：<i>E</i>/<i>B</i> = <strong>${v2B.toFixed(2)}</strong> ⇒ <strong>${v2.toFixed(0)} cm<sup>−1</sup></strong>（${nm2.toFixed(0)} nm，吸收${abs2} → 互补色${comp2}）</p>`+
+      `<p>ν₃ (<sup>3</sup>T<sub>1g</sub>→<sup>3</sup>A<sub>2g</sub>)：<i>E</i>/<i>B</i> = <strong>${v3B.toFixed(2)}</strong> ⇒ <strong>${v3.toFixed(0)} cm<sup>−1</sup></strong> &nbsp;|&nbsp; 比值 <strong>ν₂ / ν₁ = ${(v2B/v1B).toFixed(3)}</strong>（提示：调至 Δ<sub>O</sub>/<i>B</i> = 31, <i>B</i> = 610 cm<sup>−1</sup> 即精准复现 [V(H₂O)₆]³⁺ 的 17,800 与 25,700 cm<sup>−1</sup>！）</p>`;
+  }
+  function renderSV(){
+    const kd=parseFloat(kdEl.value), ks=parseFloat(ksEl.value);
+    document.getElementById('in11-kd-v').textContent=kd.toFixed(0);
+    document.getElementById('in11-ks-v').textContent=ks.toFixed(0);
+    const qMax=0.05; // mol/L
+    const yMax=Math.max(4, (1+kd*qMax)*(1+ks*qMax)*1.08);
+    const toX=q=>50+(q/qMax)*510, toY=y=>190-((y-1)/(yMax-1))*165;
+    let out='<line x1="50" y1="190" x2="570" y2="190" stroke="#94a3b8" stroke-width="1.5"/><line x1="50" y1="20" x2="50" y2="190" stroke="#94a3b8" stroke-width="1.5"/>';
+    out+='<text x="310" y="214" text-anchor="middle" fill="#cbd5e1" font-size="11">猝灭剂浓度 [Q] (mol·L⁻¹)</text>';
+    out+='<text x="20" y="105" text-anchor="middle" fill="#cbd5e1" font-size="11" transform="rotate(-90 20 105)">F₀/F 或 τ₀/τ</text>';
+    const ptsDyn=[], ptsComb=[];
+    for(let i=0;i<=50;i++){
+      const q=qMax*i/50;
+      const yD=1+kd*q;
+      const yC=(1+kd*q)*(1+ks*q);
+      ptsDyn.push(`${toX(q).toFixed(1)},${toY(yD).toFixed(1)}`);
+      ptsComb.push(`${toX(q).toFixed(1)},${toY(yC).toFixed(1)}`);
+    }
+    out+=`<polyline fill="none" stroke="#38bdf8" stroke-width="2.2" stroke-dasharray="5 3" points="${ptsDyn.join(' ')}"/>`;
+    out+=`<polyline fill="none" stroke="#fbbf24" stroke-width="2.6" points="${ptsComb.join(' ')}"/>`;
+    out+='<text x="390" y="42" fill="#fbbf24" font-size="12">黄实线：F₀/F（动态+静态联合）</text>';
+    out+='<text x="390" y="60" fill="#38bdf8" font-size="12">蓝虚线：τ₀/τ（仅反映动态猝灭）</text>';
+    svSvg.innerHTML=out;
+    const mode = ks===0 ? '纯动态猝灭（线性直线，<i>F</i>₀/<i>F</i> 与 τ₀/τ 完全重合）' : '动态 + 静态联合猝灭（<i>F</i>₀/<i>F</i> 出现特征<strong>向上弯曲</strong>，而寿命比 τ₀/τ 仍保持线性！）';
+    svOut.innerHTML=`<strong>诊断结论：</strong>${mode}；在 [Q] = 0.05 M 时，<i>τ</i>₀/<i>τ</i> = ${(1+kd*qMax).toFixed(2)}，<i>F</i>₀/<i>F</i> = ${((1+kd*qMax)*(1+ks*qMax)).toFixed(2)}。`;
+  }
+  [dbEl,bEl].forEach(e=>e.addEventListener('input',renderTS));
+  [kdEl,ksEl].forEach(e=>e.addEventListener('input',renderSV));
+  renderTS(); renderSV();
+})();
+</script>
+</section>
+
+<section id="summary-11">
+<p class="section-kicker">11.8 · MASTER SUMMARY</p>
+<h2>第 11 课电子光谱与光物理规律总表</h2>
+<div class="table-wrap">
+<table>
+<thead><tr><th>模块</th><th>核心判据与方程</th><th>典型数量级 / 实例</th><th>高频易错点</th></tr></thead>
+<tbody>
+<tr><td><strong>微态与光谱项</strong></td><td><i>C</i>(<i>i</i>,<i>j</i>) 微态；洪特规则：最大 2<i>S</i>+1 → 最大 <i>L</i> → <i>J</i>（&lt;半满取小，&gt;半满取大）</td><td>p<sup>2</sup>: <sup>3</sup>P<sub>0</sub>；d<sup>2</sup>: <sup>3</sup>F；Eu<sup>3+</sup>(4f<sup>6</sup>): <sup>7</sup>F<sub>0</sub>；Tb<sup>3+</sup>(4f<sup>8</sup>): <sup>7</sup>F<sub>6</sub></td><td>高自旋 d<sup>6</sup> 基态 <sup>5</sup>D，低自旋 d<sup>6</sup> 基态 <sup>1</sup>I</td></tr>
+<tr><td><strong>选择定则与 ε</strong></td><td>自旋 Δ<i>S</i> = 0；Laporte g ↔ u（Δ<i>l</i> = ±1）</td><td>自旋禁阻 &lt;1；八面体 d–d 1–100；四面体 d–d ~250；CT 10<sup>3</sup>–5×10<sup>4</sup></td><td>[Mn(H<sub>2</sub>O)<sub>6</sub>]<sup>2+</sup> 双禁阻极浅色；<i>T</i><sub>d</sub> 无反演中心颜色更深</td></tr>
+<tr><td><strong>Tanabe–Sugano</strong></td><td>横轴 Δ<sub>O</sub>/<i>B</i>，纵轴 <i>E</i>/<i>B</i>；用 ν<sub>2</sub>/ν<sub>1</sub> 消去 <i>B</i> 求 Δ<sub>O</sub>/<i>B</i></td><td>[V(H<sub>2</sub>O)<sub>6</sub>]<sup>3+</sup>: ν<sub>2</sub>/ν<sub>1</sub>=1.44 → Δ<sub>O</sub>/<i>B</i>=31, <i>B</i>=610, Δ<sub>O</sub>=19000 cm<sup>−1</sup></td><td>d<sup>4</sup>–d<sup>7</sup> 竖线为自旋转换线；能级平行 → 尖锐窄峰</td></tr>
+<tr><td><strong>荷移与混合价</strong></td><td>LMCT（高价金属+易氧化配体）；MLCT（低价金属+π*受体）</td><td>MnO<sub>4</sub><sup>−</sup> &lt; CrO<sub>4</sub><sup>2−</sup> &lt; VO<sub>4</sub><sup>3−</sup>；[V(CO)<sub>6</sub>]<sup>−</sup> &lt; [Cr(CO)<sub>6</sub>] &lt; [Mn(CO)<sub>6</sub>]<sup>+</sup></td><td>Class I 定域(Pb<sub>3</sub>O<sub>4</sub>)、Class II 价间(普鲁士蓝)、Class III 离域(Ag<sub>2</sub>F)</td></tr>
+<tr><td><strong>发光与猝灭</strong></td><td><i>F</i><sub>0</sub>/<i>F</i> = 1+<i>K</i><sub>D</sub>[Q]（动态）；联合猝灭向上弯曲；Ln<sup>3+</sup> 天线敏化</td><td>荧光 S<sub>1</sub>→S<sub>0</sub> 快；磷光 T<sub>1</sub>→S<sub>0</sub> 慢且波长更长</td><td>静态猝灭只降强度 <i>F</i> 不改寿命 τ，故 τ<sub>0</sub>/τ 保持线性</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<footer class="lesson-footer"><a href="lesson-10.html">← 上一课：配位化学（二）</a><a href="index.html">返回课程目录 →</a></footer>
+<section id="chapter-quiz"><h2>章节测验</h2><p><a href="https://quiz.chemistryatlas.xyz/index.html?quiz=INORG-L11">进入第 11 课测验（INORG-L11：15 题，含逐题解析）→</a></p></section>
+
+</article>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

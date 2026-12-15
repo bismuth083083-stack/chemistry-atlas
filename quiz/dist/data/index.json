@@ -3542,6 +3542,37 @@
       ],
       "path": "org-l28.json",
       "mode": "fixed"
+    },
+    {
+      "id": "INORG-L11",
+      "title": "配位化学（三）：电子光谱与光物理",
+      "description": "对应无机第11课的15题练习：微态与自由离子光谱项、自旋/Laporte选择定则、Tanabe–Sugano解谱、LMCT/MLCT荷移、混合价态、Stern–Volmer猝灭与天线效应。",
+      "subject": "inorganic",
+      "type": "lesson",
+      "lessonNumber": 11,
+      "topicNumber": null,
+      "examNumber": null,
+      "chapter": "Lecture 11 · Electronic Spectra & Photophysics",
+      "lesson": "配位化学（三）：电子光谱与光物理",
+      "questionCount": 15,
+      "difficulty": "intermediate",
+      "tags": [
+        "电子光谱",
+        "Tanabe-Sugano",
+        "荷移跃迁",
+        "Stern-Volmer",
+        "天线效应"
+      ],
+      "knowledgePoints": [
+        "配位化学电子光谱与光物理"
+      ],
+      "createdAt": "2026-12-15",
+      "updatedAt": "2026-12-15",
+      "relatedNotes": [
+        "/inorganic/dist/lesson-11.html"
+      ],
+      "path": "inorg-l11.json",
+      "mode": "fixed"
     }
   ]
 }

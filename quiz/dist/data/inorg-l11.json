@@ -1,0 +1,444 @@
+{
+  "id": "INORG-L11",
+  "title": "配位化学（三）：电子光谱与光物理",
+  "description": "对应无机第11课的15题练习：微态与自由离子光谱项、自旋/Laporte选择定则、Tanabe–Sugano解谱、LMCT/MLCT荷移、混合价态、Stern–Volmer猝灭与天线效应。",
+  "subject": "inorganic",
+  "chapter": "Lecture 11 · 配位化学（三）：电子光谱与光物理",
+  "version": "1.0.0",
+  "totalPoints": 19,
+  "selection": {
+    "mode": "fixed"
+  },
+  "sources": [
+    {
+      "title": "配位化学（三） · Chemistry Atlas 笔记",
+      "url": "https://inorganic.chemistryatlas.xyz/lesson-11.html",
+      "role": "章节知识体系"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "type": "single-choice",
+      "question": "对于同一配体体系，下列八面体过渡金属配合物按分裂能 Δ_O 由小到大排序正确的是：",
+      "points": 1,
+      "explanation": "同族自上而下（3d → 4d → 5d），d 轨道更弥散、与配体轨道重叠积分显著增大，每下一周期 Δ_O 约增 30–50%（23,000 → 34,000 → 41,000 cm⁻¹）。",
+      "difficulty": "easy",
+      "tags": [
+        "配位电子光谱"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "[Ir(NH₃)₆]³⁺ < [Rh(NH₃)₆]³⁺ < [Co(NH₃)₆]³⁺"
+        },
+        {
+          "id": "B",
+          "text": "[Co(NH₃)₆]³⁺ < [Rh(NH₃)₆]³⁺ < [Ir(NH₃)₆]³⁺"
+        },
+        {
+          "id": "C",
+          "text": "[Rh(NH₃)₆]³⁺ < [Co(NH₃)₆]³⁺ < [Ir(NH₃)₆]³⁺"
+        },
+        {
+          "id": "D",
+          "text": "三者 Δ_O 完全相同"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q002",
+      "type": "single-choice",
+      "question": "d² 自由离子构型共有多少个遵守泡利不相容原理的微态，且其基态自由离子光谱项为：",
+      "points": 1,
+      "explanation": "C(10,2) = 45 微态，分解为 ¹G, ³F, ¹D, ³P, ¹S；由洪特规则最大多重度（3）兼最大 L（F, L=3）锁定基态为 ³F。",
+      "difficulty": "easy",
+      "tags": [
+        "配位电子光谱"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "15 个微态，³P"
+        },
+        {
+          "id": "B",
+          "text": "45 个微态，³F"
+        },
+        {
+          "id": "C",
+          "text": "45 个微态，¹G"
+        },
+        {
+          "id": "D",
+          "text": "60 个微态，³D"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q003",
+      "type": "single-choice",
+      "question": "应用洪特第三规则（自旋—轨道耦合）判断稀土离子 Eu³⁺（4f⁶）与 Tb³⁺（4f⁸）的基态光谱支项分别是：",
+      "points": 1,
+      "explanation": "4f 亚层半充满为 7 电子：Eu³⁺(4f⁶) 小于半满故最低能量取 J_min = |L−S| = 0（⁷F₀）；Tb³⁺(4f⁸) 大于半满故取 J_max = L+S = 6（⁷F₆）。",
+      "difficulty": "medium",
+      "tags": [
+        "配位电子光谱"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Eu³⁺ 为 ⁷F₆，Tb³⁺ 为 ⁷F₀"
+        },
+        {
+          "id": "B",
+          "text": "Eu³⁺ 为 ⁷F₀（未满半充满取最小 J），Tb³⁺ 为 ⁷F₆（超过半充满取最大 J）"
+        },
+        {
+          "id": "C",
+          "text": "两者均为 ⁷F₃"
+        },
+        {
+          "id": "D",
+          "text": "两者均为 ¹S₀"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q004",
+      "type": "single-choice",
+      "question": "八面体高自旋 d⁵ 水合配合物 [Mn(H₂O)₆]²⁺ 水溶液呈现极淡粉红色、摩尔吸光系数 ε < 1 dm³·mol⁻¹·cm⁻¹，其核心原因是：",
+      "points": 1,
+      "explanation": "高自旋 d⁵ 每个 d 轨道单占且自旋平行，任何 d–d 激发必然伴随自旋翻转（自旋禁阻），同时八面体具反演中心又 Laporte 禁阻，双重禁阻导致极低 ε。",
+      "difficulty": "easy",
+      "tags": [
+        "配位电子光谱"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Mn²⁺ 没有 d 电子"
+        },
+        {
+          "id": "B",
+          "text": "所有 d–d 跃迁同时违反自旋选择定则（ΔS ≠ 0）与 Laporte 宇称选择定则（g ↔ g）"
+        },
+        {
+          "id": "C",
+          "text": "它只吸收红外光"
+        },
+        {
+          "id": "D",
+          "text": "H₂O 是强 π 受体"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q005",
+      "type": "single-choice",
+      "question": "四面体配合物 [CoCl₄]²⁻ 或 [NiCl₄]²⁻ 的 d–d 吸收强度（ε ≈ 250–600）通常比同金属八面体配合物高出一个数量级，主要归因于：",
+      "points": 1,
+      "explanation": "缺乏反演中心与 d–p 轨道混杂直接放松了 g↔u 宇称禁阻。",
+      "difficulty": "medium",
+      "tags": [
+        "配位电子光谱"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "四面体 Δ_tet 大于 Δ_O"
+        },
+        {
+          "id": "B",
+          "text": "四面体几何结构缺乏反演中心，且金属 d 轨道与 p 轨道发生混杂（掺入 u 宇称成分），显著放宽了 Laporte 选择定则"
+        },
+        {
+          "id": "C",
+          "text": "四面体只发生荧光不发生吸收"
+        },
+        {
+          "id": "D",
+          "text": "Cl⁻ 发生了强 MLCT"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q006",
+      "type": "single-choice",
+      "question": "在 [V(H₂O)₆]³⁺（d²）的 Tanabe–Sugano 解谱分析中，若测得溶液两条自旋允许吸收带为 17,800 cm⁻¹ 与 25,700 cm⁻¹，首先计算比值 ν₂/ν₁ = 1.44 的目的是：",
+      "points": 1,
+      "explanation": "由于纵轴 E/B 的比值 (E₂/B)/(E₁/B) = ν₂/ν₁ 不含 B，由此锁定 Δ_O/B = 31，再反求 B ≈ 610 cm⁻¹ 与 Δ_O ≈ 19,000 cm⁻¹。",
+      "difficulty": "medium",
+      "tags": [
+        "配位电子光谱"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "直接得到温度"
+        },
+        {
+          "id": "B",
+          "text": "消去未知的 Racah 参数 B，从而直接在 Tanabe–Sugano 图上唯一查出对应的横坐标 Δ_O / B"
+        },
+        {
+          "id": "C",
+          "text": "计算摩尔吸光系数 ε"
+        },
+        {
+          "id": "D",
+          "text": "判断是否为四面体"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q007",
+      "type": "single-choice",
+      "question": "在 Tanabe–Sugano 图中，若某激发态能级线与基态横轴**几乎平行**（如 ³T₁g → ¹T₂g 或红宝石 Cr³⁺ 的 ⁴A₂g → ²Eg），则该跃迁对应的光谱峰形特征是：",
+      "points": 1,
+      "explanation": "能级平行意味着跃迁能对 Δ_O 变化不敏感，因此振动展宽极小，呈现尖锐窄峰。",
+      "difficulty": "medium",
+      "tags": [
+        "配位电子光谱"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "极宽的平顶包络"
+        },
+        {
+          "id": "B",
+          "text": "非常尖锐狭窄的谱峰（因为键长振动引起的 Δ_O 脉动几乎不改变该跃迁能差）"
+        },
+        {
+          "id": "C",
+          "text": "完全分裂成 10 条宽带"
+        },
+        {
+          "id": "D",
+          "text": "只能在红外区出现"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q008",
+      "type": "single-choice",
+      "question": "下列四氧合高价金属酸根离子按 LMCT 跃迁能量由低到高（即吸收波长由长到短）排序正确的是：",
+      "points": 1,
+      "explanation": "金属氧化态越高、越容易被还原（空 d 轨道能量越低），O²⁻ → M 的 LMCT 所需能量越低，故 Mn(VII) < Cr(VI) < V(V)。",
+      "difficulty": "easy",
+      "tags": [
+        "配位电子光谱"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "VO₄³⁻ < CrO₄²⁻ < MnO₄⁻"
+        },
+        {
+          "id": "B",
+          "text": "MnO₄⁻（紫，19,000 cm⁻¹）< CrO₄²⁻（黄，26,000 cm⁻¹）< VO₄³⁻（无色，36,000 cm⁻¹）"
+        },
+        {
+          "id": "C",
+          "text": "CrO₄²⁻ < MnO₄⁻ < VO₄³⁻"
+        },
+        {
+          "id": "D",
+          "text": "三者 LMCT 能量相同"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q009",
+      "type": "single-choice",
+      "question": "对于等电子 d⁶ 羰基配合物 [V(CO)₆]⁻、[Cr(CO)₆] 与 [Mn(CO)₆]⁺，其金属到配体荷移跃迁（MLCT）能量由低到高的正确顺序是：",
+      "points": 1,
+      "explanation": "MLCT 是金属向 CO(π*) 供电子；V(−1) 负电荷最高、3d 轨道能级最高、最易被氧化，故 MLCT 能隙最小。",
+      "difficulty": "medium",
+      "tags": [
+        "配位电子光谱"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "[Mn(CO)₆]⁺ < [Cr(CO)₆] < [V(CO)₆]⁻"
+        },
+        {
+          "id": "B",
+          "text": "[V(CO)₆]⁻ (28,000) < [Cr(CO)₆] (35,000) < [Mn(CO)₆]⁺ (45,000 cm⁻¹)"
+        },
+        {
+          "id": "C",
+          "text": "[Cr(CO)₆] < [V(CO)₆]⁻ < [Mn(CO)₆]⁺"
+        },
+        {
+          "id": "D",
+          "text": "三者均只存在 LMCT"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q010",
+      "type": "single-choice",
+      "question": "将单核 [Ru(bpy)₂(bpm)]²⁺ 与第二个 Ru(bpy)₂ 单元桥联生成双核 [Ru(bpy)₂(bpm)Ru(bpy)₂]⁴⁺ 后，MLCT 吸收峰从 480 nm 显著红移至 606 nm，原因是：",
+      "points": 2,
+      "explanation": "双金属中心配位强吸电子拉低桥联配体 π* 轨道（LUMO 下降），导致 Ru(t₂g) → bpm(π*) 跃迁能量降低、波长红移。",
+      "difficulty": "hard",
+      "tags": [
+        "配位电子光谱"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "桥联配体 bpm 同时配位两个带正电的 Ru(II) 中心后变得更缺电子，使其空 π* 轨道能量大幅降低，缩小了 MLCT 能隙"
+        },
+        {
+          "id": "B",
+          "text": "Ru(II) 被氧化成了 Ru(VI)"
+        },
+        {
+          "id": "C",
+          "text": "变成了 f–f 跃迁"
+        },
+        {
+          "id": "D",
+          "text": "配体场分裂能 Δ_O 降为零"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "q011",
+      "type": "single-choice",
+      "question": "按照 Robin–Day 混合价态配合物分类，深蓝色的普鲁士蓝 Feᴵᴵᴵ₄[Feᴵᴵ(CN)₆]₃·xH₂O 与 Creutz–Taube 离子属于哪一类？",
+      "points": 1,
+      "explanation": "Class II 体系中电子存在适度离域耦合，吸收可见/近红外光即可发生强价间荷移跃迁（IVCT）。",
+      "difficulty": "easy",
+      "tags": [
+        "配位电子光谱"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Class I（完全定域，如 Pb₃O₄）"
+        },
+        {
+          "id": "B",
+          "text": "Class II（中等耦合，存在光诱导价间荷移跃迁 IVCT）"
+        },
+        {
+          "id": "C",
+          "text": "Class III（完全离域金属导体，如 Ag₂F）"
+        },
+        {
+          "id": "D",
+          "text": "不含混合价态"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q012",
+      "type": "single-choice",
+      "question": "实验测定某发光配合物加入猝灭剂 Q 后的 Stern–Volmer 曲线时，发现荧光强度比 F₀/F 随 [Q] 呈现明显的**向上弯曲**，而同步测得的激发态寿命比 τ₀/τ 却仍为一条严格直线，这证明体系发生了：",
+      "points": 2,
+      "explanation": "联合猝灭 F₀/F = (1+K_S[Q])(1+K_D[Q]) 含 [Q]² 二次项导致向上弯曲，而静态猝灭只减少可发光基态分子数，不改变自由激发态寿命 τ，故 τ₀/τ 维持线性。",
+      "difficulty": "hard",
+      "tags": [
+        "配位电子光谱"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "纯动态碰撞猝灭"
+        },
+        {
+          "id": "B",
+          "text": "纯静态猝灭"
+        },
+        {
+          "id": "C",
+          "text": "动态猝灭与静态猝灭同时存在（联合猝灭）"
+        },
+        {
+          "id": "D",
+          "text": "仪器故障"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "q013",
+      "type": "multiple-choice",
+      "question": "下列关于荧光（Fluorescence）与磷光（Phosphorescence）光物理特征的比较，正确的有：",
+      "points": 2,
+      "explanation": "磷光能量最低（E(T₁) < E(S₁)），发射波长最长（大于激发光与荧光波长）。",
+      "difficulty": "medium",
+      "tags": [
+        "配位电子光谱"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "荧光发生在相同自旋多重度之间（如 S₁ → S₀），属自旋允许，速率极快"
+        },
+        {
+          "id": "B",
+          "text": "磷光发生在不同自旋多重度之间（如 T₁ → S₀），属自旋禁阻，寿命显著更长"
+        },
+        {
+          "id": "C",
+          "text": "因三线态 T₁ 通常低于单线态 S₁，磷光发射波长通常长于同分子的荧光发射波长"
+        },
+        {
+          "id": "D",
+          "text": "磷光发射波长总是短于激发吸收波长"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q014",
+      "type": "true-false",
+      "question": "对于具有振电精细结构的吸收光谱与发射光谱，其吸收谱带内的振动峰间距反映电子激发态（S₁）的振动频率，而发射谱带内的振动峰间距反映电子基态（S₀）的振动频率。",
+      "points": 1,
+      "explanation": "正确：室温下吸收从 (S₀, ν₀) 跃迁到 (S₁, ν_n)，发射从弛豫后的 (S₁, ν₀) 回到 (S₀, ν_n)，后者峰间距可直接与基态 IR 振动频率互证。",
+      "difficulty": "medium",
+      "tags": [
+        "配位电子光谱"
+      ],
+      "answer": true
+    },
+    {
+      "id": "q015",
+      "type": "fill-in-the-blank",
+      "question": "由于稀土镧系离子（如 Eu³⁺、Tb³⁺）的 f–f 跃迁严格受 Laporte 禁阻限制导致直接吸光极弱，常在配合物中引入强吸光有机发色团配体吸收光子并将能量传递给金属中心实现高效发光，这一机制称为______。",
+      "points": 2,
+      "explanation": "有机发色团像“天线”一样高效捕获光子，经系间窜越与能量传递敏化 Ln³⁺ 发光。",
+      "difficulty": "easy",
+      "tags": [
+        "配位电子光谱"
+      ],
+      "answer": "天线效应",
+      "acceptableAnswers": [
+        "天线效应",
+        "Antenna Effect",
+        "antenna effect"
+      ]
+    }
+  ]
+}

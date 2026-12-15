@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="胶体三大特征、丁达尔效应与瑞利散射、胶团结构与双电层模型（Helmholtz/Gouy-Chapman/Stern/ζ电势）、电泳电渗与流动电势、Schulze-Hardy 聚沉规律及 LaMer 成核与 Ostwald 熟化。">
+<title>25 胶体化学 · 双电层、聚沉与成核 · 物理化学知识库</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="content.css">
+<link rel="stylesheet" href="pchem.css">
+<link rel="stylesheet" href="math.css">
+<link rel="stylesheet" href="import-lessons.css">
+<link rel="stylesheet" href="pchem23.css">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#171b1d">
+<style>
+.interactive-lab{margin:22px 0;padding:18px 20px;border:1px solid var(--line,#334155);border-radius:14px;background:var(--surface,#151c24)}
+.lab-card{padding:14px 16px;border:1px solid var(--line,#334155);border-radius:10px;background:rgba(128,128,128,.05);font-size:14px;line-height:1.7}
+.lab-controls{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:12px;font-size:13.5px}
+.lab-controls label{display:flex;align-items:center;gap:6px}
+.figure-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:14px;margin:16px 0}
+.lesson-figure{margin:0;padding:10px;border:1px solid var(--line,#2d3748);border-radius:10px;background:rgba(255,255,255,.03)}
+.lesson-figure img{width:100%;height:auto;border-radius:6px;display:block;background:#fff}
+.lesson-figure figcaption{font-size:12.5px;opacity:.85;margin-top:8px;line-height:1.5}
+</style>
+</head>
+<body>
+<header class="topbar">
+<a class="brand" href="index.html"><span class="mark">物</span><span>物理化学知识库</span></a>
+<label class="search"><span>⌕</span><input id="global-search" placeholder="搜索笔记、中文名或英文名…" aria-label="搜索知识库"><kbd>⌘ K</kbd></label>
+<button id="theme" class="icon-button" aria-label="切换明暗主题">◐</button>
+</header>
+<aside class="sidebar"><nav>
+<p class="nav-label">知识库</p>
+<a href="index.html"><span>◫</span>课程笔记</a>
+<a href="terms.html"><span>Aa</span>双语词条库</a>
+<p class="nav-label">物理化学 I</p>
+<a href="lesson-01.html"><span>01</span>绪论、数学基础与理想气体</a>
+<a href="lesson-02.html"><span>02</span>真实气体与状态方程</a>
+<a href="lesson-03.html"><span>03</span>气体动理论与分子速率</a>
+<a href="lesson-04.html"><span>04</span>热力学第一定律</a>
+<a href="lesson-05.html"><span>05</span>第一定律的机械</a>
+<a href="lesson-06.html"><span>06</span>热化学</a>
+<a href="lesson-07.html"><span>07</span>热力学第二定律</a>
+<a href="lesson-08.html"><span>08</span>第二定律的机械</a>
+<a href="lesson-09.html"><span>09</span>相图与相的稳定性</a>
+<a href="lesson-10.html"><span>10</span>相界线与相变类型</a>
+<a href="lesson-11.html"><span>11</span>混合物、偏摩尔量与化学势</a>
+<a href="lesson-12.html"><span>12</span>混合热力学与真实溶液</a>
+<a href="lesson-13.html"><span>13</span>依数性与活度</a>
+<a href="lesson-14.html"><span>14</span>相律、二元气液相图与分馏</a>
+<a href="lesson-15.html"><span>15</span>真实溶液、共沸与液液相图</a>
+<a href="lesson-16.html"><span>16</span>液固相图：共晶、包晶与三元</a>
+<a href="lesson-17.html"><span>17</span>化学平衡Ⅰ：Gibbs能与平衡常数</a>
+<a href="lesson-18.html"><span>18</span>化学平衡Ⅱ：压力、温度与惰气</a>
+<a href="lesson-19.html"><span>19</span>电解质溶液：电导与迁移数</a>
+<a href="lesson-20.html"><span>20</span>电化学Ⅰ：离子活度、半反应与电池</a>
+<a href="lesson-21.html"><span>21</span>电化学（二） · 从电动势到热力学</a>
+<a href="lesson-22.html"><span>22</span>电解、极化与 Pourbaix 图</a>
+<a href="lesson-23.html"><span>23</span>表面化学（一）· 界面能与曲率效应</a>
+<a href="lesson-24.html"><span>24</span>表面化学（二）· 润湿、胶束与吸附</a>
+<a class="active" href="lesson-25.html"><span>25</span>胶体化学 · 双电层、聚沉与成核</a>
+<div class="lesson-outline" aria-label="本课章节">
+<a href="#dispersed-systems"><span>25.1</span>分散体系与胶体基本特征</a>
+<a href="#optical-kinetic"><span>25.2</span>光学（Rayleigh）与动力学性质</a>
+<a href="#edl-zeta"><span>25.3</span>胶团结构、双电层与 ζ 电势</a>
+<a href="#electrokinetic"><span>25.4</span>电泳、电渗与流动电势</a>
+<a href="#stability-coagulation"><span>25.5</span>溶胶稳定、聚沉与 Schulze–Hardy 规则</a>
+<a href="#nucleation-ripening"><span>25.6</span>均相成核、LaMer 模型与 Ostwald 熟化</a>
+<a href="#lab-25"><span>25.7</span>互动实验台：均相成核势垒 ΔG(r)</a>
+<a href="#thinking-25"><span>25.8</span>经典思考题精讲与全章总表</a>
+</div>
+<a href="lesson-26.html"><span>26</span>统计热力学（一）· 微态与配分函数</a>
+</nav><div class="privacy"><span>●</span><div><b>私人知识库</b><small>仅所有者可访问</small></div></div></aside>
+<main class="workspace">
+<article class="lesson-article">
+<header class="lesson-header">
+<p class="eyebrow">LECTURE 25 · COLLOIDAL CHEMISTRY · EDL, COAGULATION & NUCLEATION</p>
+<h1>胶体化学：双电层、动电现象、聚沉与纳米晶成核</h1>
+<p class="lede">从 1–100 nm 介观尺度出发，串联瑞利散射光学、GCS 双电层与 ζ 电势、Schulze–Hardy 聚沉规则，直抵 2023 诺贝尔化学奖量子点合成的 LaMer 成核与 Ostwald 熟化理论。</p>
+<div class="tag-row"><span>丁达尔与瑞利散射</span><span>胶团与 GCS 双电层</span><span>ζ 电势与动电现象</span><span>Schulze-Hardy 规则</span><span>LaMer 与 Ostwald 熟化</span></div>
+</header>
+
+<section id="dispersed-systems">
+<p class="section-kicker">25.1 · DISPERSED SYSTEMS &amp; COLLOIDAL CHARACTERISTICS</p>
+<h2>分散体系分类与胶体的三大基本特征</h2>
+<p>一种或多种物质（<strong>分散相，dispersed phase</strong>）以微小粒子形式分散在另一种连续物质（<strong>分散介质，dispersion medium</strong>）中构成的体系称为<strong>分散体系（dispersed system）</strong>。按近似球形分散粒子的半径 <i>r</i>，物理化学将其划分为三个截然不同的尺度疆域：</p>
+<ul>
+<li><strong>真溶液（True solutions）</strong>：<i>r</i> &lt; 10<sup>−9</sup> m（&lt; 1 nm，单分子/离子尺度，均相且热力学稳定）。</li>
+<li><strong>胶体分散系（Colloids）</strong>：<strong>10<sup>−9</sup> m &lt; <i>r</i> &lt; 10<sup>−7</sup> m</strong>（1–100 nm，单个胶粒含数千个分子，以<strong>溶胶 sols</strong> 与高分子溶液最为典型）。</li>
+<li><strong>粗分散系（Coarse dispersions）</strong>：10<sup>−7</sup> m &lt; <i>r</i> &lt; 10<sup>−5</sup> m（悬浊液、乳浊液，易迅速重力沉降）。</li>
+</ul>
+<p>这一介观尺度赋予了溶胶（憎液溶胶）三大标志性特征：① <strong>多相性（multiphase nature）</strong>——相较真溶液，胶粒与介质间存在明确相界面；② <strong>高分散度（high degree of dispersion）</strong>——相较粗分散系，比表面积极其庞大，表面效应主导全局；③ <strong>热力学不稳定性（thermodynamic instability）</strong>——庞大的界面自由能 <i>G</i><sub>s</sub> = γ<i>A</i> 驱动胶粒自发沿两条路径降能：要么降低比表面积 <i>A</i>↓（聚沉、沉降），要么通过吸附降低界面张力 γ↓。此外胶粒微小的曲率半径还伴随着巨大的弯曲界面附加压力 Δ<i>p</i> = 2γ/<i>r</i>。</p>
+</section>
+
+<section id="optical-kinetic">
+<p class="section-kicker">25.2 · OPTICAL, KINETIC &amp; RHEOLOGICAL PROPERTIES</p>
+<h2>胶体的光学性质（丁达尔效应与瑞利散射）及动力学性质</h2>
+<p>当一束强可见光穿过溶胶时，从垂直于入射光方向的侧面可以观察到一条明亮的光柱——这就是著名的<strong>丁达尔效应（Tyndall effect）</strong>。其物理前提有二：胶粒直径小于可见光波长 λ（主要发生散射而非镜面反射），且胶粒与介质的折射率差（<i>n</i> − <i>n</i><sub>0</sub>）足够大。瑞利（Rayleigh）导出稀溶胶散射光强 <i>I</i> 的定量规律：</p>
+<div class="formula-box">
+<p><strong>瑞利散射公式（Rayleigh Equation）：</strong> &nbsp; <i>I</i> = <i>k</i> · <i>I</i><sub>0</sub> · [ 24π<sup>3</sup> <i>N</i> <i>V</i><sup>2</sup> / λ<sup>4</sup> ] · [ (<i>n</i><sup>2</sup> − <i>n</i><sub>0</sub><sup>2</sup>) / (<i>n</i><sup>2</sup> + 2<i>n</i><sub>0</sub><sup>2</sup>) ]<sup>2</sup></p>
+<p class="formula-note">其中 <i>N</i> 为单位体积胶粒数，<i>V</i> 为单粒体积，λ 为入射光波长。关键标度律：<strong><i>I</i> ∝ 1 / λ<sup>4</sup></strong>（波长越短的蓝紫光散射强度远高于红橙光）且 <strong><i>I</i> ∝ <i>V</i><sup>2</sup></strong>（粒子越大散射剧增）。</p>
+</div>
+<figure class="lesson-figure"><img src="assets/lecture-25/rayleigh-optical.webp" alt="胶体光学性质：丁达尔效应物理前提与瑞利散射公式" loading="lazy"><figcaption>胶体光学性质：丁达尔效应物理前提与瑞利散射公式</figcaption></figure>
+<p>在<strong>动力学性质</strong>方面，胶粒持续受到溶剂分子不均衡撞击，在微观上呈现永不停息的<strong>布朗运动（Brownian motion）</strong>，在宏观上体现为由高浓度向低浓度的<strong>扩散（diffusion）</strong>。在重力或离心力场中，向下沉降与向上扩散最终达到动态平衡（<strong>沉降平衡，sedimentation equilibrium</strong>），粒子浓度随高度呈指数分布；测定沉降速率 <i>v</i> = <i>f</i>(<i>r</i>, η, ρ − ρ<sub>0</sub>) 即可反推胶粒半径 <i>r</i>（超速离心法）。溶胶同样表现出依数性渗透压，而油漆、血液及高分子溶液的流动变形（黏度 η）则归属<strong>流变学性质（rheological properties）</strong>。</p>
+</section>
+
+<section id="edl-zeta">
+<p class="section-kicker">25.3 · CHARGED MICELLES, ELECTRICAL DOUBLE LAYER &amp; ZETA POTENTIAL</p>
+<h2>胶粒带电起源、胶团结构式、双电层模型与 ζ 电势</h2>
+<p>溶胶粒子带电的两大主要来源是<strong>选择性吸附（主导机制）</strong>与<strong>表面电离</strong>。选择性吸附严格遵循 <strong>Fajans 规则</strong>：胶核优先吸附能与自身晶格离子生成难溶化合物的离子（即同离子），若无同离子则优先吸附水化能力较弱的阴离子（故泥沙、豆浆、天然橡胶等天然溶胶多带负电）。</p>
+<p>以 AgNO<sub>3</sub> 与 KI 反应制备 AgI 溶胶为例，清晰区分<strong>胶核（core）</strong>、<strong>带电胶粒（colloidal particle）</strong>与<strong>电中性胶团（micelle）</strong>三层结构：</p>
+<ul>
+<li><strong>过量 KI 作稳定剂（负溶胶）</strong>：胶核优先吸附 I<sup>−</sup> 构成定位离子层，紧密吸附部分 K<sup>+</sup> 形成带负电的胶粒，扩散层由剩余 <i>x</i> 个 K<sup>+</sup> 补足电中性：<strong>[(AgI)<sub><i>m</i></sub> · <i>n</i>I<sup>−</sup> · (<i>n</i>−<i>x</i>)K<sup>+</sup>]<sup><i>x</i>−</sup> · <i>x</i>K<sup>+</sup></strong>。</li>
+<li><strong>过量 AgNO<sub>3</sub> 作稳定剂（正溶胶）</strong>：胶核优先吸附 Ag<sup>+</sup>，胶团结构式为：<strong>[(AgI)<sub><i>m</i></sub> · <i>n</i>Ag<sup>+</sup> · (<i>n</i>−<i>x</i>)NO<sub>3</sub><sup>−</sup>]<sup><i>x</i>+</sup> · <i>x</i>NO<sub>3</sub><sup>−</sup></strong>。</li>
+<li><strong>FeCl<sub>3</sub> 热水解制 Fe(OH)<sub>3</sub> 正溶胶</strong>：部分水解生成 FeOCl ⇌ FeO<sup>+</sup> + Cl<sup>−</sup>，胶核优先吸附 FeO<sup>+</sup>，胶团式为 <strong>[(Fe(OH)<sub>3</sub>)<sub><i>m</i></sub> · <i>n</i>FeO<sup>+</sup> · (<i>n</i>−<i>x</i>)Cl<sup>−</sup>]<sup><i>x</i>+</sup> · <i>x</i>Cl<sup>−</sup></strong>。</li>
+</ul>
+<div class="figure-grid">
+<figure class="lesson-figure"><img src="assets/lecture-25/agi-sol-structure.webp" alt="AgI 正负溶胶的双电层结构示意图：胶核、Stern 紧密层、滑移面与扩散层" loading="lazy"><figcaption>AgI 正负溶胶的双电层结构示意图：胶核、Stern 紧密层、滑移面与扩散层</figcaption></figure>
+<figure class="lesson-figure"><img src="assets/lecture-25/agi-micelle-ki.webp" alt="过量 KI 稳定的 AgI 负溶胶胶团结构式与分层图示" loading="lazy"><figcaption>过量 KI 稳定的 AgI 负溶胶胶团结构式与分层图示</figcaption></figure>
+<figure class="lesson-figure"><img src="assets/lecture-25/agi-micelle-agno3.webp" alt="过量 AgNO3 稳定的 AgI 正溶胶胶团结构式" loading="lazy"><figcaption>过量 AgNO3 稳定的 AgI 正溶胶胶团结构式</figcaption></figure>
+<figure class="lesson-figure"><img src="assets/lecture-25/zeta-potential-profile.webp" alt="ζ 电势的大小与正负号物理意义：直接表征胶粒有效带电量与极性" loading="lazy"><figcaption>ζ 电势的大小与正负号物理意义：直接表征胶粒有效带电量与极性</figcaption></figure>
+</div>
+<p>关于固—液界面<strong>双电层（Electrical Double Layer, EDL）</strong>的结构，物理化学历经三次里程碑式修正：</p>
+<ol>
+<li><strong>Helmholtz 平板电容器模型（1879）</strong>：假设反离子紧贴固体表面排成厚度 δ<sub>0</sub> 的单层，电势由热力学电势 φ<sub>0</sub> 直线降至 0；因忽略离子热运动而过于简化。</li>
+<li><strong>Gouy–Chapman 扩散双电层模型（1910–1913）</strong>：计入静电吸引与热运动扩散的竞争，反离子呈玻尔兹曼分布扩散至本体，形成紧密层 + 扩散层。</li>
+<li><strong>Stern 模型与 Gouy–Chapman–Stern（GCS 2.0）模型</strong>：考虑离子有限尺寸与溶剂化壳层，提出表面至 <strong>Stern 平面</strong>（约 1–2 个分子层厚）电势由 φ<sub>0</sub> 直线降至 φ<sub>δ</sub>，其外为指数衰减的扩散层；胶粒运动时携带紧密层及部分水化溶剂一起移动，形成位于 Stern 平面略外侧的<strong>滑移切动面（slipping plane）</strong>。</li>
+</ol>
+<p><strong>电动电势（Electrokinetic Potential / Zeta Potential, ζ）</strong>定义为<strong>滑移切动面与溶液本体之间的电势差</strong>。必须牢记三条核心性质：① |ζ| 永远小于热力学电势 |φ<sub>0</sub>|；② 只有在胶粒与介质发生相对运动时才显现 ζ 电势；③ 外加电解质可强烈压缩扩散层，使 |ζ| 迅速减小、归零（等电点，触发聚沉），过量高价反离子甚至可使 ζ 电势变号！</p>
+<div class="figure-grid">
+<figure class="lesson-figure"><img src="assets/lecture-25/helmholtz-edl.webp" alt="Helmholtz 平板电容器双电层模型：电势随距离线性下降" loading="lazy"><figcaption>Helmholtz 平板电容器双电层模型：电势随距离线性下降</figcaption></figure>
+<figure class="lesson-figure"><img src="assets/lecture-25/gouy-chapman-edl.webp" alt="Gouy–Chapman 扩散双电层模型：静电吸引与热运动平衡形成切动面" loading="lazy"><figcaption>Gouy–Chapman 扩散双电层模型：静电吸引与热运动平衡形成切动面</figcaption></figure>
+<figure class="lesson-figure"><img src="assets/lecture-25/gcs-stern-model.webp" alt="Gouy–Chapman–Stern (GCS) 修正模型：Stern 层线性降落 + 溶剂化滑移面定义 ζ 电势" loading="lazy"><figcaption>Gouy–Chapman–Stern (GCS) 修正模型：Stern 层线性降落 + 溶剂化滑移面定义 ζ 电势</figcaption></figure>
+</div>
+</section>
+
+<section id="electrokinetic">
+<p class="section-kicker">25.4 · ELECTROKINETIC PHENOMENA</p>
+<h2>动电现象：电泳、电渗与流动电势</h2>
+<p>双电层的存在直接衍生出四类动电现象，其中最重要的是<strong>电泳（electrophoresis）</strong>与<strong>电渗（electro-osmosis）</strong>：</p>
+<ul>
+<li><strong>电泳</strong>：外加电场 <i>E</i> 驱动带电胶粒向相反电极定向迁移，归一化电泳迁移率满足 <strong><i>v</i> / <i>E</i> = <i>K</i> · ε · ζ / η</strong>（<i>K</i> 为与粒子形状有关的常数，ε 为介质介电常数，η 为黏度）。</li>
+<li><strong>电渗</strong>：当多孔固体（或毛细管壁）固定不动时，外加电场驱动扩散层内的分散介质定向流动，电渗迁移率为 <strong><i>v</i> / <i>E</i> = ε · ζ / η</strong>。</li>
+<li><strong>流动电势（streaming potential）</strong>：电渗的逆过程——外加压差迫使含双电层的液体高速流过管道时，扩散层电荷被冲刷分离，在管壁与液体间积累起极高的静电电压。这正是<strong>输油管道与有机溶剂输送管必须可靠接地</strong>（或添加有机电解质提高电导以泄放电荷）防止火花爆炸的物理根源！</li>
+</ul>
+<figure class="lesson-figure"><img src="assets/lecture-25/electrophoresis-osmosis.webp" alt="电泳速率与电渗速率方程：均正比于 εζ/η 且由 ζ 电势直接控制" loading="lazy"><figcaption>电泳速率与电渗速率方程：均正比于 εζ/η 且由 ζ 电势直接控制</figcaption></figure>
+</section>
+
+<section id="stability-coagulation">
+<p class="section-kicker">25.5 · COLLOIDAL STABILITY &amp; SCHULZE–HARDY RULE</p>
+<h2>溶胶的动力学稳定机制、电解质聚沉与 Schulze–Hardy 规则</h2>
+<p>尽管溶胶在热力学上不稳定（随时间老化、聚结沉淀），但许多溶胶可以稳定保存数年之久，全靠三大稳定屏障共同托举：① <strong>同号电荷静电排斥</strong>（最主要因素，|ζ| 越大越难碰撞合并）；② <strong>扩散双电层水化离子形成的厚水化溶剂膜</strong>（提供空间位阻）；③ <strong>布朗运动对抗重力沉降</strong>（动力学稳定）。因此降低温度 <i>T</i> 或提高 |ζ| 可增强溶胶稳定性。</p>
+<figure class="lesson-figure"><img src="assets/lecture-25/sol-stability-factors.webp" alt="溶胶相对稳定的三大微观机制：同性电荷排斥、水化膜屏障与布朗运动" loading="lazy"><figcaption>溶胶相对稳定的三大微观机制：同性电荷排斥、水化膜屏障与布朗运动</figcaption></figure>
+<p><strong>外加电解质对溶胶稳定性的双重影响与聚沉规律</strong>：加入极微量稳定剂电解质可补充吸附使 |ζ|↑、稳定性↑；但一旦超过吸附饱和，过量反离子涌入 Stern 层大幅压缩扩散层、中和电荷，使 |ζ|↓ 触发快速<strong>聚沉（coagulation）</strong>。定义引发溶胶明显聚沉所需的最低电解质浓度为<strong>聚沉值（coagulation value / CCC）</strong>，其倒数为<strong>聚沉能力（coagulating power = 1 / 聚沉值）</strong>。聚沉严格遵循两大普适规则：</p>
+<ol>
+<li><strong>Schulze–Hardy 规则</strong>：起主导聚沉作用的是与胶粒电性相反的<strong>反离子（counterions）</strong>；<strong>反离子价数 <i>z</i> 越高，聚沉值急剧下降、聚沉能力呈指数级增强</strong>（DLVO 理论给出 聚沉值 ∝ <i>z</i><sup>−6</sup>，一价 : 二价 : 三价反离子聚沉能力粗略达 1 : 64 : 729！）。</li>
+<li><strong>同号离子效应</strong>：当反离子价数相同时，<strong>同号离子（co-ions）价数越低，聚沉值越低、聚沉能力越强</strong>（例如对带负电的豆浆蛋白溶胶，MgCl<sub>2</sub> 中 Cl<sup>−</sup> 为一价而 CaSO<sub>4</sub> 中 SO<sub>4</sub><sup>2−</sup> 为二价，故 MgCl<sub>2</sub> 聚沉能力强于 CaSO<sub>4</sub>）。</li>
+<li><strong>异电溶胶相互聚沉</strong>：两种带相反电荷的溶胶混合时，彼此中和双电层使 |ζ<sub>1</sub>|、|ζ<sub>2</sub>| 骤降而迅速共同聚沉（如明矾水解生成带正电的 Al(OH)<sub>3</sub> 胶体 + Al<sup>3+</sup> 与带负电的泥沙胶粒互沉净水）。</li>
+</ol>
+</section>
+
+<section id="nucleation-ripening">
+<p class="section-kicker">25.6 · NUCLEATION, LA MER MODEL &amp; OSTWALD RIPENING</p>
+<h2>均相成核势垒、LaMer 模型、Ostwald 熟化与量子点合成</h2>
+<p>2023 年诺贝尔化学奖表彰的<strong>胶体半导体纳米晶（量子点，Quantum Dots）</strong>可控合成，其核心物理化学基石正是经典均相成核与生长理论。在过饱和度为 <i>S</i> 的母液中形成半径为 <i>r</i> 的球形晶核时，自由能变化由正值的<strong>表面能惩罚</strong>与负值的<strong>体相结晶驱动力</strong>竞争决定：</p>
+<div class="formula-box">
+<p><strong>均相成核自由能：</strong> &nbsp; Δ<i>G</i>(<i>r</i>) = 4π<i>r</i><sup>2</sup>γ + (4/3)π<i>r</i><sup>3</sup>Δ<i>G</i><sub>v</sub>，&nbsp; 其中 Δ<i>G</i><sub>v</sub> = −(<i>kT</i> / Ω) ln <i>S</i> &lt; 0</p>
+<p>令 dΔ<i>G</i>/d<i>r</i> = 0 得<strong>临界核半径</strong> <i>r</i>* = −2γ / Δ<i>G</i><sub>v</sub> = 2γΩ / (<i>kT</i> ln <i>S</i>)，<strong>成核能垒</strong> Δ<i>G</i>* = 16πγ<sup>3</sup> / (3Δ<i>G</i><sub>v</sub><sup>2</sup>)</p>
+</div>
+<p>半径小于 <i>r</i>* 的晶胚会自发重溶，唯有跨过能垒 Δ<i>G</i>* 达到 <i>r</i> &gt; <i>r</i>* 的晶核方能稳定长大。为了合成尺寸高度均一（单分散）的纳米晶，<strong>LaMer 模型（1950）</strong>指出必须把成核与生长在时间上彻底分离：先在极短时间内维持高过饱和度触发<strong>一次爆发式成核（burst nucleation）</strong>，随后浓度骤降至成核阈值以下进入漫长的<strong>纯生长阶段</strong>（总物料守恒下，爆发晶核数越多，最终粒径越小）。进入熟化后期，曲率更大的小颗粒溶解度高于大颗粒（Kelvin / Ostwald–Freundlich 效应），导致小颗粒不断溶解、溶质扩散沉积到大颗粒表面——即 <strong>Ostwald 熟化（Ostwald ripening，1901）</strong>，由 Lifshitz–Slyozov–Wagner（<strong>LSW 理论，1961</strong>）定量刻画。</p>
+<div class="figure-grid">
+<figure class="lesson-figure"><img src="assets/lecture-25/homogeneous-nucleation.webp" alt="均相成核自由能 ΔG(r) 随半径 r 演化曲线：临界核半径 r* 与成核势垒 ΔG*" loading="lazy"><figcaption>均相成核自由能 ΔG(r) 随半径 r 演化曲线：临界核半径 r* 与成核势垒 ΔG*</figcaption></figure>
+<figure class="lesson-figure"><img src="assets/lecture-25/lamer-ostwald-ripening.webp" alt="LaMer 爆发成核模型（1950）与 Ostwald 熟化（1901）/ LSW 理论对比" loading="lazy"><figcaption>LaMer 爆发成核模型（1950）与 Ostwald 熟化（1901）/ LSW 理论对比</figcaption></figure>
+</div>
+</section>
+
+<section id="lab-25">
+<p class="section-kicker">25.7 · INTERACTIVE NUCLEATION LAB</p>
+<h2>互动实验台：均相成核自由能 Δ<i>G</i>(<i>r</i>) 与临界核半径 <i>r</i>* 模拟器</h2>
+<div class="interactive-lab">
+  <div class="lab-controls">
+    <label><strong>过饱和度 <i>S</i> = <span id="p25-sat-v">4.0</span></strong><input id="p25-sat" type="range" min="1.5" max="12" step="0.5" value="4"></label>
+    <label><strong>界面能 γ = <span id="p25-gam-v">80</span> mJ·m<sup>−2</sup></strong><input id="p25-gam" type="range" min="30" max="160" step="5" value="80"></label>
+  </div>
+  <svg id="p25-svg" viewBox="0 0 600 220" style="width:100%;height:auto;background:rgba(2,6,23,.55);border-radius:10px;"></svg>
+  <div id="p25-out" class="lab-card" style="margin-top:10px;"></div>
+</div>
+<script>
+(function(){
+  const sEl=document.getElementById('p25-sat'), gEl=document.getElementById('p25-gam'),
+        svg=document.getElementById('p25-svg'), out=document.getElementById('p25-out');
+  if(!svg) return;
+  function render(){
+    const S=parseFloat(sEl.value), gamma=parseFloat(gEl.value); // gamma in mJ/m^2
+    document.getElementById('p25-sat-v').textContent=S.toFixed(1);
+    document.getElementById('p25-gam-v').textContent=gamma.toFixed(0);
+    // Dimensionless units: kT/Omega ~ 120 mJ/m^2 per nm equivalent (calibrated for realistic nm-scale r*)
+    const dGv = 110 * Math.log(S); // mJ/m^2 / nm
+    const rStar = (2 * gamma) / dGv; // nm
+    const dgStar = (16 * Math.PI * Math.pow(gamma,3)) / (3 * Math.pow(dGv,2)); // scaled arbitrary energy units
+    const rMax = Math.max(4, rStar * 2.4);
+    const yMax = Math.max(100, dgStar * 1.35);
+    const yMin = -yMax * 0.45;
+    const toX=r=>55+(r/rMax)*500, toY=g=>185-((g-yMin)/(yMax-yMin))*165;
+    const y0 = toY(0);
+    let h=`<line x1="55" y1="${y0.toFixed(1)}" x2="565" y2="${y0.toFixed(1)}" stroke="#94a3b8" stroke-width="1.3"/>`;
+    h+='<line x1="55" y1="18" x2="55" y2="195" stroke="#94a3b8" stroke-width="1.3"/>';
+    const ptsTot=[], ptsSurf=[], ptsBulk=[];
+    for(let i=0;i<=80;i++){
+      const r=rMax*i/80;
+      const gS = 4*Math.PI*r*r*gamma;
+      const gB = -(4/3)*Math.PI*r*r*r*dGv;
+      const gT = gS + gB;
+      if(gT>=yMin && gT<=yMax) ptsTot.push(`${toX(r).toFixed(1)},${toY(gT).toFixed(1)}`);
+      if(gS<=yMax) ptsSurf.push(`${toX(r).toFixed(1)},${toY(gS).toFixed(1)}`);
+      if(gB>=yMin) ptsBulk.push(`${toX(r).toFixed(1)},${toY(gB).toFixed(1)}`);
+    }
+    h+=`<polyline fill="none" stroke="#f87171" stroke-width="1.5" stroke-dasharray="4 3" points="${ptsSurf.join(' ')}"/>`;
+    h+=`<polyline fill="none" stroke="#60a5fa" stroke-width="1.5" stroke-dasharray="4 3" points="${ptsBulk.join(' ')}"/>`;
+    h+=`<polyline fill="none" stroke="#34d399" stroke-width="2.6" points="${ptsTot.join(' ')}"/>`;
+    const rx=toX(rStar), ry=toY(dgStar);
+    h+=`<line x1="${rx.toFixed(1)}" y1="${y0.toFixed(1)}" x2="${rx.toFixed(1)}" y2="${ry.toFixed(1)}" stroke="#fbbf24" stroke-dasharray="3 3"/>`;
+    h+=`<circle cx="${rx.toFixed(1)}" cy="${ry.toFixed(1)}" r="4.5" fill="#fbbf24"/>`;
+    h+=`<text x="${(rx+8).toFixed(1)}" y="${(ry-6).toFixed(1)}" fill="#fbbf24" font-size="11.5">临界核 (r* = ${rStar.toFixed(2)} nm, ΔG*)</text>`;
+    h+='<text x="310" y="212" text-anchor="middle" fill="#cbd5e1" font-size="11">晶核半径 r (nm) —— 红虚线: 表面功 +4πr²γ | 蓝虚线: 体相驱动力 −(4/3)πr³|ΔGv| | 绿实线: 总 ΔG(r)</text>';
+    svg.innerHTML=h;
+    out.innerHTML=`<strong>定量趋势：</strong>过饱和度 <i>S</i> = ${S.toFixed(1)}，表面张力 γ = ${gamma} mJ·m<sup>−2</sup> ⇒ 临界核半径 <strong><i>r</i>* = ${rStar.toFixed(2)} nm</strong>，相对成核势垒 <strong>Δ<i>G</i>* = ${dgStar.toFixed(0)}</strong>。<br>提高过饱和度 <i>S</i>（增大 ln <i>S</i>）或降低界面能 γ 会急剧压低成核势垒 Δ<i>G</i>* 并缩小 <i>r</i>*，从而在短时间内爆发产生大量小晶核（LaMer 单分散纳米晶合成核心原理）。`;
+  }
+  [sEl,gEl].forEach(e=>e.addEventListener('input',render));
+  render();
+})();
+</script>
+</section>
+
+<section id="thinking-25">
+<p class="section-kicker">25.8 · CONCEPTUAL PROBLEMS &amp; MASTER SUMMARY</p>
+<h2>经典思考题精讲与第 25 课总表</h2>
+<ul>
+<li><strong>侧面淡蓝 vs 透射橙红 / 蓝天彩霞 / 红灯黄雾灯 / 钠光灯旋光</strong>：均由瑞利散射 <i>I</i> ∝ 1/λ<sup>4</sup> 主导——短波蓝紫光被剧烈向四周散射（故侧面与晴空呈蓝色），长波红橙黄光穿透力最强（故透射光、落日彩霞、危险红灯、防混淆黄雾灯及低散射钠光灯光源均呈长波色）。</li>
+<li><strong>黑烟 vs 青烟</strong>：燃烧不完全的烟灰粒子大，属粗分散系，主要吸收与反射光呈黑色且迅速沉降；完全燃烧产生的微小灰粒落入胶体尺度，强烈散射短波蓝紫光，故肉眼见“青烟”。</li>
+<li><strong>干燥箱内珍珠失光</strong>：珍珠是以固态蛋白质为分散介质、液态水为分散相的胶体；干燥箱蒸干水分后不可逆破坏胶体分散结构，光泽无法恢复。</li>
+<li><strong>点豆腐（NaCl / MgCl<sub>2</sub> / CaSO<sub>4</sub>·2H<sub>2</sub>O）与河口三角洲</strong>：豆浆与泥沙均为负溶胶；高价阳离子（Mg<sup>2+</sup>, Ca<sup>2+</sup>, 海水电解质）压缩双电层促聚沉；因 Cl<sup>−</sup> 价数低于 SO<sub>4</sub><sup>2−</sup>，MgCl<sub>2</sub> 聚沉能力最强，但为避苦味常改用生石膏（CaSO<sub>4</sub>·2H<sub>2</sub>O）。</li>
+</ul>
+<div class="table-wrap">
+<table>
+<thead><tr><th>核心板块</th><th>关键方程 / 规律</th><th>典型应用与实例</th></tr></thead>
+<tbody>
+<tr><td><strong>尺度与光学</strong></td><td>10<sup>−9</sup>–10<sup>−7</sup> m；Rayleigh <i>I</i> ∝ <i>N V</i><sup>2</sup> / λ<sup>4</sup></td><td>丁达尔效应、蓝天彩霞、青烟与黑烟</td></tr>
+<tr><td><strong>双电层与 ζ 电势</strong></td><td>Helmholtz → Gouy–Chapman → Stern/GCS；|ζ| &lt; |φ<sub>0</sub>|</td><td>AgI 正负溶胶、Fe(OH)<sub>3</sub> 正溶胶胶团式</td></tr>
+<tr><td><strong>动电现象</strong></td><td>电泳 <i>v</i>/<i>E</i> = <i>K</i>εζ/η；电渗 <i>v</i>/<i>E</i> = εζ/η</td><td>蛋白质电泳分离、输油管道接地防流动电势起火</td></tr>
+<tr><td><strong>聚沉与成核</strong></td><td>Schulze–Hardy (反离子价数主导)；<i>r</i>* = 2γΩ/(<i>kT</i>ln<i>S</i>)</td><td>明矾净水、卤水点豆腐、三角洲、LaMer 量子点合成与 Ostwald 熟化</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section id="chapter-quiz"><p class="section-kicker">PRACTICE · 15 QUESTIONS</p><h2>章节测验</h2><p><a class="ghost-button" href="https://quiz.chemistryatlas.xyz/index.html?quiz=PCHEM-L25">进入第 25 课测验（PCHEM-L25：15 题，含逐题解析）→</a></p></section>
+<div class="pchem23-nav-bar"><a href="lesson-24.html">← 上一课：表面化学（二）</a><a href="lesson-26.html">下一课：统计热力学（一） →</a></div>
+
+</article>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

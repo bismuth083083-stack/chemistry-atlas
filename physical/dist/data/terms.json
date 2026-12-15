@@ -1,2757 +1,2832 @@
 [
-  {
-    "slug": "physical-chemistry",
-    "zh": "物理化学",
-    "en": "Physical chemistry",
-    "category": "学科基础",
-    "definition": "用物理原理、实验方法和数学模型解释并预测化学体系的性质与行为。",
-    "expanded": "它贯通宏观状态量与微观粒子行为，为分析、无机、有机和生物化学提供定量基础。",
-    "properties": [
-      "强调可测量量与定量预测",
-      "核心包含热力学、动力学、量子与统计力学"
-    ],
-    "confusions": "不是“物理加化学”的简单拼接。",
-    "related": [
-      "thermodynamics",
-      "chemical-kinetics",
-      "statistical-mechanics",
-      "quantum-chemistry"
-    ],
-    "source": "第一课：笔记 × 课程讲义 × Atkins"
-  },
-  {
-    "slug": "thermodynamics",
-    "zh": "热力学",
-    "en": "Thermodynamics",
-    "category": "学科分支",
-    "definition": "研究系统宏观平衡性质、状态变化方向与能量关系的理论。",
-    "expanded": "它回答过程是否可能、平衡在哪里以及能量如何转化，但不单独回答达到该状态需要多久。",
-    "properties": [
-      "宏观理论",
-      "以状态函数和定律为基础"
-    ],
-    "confusions": "自发过程可以非常慢；热力学允许不代表动力学上迅速。",
-    "related": [
-      "chemical-kinetics",
-      "state-function"
-    ],
-    "source": "第一课：笔记 × 课程讲义 × Atkins"
-  },
-  {
-    "slug": "chemical-kinetics",
-    "zh": "化学动力学",
-    "en": "Chemical kinetics",
-    "category": "学科分支",
-    "definition": "研究化学及相关输运过程的速率、路径与机理。",
-    "expanded": "速率方程、速率常数、活化能和反应机理是核心内容；催化剂改变路径和速率但不改变平衡常数。",
-    "properties": [
-      "研究随时间的变化",
-      "连接实验速率与微观机理"
-    ],
-    "confusions": "平衡位置主要由热力学决定。",
-    "related": [
-      "thermodynamics"
-    ],
-    "source": "第一课：笔记 × 课程讲义 × Atkins"
-  },
-  {
-    "slug": "statistical-mechanics",
-    "zh": "统计力学",
-    "en": "Statistical mechanics",
-    "category": "学科分支",
-    "definition": "由大量微观粒子的统计规律推导宏观性质。",
-    "expanded": "它通过微观状态、能级占据与系综平均解释温度、熵、热容等宏观量。",
-    "properties": [
-      "连接微观与宏观"
-    ],
-    "confusions": "不等同于化学动力学。",
-    "related": [
-      "thermodynamics",
-      "quantum-chemistry"
-    ],
-    "source": "第一课：笔记 × 课程讲义 × Atkins"
-  },
-  {
-    "slug": "quantum-chemistry",
-    "zh": "量子化学",
-    "en": "Quantum chemistry",
-    "category": "学科分支",
-    "definition": "将量子力学用于原子、分子及其光谱和反应性的研究。",
-    "expanded": "它从波函数和算符出发描述电子结构、化学键与能级，为光谱和计算化学奠定基础。",
-    "properties": [
-      "微观理论",
-      "与光谱学密切相关"
-    ],
-    "confusions": "不是只做数值计算；解析模型同样属于量子化学。",
-    "related": [
-      "statistical-mechanics"
-    ],
-    "source": "第一课：笔记 × 课程讲义 × Atkins"
-  },
-  {
-    "slug": "state-function",
-    "zh": "状态函数",
-    "en": "State function",
-    "category": "热力学",
-    "definition": "只由系统当前状态决定而与到达路径无关的性质。",
-    "expanded": "内能、焓、熵和 Gibbs 能是典型状态函数；热和功是过程量。其全微分为恰当微分。",
-    "properties": [
-      "循环过程净变化为零"
-    ],
-    "confusions": "p、V、T 也是状态变量，但并非任意变量都相互独立。",
-    "related": [
-      "total-differential",
-      "thermodynamics"
-    ],
-    "source": "第一课：笔记 × 课程讲义 × Atkins"
-  },
-  {
-    "slug": "total-differential",
-    "zh": "全微分",
-    "en": "Total differential",
-    "category": "数学基础",
-    "definition": "多元函数各自变量微小变化共同造成的函数总变化。",
-    "expanded": "若 z=f(x,y)，则 dz=(∂z/∂x)y dx+(∂z/∂y)x dy。热力学中下标必须写清固定变量。",
-    "formula": "d<i>z</i>=(∂<i>z</i>/∂<i>x</i>)<sub><i>y</i></sub>d<i>x</i>+(∂<i>z</i>/∂<i>y</i>)<sub><i>x</i></sub>d<i>y</i>",
-    "derivation": "将 z=f(x,y) 作一阶 Taylor 展开并忽略二阶及更高阶小量。",
-    "notation": "x、y 为独立变量；z 为状态函数；下标表示保持不变的变量。",
-    "properties": [
-      "用于状态函数变化",
-      "恰当微分满足混合二阶偏导关系"
-    ],
-    "confusions": "不能遗漏偏导下标。",
-    "related": [
-      "state-function",
-      "euler-chain-relation"
-    ],
-    "source": "第一课：笔记 × 课程讲义 × Atkins"
-  },
-  {
-    "slug": "euler-chain-relation",
-    "zh": "欧拉循环关系",
-    "en": "Euler chain relation",
-    "category": "数学基础",
-    "definition": "三个相互依赖变量的循环偏导乘积等于 −1。",
-    "expanded": "(∂y/∂x)z(∂x/∂z)y(∂z/∂y)x=−1，可由隐函数和链式法则推出。",
-    "formula": "(∂<i>y</i>/∂<i>x</i>)<sub><i>z</i></sub>(∂<i>x</i>/∂<i>z</i>)<sub><i>y</i></sub>(∂<i>z</i>/∂<i>y</i>)<sub><i>x</i></sub>=−1",
-    "derivation": "由复合函数循环链式法则 (∂y/∂x)z(∂x/∂z)y(∂z/∂y)x=∂y/∂y=1，并结合变量逆函数的负号关系得到。",
-    "notation": "x、y、z 为相互依赖变量；每个下标标明求偏导时固定的变量。",
-    "properties": [
-      "热力学偏导变换常用"
-    ],
-    "confusions": "不是化学反应，也不应写成“欧拉链式反应”。",
-    "related": [
-      "total-differential"
-    ],
-    "source": "第一课：笔记 × 课程讲义 × Atkins"
-  },
-  {
-    "slug": "perfect-gas",
-    "zh": "理想气体",
-    "en": "Perfect gas / ideal gas",
-    "category": "气体",
-    "definition": "满足 pV=nRT 的模型气体。",
-    "expanded": "模型忽略分子自身体积和分子间作用。真实气体在低压极限通常趋于理想行为。Atkins 用 perfect gas 区分后续更广义的 ideal mixture 概念。",
-    "formula": "<i>pV</i>=<i>nRT</i>",
-    "derivation": "由 Boyle、Charles 与 Avogadro 经验定律合并得到；比例常数定义为气体常数 R。",
-    "notation": "p 为压力，V 为体积，n 为物质的量，T 为热力学温度，R 为气体常数。",
-    "properties": [
-      "低压高温时近似更好"
-    ],
-    "confusions": "理想气体不是“没有质量的气体”。",
-    "related": [
-      "boyle-law",
-      "charles-law",
-      "avogadro-principle"
-    ],
-    "source": "第一课：笔记 × 课程讲义 × Atkins"
-  },
-  {
-    "slug": "boyle-law",
-    "zh": "Boyle 定律",
-    "en": "Boyle's law",
-    "category": "气体定律",
-    "definition": "固定 n 和 T 时，气体压力与体积成反比，即 pV=constant。",
-    "expanded": "其 p–V 图为双曲等温线；微观上压缩使单位时间内分子撞壁更频繁。",
-    "properties": [
-      "适用于低压极限的真实气体"
-    ],
-    "confusions": "英文为 Boyle，不是 Boyer。",
-    "related": [
-      "perfect-gas",
-      "charles-law"
-    ],
-    "source": "第一课：笔记 × 课程讲义 × Atkins"
-  },
-  {
-    "slug": "charles-law",
-    "zh": "Charles 定律",
-    "en": "Charles's law",
-    "category": "气体定律",
-    "definition": "固定 n 和 p 时，气体体积与热力学温度成正比。",
-    "expanded": "V/T=constant。外推体积趋零给出绝对零度概念，但真实气体会先凝结，不能真正沿直线到 0 K。",
-    "properties": [
-      "必须使用 Kelvin 温标"
-    ],
-    "confusions": "固定 V 时 p∝T 通常称 Gay-Lussac 或 Amontons 定律。",
-    "related": [
-      "perfect-gas",
-      "thermodynamic-temperature"
-    ],
-    "source": "第一课：笔记 × 课程讲义 × Atkins"
-  },
-  {
-    "slug": "thermodynamic-temperature",
-    "zh": "热力学温度",
-    "en": "Thermodynamic temperature",
-    "category": "状态变量",
-    "definition": "以绝对零度为零点、单位为 kelvin 的温标。",
-    "expanded": "0 K 是热力学温标下的下限；摄氏温度与其关系为 T/K=θ/°C+273.15。",
-    "properties": [
-      "符号 T",
-      "单位 K 不写度数符号"
-    ],
-    "confusions": "绝对零度不能仅由 Charles 定律严格证明，气体温标提供历史性的实验外推。",
-    "related": [
-      "charles-law"
-    ],
-    "source": "第一课：笔记 × 课程讲义 × Atkins"
-  },
-  {
-    "slug": "avogadro-principle",
-    "zh": "Avogadro 原理",
-    "en": "Avogadro's principle",
-    "category": "气体定律",
-    "definition": "相同温度和压力下，等体积气体含有相同数目的分子。",
-    "expanded": "对理想气体等价于固定 p、T 时 V∝n，即 V/n=constant。",
-    "properties": [
-      "连接宏观体积与物质的量"
-    ],
-    "confusions": "英文为 Avogadro。",
-    "related": [
-      "perfect-gas"
-    ],
-    "source": "第一课：笔记 × 课程讲义 × Atkins"
-  },
-  {
-    "slug": "combined-gas-law",
-    "zh": "组合气体定律",
-    "en": "Combined gas law",
-    "category": "气体定律",
-    "definition": "同一理想气体样品在两个状态间满足 p₁V₁/(n₁T₁)=p₂V₂/(n₂T₂)。",
-    "expanded": "当物质的量不变时可约去 n。它是理想气体方程在两个状态的比值形式。",
-    "properties": [
-      "便于状态变化计算"
-    ],
-    "confusions": "不能在发生泄漏或反应改变 n 时擅自约去 n。",
-    "related": [
-      "perfect-gas"
-    ],
-    "source": "第一课：笔记 × 课程讲义 × Atkins"
-  },
-  {
-    "slug": "partial-pressure",
-    "zh": "分压",
-    "en": "Partial pressure",
-    "category": "混合气体",
-    "definition": "组分在相同温度和总体积下单独存在时所产生的压力。",
-    "expanded": "对理想混合气体 pJ=xJp；分压定义本身可推广至真实气体，但分压与摩尔分数的简单关系依赖理想性。",
-    "properties": [
-      "各组分贡献可相加时满足 Dalton 定律"
-    ],
-    "confusions": "摩尔分数的一般定义是 xJ=nJ/ntotal。",
-    "related": [
-      "dalton-law"
-    ],
-    "source": "第一课：笔记 × 课程讲义 × Atkins"
-  },
-  {
-    "slug": "dalton-law",
-    "zh": "Dalton 分压定律",
-    "en": "Dalton's law of partial pressures",
-    "category": "混合气体",
-    "definition": "理想气体混合物总压等于各组分分压之和。",
-    "expanded": "p=ΣpJ，结合 pJ=xJp 可得 xJ=pJ/p。真实混合气体偏离理想时需用逸度等更精确描述。",
-    "properties": [
-      "适用于理想气体混合物"
-    ],
-    "confusions": "不能把 xJ=pJ/p 当作摩尔分数的普遍定义。",
-    "related": [
-      "partial-pressure",
-      "perfect-gas"
-    ],
-    "source": "第一课：笔记 × 课程讲义 × Atkins"
-  },
-  {
-    "slug": "kinetic-model-gases",
-    "zh": "气体动理论",
-    "en": "Kinetic model of gases",
-    "category": "气体动理论",
-    "definition": "用分子的随机运动与弹性碰撞解释气体宏观性质的微观模型。",
-    "expanded": "在质点、经典力学和仅发生弹性碰撞等假设下，器壁压强可由分子撞壁的动量通量导出：pV=(1/3)nM⟨v²⟩。",
-    "properties": [
-      "连接压力与分子速率平方平均",
-      "低密度理想气体近似"
-    ],
-    "confusions": "温度对应平均平动动能，并不表示所有分子速率相同。",
-    "related": [
-      "perfect-gas",
-      "maxwell-boltzmann-distribution",
-      "root-mean-square-speed"
-    ],
-    "source": "第三课：PChem1 lec3 课程讲义"
-  },
-  {
-    "slug": "maxwell-boltzmann-distribution",
-    "zh": "Maxwell-Boltzmann 速率分布",
-    "en": "Maxwell-Boltzmann speed distribution",
-    "category": "气体动理论",
-    "definition": "热平衡经典理想气体中分子速率的概率密度分布。",
-    "expanded": "f(v)=4π[M/(2πRT)]^(3/2)v²exp[-Mv²/(2RT)]，且从零到无穷的积分为1。升温使分布变宽并右移；增大摩尔质量使分布变窄并左移。",
-    "properties": [
-      "连续概率分布",
-      "右偏长尾",
-      "由 T 与 M 决定"
-    ],
-    "confusions": "f(v) 是概率密度，f(v)dv 或区间积分才是概率。",
-    "related": [
-      "kinetic-model-gases",
-      "root-mean-square-speed",
-      "mean-relative-speed"
-    ],
-    "source": "第三课：PChem1 lec3 课程讲义"
-  },
-  {
-    "slug": "root-mean-square-speed",
-    "zh": "均方根速率",
-    "en": "Root-mean-square speed",
-    "category": "气体动理论",
-    "definition": "分子速率平方的平均值再开平方所得的特征速率。",
-    "expanded": "v_rms=√⟨v²⟩=√(3RT/M)，它直接联系平均平动动能。",
-    "properties": [
-      "大于平均速率与最概然速率",
-      "正比于 √T",
-      "反比于 √M"
-    ],
-    "confusions": "均方根速率不是速率的算术平均。",
-    "related": [
-      "maxwell-boltzmann-distribution",
-      "kinetic-model-gases"
-    ],
-    "source": "第三课：PChem1 lec3 课程讲义"
-  },
-  {
-    "slug": "mean-relative-speed",
-    "zh": "平均相对速率",
-    "en": "Mean relative speed",
-    "category": "气体动理论",
-    "definition": "一对分子彼此接近或分离的相对速度大小的平均值。",
-    "expanded": "对相同分子，v_rel=√2 v_mean；碰撞频率必须使用相对速率，而不是单个分子相对实验室的平均速率。",
-    "properties": [
-      "决定硬球扫掠体积",
-      "同种分子为平均速率的 √2 倍"
-    ],
-    "confusions": "不是把两个平均速率直接相加。",
-    "related": [
-      "maxwell-boltzmann-distribution",
-      "mean-free-path"
-    ],
-    "source": "第三课：PChem1 lec3 课程讲义"
-  },
-  {
-    "slug": "mean-free-path",
-    "zh": "平均自由程",
-    "en": "Mean free path",
-    "category": "气体动理论",
-    "definition": "气体分子相邻两次碰撞之间所走路程的平均值。",
-    "expanded": "硬球模型给出 λ=kT/(√2πd²p)。升温或减压会使平均自由程增大，增大碰撞直径会使其减小。",
-    "properties": [
-      "固定温度时反比于压力",
-      "反比于碰撞截面"
-    ],
-    "confusions": "它是统计平均，不是每一次碰撞间距都相等。",
-    "related": [
-      "mean-relative-speed",
-      "kinetic-model-gases"
-    ],
-    "source": "第三课：PChem1 lec3 课程讲义"
-  },
-  {
-    "slug": "thermodynamic-system",
-    "zh": "热力学体系",
-    "en": "Thermodynamic system",
-    "category": "热力学基础",
-    "definition": "从世界中划定并作为研究对象的物质或空间区域。",
-    "expanded": "体系以边界同环境分开。敞开体系可交换物质和能量；封闭体系只能交换能量；孤立体系两者均不能交换。",
-    "properties": [
-      "由宏观状态变量描述",
-      "边界可真实或假想"
-    ],
-    "confusions": "封闭体系仍可改变体积、相态和组成；封闭且绝热若仍能做功，并非孤立。",
-    "related": [
-      "state-function",
-      "first-law"
-    ],
-    "source": "第四课：PChem1 lec34 课程讲义"
-  },
-  {
-    "slug": "work-thermodynamics",
-    "zh": "热力学功",
-    "en": "Thermodynamic work",
-    "category": "第一定律",
-    "definition": "由广义力通过广义位移传递的能量。",
-    "expanded": "膨胀功满足 δw=-p_ex dV；化学符号约定中，环境对体系做功为正，体系对环境做功为负。",
-    "properties": [
-      "路径量",
-      "不是体系的状态性质"
-    ],
-    "confusions": "一般过程应使用外压 p_ex；只有可逆过程才可逐步令 p_ex=p。",
-    "related": [
-      "heat",
-      "first-law",
-      "reversible-adiabatic-process"
-    ],
-    "source": "第四课：PChem1 lec34 课程讲义"
-  },
-  {
-    "slug": "heat",
-    "zh": "热",
-    "en": "Heat",
-    "category": "第一定律",
-    "definition": "由体系与环境之间的温度差引起的能量传递。",
-    "expanded": "化学符号约定中，热进入体系 q>0，离开体系 q<0；绝热边界不允许热传递。",
-    "properties": [
-      "路径量",
-      "以温差为驱动力"
-    ],
-    "confusions": "体系不‘含有热’；热是传能方式。绝热也不等于等温。",
-    "related": [
-      "work-thermodynamics",
-      "first-law",
-      "heat-capacity"
-    ],
-    "source": "第四课：PChem1 lec34 课程讲义"
-  },
-  {
-    "slug": "internal-energy",
-    "zh": "内能",
-    "en": "Internal energy",
-    "category": "第一定律",
-    "definition": "组成体系的粒子所具有的全部微观能量之和。",
-    "expanded": "包括平动、转动、振动、电子能和分子间势能等。U 是广度状态函数，变化量满足 ΔU=q+w。",
-    "properties": [
-      "状态函数",
-      "广度性质",
-      "SI 单位 J"
-    ],
-    "confusions": "内能通常不等同于温度；理想气体的 U 只依赖 T 是特定模型结论。",
-    "related": [
-      "first-law",
-      "enthalpy",
-      "heat-capacity"
-    ],
-    "source": "第四课：PChem1 lec34 课程讲义"
-  },
-  {
-    "slug": "first-law",
-    "zh": "热力学第一定律",
-    "en": "First law of thermodynamics",
-    "category": "第一定律",
-    "definition": "内能变化等于以热与功两种方式传入体系的能量之和。",
-    "expanded": "按化学符号约定 ΔU=q+w；微分形式 dU=δq+δw。孤立的体系与环境总内能守恒。",
-    "properties": [
-      "能量守恒的热力学表达",
-      "定义状态函数内能"
-    ],
-    "confusions": "q 与 w 依赖路径，不能仅由始末态确定。",
-    "related": [
-      "internal-energy",
-      "work-thermodynamics",
-      "heat",
-      "enthalpy"
-    ],
-    "source": "第四课：PChem1 lec34 课程讲义"
-  },
-  {
-    "slug": "enthalpy",
-    "zh": "焓",
-    "en": "Enthalpy",
-    "category": "第一定律",
-    "definition": "定义为 H=U+pV 的热力学状态函数。",
-    "expanded": "封闭体系在恒压且只有 pV 功时 q_p=ΔH；一般变化仍应使用 ΔH=ΔU+Δ(pV)。",
-    "properties": [
-      "状态函数",
-      "广度性质",
-      "定压过程计量热效应方便"
-    ],
-    "confusions": "q_p=ΔH 是有条件的结论，不是焓的定义。",
-    "related": [
-      "internal-energy",
-      "first-law",
-      "heat-capacity"
-    ],
-    "source": "第四课：PChem1 lec34 课程讲义"
-  },
-  {
-    "slug": "heat-capacity",
-    "zh": "热容",
-    "en": "Heat capacity",
-    "category": "第一定律",
-    "definition": "在指定条件下，体系能量随温度变化的响应系数。",
-    "expanded": "C_V=(∂U/∂T)_V，C_p=(∂H/∂T)_p。对理想气体 C_p-C_V=nR，摩尔形式为 C_p,m-C_V,m=R。",
-    "properties": [
-      "样品热容是广度性质",
-      "摩尔热容是强度性质"
-    ],
-    "confusions": "跨越较大温区时热容通常随温度变化，应积分而非直接乘 ΔT。",
-    "related": [
-      "internal-energy",
-      "enthalpy",
-      "reversible-adiabatic-process"
-    ],
-    "source": "第四课：PChem1 lec34 课程讲义"
-  },
-  {
-    "slug": "reversible-adiabatic-process",
-    "zh": "可逆绝热过程",
-    "en": "Reversible adiabatic process",
-    "category": "热力学过程",
-    "definition": "既无热交换、又始终无限接近平衡的理想过程。",
-    "expanded": "理想气体且热容近似恒定时满足 pV^γ=constant、TV^(γ-1)=constant，其中 γ=C_p,m/C_V,m。",
-    "properties": [
-      "q=0",
-      "膨胀时温度下降",
-      "绝热线比等温线陡"
-    ],
-    "confusions": "公式不适用于任意不可逆绝热过程。",
-    "related": [
-      "work-thermodynamics",
-      "heat-capacity",
-      "first-law"
-    ],
-    "source": "第四课：PChem1 lec34 课程讲义"
-  },
-  {
-    "slug": "equation-of-state",
-    "zh": "状态方程",
-    "en": "Equation of state",
-    "category": "气体状态",
-    "definition": "联系平衡体系状态变量的数学关系。",
-    "expanded": "对固定组成的纯气体可写为 p=f(T,V,n)；理想气体的特例是 pV=nRT。",
-    "properties": [
-      "减少独立状态变量的数目"
-    ],
-    "confusions": "状态方程描述平衡状态，不给出过程速率。",
-    "related": [
-      "perfect-gas"
-    ],
-    "source": "第二课：真实气体课程讲义"
-  },
-  {
-    "slug": "mole-fraction",
-    "zh": "摩尔分数",
-    "en": "Mole fraction",
-    "category": "混合气体",
-    "definition": "某组分物质的量占混合物总物质的量的比例。",
-    "expanded": "x_J=n_J/n_total，所有组分摩尔分数之和为1。 二元溶液中xB=bBMA/(1+bBMA)，MA采用kg·mol⁻¹；bBMA≪1时xB≈bBMA。",
-    "properties": [
-      "无量纲",
-      "组成变量"
-    ],
-    "confusions": "x_J=p_J/p 只对理想气体混合物直接成立。",
-    "related": [
-      "partial-pressure",
-      "molality",
-      "molar-concentration",
-      "mass-fraction"
-    ],
-    "source": "第二课：真实气体课程讲义",
-    "updatedAt": "2026-10-20"
-  },
-  {
-    "slug": "compression-factor",
-    "zh": "压缩因子",
-    "en": "Compression factor",
-    "category": "真实气体",
-    "definition": "衡量真实气体偏离理想气体程度的无量纲量。",
-    "expanded": "Z=pV_m/(RT)。Z<1 常表示吸引占主导，Z>1 常表示排斥与有限体积占主导。",
-    "properties": [
-      "低压极限趋于1"
-    ],
-    "confusions": "曲线斜率正负不能直接等同于吸引或排斥。",
-    "related": [
-      "virial-coefficient",
-      "van-der-waals-equation"
-    ],
-    "source": "第二课：真实气体课程讲义"
-  },
-  {
-    "slug": "virial-coefficient",
-    "zh": "维里系数",
-    "en": "Virial coefficient",
-    "category": "真实气体",
-    "definition": "真实气体低密度展开中逐阶表征分子关联的温度相关系数。",
-    "expanded": "Z=1+B(T)/V_m+C(T)/V_m²+…；B 主要反映二体相互作用，C 进一步包含三体关联。",
-    "properties": [
-      "依赖温度和物质",
-      "可由实验拟合或分子势计算"
-    ],
-    "confusions": "维里展开不是任意高次多项式黑箱拟合。",
-    "related": [
-      "compression-factor",
-      "boyle-temperature"
-    ],
-    "source": "第二课：真实气体课程讲义与课堂问答"
-  },
-  {
-    "slug": "boyle-temperature",
-    "zh": "Boyle 温度",
-    "en": "Boyle temperature",
-    "category": "真实气体",
-    "definition": "第二维里系数等于零的温度。",
-    "expanded": "在 T_B 有 B(T_B)=0，故真实气体在低压区的一阶非理想偏差消失。",
-    "properties": [
-      "低压近似理想的温度标志"
-    ],
-    "confusions": "Boyle 温度不是临界温度，也不保证所有压力下均理想。",
-    "related": [
-      "virial-coefficient"
-    ],
-    "source": "第二课：真实气体课程讲义"
-  },
-  {
-    "slug": "critical-point",
-    "zh": "临界点",
-    "en": "Critical point",
-    "category": "相行为",
-    "definition": "气液两相差别连续消失的终点。",
-    "expanded": "临界等温线上满足 (∂p/∂V_m)_T=0 和 (∂²p/∂V_m²)_T=0。",
-    "properties": [
-      "由 T_c、p_c、V_c 描述"
-    ],
-    "confusions": "高于临界温度仅靠加压不能形成独立液相。",
-    "related": [
-      "van-der-waals-equation",
-      "corresponding-states"
-    ],
-    "source": "第二课：真实气体课程讲义"
-  },
-  {
-    "slug": "van-der-waals-equation",
-    "zh": "van der Waals 方程",
-    "en": "van der Waals equation",
-    "category": "真实气体",
-    "definition": "以排除体积与分子吸引两项修正理想气体的半经验状态方程。",
-    "expanded": "摩尔形式为 [p+a/V_m²](V_m-b)=RT；a 表征吸引，b 表征有效排除体积。",
-    "properties": [
-      "能定性描述临界行为",
-      "低密度高温时回到理想气体"
-    ],
-    "confusions": "它不是从理想气体方程唯一严格推出的精确方程。",
-    "related": [
-      "compression-factor",
-      "critical-point",
-      "maxwell-construction"
-    ],
-    "source": "第二课：真实气体课程讲义"
-  },
-  {
-    "slug": "maxwell-construction",
-    "zh": "Maxwell 等面积构造",
-    "en": "Maxwell equal-area construction",
-    "category": "相行为",
-    "definition": "用一条等压线替换 van der Waals 不稳定回线并确定气液共存压力的方法。",
-    "expanded": "选择 p_eq 使从 V_l 到 V_g 的 [p(V,T)-p_eq] 积分为零，等价于同温同压下两相化学势相等。",
-    "properties": [
-      "水平线上下两面积相等",
-      "替换机械不稳定区"
-    ],
-    "confusions": "回线中间段不是可观测的均匀平衡相。",
-    "related": [
-      "van-der-waals-equation",
-      "critical-point"
-    ],
-    "source": "第二课：课堂问答"
-  },
-  {
-    "slug": "reduced-variable",
-    "zh": "约化变量",
-    "en": "Reduced variable",
-    "category": "对应状态",
-    "definition": "用物质自身临界常数归一化得到的无量纲状态变量。",
-    "expanded": "p_r=p/p_c、T_r=T/T_c、V_r=V_m/V_c，用来描述状态相对自身临界点的位置。",
-    "properties": [
-      "无量纲",
-      "便于跨物质比较"
-    ],
-    "confusions": "约化不意味着所有分子结构差异完全消失。",
-    "related": [
-      "corresponding-states",
-      "critical-point"
-    ],
-    "source": "第二课：课堂问答"
-  },
-  {
-    "slug": "corresponding-states",
-    "zh": "对应状态原理",
-    "en": "Principle of corresponding states",
-    "category": "对应状态",
-    "definition": "不同物质在相同约化状态下具有近似相同宏观行为的经验规律。",
-    "expanded": "van der Waals 方程用临界常数约化后不再含物质特异的 a、b 参数，给出其数学原型。",
-    "properties": [
-      "近似普适",
-      "用于压缩因子图"
-    ],
-    "confusions": "强极性、氢键和非球形分子通常需要偏心因子等附加修正。",
-    "related": [
-      "reduced-variable",
-      "compression-factor"
-    ],
-    "source": "第二课：真实气体课程讲义与课堂问答"
-  },
-  {
-    "slug": "second-law",
-    "zh": "热力学第二定律",
-    "en": "Second law of thermodynamics",
-    "category": "第二定律",
-    "definition": "关于自发变化方向与能量转化限度的热力学定律。",
-    "expanded": "它指出热不可能在不留其他影响时全部变功，热也不可能自发由低温流向高温，并给出孤立体系熵增加的自发判据。常见等价表述有 Kelvin、Clausius、Boltzmann 与 Planck 四种。",
-    "properties": [
-      "给出变化方向的判据",
-      "所有可逆热机效率相同",
-      "以熵为核心状态函数"
-    ],
-    "confusions": "第二定律不回答变化有多快；也不是说热不能变功，而是热不能在不伴随其他效应的前提下全部变功。",
-    "related": [
-      "entropy",
-      "heat-engine",
-      "first-law",
-      "clausius-inequality"
-    ],
-    "source": "第七课：PChem1 lec78 2nd Law1 课程讲义"
-  },
-  {
-    "slug": "heat-engine",
-    "zh": "热机",
-    "en": "Heat engine",
-    "category": "第二定律",
-    "definition": "从高温热源吸热、把其中一部分转化为功、其余排入低温热源并循环工作的装置。",
-    "expanded": "一个循环内工作物质回到初态，故 ΔU=0、−w=q_h+q_c。效率定义为 |w|/q_h，因排热 q_c<0 而恒小于 1。蒸汽机是其历史原型。",
-    "properties": [
-      "循环工作",
-      "需要两个不同温度的热源",
-      "效率恒小于 1"
-    ],
-    "confusions": "理想气体等温膨胀可把热几乎全部变功，但体积改变、不是循环过程，因此不构成热机的反例。",
-    "related": [
-      "heat-engine-efficiency",
-      "reservoir",
-      "carnot-cycle",
-      "second-law"
-    ],
-    "source": "第七课：PChem1 lec78 2nd Law1 课程讲义"
-  },
-  {
-    "slug": "heat-engine-efficiency",
-    "zh": "热机效率",
-    "en": "Efficiency of a heat engine",
-    "category": "第二定律",
-    "definition": "热机输出的功与从高温热源吸收的热之比，ε=|w|/q_h。",
-    "expanded": "循环工作中 q_c<0，故 ε=1+q_c/q_h 恒小于 1。可逆热机的效率为 1−T_c/T_h，只取决于两个温度；真实热机总低于同温区间的可逆值。",
-    "properties": [
-      "无量纲",
-      "恒小于 1",
-      "随温差增大而升高",
-      "可逆时等于 1−T_c/T_h"
-    ],
-    "confusions": "与制冷机的性能系数 COP 定义不同，两者不可互换比较。",
-    "related": [
-      "heat-engine",
-      "carnot-cycle",
-      "carnot-principle"
-    ],
-    "source": "第七课：PChem1 lec78 2nd Law1 课程讲义"
-  },
-  {
-    "slug": "reservoir",
-    "zh": "热库",
-    "en": "Reservoir (heat source or sink)",
-    "category": "第二定律",
-    "definition": "温度均匀且极巨大、无论吸放多少热温度都不改变的理想化热源或热壑。",
-    "expanded": "真实体系只能近似热库。由于它温度恒定、也不因体系内部的变化而改变状态，体系与热库之间的热交换可按可逆处理，于是 dS_sur=−dq_sys/T_sur 可直接使用。",
-    "properties": [
-      "温度恒定",
-      "热容量极大",
-      "其熵变按可逆热交换计算"
-    ],
-    "confusions": "热库的特征是温度不可改变，而不是“储存热量的容器”。",
-    "related": [
-      "heat-engine",
-      "entropy",
-      "second-law"
-    ],
-    "source": "第七课：PChem1 lec78 2nd Law1 课程讲义"
-  },
-  {
-    "slug": "refrigerator",
-    "zh": "制冷机",
-    "en": "Refrigerator",
-    "category": "第二定律",
-    "definition": "消耗外界功把热由低温热源搬到高温热源的装置，相当于热机的逆运行。",
-    "expanded": "Clausius 表述指出：不可能存在唯一结果是把热由低温传到高温而不伴随功转变为热的循环过程。制冷机必须输入功，因此它不是第二类永动机。",
-    "properties": [
-      "需要外界做功",
-      "与热机反向运行",
-      "受 Clausius 表述限制"
-    ],
-    "confusions": "把热“搬”到高温并不违反第二定律，因为同时有功转变为热。",
-    "related": [
-      "heat-engine",
-      "second-law",
-      "carnot-principle"
-    ],
-    "source": "第七课：PChem1 lec78 2nd Law1 课程讲义"
-  },
-  {
-    "slug": "spontaneous-change",
-    "zh": "自发变化",
-    "en": "Spontaneous change",
-    "category": "第二定律",
-    "definition": "不需外界帮助即能发生、且热力学上不可逆的变化。",
-    "expanded": "自发变化伴随能量向更无序的形式分散，其方向不取决于能量总量而取决于能量的分布。孤立体系中只有使 ΔS_iso>0 的变化才自发；体系自身的熵可以减少，只要环境熵增加得更多。",
-    "properties": [
-      "不可逆",
-      "方向由总熵判断",
-      "热力学上必然发生"
-    ],
-    "confusions": "自发不等于迅速；金刚石转变为石墨是自发的，但动力学上极慢。",
-    "related": [
-      "entropy",
-      "second-law",
-      "first-law"
-    ],
-    "source": "第七课：PChem1 lec78 2nd Law1 课程讲义"
-  },
-  {
-    "slug": "entropy",
-    "zh": "熵",
-    "en": "Entropy",
-    "category": "第二定律",
-    "definition": "由 dS=dq_rev/T 定义的状态函数，度量体系能量的分散程度或无序程度。",
-    "expanded": "单位为 J·K⁻¹，摩尔熵为 J·K⁻¹·mol⁻¹。因 dS 是全微分，ΔS 只依赖始末态，可设计任意方便的可逆路径计算。孤立体系中熵在自发变化时增加、在平衡时取最大值。微观解释由 Boltzmann 公式 S=k ln W 给出。",
-    "properties": [
-      "状态函数",
-      "广度性质",
-      "有绝对值（借第三定律定出）",
-      "单位为 J·K⁻¹"
-    ],
-    "confusions": "不能直接用实际过程的热效应按 dq/T 计算熵变，必须沿可逆路径；体系熵减小本身并不违反第二定律。",
-    "related": [
-      "second-law",
-      "boltzmann-formula",
-      "clausius-inequality",
-      "standard-molar-entropy"
-    ],
-    "source": "第七课：PChem1 lec78 2nd Law1 课程讲义"
-  },
-  {
-    "slug": "boltzmann-formula",
-    "zh": "Boltzmann 熵公式",
-    "en": "Boltzmann formula",
-    "category": "第二定律",
-    "definition": "S=k ln W，把宏观熵与微观状态数 W 联系起来。",
-    "expanded": "k 为 Boltzmann 常数。W 越大的状态越无序、越可能出现，因此自发变化朝 W 增大的方向进行。完美晶体在 0 K 时只有一种排布，W=1 故 S=0，这正是第三定律的分子论据。",
-    "properties": [
-      "连接微观与宏观",
-      "给出熵的统计解释",
-      "是第三定律的基础"
-    ],
-    "confusions": "公式中的 W 是无量纲的微观状态数，不是功。",
-    "related": [
-      "entropy",
-      "third-law"
-    ],
-    "source": "第七课：PChem1 lec78 2nd Law1 课程讲义"
-  },
-  {
-    "slug": "carnot-cycle",
-    "zh": "Carnot 循环",
-    "en": "Carnot cycle",
-    "category": "第二定律",
-    "definition": "由两条等温线与两条绝热线组成的可逆循环，以理想气体为工作物质。",
-    "expanded": "四步依次为：在 T_h 下等温可逆膨胀、绝热可逆膨胀降温至 T_c、在 T_c 下等温可逆压缩、绝热可逆压缩回到初态。由 TV^(γ−1)=常数 可得 V_B/V_A=V_C/V_D，据此推出 ε_rev=1−T_c/T_h。",
-    "properties": [
-      "全部步骤可逆",
-      "效率只依赖两个温度",
-      "是真实热机的理想上界"
-    ],
-    "confusions": "它并非某一台特殊高效的热机，而是理想化极限；任何可逆循环的效率都与它相同。",
-    "related": [
-      "heat-engine",
-      "carnot-principle",
-      "heat-engine-efficiency",
-      "entropy"
-    ],
-    "source": "第七课：PChem1 lec78 2nd Law1 课程讲义"
-  },
-  {
-    "slug": "carnot-principle",
-    "zh": "Carnot 原理",
-    "en": "Carnot principle",
-    "category": "第二定律",
-    "definition": "工作于同一对温度之间的任何热机，效率都不可能超过可逆热机。",
-    "expanded": "即 ε≤ε_r，可逆取等号、不可逆取小于号；且所有可逆热机效率相同，与工作物质和构造无关。课件用反证法证明：若 ε_A>ε_B，把 B 反向运行并耦合 A，会得到热直接变功而无需低温热源的结论，违反第二定律。",
-    "properties": [
-      "给出效率上限",
-      "与工作物质无关",
-      "由第二定律推出"
-    ],
-    "confusions": "它说的是相同吸热下的最大功，不是“可逆热机做功最多”这一无限定说法。",
-    "related": [
-      "carnot-cycle",
-      "heat-engine-efficiency",
-      "second-law",
-      "entropy"
-    ],
-    "source": "第七课：PChem1 lec78 2nd Law1 课程讲义"
-  },
-  {
-    "slug": "clausius-inequality",
-    "zh": "Clausius 不等式",
-    "en": "Clausius inequality",
-    "category": "第二定律",
-    "definition": "dS≥dq/T，不可逆取大于号、可逆取等号。",
-    "expanded": "由不可逆循环 ∮dq/T<0 推出：把不可逆路径与一条可逆返回路径组成循环，即得 ∫dq_ir/T<ΔS。它是第二定律的紧凑数学形式，也是孤立体系判据 ΔS_iso≥0 的来源。",
-    "properties": [
-      "第二定律的数学形式",
-      "直接给出自发判据",
-      "对孤立体系化为 ΔS≥0"
-    ],
-    "confusions": "不等式中的 dq 是实际过程的热，而 dS 必须由可逆路径定义，两者含义不同。",
-    "related": [
-      "entropy",
-      "second-law",
-      "spontaneous-change"
-    ],
-    "source": "第七课：PChem1 lec78 2nd Law1 课程讲义"
-  },
-  {
-    "slug": "entropy-of-mixing",
-    "zh": "混合熵",
-    "en": "Entropy of mixing",
-    "category": "第二定律",
-    "definition": "恒温恒压下混合引起的熵变 ΔS_mix=−nR Σ X_B ln X_B。",
-    "expanded": "可把每种气体看作向其余气体腾出的体积做可逆膨胀，故每种贡献为 −n_B R ln X_B。因 0<X_B<1 时 ln X_B<0，理想气体的混合熵恒为正，混合总是自发。",
-    "properties": [
-      "恒为正值",
-      "适用于恒温恒压",
-      "只依赖组成"
-    ],
-    "confusions": "理想气体混合熵为正来自熵驱动而非分子间吸引；真实混合物还须考虑混合焓。",
-    "related": [
-      "entropy",
-      "mole-fraction",
-      "perfect-gas"
-    ],
-    "source": "第七课：PChem1 lec78 2nd Law1 课程讲义"
-  },
-  {
-    "slug": "trouton-rule",
-    "zh": "Trouton 规则",
-    "en": "Trouton's rule",
-    "category": "第二定律",
-    "definition": "大多数液体的标准汽化熵近似相同，约为 85 J·K⁻¹·mol⁻¹ 的经验规律。",
-    "expanded": "由此可由沸点估算汽化焓 Δ_vap H°≈T_b×85 J·K⁻¹·mol⁻¹。课件所列苯 +87.2、CCl₄ +85.8、环己烷 +85.1、H₂S +87.9 都接近规则值；水 +109.1 与甲烷 +73.2 属例外。",
-    "properties": [
-      "经验近似",
-      "用于由沸点估算汽化焓",
-      "对非缔合液体较准"
-    ],
-    "confusions": "水因氢键使液相更有序而偏高，甲烷因轻分子可及转动状态少而偏低；强氢键体系不可直接套用。",
-    "related": [
-      "entropy",
-      "standard-molar-entropy",
-      "enthalpy"
-    ],
-    "source": "第七课：PChem1 lec78 2nd Law1 课程讲义"
-  },
-  {
-    "slug": "third-law",
-    "zh": "热力学第三定律",
-    "en": "Third law of thermodynamics",
-    "category": "第三定律",
-    "definition": "所有完美晶体物质在 T=0 K 时的熵为零，即 S(0)=0。",
-    "expanded": "由 Nernst 热定理（T→0 时 ΔS→0，且各物质均为完美晶体）推出：若完美晶体元素在 0 K 熵为零，则完美晶体化合物亦然。等价说法是：无论怎样理想化，都不可能经有限步骤把任何体系降到绝对零度。晶体若存在取向无序（如 CO 的 OC/CO 混排）则有剩余熵。",
-    "properties": [
-      "给出熵的绝对基准",
-      "前提是完美晶体",
-      "绝对零度不可达"
-    ],
-    "confusions": "S(0)=0 是把所有完美物质的共同值取作零的约定，并非说熵真的“消失”；有剩余熵的晶体不满足该前提。",
-    "related": [
-      "boltzmann-formula",
-      "standard-molar-entropy",
-      "entropy"
-    ],
-    "source": "第七课：PChem1 lec78 2nd Law1 课程讲义"
-  },
-  {
-    "slug": "standard-molar-entropy",
-    "zh": "标准摩尔熵",
-    "en": "Standard molar entropy",
-    "category": "第三定律",
-    "definition": "以 S(0 K)=0 为基准，物质在标准状态下温度 T 时的摩尔熵 S°_m(T)。",
-    "expanded": "由热容与相变焓分段求和得到：S°_m(T)=∫₀^{T_f} C_p,m(s)/T dT + Δ_fus H°_m/T_f + ∫_{T_f}^{T_b} C_p,m(l)/T dT + Δ_vap H°_m/T_b + ∫_{T_b}^{T} C_p,m(g)/T dT。课件给出 298 K 数据（J·K⁻¹·mol⁻¹）：石墨 5.7、金刚石 2.4、I₂(s) 116.1、苯 173.3、水 69.9、汞 76.0。与焓、内能不同，熵有绝对值并在计算中直接使用。",
-    "properties": [
-      "有绝对值",
-      "单位 J·K⁻¹·mol⁻¹",
-      "随温度单调增加",
-      "同元素不同晶型数值不同"
-    ],
-    "confusions": "它不是“标准生成熵”；元素也只在 0 K 时为零，298 K 时并不为零。",
-    "related": [
-      "third-law",
-      "entropy",
-      "heat-capacity",
-      "enthalpy"
-    ],
-    "source": "第七课：PChem1 lec78 2nd Law1 课程讲义"
-  },
-  {
-    "slug": "helmholtz-energy",
-    "zh": "Helmholtz 能",
-    "en": "Helmholtz energy",
-    "category": "第二定律",
-    "definition": "定义为 A=U−TS 的热力学状态函数，又称最大功函数。",
-    "expanded": "在恒温恒容且不做非膨胀功的条件下，dA≤0 给出自发判据；可逆恒温过程中 w_max=ΔA，故 A 表示体系能提供的最大功。符号 A 来自德语 Arbeit（功）。恒温下 dA=dU−TdS。",
-    "properties": [
-      "状态函数",
-      "广度性质",
-      "恒 T、V 下取极小即为平衡",
-      "可逆恒温过程 w_max=ΔA"
-    ],
-    "confusions": "判据要求恒容，因此不如 G 常用于化学反应；ΔA 只在恒温时可写成 ΔU−TΔS。",
-    "related": [
-      "gibbs-energy",
-      "internal-energy",
-      "entropy",
-      "second-law",
-      "fundamental-equation"
-    ],
-    "source": "第八课：PChem1 lec78 2nd 3rd Laws2 课程讲义"
-  },
-  {
-    "slug": "gibbs-energy",
-    "zh": "Gibbs 能",
-    "en": "Gibbs energy",
-    "category": "第二定律",
-    "definition": "定义为 G=H−TS 的热力学状态函数，又称自由能。",
-    "expanded": "在恒温恒压且不做非膨胀功的条件下，dG≤0 给出自发判据，平衡时取极小。可逆恒温恒压过程中最大非膨胀功 w_e,max=ΔG，这是电化学与生物能学的基础。化学中最常用，因为恒压是实验常态。对纯物质 μ=G_m。",
-    "properties": [
-      "状态函数",
-      "广度性质",
-      "恒 T、p 下取极小即为平衡",
-      "可逆恒温恒压 w_e,max=ΔG",
-      "由 Vdp−SdT 给出压力与温度依赖"
-    ],
-    "confusions": "ΔG<0 只是恒温恒压下的自发判据，不能无条件套用到其他约束；ΔG 不能直接给出反应速率。",
-    "related": [
-      "helmholtz-energy",
-      "enthalpy",
-      "entropy",
-      "chemical-potential",
-      "gibbs-helmholtz-equation",
-      "second-law"
-    ],
-    "source": "第八课：PChem1 lec78 2nd 3rd Laws2 课程讲义"
-  },
-  {
-    "slug": "fundamental-equation",
-    "zh": "基本方程",
-    "en": "Fundamental equations",
-    "category": "第二定律",
-    "definition": "由第一定律与第二定律联立得到的四个状态函数全微分式。",
-    "expanded": "dU=TdS−pdV、dH=TdS+Vdp、dA=−pdV−SdT、dG=Vdp−SdT。适用于封闭体系、组成恒定、只做 pV 功的过程。因 U、H、A、G 是状态函数，其对不可逆过程同样成立，只要始末态确定。由每个方程可读出两个一阶偏导数。",
-    "properties": [
-      "给出自然变量配对",
-      "是 Maxwell 关系的来源",
-      "对不可逆过程也成立"
-    ],
-    "confusions": "dU=TdS−pdV 不是说过程可逆，而是说 dU 与路径无关；有非膨胀功时需补 ∑μ_J dn_J 或 dw_e 项。",
-    "related": [
-      "maxwell-relations",
-      "gibbs-energy",
-      "helmholtz-energy",
-      "internal-energy",
-      "enthalpy",
-      "state-function"
-    ],
-    "source": "第八课：PChem1 lec78 2nd 3rd Laws2 课程讲义"
-  },
-  {
-    "slug": "maxwell-relations",
-    "zh": "Maxwell 关系",
-    "en": "Maxwell relations",
-    "category": "第二定律",
-    "definition": "由基本方程的全微分性质得到的四个偏导数等式。",
-    "expanded": "(∂T/∂V)_S=−(∂p/∂S)_V、(∂T/∂p)_S=(∂V/∂S)_p、(∂p/∂T)_V=(∂S/∂V)_T、(∂V/∂T)_p=−(∂S/∂p)_T。数学来源是二阶混合偏导与求导次序无关：(∂g/∂y)_x=(∂h/∂x)_y。作用是把手难测量的熵的偏导数换成 p、V、T 的偏导数。",
-    "properties": [
-      "把熵导数换成可测量",
-      "由基本方程直接读出",
-      "(∂p/∂T)_V=(∂S/∂V)_T 最常用"
-    ],
-    "confusions": "下标必不可少，它标明固定哪个变量；不能把四条关系互相混用。",
-    "related": [
-      "fundamental-equation",
-      "internal-pressure",
-      "entropy",
-      "state-function",
-      "total-differential"
-    ],
-    "source": "第八课：PChem1 lec78 2nd 3rd Laws2 课程讲义"
-  },
-  {
-    "slug": "internal-pressure",
-    "zh": "内压",
-    "en": "Internal pressure",
-    "category": "第二定律",
-    "definition": "恒温下内能随体积的变化率 π_T=(∂U/∂V)_T。",
-    "expanded": "利用 Maxwell 关系可化为 π_T=T(∂p/∂T)_V−p，称为热力学状态方程。对理想气体 π_T=0，说明内能只依赖温度；对真实气体 π_T≠0，其大小反映分子间吸引力。",
-    "properties": [
-      "单位与压力相同",
-      "可用状态方程计算",
-      "理想气体为零"
-    ],
-    "confusions": "内压不是体系内部的压力 p，而是内能对体积的偏导数。",
-    "related": [
-      "maxwell-relations",
-      "internal-energy",
-      "equation-of-state",
-      "van-der-waals-equation"
-    ],
-    "source": "第八课：PChem1 lec78 2nd 3rd Laws2 课程讲义"
-  },
-  {
-    "slug": "gibbs-helmholtz-equation",
-    "zh": "Gibbs–Helmholtz 方程",
-    "en": "Gibbs–Helmholtz equation",
-    "category": "第二定律",
-    "definition": "把 G/T 对温度的导数用焓表示的方程。",
-    "expanded": "(∂(G/T)/∂T)_p=−H/T²，对反应写为 (∂(ΔG/T)/∂T)_p=−ΔH/T²。等价形式为 H=(∂(G/T)/∂(1/T))_p。右侧只含 H 不含 S，故在讨论恒压相变与化学反应时特别方便；若 ΔH 近似为常数，可积分得 ΔG(T₂)/T₂−ΔG(T₁)/T₁=ΔH(1/T₂−1/T₁)。",
-    "properties": [
-      "只含焓，便于恒压应用",
-      "以 1/T 为横轴作图斜率即 ΔH",
-      "用于从平衡数据提取反应焓"
-    ],
-    "confusions": "常用线性形式假设 ΔH 不随温度变化，温度跨度大时需改用含 ΔC_p 的完整积分。",
-    "related": [
-      "gibbs-energy",
-      "enthalpy",
-      "entropy"
-    ],
-    "source": "第八课：PChem1 lec78 2nd 3rd Laws2 课程讲义"
-  },
-  {
-    "slug": "chemical-potential",
-    "zh": "化学势",
-    "en": "Chemical potential",
-    "category": "第二定律",
-    "definition": "恒温恒压下向体系中加入极少量的某组分所引起 Gibbs 能的增量，μ_J=(∂G/∂n_J)_{p,T,n其余}。",
-    "expanded": "含组成变化时 dG=Vdp−SdT+∑μ_J dn_J，且 G=∑n_J μ_J。对纯物质 μ=G_m，故 dμ=V_m dp，恒温积分给出理想气体 μ=μ°+RTln(p/p°)，其中 μ° 是标准压力 1 bar 下的化学势。它是化学平衡、相平衡与电化学的共同核心量。 本课推广到混合物：μi=Ḡi=(∂G/∂ni)T,p,n′，G=Σniμi。四个热力学势用其自然变量固定时，对ni的偏导也给μi；标准偏摩尔焓H̄i固定T、p，满足μi=H̄i−TS̄i。",
-    "properties": [
-      "强度性质",
-      "恒 T、p 下物质迁移的推动力",
-      "纯物质等于摩尔 Gibbs 能",
-      "理想气体为 μ°+RTln(p/p°)"
-    ],
-    "confusions": "对混合物 μ_J 是偏摩尔 Gibbs 能，一般不等于该组分单独存在时的摩尔 Gibbs 能；G=∑n_Jμ_J 普遍成立，而 G=nG_m 只对纯物质成立。",
-    "related": [
-      "gibbs-energy",
-      "fugacity",
-      "fundamental-equation",
-      "spontaneous-change",
-      "partial-molar-quantity",
-      "gibbs-duhem-equation"
-    ],
-    "source": "第八课：PChem1 lec78 2nd 3rd Laws2 课程讲义；第11课PDF第5–10页",
-    "updatedAt": "2026-10-20"
-  },
-  {
-    "slug": "fugacity",
-    "zh": "逸度",
-    "en": "Fugacity",
-    "category": "真实气体",
-    "definition": "替换理想气体化学势公式中压力后使公式对真实气体继续成立的量 f。",
-    "expanded": "定义式为 μ=μ°+RTln(f/p°)，并规定 p→0 时 f→p 以确定数值。逸度系数 φ=f/p 无量纲，依赖气体种类、压力与温度。由压缩因子得到 ln φ=∫₀^p((Z−1)/p)dp，也可写作 ln(f/p)=(1/RT)∫₀^p(V_m−V_perfect,m)dp。真实气体的标准态是一个假想态：在 p° 下表现得像理想气体。术语由 Gilbert Lewis（1908）提出。",
-    "properties": [
-      "量纲与压力相同",
-      "低压极限 f→p、φ→1",
-      "由对比状态图估算",
-      "严格的热力学平衡常数应用 f 而非 p"
-    ],
-    "confusions": "逸度不是有效压力，也不是修正因子本身（φ 才是）；真实气体的标准态在 1 bar 处并不等于该处的真实状态。",
-    "related": [
-      "chemical-potential",
-      "compression-factor",
-      "real-gas",
-      "van-der-waals-equation",
-      "reduced-variable"
-    ],
-    "source": "第八课：PChem1 lec78 2nd 3rd Laws2 课程讲义"
-  },
-  {
-    "slug": "real-gas",
-    "zh": "真实气体",
-    "en": "Real gas",
-    "category": "真实气体",
-    "definition": "分子间存在相互作用且分子本身体积不可忽略的气体。",
-    "expanded": "其行为与理想气体有偏差，用压缩因子 Z 描述：中等压力下 Z<1（吸引主导、f<p、μ<μ_ideal），高压下 Z>1（排斥主导、f>p、μ>μ_ideal）。热力学上用逸度代替压力来保留理想气体公式的形式，用 van der Waals 等状态方程描述 pVT 行为。",
-    "properties": [
-      "低压高温时趋近理想气体",
-      "标准态是假想态",
-      "需用逸度处理化学势"
-    ],
-    "confusions": "真实气体并非“不符合任何规律”，而是需要修正项；偏离理想的程度在低压下常可忽略。",
-    "related": [
-      "fugacity",
-      "compression-factor",
-      "van-der-waals-equation",
-      "corresponding-states",
-      "equation-of-state"
-    ],
-    "source": "第八课：PChem1 lec78 2nd 3rd Laws2 课程讲义"
-  },
-  {
-    "slug": "standard-gibbs-energy-of-formation",
-    "zh": "标准生成 Gibbs 能",
-    "en": "Standard Gibbs energy of formation",
-    "category": "第二定律",
-    "definition": "由参考状态的单质生成 1 mol 化合物时的标准反应 Gibbs 能 Δ_f G°。",
-    "expanded": "处于标准状态下的参考单质其 Δ_f G°=0，因为对应的生成反应是空的（null reaction）。标准反应 Gibbs 能可由生成值加权求和：Δ_r G°=∑ν_JΔ_f G°(J)（产物取正、反应物取负），也可由 Δ_r G°=Δ_r H°−TΔ_r S° 求得。",
-    "properties": [
-      "参考单质为零",
-      "用于快速求 Δ_r G°",
-      "只对应 298 K 附近的列表值"
-    ],
-    "confusions": "零值只对处于标准状态的参考单质成立；金刚石、臭氧等不适用。水溶液中通常另取 Δ_f G°(H⁺,aq)=0。",
-    "related": [
-      "gibbs-energy",
-      "enthalpy",
-      "standard-molar-entropy",
-      "chemical-potential"
-    ],
-    "source": "第八课：PChem1 lec78 2nd 3rd Laws2 课程讲义"
-  },
-  {
-    "slug": "phase",
-    "zh": "相",
-    "en": "Phase",
-    "category": "纯物质相平衡",
-    "definition": "化学组成和物理状态均匀的物质部分。",
-    "expanded": "碎冰的块数不等于相数；相同晶体结构的冰属于同一相。冰和水共存为两相，不同晶型也可形成不同固相。 <a href=\"lesson-09.html\">返回本课笔记</a> 固溶体可为单相；分散组织宏观均匀仍可能含多相。",
-    "properties": [
-      "相数与容器数不同",
-      "同一种物质可有多个固相"
-    ],
-    "confusions": "相不是简单的“固液气类别”；不同固体结构也需区分。",
-    "related": [
-      "phase-rule",
-      "phase-transition",
-      "component"
-    ],
-    "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15；PChem1_lec14 Phase Diagram1 20261029.pdf，PDF第2–7页",
-    "updated": "2026-10-29"
-  },
-  {
-    "slug": "phase-transition",
-    "zh": "相变",
-    "en": "Phase transition",
-    "category": "纯物质相平衡",
-    "definition": "物质由一种相转变为另一种相的过程。",
-    "expanded": "给定压力下的平衡转变温度使两相化学势相等。热力学给出方向和共存条件，能否快速观察到还取决于成核与动力学。 <a href=\"lesson-09.html\">返回本课笔记</a>",
-    "properties": [
-      "相平衡要求μ相等",
-      "方向与速率分别判断"
-    ],
-    "confusions": "不要把自发趋势解释成立即发生。",
-    "related": [
-      "chemical-potential",
-      "metastable-phase",
-      "first-order-transition"
-    ],
-    "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15",
-    "updated": "2026-10-15"
-  },
-  {
-    "slug": "phase-rule",
-    "zh": "Gibbs相律",
-    "en": "Gibbs phase rule",
-    "category": "纯物质相平衡",
-    "definition": "联系组分数、平衡相数和独立强度变量数的关系F=C−P+2。",
-    "expanded": "在通常温压模型中，纯物质C=1，所以单相区F=2，两相共存线F=1，三相点F=0。相份额和总量不计入此自由度。 <a href=\"lesson-09.html\">返回本课笔记</a>  变量计数为 P(C−1)＋2，独立相平衡条件为 C(P−1)。二元体系固定温度或压力后 F′=3−P。",
-    "properties": [
-      "单组分F=3−P",
-      "相平衡约束减少自由度"
-    ],
-    "confusions": "压力p与相数P应采用不同符号；含空气的水体系未必单组分。",
-    "related": [
-      "phase",
-      "triple-point",
-      "coexistence-curve",
-      "component"
-    ],
-    "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15；PChem1_lec14 Phase Diagram1 20261029.pdf，PDF第2–7页",
-    "updated": "2026-10-29"
-  },
-  {
-    "slug": "coexistence-curve",
-    "zh": "相界线",
-    "en": "Coexistence curve / phase boundary",
-    "category": "纯物质相平衡",
-    "definition": "相图上两相化学势相等、可以平衡共存的温压组合曲线。",
-    "expanded": "沿共存线移动需保持dμα=dμβ，这给出温度与压力的联动关系。线的局部斜率由Clapeyron方程确定；不要将亚稳延拓与稳定边界混为一谈。 <a href=\"lesson-09.html\">返回本课笔记</a>",
-    "properties": [
-      "两相线上通常F=1",
-      "不是任意独立改变温压"
-    ],
-    "confusions": "共存线上的dp/dT与单相恒压偏导属于不同路径。",
-    "related": [
-      "phase-rule",
-      "clapeyron-equation",
-      "triple-point"
-    ],
-    "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15",
-    "updated": "2026-10-15"
-  },
-  {
-    "slug": "triple-point",
-    "zh": "三相点",
-    "en": "Triple point",
-    "category": "纯物质相平衡",
-    "definition": "纯物质三种相在特征温度与压力同时平衡共存的状态。",
-    "expanded": "对通常单组分温压体系，三相点F=0。不同三相组合可形成多个交点，例如水的多种高压冰组合；每个交点各自有确定温压。 <a href=\"lesson-09.html\">返回本课笔记</a>",
-    "properties": [
-      "不一定都是固液气",
-      "水常见三相点273.16 K、约611.657 Pa"
-    ],
-    "confusions": "临界点不是三相点；总量与相份额仍可改变。",
-    "related": [
-      "phase-rule",
-      "critical-point",
-      "phase"
-    ],
-    "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15",
-    "updated": "2026-10-15"
-  },
-  {
-    "slug": "vapour-pressure",
-    "zh": "饱和蒸气压",
-    "en": "Saturation vapour pressure",
-    "category": "纯物质相平衡",
-    "definition": "蒸气与其凝聚相达到平衡时，蒸气具有的压力。",
-    "expanded": "无其他气体时就是蒸气总压；存在惰性气体时须明确蒸气分压。沸腾温度由蒸气压与外压相匹配确定，压力修正还需考虑液体承压。 <a href=\"lesson-09.html\">返回本课笔记</a>",
-    "properties": [
-      "随温度变化",
-      "共存曲线上的压力"
-    ],
-    "confusions": "把气相总压当作目标物蒸气分压，会误用化学势的压力关系。",
-    "related": [
-      "normal-boiling-point",
-      "clausius-clapeyron-equation",
-      "poynting-correction"
-    ],
-    "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15",
-    "updated": "2026-10-15"
-  },
-  {
-    "slug": "normal-boiling-point",
-    "zh": "正常沸点",
-    "en": "Normal boiling point",
-    "category": "纯物质相平衡",
-    "definition": "纯液体饱和蒸气压等于1 atm时的温度。",
-    "expanded": "标准沸点对应1 bar。由于1 bar略低于1 atm，对蒸气压随温度上升的普通液体，标准沸点略低。沸点应与压力条件一起使用。 <a href=\"lesson-09.html\">返回本课笔记</a>",
-    "properties": [
-      "正常取1 atm",
-      "标准取1 bar"
-    ],
-    "confusions": "固定体积密闭加热不能直接按固定大气压的沸腾路径解释。",
-    "related": [
-      "vapour-pressure",
-      "critical-point"
-    ],
-    "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15",
-    "updated": "2026-10-15"
-  },
-  {
-    "slug": "metastable-phase",
-    "zh": "亚稳相",
-    "en": "Metastable phase",
-    "category": "表面化学",
-    "definition": "体系热力学条件已跨过相界线，但因生成新相界面需克服额外界面能（γA）而暂时滞留在原相的状态。",
-    "expanded": "典型例子包括过饱和蒸气、过热液体和过冷液体；加入凝结核、沸石或晶种可绕过成核能垒迅速触发相变。",
-    "properties": [
-      "相变惯性",
-      "受成核界面能壁垒控制"
-    ],
-    "confusions": "亚稳态并非平衡态，受到微小扰动或引入晶核即不可逆转变为稳定相。",
-    "related": [
-      "young-laplace-equation",
-      "kelvin-equation"
-    ],
-    "source": "第23课"
-  },
-  {
-    "slug": "supercritical-fluid",
-    "zh": "超临界流体",
-    "en": "Supercritical fluid",
-    "category": "纯物质相平衡",
-    "definition": "通常指温度和压力分别高于液气临界温度、临界压力的流体状态。",
-    "expanded": "超临界区域无普通液气分界，可连续连接液体样和气体样状态。仅高于Tc但低于pc的气体样状态不宜一概命名为超临界流体。 <a href=\"lesson-09.html\">返回本课笔记</a>",
-    "properties": [
-      "无普通气液共存线",
-      "CO₂可用于萃取"
-    ],
-    "confusions": "临界点上两流体分支不可再按普通两相区处理。",
-    "related": [
-      "critical-point",
-      "coexistence-curve"
-    ],
-    "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15",
-    "updated": "2026-10-15"
-  },
-  {
-    "slug": "superfluid",
-    "zh": "超流体",
-    "en": "Superfluid",
-    "category": "纯物质相平衡",
-    "definition": "具有无黏流动超流组分及相应量子集体性质的流体状态。",
-    "expanded": "⁴He的He-II具有超流组分，He-I是正常液体。饱和蒸气压附近λ转变约2.17 K；³He在更低温也有超流态，同位素统计性质不同。 <a href=\"lesson-09.html\">返回本课笔记</a>",
-    "properties": [
-      "低温量子行为",
-      "⁴He转变处有λ型热容异常"
-    ],
-    "confusions": "不能把³He与⁴He相图或转变温度互换。",
-    "related": [
-      "lambda-transition",
-      "phase-transition"
-    ],
-    "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15",
-    "updated": "2026-10-15"
-  },
-  {
-    "slug": "clapeyron-equation",
-    "zh": "Clapeyron方程",
-    "en": "Clapeyron equation",
-    "category": "纯物质相平衡",
-    "definition": "由共存两相化学势相等导出的相界线局部斜率关系。",
-    "expanded": "沿共存线dμα=dμβ，结合dμ=Vm dp−Sm dT，得到dp/dT等于ΔSm除以ΔVm；相平衡时也等于ΔHm除以TΔVm。相变量方向必须一致。 <a href=\"lesson-10.html\">返回本课笔记</a>",
-    "properties": [
-      "描述共存曲线斜率",
-      "单位Pa·K⁻¹",
-      "正负由ΔS、ΔV共同决定"
-    ],
-    "confusions": "ΔS和ΔV均趋零的连续转变不可机械套0/0。",
-    "related": [
-      "coexistence-curve",
-      "clausius-clapeyron-equation",
-      "fusion-enthalpy"
-    ],
-    "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15",
-    "updated": "2026-10-15"
-  },
-  {
-    "slug": "clausius-clapeyron-equation",
-    "zh": "Clausius–Clapeyron方程",
-    "en": "Clausius–Clapeyron equation",
-    "category": "纯物质相平衡",
-    "definition": "在理想蒸气且蒸气体积远大于凝聚相的近似下，联系蒸气压温度导数与相变焓的方程。",
-    "expanded": "d ln p/dT约为ΔvapHm除以RT²。积分成两点式还须假定相变焓近似恒定。以ln(p/pref)对1/T作图，斜率约−ΔHm/R。 <a href=\"lesson-10.html\">返回本课笔记</a>",
-    "properties": [
-      "温度用K",
-      "压力比单位一致",
-      "近临界点需谨慎"
-    ],
-    "confusions": "它比一般Clapeyron关系多了体积与理想气体近似。",
-    "related": [
-      "clapeyron-equation",
-      "vapour-pressure",
-      "vaporization-enthalpy"
-    ],
-    "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15",
-    "updated": "2026-10-15"
-  },
-  {
-    "slug": "poynting-correction",
-    "zh": "Poynting压力修正",
-    "en": "Poynting correction",
-    "category": "纯物质相平衡",
-    "definition": "描述凝聚相承压改变其化学势、进而影响相平衡蒸气活度的压力修正。",
-    "expanded": "固定T、液体近不可压缩、蒸气理想时，p=p*exp(Vm,ℓΔP除以RT)。ΔP是液体总压相对于参考压力的改变；气相非理想时需使用逸度。 <a href=\"lesson-10.html\">返回本课笔记</a>",
-    "properties": [
-      "液体总压与蒸气分压不同",
-      "25℃水增压10 bar的修正约0.73%"
-    ],
-    "confusions": "惰性气体溶解或相互作用会超出简单模型。",
-    "related": [
-      "chemical-potential",
-      "vapour-pressure",
-      "fugacity"
-    ],
-    "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15",
-    "updated": "2026-10-15"
-  },
-  {
-    "slug": "fusion-enthalpy",
-    "zh": "摩尔熔化焓",
-    "en": "Molar enthalpy of fusion",
-    "category": "纯物质相平衡",
-    "definition": "在给定相平衡条件下，一摩尔固体转为液体的焓差。",
-    "expanded": "通常为正，与熔化体积差共同决定熔化线斜率；低温³He存在负熔化焓的特殊范围。相平衡时ΔfusSm=ΔfusHm除以Tf。 <a href=\"lesson-10.html\">返回本课笔记</a>",
-    "properties": [
-      "应注明温压",
-      "普通冰附近约6 kJ·mol⁻¹"
-    ],
-    "confusions": "熔化焓不是物质在全部条件下的固定常数。",
-    "related": [
-      "clapeyron-equation",
-      "first-order-transition"
-    ],
-    "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15",
-    "updated": "2026-10-15"
-  },
-  {
-    "slug": "vaporization-enthalpy",
-    "zh": "摩尔汽化焓",
-    "en": "Molar enthalpy of vaporization",
-    "category": "纯物质相平衡",
-    "definition": "在给定条件下，一摩尔液体转为蒸气的焓差。",
-    "expanded": "常用来估计蒸气压温度依赖和减压沸点。积分近似要求ΔvapHm在区间内变化不大；临界点附近潜热趋于零，常数外推失效。 <a href=\"lesson-10.html\">返回本课笔记</a>",
-    "properties": [
-      "通常随温度改变",
-      "与ΔvapSm及转变温度关联"
-    ],
-    "confusions": "Trouton规则仅作经验估计，不应替代具体给定数值。",
-    "related": [
-      "clausius-clapeyron-equation",
-      "trouton-rule"
-    ],
-    "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15",
-    "updated": "2026-10-15"
-  },
-  {
-    "slug": "sublimation",
-    "zh": "升华",
-    "en": "Sublimation",
-    "category": "纯物质相平衡",
-    "definition": "固体直接转为气相的相变。",
-    "expanded": "CO₂在1 atm没有稳定液体区，干冰因此升华。近三相点且熔化焓为正时，升华焓比汽化焓大，其对数蒸气压温度斜率通常更大。 <a href=\"lesson-09.html\">返回本课笔记</a>",
-    "properties": [
-      "不经过稳定液态",
-      "ΔsubH=ΔfusH+ΔvapH须在同温比较"
-    ],
-    "confusions": "不能只凭焓大小比较任意两个不同温压点的dp/dT。",
-    "related": [
-      "vapour-pressure",
-      "triple-point",
-      "clausius-clapeyron-equation"
-    ],
-    "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15",
-    "updated": "2026-10-15"
-  },
-  {
-    "slug": "first-order-transition",
-    "zh": "一阶相变",
-    "en": "First-order phase transition",
-    "category": "纯物质相平衡",
-    "definition": "自由能连续而至少一种相关一阶导数出现有限不连续的相变。",
-    "expanded": "温压描述中Gm的一阶导数为−Sm和Vm，普通熔化、汽化有熵及体积跃变和潜热。恒压吸热时可在相变过程中保持温度，不能将这种潜热与两侧单相热容混淆。 <a href=\"lesson-10.html\">返回本课笔记</a>",
-    "properties": [
-      "常见熔化和汽化",
-      "可有有限潜热"
-    ],
-    "confusions": "有限分辨率下的热容峰不单独证明转变阶数。",
-    "related": [
-      "phase-transition",
-      "continuous-transition",
-      "latent-heat"
-    ],
-    "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15",
-    "updated": "2026-10-15"
-  },
-  {
-    "slug": "continuous-transition",
-    "zh": "连续相变",
-    "en": "Continuous phase transition",
-    "category": "纯物质相平衡",
-    "definition": "无有限一阶自由能导数跃变、但更高阶响应出现非解析行为的相变。",
-    "expanded": "经典Ehrenfest二阶模型是一阶导数连续而二阶导数有有限跳变的情形。现代连续转变还包括临界尖峰或发散，不能要求每一个连续相变Cp都无限。 <a href=\"lesson-10.html\">返回本课笔记</a>",
-    "properties": [
-      "常无有限潜热",
-      "可有热容跳变或临界异常"
-    ],
-    "confusions": "对称性改变不自动确定其阶数，须核对材料和条件。",
-    "related": [
-      "first-order-transition",
-      "lambda-transition"
-    ],
-    "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15",
-    "updated": "2026-10-15"
-  },
-  {
-    "slug": "lambda-transition",
-    "zh": "λ相变",
-    "en": "Lambda transition",
-    "category": "纯物质相平衡",
-    "definition": "以转变附近热容出现λ型异常为特征的连续转变现象。",
-    "expanded": "⁴He正常液体与超流He-II之间的转变是典型例子；一些合金的有序–无序变化也出现λ型热容。尖峰由响应与涨落发展而来，不能简单等同一阶潜热峰。 <a href=\"lesson-10.html\">返回本课笔记</a>",
-    "properties": [
-      "以热容曲线形状命名",
-      "⁴He是典型例子"
-    ],
-    "confusions": "经典有限二阶跳变式不一定能处理所有临界奇异行为。",
-    "related": [
-      "superfluid",
-      "continuous-transition",
-      "heat-capacity"
-    ],
-    "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15",
-    "updated": "2026-10-15"
-  },
-  {
-    "slug": "latent-heat",
-    "zh": "潜热",
-    "en": "Latent heat",
-    "category": "纯物质相平衡",
-    "definition": "相变中在转变温度下吸收或释放而不直接表现为温度升高的热量。",
-    "expanded": "对平衡一阶转变，摩尔潜热为TΔSm并等于相变焓。有限样品中热量主要改变两相份额；仪器记录的峰形还受加热速率与响应影响。 <a href=\"lesson-10.html\">返回本课笔记</a>",
-    "properties": [
-      "与相变熵关联",
-      "改变相份额而非仅升温"
-    ],
-    "confusions": "形式上的dq/dT奇异性不表示全部单相Cp都无限。",
-    "related": [
-      "first-order-transition",
-      "entropy",
-      "heat-capacity"
-    ],
-    "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15",
-    "updated": "2026-10-15"
-  },
-  {
-    "slug": "ehrenfest-classification",
-    "zh": "Ehrenfest相变分类",
-    "en": "Ehrenfest classification",
-    "category": "纯物质相平衡",
-    "definition": "以自由能中最低阶不连续导数的阶数给相变分级的历史分类方案。",
-    "expanded": "一阶对应熵或体积等一阶导数跃变；经典二阶对应一阶连续、相关二阶响应跳变。现代临界行为可能不适合简单有限跳变分类，应保留其适用边界。 <a href=\"lesson-10.html\">返回本课笔记</a>",
-    "properties": [
-      "导数连续性是核心",
-      "二阶不等于必须Cp无限"
-    ],
-    "confusions": "只看晶体图或热容峰形不够，需热力学证据。",
-    "related": [
-      "first-order-transition",
-      "continuous-transition",
-      "lambda-transition"
-    ],
-    "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15",
-    "updated": "2026-10-15"
-  },
-  {
-    "slug": "molality",
-    "zh": "质量摩尔浓度",
-    "en": "Molality",
-    "aliases": [
-      "重量摩尔浓度"
-    ],
-    "category": "混合物组成",
-    "definition": "溶质物质的量除以溶剂质量，bB=nB/mA。",
-    "expanded": "溶剂质量取kg，单位mol·kg⁻¹。与摩尔分数的精确关系为xB=bBMA/(1+bBMA)，MA用kg·mol⁻¹；bBMA很小时近似xB≈bBMA。",
-    "properties": [
-      "分母为溶剂质量",
-      "在组成保持时数值不随热胀冷缩改变"
-    ],
-    "confusions": "与物质的量浓度c的区别在分母：c采用溶液总体积。",
-    "related": [
-      "mole-fraction",
-      "molar-concentration",
-      "mass-fraction"
-    ],
-    "source": "第11课 · PChem1_lec11 Mixture1 · 2026/10/20",
-    "relatedReactions": [],
-    "sources": [
-      {
-        "title": "第11课 · PChem1_lec11 Mixture1 · 2026/10/20",
-        "page": "2上"
-      }
-    ],
-    "updatedAt": "2026-10-20"
-  },
-  {
-    "slug": "molar-concentration",
-    "zh": "物质的量浓度",
-    "en": "Amount concentration · Molarity",
-    "aliases": [
-      "摩尔浓度",
-      "molarity"
-    ],
-    "category": "混合物组成",
-    "definition": "组分物质的量除以溶液总体积，cB=nB/V。",
-    "expanded": "SI单位mol·m⁻³，常用mol·L⁻¹。溶液体积受温压影响，单位换算1 mol·L⁻¹=1000 mol·m⁻³。稀溶液中xB≈(MA/ρA)cB，各单位需配套。",
-    "properties": [
-      "采用溶液总体积",
-      "温压变化可通过体积改变数值"
-    ],
-    "confusions": "mol·L⁻¹与mol·m⁻³相差1000倍；计算时先统一单位。",
-    "related": [
-      "molality",
-      "mole-fraction"
-    ],
-    "source": "第11课 · PChem1_lec11 Mixture1 · 2026/10/20",
-    "relatedReactions": [],
-    "sources": [
-      {
-        "title": "第11课 · PChem1_lec11 Mixture1 · 2026/10/20",
-        "page": "2上"
-      }
-    ],
-    "updatedAt": "2026-10-20"
-  },
-  {
-    "slug": "mass-fraction",
-    "zh": "质量分数",
-    "en": "Mass fraction",
-    "aliases": [],
-    "category": "混合物组成",
-    "definition": "组分质量与体系总质量之比，wi=mi/Σmj。",
-    "expanded": "质量分数为无量纲量，各组分总和为1；百分质量分数为100wi%。转为摩尔分数需按摩尔质量将质量换成物质的量。",
-    "properties": [
-      "各质量分数相加为1",
-      "与组成物质的量有摩尔质量联系"
-    ],
-    "confusions": "同一混合物的质量分数和摩尔分数通常有不同数值。",
-    "related": [
-      "mole-fraction",
-      "molality"
-    ],
-    "source": "第11课 · PChem1_lec11 Mixture1 · 2026/10/20",
-    "relatedReactions": [],
-    "sources": [
-      {
-        "title": "第11课 · PChem1_lec11 Mixture1 · 2026/10/20",
-        "page": "2上"
-      }
-    ],
-    "updatedAt": "2026-10-20"
-  },
-  {
-    "slug": "partial-molar-quantity",
-    "zh": "偏摩尔量",
-    "en": "Partial molar quantity",
-    "aliases": [],
-    "category": "混合物热力学",
-    "definition": "广延性质X对组分ni在恒T、p及其他组分量固定条件下的偏导。",
-    "expanded": "X̄i=(∂X/∂ni)T,p,n′，描述加入微量i引起的总性质一阶增量。X̄i是强度量，依赖T、p、组成；广延性给出X=ΣniX̄i。",
-    "properties": [
-      "单位为X的单位除以mol",
-      "可随组成变化",
-      "各组分取同一当前状态的值"
-    ],
-    "confusions": "加入i时其他nj固定，摩尔分数随之变化。",
-    "related": [
-      "partial-molar-volume",
-      "chemical-potential",
-      "euler-thermodynamic-relation"
-    ],
-    "source": "第11课 · PChem1_lec11 Mixture1 · 2026/10/20",
-    "relatedReactions": [],
-    "sources": [
-      {
-        "title": "第11课 · PChem1_lec11 Mixture1 · 2026/10/20",
-        "page": "9下"
-      }
-    ],
-    "updatedAt": "2026-10-20"
-  },
-  {
-    "slug": "partial-molar-volume",
-    "zh": "偏摩尔体积",
-    "en": "Partial molar volume",
-    "aliases": [],
-    "category": "混合物热力学",
-    "definition": "V̄i=(∂V/∂ni)T,p,n′，表示加入微量组分i带来的总体积响应。",
-    "expanded": "单位m³·mol⁻¹或cm³·mol⁻¹。其数值反映全部体系的堆积和溶剂化调整，依赖组分环境；某些电解质溶液中加入导致净收缩，可呈负值。",
-    "properties": [
-      "V=ΣniV̄i",
-      "纯相极限趋于纯物质摩尔体积",
-      "固定另一组分量时由V–ni曲线斜率测量"
-    ],
-    "confusions": "负偏摩尔体积描述局部加入斜率，总样品体积保持正值。",
-    "related": [
-      "partial-molar-quantity",
-      "tangent-intercept-method",
-      "mole-fraction"
-    ],
-    "source": "第11课 · PChem1_lec11 Mixture1 · 2026/10/20",
-    "relatedReactions": [],
-    "sources": [
-      {
-        "title": "第11课 · PChem1_lec11 Mixture1 · 2026/10/20",
-        "page": "3下"
-      }
-    ],
-    "updatedAt": "2026-10-20"
-  },
-  {
-    "slug": "gibbs-duhem-equation",
-    "zh": "Gibbs–Duhem方程",
-    "en": "Gibbs–Duhem equation",
-    "aliases": [
-      "吉布斯-杜亥姆方程"
-    ],
-    "category": "混合物热力学",
-    "definition": "由广延性与G的基本微分共同导出的组分化学势微分约束。",
-    "expanded": "一般式Σni dμi=−S dT+V dp；恒T、p时Σni dμi=0，等价Σxi dμi=0。二元体系局部dμB=−(xA/xB)dμA。",
-    "properties": [
-      "温压条件决定右侧项",
-      "组分化学势随组成协同变化",
-      "恒T、p下可推广Σni dX̄i=0"
-    ],
-    "confusions": "有限组成区间内比例随组成变化，求有限变化采用积分与参考条件。",
-    "related": [
-      "chemical-potential",
-      "euler-thermodynamic-relation",
-      "partial-molar-quantity"
-    ],
-    "source": "第11课 · PChem1_lec11 Mixture1 · 2026/10/20",
-    "relatedReactions": [],
-    "sources": [
-      {
-        "title": "第11课 · PChem1_lec11 Mixture1 · 2026/10/20",
-        "page": "8下"
-      }
-    ],
-    "updatedAt": "2026-10-20"
-  },
-  {
-    "slug": "extensive-property",
-    "zh": "广延性质",
-    "en": "Extensive property",
-    "aliases": [
-      "广度量",
-      "广延量"
-    ],
-    "category": "热力学基础",
-    "definition": "在保持温度、压力和组成等强度状态时，随体系大小按比例放大的性质。",
-    "expanded": "均匀宏观体系中X(T,p,λn)=λX(T,p,n)。V、U、H、S、A、G是本课例子；对λ求导得到X=ΣniX̄i。",
-    "properties": [
-      "可按体系大小缩放",
-      "相应偏摩尔量为强度量"
-    ],
-    "confusions": "判断时保持组成和强度状态一致，并采用忽略表面等额外贡献的宏观模型。",
-    "related": [
-      "intensive-property",
-      "euler-thermodynamic-relation",
-      "partial-molar-quantity"
-    ],
-    "source": "第11课 · PChem1_lec11 Mixture1 · 2026/10/20",
-    "relatedReactions": [],
-    "sources": [
-      {
-        "title": "第11课 · PChem1_lec11 Mixture1 · 2026/10/20",
-        "page": "9下"
-      }
-    ],
-    "updatedAt": "2026-10-20"
-  },
-  {
-    "slug": "intensive-property",
-    "zh": "强度性质",
-    "en": "Intensive property",
-    "aliases": [
-      "强度量"
-    ],
-    "category": "热力学基础",
-    "definition": "保持宏观状态和组成时，与体系总大小无关的性质。",
-    "expanded": "T、p及偏摩尔量属于本课的强度性质。将混合物各组分同比增大，偏摩尔量保持；改变组分比例则可改变偏摩尔量。",
-    "properties": [
-      "与同比缩放无关",
-      "可随温压和组成改变"
-    ],
-    "confusions": "强度性是对体系缩放而言，组成仍然是独立状态信息。",
-    "related": [
-      "extensive-property",
-      "partial-molar-quantity"
-    ],
-    "source": "第11课 · PChem1_lec11 Mixture1 · 2026/10/20",
-    "relatedReactions": [],
-    "sources": [
-      {
-        "title": "第11课 · PChem1_lec11 Mixture1 · 2026/10/20",
-        "page": "9下"
-      }
-    ],
-    "updatedAt": "2026-10-20"
-  },
-  {
-    "slug": "euler-thermodynamic-relation",
-    "zh": "Euler热力学齐次关系",
-    "en": "Euler homogeneous relation",
-    "aliases": [
-      "Euler加和式"
-    ],
-    "category": "热力学推导",
-    "definition": "一阶广延函数对各组分物质的量的偏导加权相加，可重构总性质。",
-    "expanded": "对X(T,p,λn)=λX关于λ求导并令λ=1，得到X=ΣniX̄i，特别G=Σniμi。进一步与基本微分式比较得到Gibbs–Duhem关系。",
-    "properties": [
-      "依赖一阶齐次性",
-      "所有局部量在同一状态取值",
-      "用于总性质重构"
-    ],
-    "confusions": "沿组成变化求微分时，偏摩尔量也变化，并受到加权微分约束。",
-    "related": [
-      "extensive-property",
-      "partial-molar-quantity",
-      "gibbs-duhem-equation"
-    ],
-    "source": "第11课 · PChem1_lec11 Mixture1 · 2026/10/20",
-    "relatedReactions": [],
-    "sources": [
-      {
-        "title": "第11课 · PChem1_lec11 Mixture1 · 2026/10/20",
-        "page": "9下"
-      }
-    ],
-    "updatedAt": "2026-10-20"
-  },
-  {
-    "slug": "tangent-intercept-method",
-    "zh": "切线截距法",
-    "en": "Tangent-intercept method",
-    "aliases": [
-      "切线法"
-    ],
-    "category": "偏摩尔量测定",
-    "definition": "利用二元混合物摩尔性质对组成曲线的切线端点截距求偏摩尔量的方法。",
-    "expanded": "若横轴x=xA，纵轴Xm，则X̄A=Xm+(1−x)dXm/dx，X̄B=Xm−x dXm/dx；切线在x=1和x=0的截距分别给A、B。此为本课基于加和式的推导拓展。",
-    "properties": [
-      "适用于二元组成曲线",
-      "通过链式法则从X=nXm得到",
-      "横坐标定义决定端点归属"
-    ],
-    "confusions": "课件图是偏摩尔体积随组成的示意；正文另从摩尔性质Xm曲线推导截距公式。",
-    "related": [
-      "partial-molar-volume",
-      "partial-molar-quantity",
-      "mole-fraction"
-    ],
-    "source": "第11课 · PChem1_lec11 Mixture1 · 2026/10/20",
-    "relatedReactions": [],
-    "sources": [
-      {
-        "title": "第11课 · PChem1_lec11 Mixture1 · 2026/10/20",
-        "page": "3下"
-      }
-    ],
-    "updatedAt": "2026-10-20"
-  },
-  {
-    "slug": "gibbs-energy-of-mixing",
-    "zh": "混合Gibbs能",
-    "en": "Gibbs energy of mixing",
-    "aliases": [
-      "混合Gibbs能",
-      "Gibbs energy of mixing"
-    ],
-    "category": "混合物与溶液",
-    "definition": "在明确初终参考态下，混合引起的Gibbs能变化。",
-    "expanded": "同T、p下理想气体或理想溶液ΔmixG=nRTΣxi lnxi。",
-    "properties": [
-      "同T、p下理想气体或理想溶液ΔmixG=nRTΣxi lnxi。"
-    ],
-    "confusions": "初始压力不同需逐组分追踪化学势，不能直接套同压公式。",
-    "related": [],
-    "relatedReactions": [],
-    "source": "PChem1_lec12 Mixture2，第1–12页；局部稳定性为模型拓展；本站lesson-12.html#gas",
-    "updated": "2026-10-22"
-  },
-  {
-    "slug": "raoults-law",
-    "zh": "Raoult定律",
-    "en": "Raoult’s law",
-    "aliases": [
-      "Raoult定律",
-      "Raoult’s law"
-    ],
-    "category": "混合物与溶液",
-    "definition": "理想溶液组分分压等于液相摩尔分数乘同温纯组分蒸气压。",
-    "expanded": "pi=xi pi*；真实溶剂在纯组分端趋于此极限。",
-    "properties": [
-      "pi=xi pi*；真实溶剂在纯组分端趋于此极限。"
-    ],
-    "confusions": "气相摩尔分数y通常不等于液相摩尔分数x。",
-    "related": [],
-    "relatedReactions": [],
-    "source": "PChem1_lec12 Mixture2，第1–12页；局部稳定性为模型拓展；本站lesson-12.html#raoult",
-    "updated": "2026-10-22"
-  },
-  {
-    "slug": "henrys-law",
-    "zh": "Henry定律",
-    "en": "Henry’s law",
-    "aliases": [
-      "Henry定律",
-      "Henry’s law"
-    ],
-    "category": "混合物与溶液",
-    "definition": "无限稀释下，溶质分压与其溶液含量成正比。",
-    "expanded": "本课定义pB=KB xB，KB具有压力单位，取无限稀释端切线斜率。",
-    "properties": [
-      "本课定义pB=KB xB，KB具有压力单位，取无限稀释端切线斜率。"
-    ],
-    "confusions": "不同文献常数可能采用相反定义或不同浓度变量。",
-    "related": [],
-    "relatedReactions": [],
-    "source": "PChem1_lec12 Mixture2，第1–12页；局部稳定性为模型拓展；本站lesson-12.html#henry",
-    "updated": "2026-10-22"
-  },
-  {
-    "slug": "ideal-dilute-solution",
-    "zh": "理想稀溶液",
-    "en": "Ideal-dilute solution",
-    "aliases": [
-      "理想稀溶液",
-      "Ideal-dilute solution"
-    ],
-    "category": "混合物与溶液",
-    "definition": "溶剂遵循Raoult定律、稀溶质遵循Henry定律的溶液模型。",
-    "expanded": "溶剂接近纯相，溶质趋向无限稀释。",
-    "properties": [
-      "溶剂接近纯相，溶质趋向无限稀释。"
-    ],
-    "confusions": "与所有组分在全组成范围服从Raoult的理想溶液不同。",
-    "related": [],
-    "relatedReactions": [],
-    "source": "PChem1_lec12 Mixture2，第1–12页；局部稳定性为模型拓展；本站lesson-12.html#henry",
-    "updated": "2026-10-22"
-  },
-  {
-    "slug": "excess-function",
-    "zh": "超额函数",
-    "en": "Excess function",
-    "aliases": [
-      "超额函数",
-      "Excess function"
-    ],
-    "category": "混合物与溶液",
-    "definition": "真实溶液相对同T、p、组成理想溶液的热力学量之差。",
-    "expanded": "Xᴱ=Xreal−Xideal，Gᴱ=Hᴱ−TSᴱ。",
-    "properties": [
-      "Xᴱ=Xreal−Xideal，Gᴱ=Hᴱ−TSᴱ。"
-    ],
-    "confusions": "超额量不等于整个混合变化，理想混合熵本身非零。",
-    "related": [],
-    "relatedReactions": [],
-    "source": "PChem1_lec12 Mixture2，第1–12页；局部稳定性为模型拓展；本站lesson-12.html#excess",
-    "updated": "2026-10-22"
-  },
-  {
-    "slug": "regular-solution",
-    "zh": "规则溶液",
-    "en": "Regular solution",
-    "aliases": [
-      "规则溶液",
-      "Regular solution"
-    ],
-    "category": "混合物与溶液",
-    "definition": "超额熵为零而混合焓可以非零的溶液模型。",
-    "expanded": "本课对称模型Hᴱ=nβRTxAxB，固定温度下按β比较曲线。",
-    "properties": [
-      "本课对称模型Hᴱ=nβRTxAxB，固定温度下按β比较曲线。"
-    ],
-    "confusions": "模型的温度推导必须交代相互作用参数的温度依赖。",
-    "related": [],
-    "relatedReactions": [],
-    "source": "PChem1_lec12 Mixture2，第1–12页；局部稳定性为模型拓展；本站lesson-12.html#excess",
-    "updated": "2026-10-22"
-  },
-  {
-    "slug": "spinodal-stability",
-    "zh": "旋节线局部稳定性",
-    "en": "Spinodal stability",
-    "aliases": [
-      "旋节线局部稳定性",
-      "Spinodal stability"
-    ],
-    "category": "混合物与溶液",
-    "definition": "以摩尔Gibbs能对组成的曲率判断微小涨落是否降低自由能。",
-    "expanded": "曲率为负的区域局部不稳定；对称规则溶液中心临界β为2。",
-    "properties": [
-      "曲率为负的区域局部不稳定；对称规则溶液中心临界β为2。"
-    ],
-    "confusions": "局部曲率判据不替代整体平衡的公切线判据。",
-    "related": [],
-    "relatedReactions": [],
-    "source": "PChem1_lec12 Mixture2，第1–12页；局部稳定性为模型拓展；本站lesson-12.html#stability",
-    "updated": "2026-10-22"
-  },
-  {
-    "slug": "colligative-properties",
-    "zh": "依数性",
-    "en": "Colligative properties",
-    "category": "溶液热力学",
-    "definition": "稀溶液中主要取决于溶质有效粒子数量的一类性质。",
-    "expanded": "课件列出蒸气压降低、沸点升高、凝固点降低和渗透压。电离、缔合及非理想性会影响实际效应。",
-    "properties": [
-      "四类经典依数性",
-      "常用稀溶液近似"
-    ],
-    "confusions": "不同溶质若发生不同程度的电离或缔合，效应会不同。",
-    "related": [
-      "activity"
-    ],
-    "source": "PChem1_lec13 Mixture3 20261027.pdf"
-  },
-  {
-    "slug": "osmotic-pressure",
-    "zh": "渗透压",
-    "en": "Osmotic pressure",
-    "category": "溶液热力学",
-    "definition": "阻止溶剂通过半透膜净流入溶液所需施加的压力差。",
-    "expanded": "稀溶液中可用van’t Hoff关系Π=cRT近似，其中c为溶质粒子浓度。",
-    "properties": [
-      "与粒子浓度和绝对温度成正比"
-    ],
-    "confusions": "电解质溶液需考虑解离后的有效粒子数。",
-    "related": [
-      "colligative-properties"
-    ],
-    "source": "PChem1_lec13 Mixture3 20261027.pdf"
-  },
-  {
-    "slug": "activity",
-    "zh": "活度",
-    "en": "Activity",
-    "category": "溶液热力学",
-    "definition": "用于热力学表达式中的有效组成量，可修正真实溶液偏离理想行为的影响。",
-    "expanded": "课件对液相组分写作a=γx，其中γ为活度系数，x为摩尔分数。",
-    "properties": [
-      "理想极限下活度系数趋近1",
-      "定义依赖标准态约定"
-    ],
-    "confusions": "活度不总是等于摩尔分数。",
-    "related": [
-      "colligative-properties"
-    ],
-    "source": "PChem1_lec13 Mixture3 20261027.pdf"
-  },
-  {
-    "slug": "constituent",
-    "zh": "组成物",
-    "en": "Constituent",
-    "aliases": [
-      "物种"
-    ],
-    "category": "相图与相平衡",
-    "definition": "体系中实际存在的化学种，如分子或离子。",
-    "expanded": "组成物的数量是组分计数的起点；若存在独立反应或组成约束，化学独立组分数可少于组成物数。",
-    "properties": [
-      "第14课：相律与二元气液相图"
-    ],
-    "confusions": "组成物数量不直接等于相数或组分数。",
-    "related": [
-      "component",
-      "phase"
-    ],
-    "relatedReactions": [],
-    "source": "PChem1_lec14 Phase Diagram1 20261029.pdf；本站 lesson-14.html",
-    "updated": "2026-10-29"
-  },
-  {
-    "slug": "component",
-    "zh": "组分",
-    "en": "Component",
-    "aliases": [
-      "独立组分"
-    ],
-    "category": "相图与相平衡",
-    "definition": "足以表达体系各相组成的最少独立化学成分。",
-    "expanded": "按独立关系计数可写 C=S−R−R′；R 为独立反应数，R′ 为尚未计入的独立组成限制。CaCO<sub>3</sub>、CaO 和 CO<sub>2</sub> 由一个反应联系，通常为二组分体系。",
-    "properties": [
-      "第14课：相律与二元气液相图"
-    ],
-    "confusions": "反应的倍数不可重复扣除；反应受阻时也不直接套用其平衡关系。",
-    "related": [
-      "constituent",
-      "phase-rule"
-    ],
-    "relatedReactions": [],
-    "source": "PChem1_lec14 Phase Diagram1 20261029.pdf；本站 lesson-14.html",
-    "updated": "2026-10-29"
-  },
-  {
-    "slug": "degrees-of-freedom",
-    "zh": "自由度",
-    "en": "Degrees of freedom",
-    "aliases": [
-      "变度"
-    ],
-    "category": "相图与相平衡",
-    "definition": "维持给定平衡相集合时，可独立指定的强度变量数。",
-    "expanded": "通常 F=C−P＋2，固定一个独立温压变量后剩余自由度减少一；相量与相份额另由守恒关系确定。",
-    "properties": [
-      "第14课：相律与二元气液相图"
-    ],
-    "confusions": "固定温压后的两相组成确定，不代表两相相量比例也确定。",
-    "related": [
-      "phase-rule",
-      "component",
-      "lever-rule"
-    ],
-    "relatedReactions": [],
-    "source": "PChem1_lec14 Phase Diagram1 20261029.pdf；本站 lesson-14.html",
-    "updated": "2026-10-29"
-  },
-  {
-    "slug": "bubble-point",
-    "zh": "泡点",
-    "en": "Bubble point",
-    "aliases": [
-      "泡点线"
-    ],
-    "category": "相图与相平衡",
-    "definition": "液体刚开始出现无穷小量平衡蒸气的条件。",
-    "expanded": "恒温理想二元体系泡点压力 p=x<sub>A</sub>p<sub>A</sub><sup>*</sup>＋(1−x<sub>A</sub>)p<sub>B</sub><sup>*</sup>；恒压下求满足该关系的泡点温度。",
-    "properties": [
-      "第14课：相律与二元气液相图"
-    ],
-    "confusions": "泡点线的组成变量是液相组成，不是气相组成。",
-    "related": [
-      "dew-point",
-      "raoults-law",
-      "tie-line"
-    ],
-    "relatedReactions": [],
-    "source": "PChem1_lec14 Phase Diagram1 20261029.pdf；本站 lesson-14.html",
-    "updated": "2026-10-29"
-  },
-  {
-    "slug": "dew-point",
-    "zh": "露点",
-    "en": "Dew point",
-    "aliases": [
-      "露点线"
-    ],
-    "category": "相图与相平衡",
-    "definition": "蒸气刚开始出现无穷小量平衡液体的条件。",
-    "expanded": "恒温理想二元体系满足 <span class=\"math-frac\"><span>1</span><span>p</span></span>=<span class=\"math-frac\"><span>y<sub>A</sub></span><span>p<sub>A</sub><sup>*</sup></span></span>＋<span class=\"math-frac\"><span>1−y<sub>A</sub></span><span>p<sub>B</sub><sup>*</sup></span></span>。",
-    "properties": [
-      "第14课：相律与二元气液相图"
-    ],
-    "confusions": "露点边界是饱和气体与趋零液相的极限，应与边界之外的单气相区区分。",
-    "related": [
-      "bubble-point",
-      "tie-line"
-    ],
-    "relatedReactions": [],
-    "source": "PChem1_lec14 Phase Diagram1 20261029.pdf；本站 lesson-14.html",
-    "updated": "2026-10-29"
-  },
-  {
-    "slug": "tie-line",
-    "zh": "系线",
-    "en": "Tie line",
-    "aliases": [
-      "连结线"
-    ],
-    "category": "相图与相平衡",
-    "definition": "两相区中连接同一温压下共存相组成的线。",
-    "expanded": "在本课恒温 p—组成图和恒压 T—组成图中，气液平衡系线均为水平线；两端读各相组成，内部状态点读总体组成。",
-    "properties": [
-      "第14课：相律与二元气液相图"
-    ],
-    "confusions": "不能将两条曲线上相同横坐标但不同纵坐标的点当成共存相。",
-    "related": [
-      "lever-rule",
-      "overall-composition"
-    ],
-    "relatedReactions": [],
-    "source": "PChem1_lec14 Phase Diagram1 20261029.pdf；本站 lesson-14.html",
-    "updated": "2026-10-29"
-  },
-  {
-    "slug": "isopleth",
-    "zh": "等组成线",
-    "en": "Isopleth",
-    "aliases": [
-      "等组成路径"
-    ],
-    "category": "相图与相平衡",
-    "definition": "图中保持总体组成不变的状态路径。",
-    "expanded": "封闭二元体系在恒温下用活塞改变压力时，总体组成不变，可沿 p—组成图的竖直等组成线变化。",
-    "properties": [
-      "第14课：相律与二元气液相图"
-    ],
-    "confusions": "两相组成仍可变化；若物料被抽走，总体组成也未必固定。",
-    "related": [
-      "overall-composition",
-      "tie-line"
-    ],
-    "relatedReactions": [],
-    "source": "PChem1_lec14 Phase Diagram1 20261029.pdf；本站 lesson-14.html",
-    "updated": "2026-10-29"
-  },
-  {
-    "slug": "lever-rule",
-    "zh": "杠杆规则",
-    "en": "Lever rule",
-    "aliases": [],
-    "category": "相图与相平衡",
-    "definition": "根据总体组成与共存相组成，由物料守恒求两相数量比例。",
-    "expanded": "以液相组成 x、气相组成 y、总体组成 z 表示，<span class=\"math-frac\"><span>n<sub>g</sub></span><span>n</span></span>=<span class=\"math-frac\"><span>z−x</span><span>y−x</span></span>，<span class=\"math-frac\"><span>n<sub>l</sub></span><span>n</span></span>=<span class=\"math-frac\"><span>y−z</span><span>y−x</span></span>。",
-    "properties": [
-      "第14课：相律与二元气液相图"
-    ],
-    "confusions": "相量对应对侧线段；摩尔分数图得到摩尔数量分配，不能直接当作质量或体积分配。",
-    "related": [
-      "tie-line",
-      "overall-composition"
-    ],
-    "relatedReactions": [],
-    "source": "PChem1_lec14 Phase Diagram1 20261029.pdf；本站 lesson-14.html",
-    "updated": "2026-10-29"
-  },
-  {
-    "slug": "relative-volatility",
-    "zh": "相对挥发度",
-    "en": "Relative volatility",
-    "aliases": [],
-    "category": "相图与相平衡",
-    "definition": "比较两种组分在气液平衡中相对进入气相倾向的量。",
-    "expanded": "一般可用两组分气液组成比的比表示；理想液相和理想气相模型下 α=<span class=\"math-frac\"><span>p<sub>A</sub><sup>*</sup></span><span>p<sub>B</sub><sup>*</sup></span></span>，y<sub>A</sub>=<span class=\"math-frac\"><span>αx<sub>A</sub></span><span>1＋(α−1)x<sub>A</sub></span></span>。",
-    "properties": [
-      "第14课：相律与二元气液相图"
-    ],
-    "confusions": "只有约定 α 大于一，才可说 A 在蒸气中富集；纯组分端点仍有 x=y。",
-    "related": [
-      "raoults-law",
-      "fractional-distillation"
-    ],
-    "relatedReactions": [],
-    "source": "PChem1_lec14 Phase Diagram1 20261029.pdf；本站 lesson-14.html",
-    "updated": "2026-10-29"
-  },
-  {
-    "slug": "theoretical-plate",
-    "zh": "理论板",
-    "en": "Theoretical plate",
-    "aliases": [
-      "理论级"
-    ],
-    "category": "相图与相平衡",
-    "definition": "相当于一次理想气液平衡接触的分离级。",
-    "expanded": "理论板数用来描述分馏柱的分离能力。两相组成差越小，达到同一分离程度通常需更多理论级。",
-    "properties": [
-      "第14课：相律与二元气液相图"
-    ],
-    "confusions": "一个理论板不等于一颗填料，也不一定等于一块实际塔板。",
-    "related": [
-      "fractional-distillation",
-      "relative-volatility"
-    ],
-    "relatedReactions": [],
-    "source": "PChem1_lec14 Phase Diagram1 20261029.pdf；本站 lesson-14.html",
-    "updated": "2026-10-29"
-  },
-  {
-    "slug": "fractional-distillation",
-    "zh": "分馏",
-    "en": "Fractional distillation",
-    "aliases": [
-      "分级蒸馏"
-    ],
-    "category": "相图与相平衡",
-    "definition": "借助多级汽化、冷凝及气液接触，使挥发性不同的组分逐渐分离。",
-    "expanded": "分馏柱使上升蒸气与回流液反复接触；对本课理想体系，塔顶通常富集较易挥发组分。",
-    "properties": [
-      "第14课：相律与二元气液相图"
-    ],
-    "confusions": "理想逐级富集不保证真实共沸体系可用普通恒压分馏分成纯组分。",
-    "related": [
-      "theoretical-plate",
-      "relative-volatility"
-    ],
-    "relatedReactions": [],
-    "source": "PChem1_lec14 Phase Diagram1 20261029.pdf；本站 lesson-14.html",
-    "updated": "2026-10-29"
-  },
-  {
-    "slug": "overall-composition",
-    "zh": "总体组成",
-    "en": "Overall composition",
-    "aliases": [
-      "总组成"
-    ],
-    "category": "相图与相平衡",
-    "definition": "把体系各相物质汇总后得到的整体组成。",
-    "expanded": "z<sub>A</sub>=<span class=\"math-frac\"><span>n<sub>l</sub>x<sub>A</sub>＋n<sub>g</sub>y<sub>A</sub></span><span>n<sub>l</sub>＋n<sub>g</sub></span></span>。两相中 z 位于相应 x 与 y 之间；单相时才等于该相组成。",
-    "properties": [
-      "第14课：相律与二元气液相图"
-    ],
-    "confusions": "总体组成与任一相组成不能随意互换。",
-    "related": [
-      "mole-fraction",
-      "lever-rule",
-      "isopleth"
-    ],
-    "relatedReactions": [],
-    "source": "PChem1_lec14 Phase Diagram1 20261029.pdf；本站 lesson-14.html",
-    "updated": "2026-10-29"
-  },
-  {
-    "slug": "van-t-hoff-equation",
-    "zh": "van ’t Hoff 方程",
-    "en": "van ’t Hoff equation",
-    "aliases": [],
-    "category": "平衡与电解质",
-    "definition": "描述标准平衡常数随温度变化速度的方程。",
-    "expanded": "升温时吸热反应的标准平衡常数增大，放热反应的标准平衡常数减小。窄温区内可将标准反应焓视作常数后积分。",
-    "properties": [
-      "描述标准平衡常数随温度变化速度的方程。"
-    ],
-    "confusions": "升温时吸热反应的标准平衡常数增大，放热反应的标准平衡常数减小。窄温区内可将标准反应焓视作常数后积分。",
-    "related": [],
-    "source": "PChem1_lec18 Chemical Eqb2 20261112.pdf",
-    "updated": "2026-11-17"
-  },
-  {
-    "slug": "molar-conductivity",
-    "zh": "摩尔电导率",
-    "en": "Molar conductivity",
-    "aliases": [],
-    "category": "平衡与电解质",
-    "definition": "电导率除以电解质的分析浓度。",
-    "expanded": "SI 单位为 S·m<sup>2</sup>·mol<sup>−1</sup>。无限稀释时可按化学式的离子计量数加总极限离子贡献。",
-    "properties": [
-      "电导率除以电解质的分析浓度。"
-    ],
-    "confusions": "SI 单位为 S·m<sup>2</sup>·mol<sup>−1</sup>。无限稀释时可按化学式的离子计量数加总极限离子贡献。",
-    "related": [],
-    "source": "PChem1_lec19 Electrolyte 20261117.pdf",
-    "updated": "2026-11-17"
-  },
-  {
-    "slug": "ion-mobility",
-    "zh": "离子迁移率",
-    "en": "Ionic mobility",
-    "aliases": [],
-    "category": "平衡与电解质",
-    "definition": "离子漂移速率与电场强度大小的比。",
-    "expanded": "水合半径、溶剂黏度和电荷大小影响迁移率。",
-    "properties": [
-      "离子漂移速率与电场强度大小的比。"
-    ],
-    "confusions": "水合半径、溶剂黏度和电荷大小影响迁移率。",
-    "related": [
-      "molar-conductivity"
-    ],
-    "source": "PChem1_lec19 Electrolyte 20261117.pdf",
-    "updated": "2026-11-17"
-  },
-  {
-    "slug": "transport-number",
-    "zh": "离子迁移数",
-    "en": "Transport number",
-    "aliases": [],
-    "category": "平衡与电解质",
-    "definition": "指定离子承担的电流分数。",
-    "expanded": "各离子的迁移数总和为一。可用 Hittorf 法或移动界面法测定。",
-    "properties": [
-      "指定离子承担的电流分数。"
-    ],
-    "confusions": "各离子的迁移数总和为一。可用 Hittorf 法或移动界面法测定。",
-    "related": [
-      "ion-mobility",
-      "molar-conductivity"
-    ],
-    "source": "PChem1_lec19 Electrolyte 20261117.pdf",
-    "updated": "2026-11-17"
-  },
-  {
-    "slug": "ionic-strength",
-    "zh": "离子强度",
-    "en": "Ionic strength",
-    "category": "电化学与氧化还原",
-    "definition": "各离子浓度按电荷数平方加权后求和的一半。",
-    "expanded": "本课采用无量纲质量摩尔浓度约定，将各离子质量摩尔浓度除以标准质量摩尔浓度后求和。",
-    "properties": [
-      "各离子浓度按电荷数平方加权后求和的一半。"
-    ],
-    "confusions": "本课采用无量纲质量摩尔浓度约定，将各离子质量摩尔浓度除以标准质量摩尔浓度后求和。",
-    "related": [],
-    "source": "PChem1_lec20 Electrochemistry1 20261119.pdf",
-    "updated": "2026-11-19"
-  },
-  {
-    "slug": "mean-ionic-activity-coefficient",
-    "zh": "平均离子活度系数",
-    "en": "Mean ionic activity coefficient",
-    "category": "电化学与氧化还原",
-    "definition": "按电解质离子计量数取几何平均的离子活度修正因子。",
-    "expanded": "电中性组合的化学势可通过平均离子活度表示，例如 CaCl₂ 的两个氯离子贡献需要计入权重。",
-    "properties": [
-      "按电解质离子计量数取几何平均的离子活度修正因子。"
-    ],
-    "confusions": "电中性组合的化学势可通过平均离子活度表示，例如 CaCl₂ 的两个氯离子贡献需要计入权重。",
-    "related": [],
-    "source": "PChem1_lec20 Electrochemistry1 20261119.pdf",
-    "updated": "2026-11-19"
-  },
-  {
-    "slug": "surface-tension",
-    "zh": "表面张力 / 比表面能",
-    "en": "Surface tension / Specific surface energy",
-    "category": "表面化学",
-    "definition": "恒温恒压下体系每可逆增加单位表面积所需的表面功（γ = (∂G/∂A)_{T,p,n}），数值上等于沿表面切向单位长度的收缩力。",
-    "expanded": "比表面能单位 J·m⁻² 与表面张力单位 N·m⁻¹ 量纲相同、数值相等。纯液体表面张力随温度升高而减小，在临界温度降为零；压力影响极小。",
-    "properties": [
-      "J·m⁻² ≡ N·m⁻¹",
-      "(∂γ/∂T) < 0"
-    ],
-    "confusions": "比表面能与表面张力物理视角不同，但数值和量纲完全一致。",
-    "related": [
-      "young-laplace-equation",
-      "kelvin-equation"
-    ],
-    "source": "第23课"
-  },
-  {
-    "slug": "young-laplace-equation",
-    "zh": "Young–Laplace 方程",
-    "en": "Young–Laplace equation",
-    "category": "表面化学",
-    "definition": "描述弯曲界面两侧附加压力与表面张力及曲率半径关系的方程：球形单界面 Δp = 2γ/r，双面液膜气泡 Δp = 4γ/r。",
-    "expanded": "附加压力始终指向曲率中心：凸液面内部压力高于外压，凹液面内部压力低于外压。曲率半径进入纳米尺度时 Δp 可达数百大气压。",
-    "properties": [
-      "Δp ∝ 1/r",
-      "指向曲率中心"
-    ],
-    "confusions": "空气中的肥皂泡有内外两层界面需用 4γ/r，而液滴或液体中的气泡只有一个界面用 2γ/r。",
-    "related": [
-      "surface-tension",
-      "kelvin-equation"
-    ],
-    "source": "第23课"
-  },
-  {
-    "slug": "kelvin-equation",
-    "zh": "Kelvin 方程",
-    "en": "Kelvin equation",
-    "category": "表面化学",
-    "definition": "描述弯曲液面（或固体小颗粒）平衡饱和蒸气压与曲率半径关系的方程：ln(p_v / p_v°) = 2γM / (RTρr)。",
-    "expanded": "凸液面（小液滴，r > 0）饱和蒸气压高于平面值，易蒸发；凹液面（润湿毛细管，r < 0）饱和蒸气压低于平面值，易发生毛细凝聚。",
-    "properties": [
-      "凸面升高蒸气压",
-      "凹面降低蒸气压"
-    ],
-    "confusions": "推导假定气相为理想气体且凝聚相摩尔体积不随压力变化。",
-    "related": [
-      "young-laplace-equation",
-      "ostwald-freundlich-equation"
-    ],
-    "source": "第23课"
-  },
-  {
-    "slug": "ostwald-freundlich-equation",
-    "zh": "Ostwald–Freundlich 方程",
-    "en": "Ostwald–Freundlich equation",
-    "category": "表面化学",
-    "definition": "定量描述固体小颗粒溶解度随粒径减小而增大的方程：ln(x_B / x_B°) = 2γ_{s-l}M_B / (RTρ_B r)。",
-    "expanded": "颗粒越细，固相附加压力与化学势越高，在正常饱和溶液中呈不饱和状态而继续溶解，是沉淀陈化中“小晶溶、大晶长”的热力学基础。",
-    "properties": [
-      "粒径越小溶解度越大"
-    ],
-    "confusions": "界面张力应取固–液界面张力 γ_{s-l}，而非气–液表面张力。",
-    "related": [
-      "kelvin-equation",
-      "gibbs-thomson-equation"
-    ],
-    "source": "第23课"
-  },
-  {
-    "slug": "gibbs-thomson-equation",
-    "zh": "Gibbs–Thomson 方程",
-    "en": "Gibbs–Thomson equation",
-    "category": "表面化学",
-    "definition": "定量描述纳米固体颗粒熔点随粒径减小而降低的方程：ln(T_m / T_m°) = −2γ_{s-l}M / (Δ_{fus}H_m ρ r)。",
-    "expanded": "因小颗粒固相化学势高于块体固体，在正常熔点处已具熔化趋势，需降温才能重建固–液平衡。",
-    "properties": [
-      "T_m < T_m°"
-    ],
-    "confusions": "标准人名拼写为 Thomson（无 p）。",
-    "related": [
-      "ostwald-freundlich-equation",
-      "metastable-phase"
-    ],
-    "source": "第23课"
-  },
-  {
-    "slug": "decomposition-potential",
-    "zh": "分解电压",
-    "en": "decomposition potential",
-    "category": "电化学动力学与电解",
-    "definition": "使电解池维持连续不断电解反应所需施加的最小外加电压，数值上等于可逆电动势与阴阳极超电势及溶液欧姆压降之和。",
-    "expanded": "公式为 E_dec = E_rev + η_a + η_c + IR。由于微弱极化气体构成反向原电池（反电动势），I–E 曲线需从直线猛增段外推至 I = 0 求得。",
-    "properties": [
-      "实际电压总是大于热力学可逆值",
-      "随工作电流密度增大而继续抬高"
-    ],
-    "confusions": "切勿以为略超 E_rev 即可持续工业电解。",
-    "related": [
-      "overpotential",
-      "tafel-equation"
-    ],
-    "source": "第 22 课"
-  },
-  {
-    "slug": "overpotential",
-    "zh": "超电势",
-    "en": "overpotential",
-    "category": "电化学动力学与电解",
-    "definition": "在有净电流通过时，实际不可逆电极电势 φ_ir 与零电流平衡电势 φ_r 之间偏离的绝对值幅度：η = |φ_ir − φ_r|。",
-    "expanded": "极化可分为浓差极化与活化（电化学）极化；一般金属沉积超电势极小，而气体析出（尤其 H2 和 O2）具有极大超电势，是决定竞争电解先后顺序的关键因素。",
-    "properties": [
-      "电解时阴极电势更负、阳极电势更正",
-      "受电极材料催化活性、电流密度与温度影响"
-    ],
-    "confusions": "评价多组分先后沉积顺序时，当第一批金属析出覆盖基底后，后续析氢超电势必须采用新金属镀层的数值。",
-    "related": [
-      "decomposition-potential",
-      "tafel-equation"
-    ],
-    "source": "第 22 课"
-  },
-  {
-    "slug": "tafel-equation",
-    "zh": "Tafel 方程",
-    "en": "Tafel equation",
-    "category": "电化学动力学与电解",
-    "definition": "定量描述电极活化超电势与电流密度自然对数（或常用对数）呈线性递增关系的经验动力学公式：η_act = a + b ln i。",
-    "expanded": "截距常数 a 随金属表面催化析氢性能剧烈变化（Pt 极低，Zn/Hg/Pb 极高），而斜率 b ≈ 2RT/F 对众多金属接近常数。",
-    "properties": [
-      "适用于高极化不可逆单向区",
-      "截距反映交换电流密度大小"
-    ],
-    "confusions": "低过电势可逆区需用完整 Butler–Volmer 线性化方程，不可强套 Tafel 直线。",
-    "related": [
-      "overpotential",
-      "decomposition-potential"
-    ],
-    "source": "第 22 课"
-  },
-  {
-    "slug": "pourbaix-diagram",
-    "zh": "Pourbaix 图",
-    "en": "Pourbaix diagram (φ–pH diagram)",
-    "category": "电化学热力学",
-    "definition": "以电极电势 φ 为纵轴、溶液 pH 为横轴绘制的等温热力学相图，用于划定金属与水溶液中各种离子、氧化物在腐蚀、钝化或免疫态下的稳定区域。",
-    "expanded": "图中水平线代表纯电子转移平衡，竖直线代表纯酸碱/沉淀平衡，斜线则同时转移质子与电子。高电位物种总倾向氧化低电位还原态。",
-    "properties": [
-      "包含水分子析氢线 a 与析氧线 b 构成稳定带",
-      "受给定离子活度（通常 10^-6）影响"
-    ],
-    "confusions": "Pourbaix 图只预测热力学趋势（可能腐蚀/钝化），不给出实际腐蚀反应速率。",
-    "related": [
-      "overpotential",
-      "decomposition-potential"
-    ],
-    "source": "第 22 课"
-  },
-  {
-    "slug": "young-equation",
-    "zh": "Young 方程",
-    "en": "Young equation",
-    "category": "表面化学",
-    "definition": "联系固–液–气三相交界平衡接触角 θ 与三个界面张力之间力学平衡关系的经典方程：γ_s-g = γ_l-g cos θ + γ_s-l。",
-    "expanded": "与沾湿自由能 ΔG/A = −γ_l-g(1 + cos θ) 联立后，无需直接测定极难测量的固相界面张力便可定量评估液体对固体表面的润湿亲和力。",
-    "properties": [
-      "θ < 90° 为润湿，θ > 90° 为不润湿",
-      "ΔG 越负代表润湿越强"
-    ],
-    "confusions": "方程假设固体表面刚性且微观绝对平滑无滞后。",
-    "related": [
-      "surface-tension",
-      "gibbs-adsorption-equation"
-    ],
-    "source": "第 24 课"
-  },
-  {
-    "slug": "gibbs-adsorption-equation",
-    "zh": "Gibbs 吸附等温式",
-    "en": "Gibbs adsorption equation",
-    "category": "表面化学",
-    "definition": "揭示溶液中溶质表面过剩量 Γ_B 与溶液表面张力随浓度变化率之间精确热力学联系的公式：Γ_B = −(c_B/RT)(∂γ/∂c_B)。",
-    "expanded": "由表面相与体相两套 Gibbs–Duhem 方程联合消去溶剂化学势导出，直接表明凡能降低表面张力的物质均向表层正吸附富集。",
-    "properties": [
-      "(∂γ/∂c) < 0 时 Γ_B > 0（正吸附）",
-      "由极限饱和平台 Γmax 可推算单分子表面截面积"
-    ],
-    "confusions": "无机强电解质增大水表面张力，因此呈负吸附而非正吸附。",
-    "related": [
-      "surface-tension",
-      "critical-micelle-concentration"
-    ],
-    "source": "第 24 课"
-  },
-  {
-    "slug": "critical-micelle-concentration",
-    "zh": "临界胶束浓度",
-    "en": "critical micelle concentration (CMC)",
-    "category": "表面化学",
-    "definition": "表面活性剂分子在水溶液中开始大量自组装缔合形成热力学稳定胶束的最低临界浓度阈值。",
-    "expanded": "当气–液表面铺满单分子膜后，增溶入水相的疏水碳链推动分子抱团以最小化水合自由能；跨过 CMC 后表面张力不再骤降，溶液电导率与浊度等物理性质发生突跃转折。",
-    "properties": [
-      "高于 CMC 胶束呈球形、柱状或层状",
-      "实现难溶有机物增溶与反胶束微反应"
-    ],
-    "confusions": "胶束溶液在热力学上具有低自由能且自发稳定，不同于热力学不稳定的粗乳浊液。",
-    "related": [
-      "gibbs-adsorption-equation"
-    ],
-    "source": "第 24 课"
-  },
-  {
-    "slug": "langmuir-isotherm",
-    "zh": "Langmuir 吸附等温式",
-    "en": "Langmuir adsorption isotherm",
-    "category": "表面化学",
-    "definition": "基于单分子层吸附、均匀表面且被吸附分子间无横向作用三大假设建立的气–固平衡覆盖度方程：θ = bp / (1 + bp)。",
-    "expanded": "利用线性图 p/V = p/V_max + 1/(bV_max) 可分别求出吸附系数 b 与单层饱和吸附体积 V_max；并可直接推广为多组分竞争吸附。",
-    "properties": [
-      "重现 Type I 型单层饱和等温线",
-      "常用于均相表面催化动力学的速率推导"
-    ],
-    "confusions": "若存在明显多层吸附或表面吸附热随覆盖度递减，实测数据将系统性偏离 Langmuir 直线。",
-    "related": [
-      "bet-isotherm"
-    ],
-    "source": "第 24 课"
-  },
-  {
-    "slug": "bet-isotherm",
-    "zh": "BET 多分子层吸附方程",
-    "en": "BET adsorption isotherm",
-    "category": "表面化学",
-    "definition": "由 Brunauer、Emmett 与 Teller 推广的单点均一表面多分子层物理吸附等温方程，是测定多孔固体比表面积的标准方法。",
-    "expanded": "在线性适用窗口 0.05 < p/pv < 0.35 内利用 p/[V(pv − p)] 对 p/pv 作图，即可通过斜率与截距之和的倒数精确计算严格单层铺满吸附量 Vmax 与固体比表面积。",
-    "properties": [
-      "复现无孔固体 S 型 Type II 曲线",
-      "标准氮吸附取液氮 77 K 下 N2 截面积 0.162 nm²"
-    ],
-    "confusions": "超出 0.35 相对压力区间由于毛细凝聚或横向分子相互作用显著，线性拟合失效。",
-    "related": [
-      "langmuir-isotherm"
-    ],
-    "source": "第 24 课"
-  }
+ {
+  "slug": "physical-chemistry",
+  "zh": "物理化学",
+  "en": "Physical chemistry",
+  "category": "学科基础",
+  "definition": "用物理原理、实验方法和数学模型解释并预测化学体系的性质与行为。",
+  "expanded": "它贯通宏观状态量与微观粒子行为，为分析、无机、有机和生物化学提供定量基础。",
+  "properties": [
+   "强调可测量量与定量预测",
+   "核心包含热力学、动力学、量子与统计力学"
+  ],
+  "confusions": "不是“物理加化学”的简单拼接。",
+  "related": [
+   "thermodynamics",
+   "chemical-kinetics",
+   "statistical-mechanics",
+   "quantum-chemistry"
+  ],
+  "source": "第一课：笔记 × 课程讲义 × Atkins"
+ },
+ {
+  "slug": "thermodynamics",
+  "zh": "热力学",
+  "en": "Thermodynamics",
+  "category": "学科分支",
+  "definition": "研究系统宏观平衡性质、状态变化方向与能量关系的理论。",
+  "expanded": "它回答过程是否可能、平衡在哪里以及能量如何转化，但不单独回答达到该状态需要多久。",
+  "properties": [
+   "宏观理论",
+   "以状态函数和定律为基础"
+  ],
+  "confusions": "自发过程可以非常慢；热力学允许不代表动力学上迅速。",
+  "related": [
+   "chemical-kinetics",
+   "state-function"
+  ],
+  "source": "第一课：笔记 × 课程讲义 × Atkins"
+ },
+ {
+  "slug": "chemical-kinetics",
+  "zh": "化学动力学",
+  "en": "Chemical kinetics",
+  "category": "学科分支",
+  "definition": "研究化学及相关输运过程的速率、路径与机理。",
+  "expanded": "速率方程、速率常数、活化能和反应机理是核心内容；催化剂改变路径和速率但不改变平衡常数。",
+  "properties": [
+   "研究随时间的变化",
+   "连接实验速率与微观机理"
+  ],
+  "confusions": "平衡位置主要由热力学决定。",
+  "related": [
+   "thermodynamics"
+  ],
+  "source": "第一课：笔记 × 课程讲义 × Atkins"
+ },
+ {
+  "slug": "statistical-mechanics",
+  "zh": "统计力学",
+  "en": "Statistical mechanics",
+  "category": "学科分支",
+  "definition": "由大量微观粒子的统计规律推导宏观性质。",
+  "expanded": "它通过微观状态、能级占据与系综平均解释温度、熵、热容等宏观量。",
+  "properties": [
+   "连接微观与宏观"
+  ],
+  "confusions": "不等同于化学动力学。",
+  "related": [
+   "thermodynamics",
+   "quantum-chemistry"
+  ],
+  "source": "第一课：笔记 × 课程讲义 × Atkins"
+ },
+ {
+  "slug": "quantum-chemistry",
+  "zh": "量子化学",
+  "en": "Quantum chemistry",
+  "category": "学科分支",
+  "definition": "将量子力学用于原子、分子及其光谱和反应性的研究。",
+  "expanded": "它从波函数和算符出发描述电子结构、化学键与能级，为光谱和计算化学奠定基础。",
+  "properties": [
+   "微观理论",
+   "与光谱学密切相关"
+  ],
+  "confusions": "不是只做数值计算；解析模型同样属于量子化学。",
+  "related": [
+   "statistical-mechanics"
+  ],
+  "source": "第一课：笔记 × 课程讲义 × Atkins"
+ },
+ {
+  "slug": "state-function",
+  "zh": "状态函数",
+  "en": "State function",
+  "category": "热力学",
+  "definition": "只由系统当前状态决定而与到达路径无关的性质。",
+  "expanded": "内能、焓、熵和 Gibbs 能是典型状态函数；热和功是过程量。其全微分为恰当微分。",
+  "properties": [
+   "循环过程净变化为零"
+  ],
+  "confusions": "p、V、T 也是状态变量，但并非任意变量都相互独立。",
+  "related": [
+   "total-differential",
+   "thermodynamics"
+  ],
+  "source": "第一课：笔记 × 课程讲义 × Atkins"
+ },
+ {
+  "slug": "total-differential",
+  "zh": "全微分",
+  "en": "Total differential",
+  "category": "数学基础",
+  "definition": "多元函数各自变量微小变化共同造成的函数总变化。",
+  "expanded": "若 z=f(x,y)，则 dz=(∂z/∂x)y dx+(∂z/∂y)x dy。热力学中下标必须写清固定变量。",
+  "formula": "d<i>z</i>=(∂<i>z</i>/∂<i>x</i>)<sub><i>y</i></sub>d<i>x</i>+(∂<i>z</i>/∂<i>y</i>)<sub><i>x</i></sub>d<i>y</i>",
+  "derivation": "将 z=f(x,y) 作一阶 Taylor 展开并忽略二阶及更高阶小量。",
+  "notation": "x、y 为独立变量；z 为状态函数；下标表示保持不变的变量。",
+  "properties": [
+   "用于状态函数变化",
+   "恰当微分满足混合二阶偏导关系"
+  ],
+  "confusions": "不能遗漏偏导下标。",
+  "related": [
+   "state-function",
+   "euler-chain-relation"
+  ],
+  "source": "第一课：笔记 × 课程讲义 × Atkins"
+ },
+ {
+  "slug": "euler-chain-relation",
+  "zh": "欧拉循环关系",
+  "en": "Euler chain relation",
+  "category": "数学基础",
+  "definition": "三个相互依赖变量的循环偏导乘积等于 −1。",
+  "expanded": "(∂y/∂x)z(∂x/∂z)y(∂z/∂y)x=−1，可由隐函数和链式法则推出。",
+  "formula": "(∂<i>y</i>/∂<i>x</i>)<sub><i>z</i></sub>(∂<i>x</i>/∂<i>z</i>)<sub><i>y</i></sub>(∂<i>z</i>/∂<i>y</i>)<sub><i>x</i></sub>=−1",
+  "derivation": "由复合函数循环链式法则 (∂y/∂x)z(∂x/∂z)y(∂z/∂y)x=∂y/∂y=1，并结合变量逆函数的负号关系得到。",
+  "notation": "x、y、z 为相互依赖变量；每个下标标明求偏导时固定的变量。",
+  "properties": [
+   "热力学偏导变换常用"
+  ],
+  "confusions": "不是化学反应，也不应写成“欧拉链式反应”。",
+  "related": [
+   "total-differential"
+  ],
+  "source": "第一课：笔记 × 课程讲义 × Atkins"
+ },
+ {
+  "slug": "perfect-gas",
+  "zh": "理想气体",
+  "en": "Perfect gas / ideal gas",
+  "category": "气体",
+  "definition": "满足 pV=nRT 的模型气体。",
+  "expanded": "模型忽略分子自身体积和分子间作用。真实气体在低压极限通常趋于理想行为。Atkins 用 perfect gas 区分后续更广义的 ideal mixture 概念。",
+  "formula": "<i>pV</i>=<i>nRT</i>",
+  "derivation": "由 Boyle、Charles 与 Avogadro 经验定律合并得到；比例常数定义为气体常数 R。",
+  "notation": "p 为压力，V 为体积，n 为物质的量，T 为热力学温度，R 为气体常数。",
+  "properties": [
+   "低压高温时近似更好"
+  ],
+  "confusions": "理想气体不是“没有质量的气体”。",
+  "related": [
+   "boyle-law",
+   "charles-law",
+   "avogadro-principle"
+  ],
+  "source": "第一课：笔记 × 课程讲义 × Atkins"
+ },
+ {
+  "slug": "boyle-law",
+  "zh": "Boyle 定律",
+  "en": "Boyle's law",
+  "category": "气体定律",
+  "definition": "固定 n 和 T 时，气体压力与体积成反比，即 pV=constant。",
+  "expanded": "其 p–V 图为双曲等温线；微观上压缩使单位时间内分子撞壁更频繁。",
+  "properties": [
+   "适用于低压极限的真实气体"
+  ],
+  "confusions": "英文为 Boyle，不是 Boyer。",
+  "related": [
+   "perfect-gas",
+   "charles-law"
+  ],
+  "source": "第一课：笔记 × 课程讲义 × Atkins"
+ },
+ {
+  "slug": "charles-law",
+  "zh": "Charles 定律",
+  "en": "Charles's law",
+  "category": "气体定律",
+  "definition": "固定 n 和 p 时，气体体积与热力学温度成正比。",
+  "expanded": "V/T=constant。外推体积趋零给出绝对零度概念，但真实气体会先凝结，不能真正沿直线到 0 K。",
+  "properties": [
+   "必须使用 Kelvin 温标"
+  ],
+  "confusions": "固定 V 时 p∝T 通常称 Gay-Lussac 或 Amontons 定律。",
+  "related": [
+   "perfect-gas",
+   "thermodynamic-temperature"
+  ],
+  "source": "第一课：笔记 × 课程讲义 × Atkins"
+ },
+ {
+  "slug": "thermodynamic-temperature",
+  "zh": "热力学温度",
+  "en": "Thermodynamic temperature",
+  "category": "状态变量",
+  "definition": "以绝对零度为零点、单位为 kelvin 的温标。",
+  "expanded": "0 K 是热力学温标下的下限；摄氏温度与其关系为 T/K=θ/°C+273.15。",
+  "properties": [
+   "符号 T",
+   "单位 K 不写度数符号"
+  ],
+  "confusions": "绝对零度不能仅由 Charles 定律严格证明，气体温标提供历史性的实验外推。",
+  "related": [
+   "charles-law"
+  ],
+  "source": "第一课：笔记 × 课程讲义 × Atkins"
+ },
+ {
+  "slug": "avogadro-principle",
+  "zh": "Avogadro 原理",
+  "en": "Avogadro's principle",
+  "category": "气体定律",
+  "definition": "相同温度和压力下，等体积气体含有相同数目的分子。",
+  "expanded": "对理想气体等价于固定 p、T 时 V∝n，即 V/n=constant。",
+  "properties": [
+   "连接宏观体积与物质的量"
+  ],
+  "confusions": "英文为 Avogadro。",
+  "related": [
+   "perfect-gas"
+  ],
+  "source": "第一课：笔记 × 课程讲义 × Atkins"
+ },
+ {
+  "slug": "combined-gas-law",
+  "zh": "组合气体定律",
+  "en": "Combined gas law",
+  "category": "气体定律",
+  "definition": "同一理想气体样品在两个状态间满足 p₁V₁/(n₁T₁)=p₂V₂/(n₂T₂)。",
+  "expanded": "当物质的量不变时可约去 n。它是理想气体方程在两个状态的比值形式。",
+  "properties": [
+   "便于状态变化计算"
+  ],
+  "confusions": "不能在发生泄漏或反应改变 n 时擅自约去 n。",
+  "related": [
+   "perfect-gas"
+  ],
+  "source": "第一课：笔记 × 课程讲义 × Atkins"
+ },
+ {
+  "slug": "partial-pressure",
+  "zh": "分压",
+  "en": "Partial pressure",
+  "category": "混合气体",
+  "definition": "组分在相同温度和总体积下单独存在时所产生的压力。",
+  "expanded": "对理想混合气体 pJ=xJp；分压定义本身可推广至真实气体，但分压与摩尔分数的简单关系依赖理想性。",
+  "properties": [
+   "各组分贡献可相加时满足 Dalton 定律"
+  ],
+  "confusions": "摩尔分数的一般定义是 xJ=nJ/ntotal。",
+  "related": [
+   "dalton-law"
+  ],
+  "source": "第一课：笔记 × 课程讲义 × Atkins"
+ },
+ {
+  "slug": "dalton-law",
+  "zh": "Dalton 分压定律",
+  "en": "Dalton's law of partial pressures",
+  "category": "混合气体",
+  "definition": "理想气体混合物总压等于各组分分压之和。",
+  "expanded": "p=ΣpJ，结合 pJ=xJp 可得 xJ=pJ/p。真实混合气体偏离理想时需用逸度等更精确描述。",
+  "properties": [
+   "适用于理想气体混合物"
+  ],
+  "confusions": "不能把 xJ=pJ/p 当作摩尔分数的普遍定义。",
+  "related": [
+   "partial-pressure",
+   "perfect-gas"
+  ],
+  "source": "第一课：笔记 × 课程讲义 × Atkins"
+ },
+ {
+  "slug": "kinetic-model-gases",
+  "zh": "气体动理论",
+  "en": "Kinetic model of gases",
+  "category": "气体动理论",
+  "definition": "用分子的随机运动与弹性碰撞解释气体宏观性质的微观模型。",
+  "expanded": "在质点、经典力学和仅发生弹性碰撞等假设下，器壁压强可由分子撞壁的动量通量导出：pV=(1/3)nM⟨v²⟩。",
+  "properties": [
+   "连接压力与分子速率平方平均",
+   "低密度理想气体近似"
+  ],
+  "confusions": "温度对应平均平动动能，并不表示所有分子速率相同。",
+  "related": [
+   "perfect-gas",
+   "maxwell-boltzmann-distribution",
+   "root-mean-square-speed"
+  ],
+  "source": "第三课：PChem1 lec3 课程讲义"
+ },
+ {
+  "slug": "maxwell-boltzmann-distribution",
+  "zh": "Maxwell-Boltzmann 速率分布",
+  "en": "Maxwell-Boltzmann speed distribution",
+  "category": "气体动理论",
+  "definition": "热平衡经典理想气体中分子速率的概率密度分布。",
+  "expanded": "f(v)=4π[M/(2πRT)]^(3/2)v²exp[-Mv²/(2RT)]，且从零到无穷的积分为1。升温使分布变宽并右移；增大摩尔质量使分布变窄并左移。",
+  "properties": [
+   "连续概率分布",
+   "右偏长尾",
+   "由 T 与 M 决定"
+  ],
+  "confusions": "f(v) 是概率密度，f(v)dv 或区间积分才是概率。",
+  "related": [
+   "kinetic-model-gases",
+   "root-mean-square-speed",
+   "mean-relative-speed"
+  ],
+  "source": "第三课：PChem1 lec3 课程讲义"
+ },
+ {
+  "slug": "root-mean-square-speed",
+  "zh": "均方根速率",
+  "en": "Root-mean-square speed",
+  "category": "气体动理论",
+  "definition": "分子速率平方的平均值再开平方所得的特征速率。",
+  "expanded": "v_rms=√⟨v²⟩=√(3RT/M)，它直接联系平均平动动能。",
+  "properties": [
+   "大于平均速率与最概然速率",
+   "正比于 √T",
+   "反比于 √M"
+  ],
+  "confusions": "均方根速率不是速率的算术平均。",
+  "related": [
+   "maxwell-boltzmann-distribution",
+   "kinetic-model-gases"
+  ],
+  "source": "第三课：PChem1 lec3 课程讲义"
+ },
+ {
+  "slug": "mean-relative-speed",
+  "zh": "平均相对速率",
+  "en": "Mean relative speed",
+  "category": "气体动理论",
+  "definition": "一对分子彼此接近或分离的相对速度大小的平均值。",
+  "expanded": "对相同分子，v_rel=√2 v_mean；碰撞频率必须使用相对速率，而不是单个分子相对实验室的平均速率。",
+  "properties": [
+   "决定硬球扫掠体积",
+   "同种分子为平均速率的 √2 倍"
+  ],
+  "confusions": "不是把两个平均速率直接相加。",
+  "related": [
+   "maxwell-boltzmann-distribution",
+   "mean-free-path"
+  ],
+  "source": "第三课：PChem1 lec3 课程讲义"
+ },
+ {
+  "slug": "mean-free-path",
+  "zh": "平均自由程",
+  "en": "Mean free path",
+  "category": "气体动理论",
+  "definition": "气体分子相邻两次碰撞之间所走路程的平均值。",
+  "expanded": "硬球模型给出 λ=kT/(√2πd²p)。升温或减压会使平均自由程增大，增大碰撞直径会使其减小。",
+  "properties": [
+   "固定温度时反比于压力",
+   "反比于碰撞截面"
+  ],
+  "confusions": "它是统计平均，不是每一次碰撞间距都相等。",
+  "related": [
+   "mean-relative-speed",
+   "kinetic-model-gases"
+  ],
+  "source": "第三课：PChem1 lec3 课程讲义"
+ },
+ {
+  "slug": "thermodynamic-system",
+  "zh": "热力学体系",
+  "en": "Thermodynamic system",
+  "category": "热力学基础",
+  "definition": "从世界中划定并作为研究对象的物质或空间区域。",
+  "expanded": "体系以边界同环境分开。敞开体系可交换物质和能量；封闭体系只能交换能量；孤立体系两者均不能交换。",
+  "properties": [
+   "由宏观状态变量描述",
+   "边界可真实或假想"
+  ],
+  "confusions": "封闭体系仍可改变体积、相态和组成；封闭且绝热若仍能做功，并非孤立。",
+  "related": [
+   "state-function",
+   "first-law"
+  ],
+  "source": "第四课：PChem1 lec34 课程讲义"
+ },
+ {
+  "slug": "work-thermodynamics",
+  "zh": "热力学功",
+  "en": "Thermodynamic work",
+  "category": "第一定律",
+  "definition": "由广义力通过广义位移传递的能量。",
+  "expanded": "膨胀功满足 δw=-p_ex dV；化学符号约定中，环境对体系做功为正，体系对环境做功为负。",
+  "properties": [
+   "路径量",
+   "不是体系的状态性质"
+  ],
+  "confusions": "一般过程应使用外压 p_ex；只有可逆过程才可逐步令 p_ex=p。",
+  "related": [
+   "heat",
+   "first-law",
+   "reversible-adiabatic-process"
+  ],
+  "source": "第四课：PChem1 lec34 课程讲义"
+ },
+ {
+  "slug": "heat",
+  "zh": "热",
+  "en": "Heat",
+  "category": "第一定律",
+  "definition": "由体系与环境之间的温度差引起的能量传递。",
+  "expanded": "化学符号约定中，热进入体系 q>0，离开体系 q<0；绝热边界不允许热传递。",
+  "properties": [
+   "路径量",
+   "以温差为驱动力"
+  ],
+  "confusions": "体系不‘含有热’；热是传能方式。绝热也不等于等温。",
+  "related": [
+   "work-thermodynamics",
+   "first-law",
+   "heat-capacity"
+  ],
+  "source": "第四课：PChem1 lec34 课程讲义"
+ },
+ {
+  "slug": "internal-energy",
+  "zh": "内能",
+  "en": "Internal energy",
+  "category": "第一定律",
+  "definition": "组成体系的粒子所具有的全部微观能量之和。",
+  "expanded": "包括平动、转动、振动、电子能和分子间势能等。U 是广度状态函数，变化量满足 ΔU=q+w。",
+  "properties": [
+   "状态函数",
+   "广度性质",
+   "SI 单位 J"
+  ],
+  "confusions": "内能通常不等同于温度；理想气体的 U 只依赖 T 是特定模型结论。",
+  "related": [
+   "first-law",
+   "enthalpy",
+   "heat-capacity"
+  ],
+  "source": "第四课：PChem1 lec34 课程讲义"
+ },
+ {
+  "slug": "first-law",
+  "zh": "热力学第一定律",
+  "en": "First law of thermodynamics",
+  "category": "第一定律",
+  "definition": "内能变化等于以热与功两种方式传入体系的能量之和。",
+  "expanded": "按化学符号约定 ΔU=q+w；微分形式 dU=δq+δw。孤立的体系与环境总内能守恒。",
+  "properties": [
+   "能量守恒的热力学表达",
+   "定义状态函数内能"
+  ],
+  "confusions": "q 与 w 依赖路径，不能仅由始末态确定。",
+  "related": [
+   "internal-energy",
+   "work-thermodynamics",
+   "heat",
+   "enthalpy"
+  ],
+  "source": "第四课：PChem1 lec34 课程讲义"
+ },
+ {
+  "slug": "enthalpy",
+  "zh": "焓",
+  "en": "Enthalpy",
+  "category": "第一定律",
+  "definition": "定义为 H=U+pV 的热力学状态函数。",
+  "expanded": "封闭体系在恒压且只有 pV 功时 q_p=ΔH；一般变化仍应使用 ΔH=ΔU+Δ(pV)。",
+  "properties": [
+   "状态函数",
+   "广度性质",
+   "定压过程计量热效应方便"
+  ],
+  "confusions": "q_p=ΔH 是有条件的结论，不是焓的定义。",
+  "related": [
+   "internal-energy",
+   "first-law",
+   "heat-capacity"
+  ],
+  "source": "第四课：PChem1 lec34 课程讲义"
+ },
+ {
+  "slug": "heat-capacity",
+  "zh": "热容",
+  "en": "Heat capacity",
+  "category": "第一定律",
+  "definition": "在指定条件下，体系能量随温度变化的响应系数。",
+  "expanded": "C_V=(∂U/∂T)_V，C_p=(∂H/∂T)_p。对理想气体 C_p-C_V=nR，摩尔形式为 C_p,m-C_V,m=R。",
+  "properties": [
+   "样品热容是广度性质",
+   "摩尔热容是强度性质"
+  ],
+  "confusions": "跨越较大温区时热容通常随温度变化，应积分而非直接乘 ΔT。",
+  "related": [
+   "internal-energy",
+   "enthalpy",
+   "reversible-adiabatic-process"
+  ],
+  "source": "第四课：PChem1 lec34 课程讲义"
+ },
+ {
+  "slug": "reversible-adiabatic-process",
+  "zh": "可逆绝热过程",
+  "en": "Reversible adiabatic process",
+  "category": "热力学过程",
+  "definition": "既无热交换、又始终无限接近平衡的理想过程。",
+  "expanded": "理想气体且热容近似恒定时满足 pV^γ=constant、TV^(γ-1)=constant，其中 γ=C_p,m/C_V,m。",
+  "properties": [
+   "q=0",
+   "膨胀时温度下降",
+   "绝热线比等温线陡"
+  ],
+  "confusions": "公式不适用于任意不可逆绝热过程。",
+  "related": [
+   "work-thermodynamics",
+   "heat-capacity",
+   "first-law"
+  ],
+  "source": "第四课：PChem1 lec34 课程讲义"
+ },
+ {
+  "slug": "equation-of-state",
+  "zh": "状态方程",
+  "en": "Equation of state",
+  "category": "气体状态",
+  "definition": "联系平衡体系状态变量的数学关系。",
+  "expanded": "对固定组成的纯气体可写为 p=f(T,V,n)；理想气体的特例是 pV=nRT。",
+  "properties": [
+   "减少独立状态变量的数目"
+  ],
+  "confusions": "状态方程描述平衡状态，不给出过程速率。",
+  "related": [
+   "perfect-gas"
+  ],
+  "source": "第二课：真实气体课程讲义"
+ },
+ {
+  "slug": "mole-fraction",
+  "zh": "摩尔分数",
+  "en": "Mole fraction",
+  "category": "混合气体",
+  "definition": "某组分物质的量占混合物总物质的量的比例。",
+  "expanded": "x_J=n_J/n_total，所有组分摩尔分数之和为1。 二元溶液中xB=bBMA/(1+bBMA)，MA采用kg·mol⁻¹；bBMA≪1时xB≈bBMA。",
+  "properties": [
+   "无量纲",
+   "组成变量"
+  ],
+  "confusions": "x_J=p_J/p 只对理想气体混合物直接成立。",
+  "related": [
+   "partial-pressure",
+   "molality",
+   "molar-concentration",
+   "mass-fraction"
+  ],
+  "source": "第二课：真实气体课程讲义",
+  "updatedAt": "2026-10-20"
+ },
+ {
+  "slug": "compression-factor",
+  "zh": "压缩因子",
+  "en": "Compression factor",
+  "category": "真实气体",
+  "definition": "衡量真实气体偏离理想气体程度的无量纲量。",
+  "expanded": "Z=pV_m/(RT)。Z<1 常表示吸引占主导，Z>1 常表示排斥与有限体积占主导。",
+  "properties": [
+   "低压极限趋于1"
+  ],
+  "confusions": "曲线斜率正负不能直接等同于吸引或排斥。",
+  "related": [
+   "virial-coefficient",
+   "van-der-waals-equation"
+  ],
+  "source": "第二课：真实气体课程讲义"
+ },
+ {
+  "slug": "virial-coefficient",
+  "zh": "维里系数",
+  "en": "Virial coefficient",
+  "category": "真实气体",
+  "definition": "真实气体低密度展开中逐阶表征分子关联的温度相关系数。",
+  "expanded": "Z=1+B(T)/V_m+C(T)/V_m²+…；B 主要反映二体相互作用，C 进一步包含三体关联。",
+  "properties": [
+   "依赖温度和物质",
+   "可由实验拟合或分子势计算"
+  ],
+  "confusions": "维里展开不是任意高次多项式黑箱拟合。",
+  "related": [
+   "compression-factor",
+   "boyle-temperature"
+  ],
+  "source": "第二课：真实气体课程讲义与课堂问答"
+ },
+ {
+  "slug": "boyle-temperature",
+  "zh": "Boyle 温度",
+  "en": "Boyle temperature",
+  "category": "真实气体",
+  "definition": "第二维里系数等于零的温度。",
+  "expanded": "在 T_B 有 B(T_B)=0，故真实气体在低压区的一阶非理想偏差消失。",
+  "properties": [
+   "低压近似理想的温度标志"
+  ],
+  "confusions": "Boyle 温度不是临界温度，也不保证所有压力下均理想。",
+  "related": [
+   "virial-coefficient"
+  ],
+  "source": "第二课：真实气体课程讲义"
+ },
+ {
+  "slug": "critical-point",
+  "zh": "临界点",
+  "en": "Critical point",
+  "category": "相行为",
+  "definition": "气液两相差别连续消失的终点。",
+  "expanded": "临界等温线上满足 (∂p/∂V_m)_T=0 和 (∂²p/∂V_m²)_T=0。",
+  "properties": [
+   "由 T_c、p_c、V_c 描述"
+  ],
+  "confusions": "高于临界温度仅靠加压不能形成独立液相。",
+  "related": [
+   "van-der-waals-equation",
+   "corresponding-states"
+  ],
+  "source": "第二课：真实气体课程讲义"
+ },
+ {
+  "slug": "van-der-waals-equation",
+  "zh": "van der Waals 方程",
+  "en": "van der Waals equation",
+  "category": "真实气体",
+  "definition": "以排除体积与分子吸引两项修正理想气体的半经验状态方程。",
+  "expanded": "摩尔形式为 [p+a/V_m²](V_m-b)=RT；a 表征吸引，b 表征有效排除体积。",
+  "properties": [
+   "能定性描述临界行为",
+   "低密度高温时回到理想气体"
+  ],
+  "confusions": "它不是从理想气体方程唯一严格推出的精确方程。",
+  "related": [
+   "compression-factor",
+   "critical-point",
+   "maxwell-construction"
+  ],
+  "source": "第二课：真实气体课程讲义"
+ },
+ {
+  "slug": "maxwell-construction",
+  "zh": "Maxwell 等面积构造",
+  "en": "Maxwell equal-area construction",
+  "category": "相行为",
+  "definition": "用一条等压线替换 van der Waals 不稳定回线并确定气液共存压力的方法。",
+  "expanded": "选择 p_eq 使从 V_l 到 V_g 的 [p(V,T)-p_eq] 积分为零，等价于同温同压下两相化学势相等。",
+  "properties": [
+   "水平线上下两面积相等",
+   "替换机械不稳定区"
+  ],
+  "confusions": "回线中间段不是可观测的均匀平衡相。",
+  "related": [
+   "van-der-waals-equation",
+   "critical-point"
+  ],
+  "source": "第二课：课堂问答"
+ },
+ {
+  "slug": "reduced-variable",
+  "zh": "约化变量",
+  "en": "Reduced variable",
+  "category": "对应状态",
+  "definition": "用物质自身临界常数归一化得到的无量纲状态变量。",
+  "expanded": "p_r=p/p_c、T_r=T/T_c、V_r=V_m/V_c，用来描述状态相对自身临界点的位置。",
+  "properties": [
+   "无量纲",
+   "便于跨物质比较"
+  ],
+  "confusions": "约化不意味着所有分子结构差异完全消失。",
+  "related": [
+   "corresponding-states",
+   "critical-point"
+  ],
+  "source": "第二课：课堂问答"
+ },
+ {
+  "slug": "corresponding-states",
+  "zh": "对应状态原理",
+  "en": "Principle of corresponding states",
+  "category": "对应状态",
+  "definition": "不同物质在相同约化状态下具有近似相同宏观行为的经验规律。",
+  "expanded": "van der Waals 方程用临界常数约化后不再含物质特异的 a、b 参数，给出其数学原型。",
+  "properties": [
+   "近似普适",
+   "用于压缩因子图"
+  ],
+  "confusions": "强极性、氢键和非球形分子通常需要偏心因子等附加修正。",
+  "related": [
+   "reduced-variable",
+   "compression-factor"
+  ],
+  "source": "第二课：真实气体课程讲义与课堂问答"
+ },
+ {
+  "slug": "second-law",
+  "zh": "热力学第二定律",
+  "en": "Second law of thermodynamics",
+  "category": "第二定律",
+  "definition": "关于自发变化方向与能量转化限度的热力学定律。",
+  "expanded": "它指出热不可能在不留其他影响时全部变功，热也不可能自发由低温流向高温，并给出孤立体系熵增加的自发判据。常见等价表述有 Kelvin、Clausius、Boltzmann 与 Planck 四种。",
+  "properties": [
+   "给出变化方向的判据",
+   "所有可逆热机效率相同",
+   "以熵为核心状态函数"
+  ],
+  "confusions": "第二定律不回答变化有多快；也不是说热不能变功，而是热不能在不伴随其他效应的前提下全部变功。",
+  "related": [
+   "entropy",
+   "heat-engine",
+   "first-law",
+   "clausius-inequality"
+  ],
+  "source": "第七课：PChem1 lec78 2nd Law1 课程讲义"
+ },
+ {
+  "slug": "heat-engine",
+  "zh": "热机",
+  "en": "Heat engine",
+  "category": "第二定律",
+  "definition": "从高温热源吸热、把其中一部分转化为功、其余排入低温热源并循环工作的装置。",
+  "expanded": "一个循环内工作物质回到初态，故 ΔU=0、−w=q_h+q_c。效率定义为 |w|/q_h，因排热 q_c<0 而恒小于 1。蒸汽机是其历史原型。",
+  "properties": [
+   "循环工作",
+   "需要两个不同温度的热源",
+   "效率恒小于 1"
+  ],
+  "confusions": "理想气体等温膨胀可把热几乎全部变功，但体积改变、不是循环过程，因此不构成热机的反例。",
+  "related": [
+   "heat-engine-efficiency",
+   "reservoir",
+   "carnot-cycle",
+   "second-law"
+  ],
+  "source": "第七课：PChem1 lec78 2nd Law1 课程讲义"
+ },
+ {
+  "slug": "heat-engine-efficiency",
+  "zh": "热机效率",
+  "en": "Efficiency of a heat engine",
+  "category": "第二定律",
+  "definition": "热机输出的功与从高温热源吸收的热之比，ε=|w|/q_h。",
+  "expanded": "循环工作中 q_c<0，故 ε=1+q_c/q_h 恒小于 1。可逆热机的效率为 1−T_c/T_h，只取决于两个温度；真实热机总低于同温区间的可逆值。",
+  "properties": [
+   "无量纲",
+   "恒小于 1",
+   "随温差增大而升高",
+   "可逆时等于 1−T_c/T_h"
+  ],
+  "confusions": "与制冷机的性能系数 COP 定义不同，两者不可互换比较。",
+  "related": [
+   "heat-engine",
+   "carnot-cycle",
+   "carnot-principle"
+  ],
+  "source": "第七课：PChem1 lec78 2nd Law1 课程讲义"
+ },
+ {
+  "slug": "reservoir",
+  "zh": "热库",
+  "en": "Reservoir (heat source or sink)",
+  "category": "第二定律",
+  "definition": "温度均匀且极巨大、无论吸放多少热温度都不改变的理想化热源或热壑。",
+  "expanded": "真实体系只能近似热库。由于它温度恒定、也不因体系内部的变化而改变状态，体系与热库之间的热交换可按可逆处理，于是 dS_sur=−dq_sys/T_sur 可直接使用。",
+  "properties": [
+   "温度恒定",
+   "热容量极大",
+   "其熵变按可逆热交换计算"
+  ],
+  "confusions": "热库的特征是温度不可改变，而不是“储存热量的容器”。",
+  "related": [
+   "heat-engine",
+   "entropy",
+   "second-law"
+  ],
+  "source": "第七课：PChem1 lec78 2nd Law1 课程讲义"
+ },
+ {
+  "slug": "refrigerator",
+  "zh": "制冷机",
+  "en": "Refrigerator",
+  "category": "第二定律",
+  "definition": "消耗外界功把热由低温热源搬到高温热源的装置，相当于热机的逆运行。",
+  "expanded": "Clausius 表述指出：不可能存在唯一结果是把热由低温传到高温而不伴随功转变为热的循环过程。制冷机必须输入功，因此它不是第二类永动机。",
+  "properties": [
+   "需要外界做功",
+   "与热机反向运行",
+   "受 Clausius 表述限制"
+  ],
+  "confusions": "把热“搬”到高温并不违反第二定律，因为同时有功转变为热。",
+  "related": [
+   "heat-engine",
+   "second-law",
+   "carnot-principle"
+  ],
+  "source": "第七课：PChem1 lec78 2nd Law1 课程讲义"
+ },
+ {
+  "slug": "spontaneous-change",
+  "zh": "自发变化",
+  "en": "Spontaneous change",
+  "category": "第二定律",
+  "definition": "不需外界帮助即能发生、且热力学上不可逆的变化。",
+  "expanded": "自发变化伴随能量向更无序的形式分散，其方向不取决于能量总量而取决于能量的分布。孤立体系中只有使 ΔS_iso>0 的变化才自发；体系自身的熵可以减少，只要环境熵增加得更多。",
+  "properties": [
+   "不可逆",
+   "方向由总熵判断",
+   "热力学上必然发生"
+  ],
+  "confusions": "自发不等于迅速；金刚石转变为石墨是自发的，但动力学上极慢。",
+  "related": [
+   "entropy",
+   "second-law",
+   "first-law"
+  ],
+  "source": "第七课：PChem1 lec78 2nd Law1 课程讲义"
+ },
+ {
+  "slug": "entropy",
+  "zh": "熵",
+  "en": "Entropy",
+  "category": "第二定律",
+  "definition": "由 dS=dq_rev/T 定义的状态函数，度量体系能量的分散程度或无序程度。",
+  "expanded": "单位为 J·K⁻¹，摩尔熵为 J·K⁻¹·mol⁻¹。因 dS 是全微分，ΔS 只依赖始末态，可设计任意方便的可逆路径计算。孤立体系中熵在自发变化时增加、在平衡时取最大值。微观解释由 Boltzmann 公式 S=k ln W 给出。",
+  "properties": [
+   "状态函数",
+   "广度性质",
+   "有绝对值（借第三定律定出）",
+   "单位为 J·K⁻¹"
+  ],
+  "confusions": "不能直接用实际过程的热效应按 dq/T 计算熵变，必须沿可逆路径；体系熵减小本身并不违反第二定律。",
+  "related": [
+   "second-law",
+   "boltzmann-formula",
+   "clausius-inequality",
+   "standard-molar-entropy"
+  ],
+  "source": "第七课：PChem1 lec78 2nd Law1 课程讲义"
+ },
+ {
+  "slug": "boltzmann-formula",
+  "zh": "Boltzmann 熵公式",
+  "en": "Boltzmann formula",
+  "category": "第二定律",
+  "definition": "S=k ln W，把宏观熵与微观状态数 W 联系起来。",
+  "expanded": "k 为 Boltzmann 常数。W 越大的状态越无序、越可能出现，因此自发变化朝 W 增大的方向进行。完美晶体在 0 K 时只有一种排布，W=1 故 S=0，这正是第三定律的分子论据。",
+  "properties": [
+   "连接微观与宏观",
+   "给出熵的统计解释",
+   "是第三定律的基础"
+  ],
+  "confusions": "公式中的 W 是无量纲的微观状态数，不是功。",
+  "related": [
+   "entropy",
+   "third-law"
+  ],
+  "source": "第七课：PChem1 lec78 2nd Law1 课程讲义"
+ },
+ {
+  "slug": "carnot-cycle",
+  "zh": "Carnot 循环",
+  "en": "Carnot cycle",
+  "category": "第二定律",
+  "definition": "由两条等温线与两条绝热线组成的可逆循环，以理想气体为工作物质。",
+  "expanded": "四步依次为：在 T_h 下等温可逆膨胀、绝热可逆膨胀降温至 T_c、在 T_c 下等温可逆压缩、绝热可逆压缩回到初态。由 TV^(γ−1)=常数 可得 V_B/V_A=V_C/V_D，据此推出 ε_rev=1−T_c/T_h。",
+  "properties": [
+   "全部步骤可逆",
+   "效率只依赖两个温度",
+   "是真实热机的理想上界"
+  ],
+  "confusions": "它并非某一台特殊高效的热机，而是理想化极限；任何可逆循环的效率都与它相同。",
+  "related": [
+   "heat-engine",
+   "carnot-principle",
+   "heat-engine-efficiency",
+   "entropy"
+  ],
+  "source": "第七课：PChem1 lec78 2nd Law1 课程讲义"
+ },
+ {
+  "slug": "carnot-principle",
+  "zh": "Carnot 原理",
+  "en": "Carnot principle",
+  "category": "第二定律",
+  "definition": "工作于同一对温度之间的任何热机，效率都不可能超过可逆热机。",
+  "expanded": "即 ε≤ε_r，可逆取等号、不可逆取小于号；且所有可逆热机效率相同，与工作物质和构造无关。课件用反证法证明：若 ε_A>ε_B，把 B 反向运行并耦合 A，会得到热直接变功而无需低温热源的结论，违反第二定律。",
+  "properties": [
+   "给出效率上限",
+   "与工作物质无关",
+   "由第二定律推出"
+  ],
+  "confusions": "它说的是相同吸热下的最大功，不是“可逆热机做功最多”这一无限定说法。",
+  "related": [
+   "carnot-cycle",
+   "heat-engine-efficiency",
+   "second-law",
+   "entropy"
+  ],
+  "source": "第七课：PChem1 lec78 2nd Law1 课程讲义"
+ },
+ {
+  "slug": "clausius-inequality",
+  "zh": "Clausius 不等式",
+  "en": "Clausius inequality",
+  "category": "第二定律",
+  "definition": "dS≥dq/T，不可逆取大于号、可逆取等号。",
+  "expanded": "由不可逆循环 ∮dq/T<0 推出：把不可逆路径与一条可逆返回路径组成循环，即得 ∫dq_ir/T<ΔS。它是第二定律的紧凑数学形式，也是孤立体系判据 ΔS_iso≥0 的来源。",
+  "properties": [
+   "第二定律的数学形式",
+   "直接给出自发判据",
+   "对孤立体系化为 ΔS≥0"
+  ],
+  "confusions": "不等式中的 dq 是实际过程的热，而 dS 必须由可逆路径定义，两者含义不同。",
+  "related": [
+   "entropy",
+   "second-law",
+   "spontaneous-change"
+  ],
+  "source": "第七课：PChem1 lec78 2nd Law1 课程讲义"
+ },
+ {
+  "slug": "entropy-of-mixing",
+  "zh": "混合熵",
+  "en": "Entropy of mixing",
+  "category": "第二定律",
+  "definition": "恒温恒压下混合引起的熵变 ΔS_mix=−nR Σ X_B ln X_B。",
+  "expanded": "可把每种气体看作向其余气体腾出的体积做可逆膨胀，故每种贡献为 −n_B R ln X_B。因 0<X_B<1 时 ln X_B<0，理想气体的混合熵恒为正，混合总是自发。",
+  "properties": [
+   "恒为正值",
+   "适用于恒温恒压",
+   "只依赖组成"
+  ],
+  "confusions": "理想气体混合熵为正来自熵驱动而非分子间吸引；真实混合物还须考虑混合焓。",
+  "related": [
+   "entropy",
+   "mole-fraction",
+   "perfect-gas"
+  ],
+  "source": "第七课：PChem1 lec78 2nd Law1 课程讲义"
+ },
+ {
+  "slug": "trouton-rule",
+  "zh": "Trouton 规则",
+  "en": "Trouton's rule",
+  "category": "第二定律",
+  "definition": "大多数液体的标准汽化熵近似相同，约为 85 J·K⁻¹·mol⁻¹ 的经验规律。",
+  "expanded": "由此可由沸点估算汽化焓 Δ_vap H°≈T_b×85 J·K⁻¹·mol⁻¹。课件所列苯 +87.2、CCl₄ +85.8、环己烷 +85.1、H₂S +87.9 都接近规则值；水 +109.1 与甲烷 +73.2 属例外。",
+  "properties": [
+   "经验近似",
+   "用于由沸点估算汽化焓",
+   "对非缔合液体较准"
+  ],
+  "confusions": "水因氢键使液相更有序而偏高，甲烷因轻分子可及转动状态少而偏低；强氢键体系不可直接套用。",
+  "related": [
+   "entropy",
+   "standard-molar-entropy",
+   "enthalpy"
+  ],
+  "source": "第七课：PChem1 lec78 2nd Law1 课程讲义"
+ },
+ {
+  "slug": "third-law",
+  "zh": "热力学第三定律",
+  "en": "Third law of thermodynamics",
+  "category": "第三定律",
+  "definition": "所有完美晶体物质在 T=0 K 时的熵为零，即 S(0)=0。",
+  "expanded": "由 Nernst 热定理（T→0 时 ΔS→0，且各物质均为完美晶体）推出：若完美晶体元素在 0 K 熵为零，则完美晶体化合物亦然。等价说法是：无论怎样理想化，都不可能经有限步骤把任何体系降到绝对零度。晶体若存在取向无序（如 CO 的 OC/CO 混排）则有剩余熵。",
+  "properties": [
+   "给出熵的绝对基准",
+   "前提是完美晶体",
+   "绝对零度不可达"
+  ],
+  "confusions": "S(0)=0 是把所有完美物质的共同值取作零的约定，并非说熵真的“消失”；有剩余熵的晶体不满足该前提。",
+  "related": [
+   "boltzmann-formula",
+   "standard-molar-entropy",
+   "entropy"
+  ],
+  "source": "第七课：PChem1 lec78 2nd Law1 课程讲义"
+ },
+ {
+  "slug": "standard-molar-entropy",
+  "zh": "标准摩尔熵",
+  "en": "Standard molar entropy",
+  "category": "第三定律",
+  "definition": "以 S(0 K)=0 为基准，物质在标准状态下温度 T 时的摩尔熵 S°_m(T)。",
+  "expanded": "由热容与相变焓分段求和得到：S°_m(T)=∫₀^{T_f} C_p,m(s)/T dT + Δ_fus H°_m/T_f + ∫_{T_f}^{T_b} C_p,m(l)/T dT + Δ_vap H°_m/T_b + ∫_{T_b}^{T} C_p,m(g)/T dT。课件给出 298 K 数据（J·K⁻¹·mol⁻¹）：石墨 5.7、金刚石 2.4、I₂(s) 116.1、苯 173.3、水 69.9、汞 76.0。与焓、内能不同，熵有绝对值并在计算中直接使用。",
+  "properties": [
+   "有绝对值",
+   "单位 J·K⁻¹·mol⁻¹",
+   "随温度单调增加",
+   "同元素不同晶型数值不同"
+  ],
+  "confusions": "它不是“标准生成熵”；元素也只在 0 K 时为零，298 K 时并不为零。",
+  "related": [
+   "third-law",
+   "entropy",
+   "heat-capacity",
+   "enthalpy"
+  ],
+  "source": "第七课：PChem1 lec78 2nd Law1 课程讲义"
+ },
+ {
+  "slug": "helmholtz-energy",
+  "zh": "Helmholtz 能",
+  "en": "Helmholtz energy",
+  "category": "第二定律",
+  "definition": "定义为 A=U−TS 的热力学状态函数，又称最大功函数。",
+  "expanded": "在恒温恒容且不做非膨胀功的条件下，dA≤0 给出自发判据；可逆恒温过程中 w_max=ΔA，故 A 表示体系能提供的最大功。符号 A 来自德语 Arbeit（功）。恒温下 dA=dU−TdS。",
+  "properties": [
+   "状态函数",
+   "广度性质",
+   "恒 T、V 下取极小即为平衡",
+   "可逆恒温过程 w_max=ΔA"
+  ],
+  "confusions": "判据要求恒容，因此不如 G 常用于化学反应；ΔA 只在恒温时可写成 ΔU−TΔS。",
+  "related": [
+   "gibbs-energy",
+   "internal-energy",
+   "entropy",
+   "second-law",
+   "fundamental-equation"
+  ],
+  "source": "第八课：PChem1 lec78 2nd 3rd Laws2 课程讲义"
+ },
+ {
+  "slug": "gibbs-energy",
+  "zh": "Gibbs 能",
+  "en": "Gibbs energy",
+  "category": "第二定律",
+  "definition": "定义为 G=H−TS 的热力学状态函数，又称自由能。",
+  "expanded": "在恒温恒压且不做非膨胀功的条件下，dG≤0 给出自发判据，平衡时取极小。可逆恒温恒压过程中最大非膨胀功 w_e,max=ΔG，这是电化学与生物能学的基础。化学中最常用，因为恒压是实验常态。对纯物质 μ=G_m。",
+  "properties": [
+   "状态函数",
+   "广度性质",
+   "恒 T、p 下取极小即为平衡",
+   "可逆恒温恒压 w_e,max=ΔG",
+   "由 Vdp−SdT 给出压力与温度依赖"
+  ],
+  "confusions": "ΔG<0 只是恒温恒压下的自发判据，不能无条件套用到其他约束；ΔG 不能直接给出反应速率。",
+  "related": [
+   "helmholtz-energy",
+   "enthalpy",
+   "entropy",
+   "chemical-potential",
+   "gibbs-helmholtz-equation",
+   "second-law"
+  ],
+  "source": "第八课：PChem1 lec78 2nd 3rd Laws2 课程讲义"
+ },
+ {
+  "slug": "fundamental-equation",
+  "zh": "基本方程",
+  "en": "Fundamental equations",
+  "category": "第二定律",
+  "definition": "由第一定律与第二定律联立得到的四个状态函数全微分式。",
+  "expanded": "dU=TdS−pdV、dH=TdS+Vdp、dA=−pdV−SdT、dG=Vdp−SdT。适用于封闭体系、组成恒定、只做 pV 功的过程。因 U、H、A、G 是状态函数，其对不可逆过程同样成立，只要始末态确定。由每个方程可读出两个一阶偏导数。",
+  "properties": [
+   "给出自然变量配对",
+   "是 Maxwell 关系的来源",
+   "对不可逆过程也成立"
+  ],
+  "confusions": "dU=TdS−pdV 不是说过程可逆，而是说 dU 与路径无关；有非膨胀功时需补 ∑μ_J dn_J 或 dw_e 项。",
+  "related": [
+   "maxwell-relations",
+   "gibbs-energy",
+   "helmholtz-energy",
+   "internal-energy",
+   "enthalpy",
+   "state-function"
+  ],
+  "source": "第八课：PChem1 lec78 2nd 3rd Laws2 课程讲义"
+ },
+ {
+  "slug": "maxwell-relations",
+  "zh": "Maxwell 关系",
+  "en": "Maxwell relations",
+  "category": "第二定律",
+  "definition": "由基本方程的全微分性质得到的四个偏导数等式。",
+  "expanded": "(∂T/∂V)_S=−(∂p/∂S)_V、(∂T/∂p)_S=(∂V/∂S)_p、(∂p/∂T)_V=(∂S/∂V)_T、(∂V/∂T)_p=−(∂S/∂p)_T。数学来源是二阶混合偏导与求导次序无关：(∂g/∂y)_x=(∂h/∂x)_y。作用是把手难测量的熵的偏导数换成 p、V、T 的偏导数。",
+  "properties": [
+   "把熵导数换成可测量",
+   "由基本方程直接读出",
+   "(∂p/∂T)_V=(∂S/∂V)_T 最常用"
+  ],
+  "confusions": "下标必不可少，它标明固定哪个变量；不能把四条关系互相混用。",
+  "related": [
+   "fundamental-equation",
+   "internal-pressure",
+   "entropy",
+   "state-function",
+   "total-differential"
+  ],
+  "source": "第八课：PChem1 lec78 2nd 3rd Laws2 课程讲义"
+ },
+ {
+  "slug": "internal-pressure",
+  "zh": "内压",
+  "en": "Internal pressure",
+  "category": "第二定律",
+  "definition": "恒温下内能随体积的变化率 π_T=(∂U/∂V)_T。",
+  "expanded": "利用 Maxwell 关系可化为 π_T=T(∂p/∂T)_V−p，称为热力学状态方程。对理想气体 π_T=0，说明内能只依赖温度；对真实气体 π_T≠0，其大小反映分子间吸引力。",
+  "properties": [
+   "单位与压力相同",
+   "可用状态方程计算",
+   "理想气体为零"
+  ],
+  "confusions": "内压不是体系内部的压力 p，而是内能对体积的偏导数。",
+  "related": [
+   "maxwell-relations",
+   "internal-energy",
+   "equation-of-state",
+   "van-der-waals-equation"
+  ],
+  "source": "第八课：PChem1 lec78 2nd 3rd Laws2 课程讲义"
+ },
+ {
+  "slug": "gibbs-helmholtz-equation",
+  "zh": "Gibbs–Helmholtz 方程",
+  "en": "Gibbs–Helmholtz equation",
+  "category": "第二定律",
+  "definition": "把 G/T 对温度的导数用焓表示的方程。",
+  "expanded": "(∂(G/T)/∂T)_p=−H/T²，对反应写为 (∂(ΔG/T)/∂T)_p=−ΔH/T²。等价形式为 H=(∂(G/T)/∂(1/T))_p。右侧只含 H 不含 S，故在讨论恒压相变与化学反应时特别方便；若 ΔH 近似为常数，可积分得 ΔG(T₂)/T₂−ΔG(T₁)/T₁=ΔH(1/T₂−1/T₁)。",
+  "properties": [
+   "只含焓，便于恒压应用",
+   "以 1/T 为横轴作图斜率即 ΔH",
+   "用于从平衡数据提取反应焓"
+  ],
+  "confusions": "常用线性形式假设 ΔH 不随温度变化，温度跨度大时需改用含 ΔC_p 的完整积分。",
+  "related": [
+   "gibbs-energy",
+   "enthalpy",
+   "entropy"
+  ],
+  "source": "第八课：PChem1 lec78 2nd 3rd Laws2 课程讲义"
+ },
+ {
+  "slug": "chemical-potential",
+  "zh": "化学势",
+  "en": "Chemical potential",
+  "category": "第二定律",
+  "definition": "恒温恒压下向体系中加入极少量的某组分所引起 Gibbs 能的增量，μ_J=(∂G/∂n_J)_{p,T,n其余}。",
+  "expanded": "含组成变化时 dG=Vdp−SdT+∑μ_J dn_J，且 G=∑n_J μ_J。对纯物质 μ=G_m，故 dμ=V_m dp，恒温积分给出理想气体 μ=μ°+RTln(p/p°)，其中 μ° 是标准压力 1 bar 下的化学势。它是化学平衡、相平衡与电化学的共同核心量。 本课推广到混合物：μi=Ḡi=(∂G/∂ni)T,p,n′，G=Σniμi。四个热力学势用其自然变量固定时，对ni的偏导也给μi；标准偏摩尔焓H̄i固定T、p，满足μi=H̄i−TS̄i。",
+  "properties": [
+   "强度性质",
+   "恒 T、p 下物质迁移的推动力",
+   "纯物质等于摩尔 Gibbs 能",
+   "理想气体为 μ°+RTln(p/p°)"
+  ],
+  "confusions": "对混合物 μ_J 是偏摩尔 Gibbs 能，一般不等于该组分单独存在时的摩尔 Gibbs 能；G=∑n_Jμ_J 普遍成立，而 G=nG_m 只对纯物质成立。",
+  "related": [
+   "gibbs-energy",
+   "fugacity",
+   "fundamental-equation",
+   "spontaneous-change",
+   "partial-molar-quantity",
+   "gibbs-duhem-equation"
+  ],
+  "source": "第八课：PChem1 lec78 2nd 3rd Laws2 课程讲义；第11课PDF第5–10页",
+  "updatedAt": "2026-10-20"
+ },
+ {
+  "slug": "fugacity",
+  "zh": "逸度",
+  "en": "Fugacity",
+  "category": "真实气体",
+  "definition": "替换理想气体化学势公式中压力后使公式对真实气体继续成立的量 f。",
+  "expanded": "定义式为 μ=μ°+RTln(f/p°)，并规定 p→0 时 f→p 以确定数值。逸度系数 φ=f/p 无量纲，依赖气体种类、压力与温度。由压缩因子得到 ln φ=∫₀^p((Z−1)/p)dp，也可写作 ln(f/p)=(1/RT)∫₀^p(V_m−V_perfect,m)dp。真实气体的标准态是一个假想态：在 p° 下表现得像理想气体。术语由 Gilbert Lewis（1908）提出。",
+  "properties": [
+   "量纲与压力相同",
+   "低压极限 f→p、φ→1",
+   "由对比状态图估算",
+   "严格的热力学平衡常数应用 f 而非 p"
+  ],
+  "confusions": "逸度不是有效压力，也不是修正因子本身（φ 才是）；真实气体的标准态在 1 bar 处并不等于该处的真实状态。",
+  "related": [
+   "chemical-potential",
+   "compression-factor",
+   "real-gas",
+   "van-der-waals-equation",
+   "reduced-variable"
+  ],
+  "source": "第八课：PChem1 lec78 2nd 3rd Laws2 课程讲义"
+ },
+ {
+  "slug": "real-gas",
+  "zh": "真实气体",
+  "en": "Real gas",
+  "category": "真实气体",
+  "definition": "分子间存在相互作用且分子本身体积不可忽略的气体。",
+  "expanded": "其行为与理想气体有偏差，用压缩因子 Z 描述：中等压力下 Z<1（吸引主导、f<p、μ<μ_ideal），高压下 Z>1（排斥主导、f>p、μ>μ_ideal）。热力学上用逸度代替压力来保留理想气体公式的形式，用 van der Waals 等状态方程描述 pVT 行为。",
+  "properties": [
+   "低压高温时趋近理想气体",
+   "标准态是假想态",
+   "需用逸度处理化学势"
+  ],
+  "confusions": "真实气体并非“不符合任何规律”，而是需要修正项；偏离理想的程度在低压下常可忽略。",
+  "related": [
+   "fugacity",
+   "compression-factor",
+   "van-der-waals-equation",
+   "corresponding-states",
+   "equation-of-state"
+  ],
+  "source": "第八课：PChem1 lec78 2nd 3rd Laws2 课程讲义"
+ },
+ {
+  "slug": "standard-gibbs-energy-of-formation",
+  "zh": "标准生成 Gibbs 能",
+  "en": "Standard Gibbs energy of formation",
+  "category": "第二定律",
+  "definition": "由参考状态的单质生成 1 mol 化合物时的标准反应 Gibbs 能 Δ_f G°。",
+  "expanded": "处于标准状态下的参考单质其 Δ_f G°=0，因为对应的生成反应是空的（null reaction）。标准反应 Gibbs 能可由生成值加权求和：Δ_r G°=∑ν_JΔ_f G°(J)（产物取正、反应物取负），也可由 Δ_r G°=Δ_r H°−TΔ_r S° 求得。",
+  "properties": [
+   "参考单质为零",
+   "用于快速求 Δ_r G°",
+   "只对应 298 K 附近的列表值"
+  ],
+  "confusions": "零值只对处于标准状态的参考单质成立；金刚石、臭氧等不适用。水溶液中通常另取 Δ_f G°(H⁺,aq)=0。",
+  "related": [
+   "gibbs-energy",
+   "enthalpy",
+   "standard-molar-entropy",
+   "chemical-potential"
+  ],
+  "source": "第八课：PChem1 lec78 2nd 3rd Laws2 课程讲义"
+ },
+ {
+  "slug": "phase",
+  "zh": "相",
+  "en": "Phase",
+  "category": "纯物质相平衡",
+  "definition": "化学组成和物理状态均匀的物质部分。",
+  "expanded": "碎冰的块数不等于相数；相同晶体结构的冰属于同一相。冰和水共存为两相，不同晶型也可形成不同固相。 <a href=\"lesson-09.html\">返回本课笔记</a> 固溶体可为单相；分散组织宏观均匀仍可能含多相。",
+  "properties": [
+   "相数与容器数不同",
+   "同一种物质可有多个固相"
+  ],
+  "confusions": "相不是简单的“固液气类别”；不同固体结构也需区分。",
+  "related": [
+   "phase-rule",
+   "phase-transition",
+   "component"
+  ],
+  "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15；PChem1_lec14 Phase Diagram1 20261029.pdf，PDF第2–7页",
+  "updated": "2026-10-29"
+ },
+ {
+  "slug": "phase-transition",
+  "zh": "相变",
+  "en": "Phase transition",
+  "category": "纯物质相平衡",
+  "definition": "物质由一种相转变为另一种相的过程。",
+  "expanded": "给定压力下的平衡转变温度使两相化学势相等。热力学给出方向和共存条件，能否快速观察到还取决于成核与动力学。 <a href=\"lesson-09.html\">返回本课笔记</a>",
+  "properties": [
+   "相平衡要求μ相等",
+   "方向与速率分别判断"
+  ],
+  "confusions": "不要把自发趋势解释成立即发生。",
+  "related": [
+   "chemical-potential",
+   "metastable-phase",
+   "first-order-transition"
+  ],
+  "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15",
+  "updated": "2026-10-15"
+ },
+ {
+  "slug": "phase-rule",
+  "zh": "Gibbs相律",
+  "en": "Gibbs phase rule",
+  "category": "纯物质相平衡",
+  "definition": "联系组分数、平衡相数和独立强度变量数的关系F=C−P+2。",
+  "expanded": "在通常温压模型中，纯物质C=1，所以单相区F=2，两相共存线F=1，三相点F=0。相份额和总量不计入此自由度。 <a href=\"lesson-09.html\">返回本课笔记</a>  变量计数为 P(C−1)＋2，独立相平衡条件为 C(P−1)。二元体系固定温度或压力后 F′=3−P。",
+  "properties": [
+   "单组分F=3−P",
+   "相平衡约束减少自由度"
+  ],
+  "confusions": "压力p与相数P应采用不同符号；含空气的水体系未必单组分。",
+  "related": [
+   "phase",
+   "triple-point",
+   "coexistence-curve",
+   "component"
+  ],
+  "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15；PChem1_lec14 Phase Diagram1 20261029.pdf，PDF第2–7页",
+  "updated": "2026-10-29"
+ },
+ {
+  "slug": "coexistence-curve",
+  "zh": "相界线",
+  "en": "Coexistence curve / phase boundary",
+  "category": "纯物质相平衡",
+  "definition": "相图上两相化学势相等、可以平衡共存的温压组合曲线。",
+  "expanded": "沿共存线移动需保持dμα=dμβ，这给出温度与压力的联动关系。线的局部斜率由Clapeyron方程确定；不要将亚稳延拓与稳定边界混为一谈。 <a href=\"lesson-09.html\">返回本课笔记</a>",
+  "properties": [
+   "两相线上通常F=1",
+   "不是任意独立改变温压"
+  ],
+  "confusions": "共存线上的dp/dT与单相恒压偏导属于不同路径。",
+  "related": [
+   "phase-rule",
+   "clapeyron-equation",
+   "triple-point"
+  ],
+  "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15",
+  "updated": "2026-10-15"
+ },
+ {
+  "slug": "triple-point",
+  "zh": "三相点",
+  "en": "Triple point",
+  "category": "纯物质相平衡",
+  "definition": "纯物质三种相在特征温度与压力同时平衡共存的状态。",
+  "expanded": "对通常单组分温压体系，三相点F=0。不同三相组合可形成多个交点，例如水的多种高压冰组合；每个交点各自有确定温压。 <a href=\"lesson-09.html\">返回本课笔记</a>",
+  "properties": [
+   "不一定都是固液气",
+   "水常见三相点273.16 K、约611.657 Pa"
+  ],
+  "confusions": "临界点不是三相点；总量与相份额仍可改变。",
+  "related": [
+   "phase-rule",
+   "critical-point",
+   "phase"
+  ],
+  "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15",
+  "updated": "2026-10-15"
+ },
+ {
+  "slug": "vapour-pressure",
+  "zh": "饱和蒸气压",
+  "en": "Saturation vapour pressure",
+  "category": "纯物质相平衡",
+  "definition": "蒸气与其凝聚相达到平衡时，蒸气具有的压力。",
+  "expanded": "无其他气体时就是蒸气总压；存在惰性气体时须明确蒸气分压。沸腾温度由蒸气压与外压相匹配确定，压力修正还需考虑液体承压。 <a href=\"lesson-09.html\">返回本课笔记</a>",
+  "properties": [
+   "随温度变化",
+   "共存曲线上的压力"
+  ],
+  "confusions": "把气相总压当作目标物蒸气分压，会误用化学势的压力关系。",
+  "related": [
+   "normal-boiling-point",
+   "clausius-clapeyron-equation",
+   "poynting-correction"
+  ],
+  "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15",
+  "updated": "2026-10-15"
+ },
+ {
+  "slug": "normal-boiling-point",
+  "zh": "正常沸点",
+  "en": "Normal boiling point",
+  "category": "纯物质相平衡",
+  "definition": "纯液体饱和蒸气压等于1 atm时的温度。",
+  "expanded": "标准沸点对应1 bar。由于1 bar略低于1 atm，对蒸气压随温度上升的普通液体，标准沸点略低。沸点应与压力条件一起使用。 <a href=\"lesson-09.html\">返回本课笔记</a>",
+  "properties": [
+   "正常取1 atm",
+   "标准取1 bar"
+  ],
+  "confusions": "固定体积密闭加热不能直接按固定大气压的沸腾路径解释。",
+  "related": [
+   "vapour-pressure",
+   "critical-point"
+  ],
+  "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15",
+  "updated": "2026-10-15"
+ },
+ {
+  "slug": "metastable-phase",
+  "zh": "亚稳相",
+  "en": "Metastable phase",
+  "category": "表面化学",
+  "definition": "体系热力学条件已跨过相界线，但因生成新相界面需克服额外界面能（γA）而暂时滞留在原相的状态。",
+  "expanded": "典型例子包括过饱和蒸气、过热液体和过冷液体；加入凝结核、沸石或晶种可绕过成核能垒迅速触发相变。",
+  "properties": [
+   "相变惯性",
+   "受成核界面能壁垒控制"
+  ],
+  "confusions": "亚稳态并非平衡态，受到微小扰动或引入晶核即不可逆转变为稳定相。",
+  "related": [
+   "young-laplace-equation",
+   "kelvin-equation"
+  ],
+  "source": "第23课"
+ },
+ {
+  "slug": "supercritical-fluid",
+  "zh": "超临界流体",
+  "en": "Supercritical fluid",
+  "category": "纯物质相平衡",
+  "definition": "通常指温度和压力分别高于液气临界温度、临界压力的流体状态。",
+  "expanded": "超临界区域无普通液气分界，可连续连接液体样和气体样状态。仅高于Tc但低于pc的气体样状态不宜一概命名为超临界流体。 <a href=\"lesson-09.html\">返回本课笔记</a>",
+  "properties": [
+   "无普通气液共存线",
+   "CO₂可用于萃取"
+  ],
+  "confusions": "临界点上两流体分支不可再按普通两相区处理。",
+  "related": [
+   "critical-point",
+   "coexistence-curve"
+  ],
+  "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15",
+  "updated": "2026-10-15"
+ },
+ {
+  "slug": "superfluid",
+  "zh": "超流体",
+  "en": "Superfluid",
+  "category": "纯物质相平衡",
+  "definition": "具有无黏流动超流组分及相应量子集体性质的流体状态。",
+  "expanded": "⁴He的He-II具有超流组分，He-I是正常液体。饱和蒸气压附近λ转变约2.17 K；³He在更低温也有超流态，同位素统计性质不同。 <a href=\"lesson-09.html\">返回本课笔记</a>",
+  "properties": [
+   "低温量子行为",
+   "⁴He转变处有λ型热容异常"
+  ],
+  "confusions": "不能把³He与⁴He相图或转变温度互换。",
+  "related": [
+   "lambda-transition",
+   "phase-transition"
+  ],
+  "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15",
+  "updated": "2026-10-15"
+ },
+ {
+  "slug": "clapeyron-equation",
+  "zh": "Clapeyron方程",
+  "en": "Clapeyron equation",
+  "category": "纯物质相平衡",
+  "definition": "由共存两相化学势相等导出的相界线局部斜率关系。",
+  "expanded": "沿共存线dμα=dμβ，结合dμ=Vm dp−Sm dT，得到dp/dT等于ΔSm除以ΔVm；相平衡时也等于ΔHm除以TΔVm。相变量方向必须一致。 <a href=\"lesson-10.html\">返回本课笔记</a>",
+  "properties": [
+   "描述共存曲线斜率",
+   "单位Pa·K⁻¹",
+   "正负由ΔS、ΔV共同决定"
+  ],
+  "confusions": "ΔS和ΔV均趋零的连续转变不可机械套0/0。",
+  "related": [
+   "coexistence-curve",
+   "clausius-clapeyron-equation",
+   "fusion-enthalpy"
+  ],
+  "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15",
+  "updated": "2026-10-15"
+ },
+ {
+  "slug": "clausius-clapeyron-equation",
+  "zh": "Clausius–Clapeyron方程",
+  "en": "Clausius–Clapeyron equation",
+  "category": "纯物质相平衡",
+  "definition": "在理想蒸气且蒸气体积远大于凝聚相的近似下，联系蒸气压温度导数与相变焓的方程。",
+  "expanded": "d ln p/dT约为ΔvapHm除以RT²。积分成两点式还须假定相变焓近似恒定。以ln(p/pref)对1/T作图，斜率约−ΔHm/R。 <a href=\"lesson-10.html\">返回本课笔记</a>",
+  "properties": [
+   "温度用K",
+   "压力比单位一致",
+   "近临界点需谨慎"
+  ],
+  "confusions": "它比一般Clapeyron关系多了体积与理想气体近似。",
+  "related": [
+   "clapeyron-equation",
+   "vapour-pressure",
+   "vaporization-enthalpy"
+  ],
+  "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15",
+  "updated": "2026-10-15"
+ },
+ {
+  "slug": "poynting-correction",
+  "zh": "Poynting压力修正",
+  "en": "Poynting correction",
+  "category": "纯物质相平衡",
+  "definition": "描述凝聚相承压改变其化学势、进而影响相平衡蒸气活度的压力修正。",
+  "expanded": "固定T、液体近不可压缩、蒸气理想时，p=p*exp(Vm,ℓΔP除以RT)。ΔP是液体总压相对于参考压力的改变；气相非理想时需使用逸度。 <a href=\"lesson-10.html\">返回本课笔记</a>",
+  "properties": [
+   "液体总压与蒸气分压不同",
+   "25℃水增压10 bar的修正约0.73%"
+  ],
+  "confusions": "惰性气体溶解或相互作用会超出简单模型。",
+  "related": [
+   "chemical-potential",
+   "vapour-pressure",
+   "fugacity"
+  ],
+  "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15",
+  "updated": "2026-10-15"
+ },
+ {
+  "slug": "fusion-enthalpy",
+  "zh": "摩尔熔化焓",
+  "en": "Molar enthalpy of fusion",
+  "category": "纯物质相平衡",
+  "definition": "在给定相平衡条件下，一摩尔固体转为液体的焓差。",
+  "expanded": "通常为正，与熔化体积差共同决定熔化线斜率；低温³He存在负熔化焓的特殊范围。相平衡时ΔfusSm=ΔfusHm除以Tf。 <a href=\"lesson-10.html\">返回本课笔记</a>",
+  "properties": [
+   "应注明温压",
+   "普通冰附近约6 kJ·mol⁻¹"
+  ],
+  "confusions": "熔化焓不是物质在全部条件下的固定常数。",
+  "related": [
+   "clapeyron-equation",
+   "first-order-transition"
+  ],
+  "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15",
+  "updated": "2026-10-15"
+ },
+ {
+  "slug": "vaporization-enthalpy",
+  "zh": "摩尔汽化焓",
+  "en": "Molar enthalpy of vaporization",
+  "category": "纯物质相平衡",
+  "definition": "在给定条件下，一摩尔液体转为蒸气的焓差。",
+  "expanded": "常用来估计蒸气压温度依赖和减压沸点。积分近似要求ΔvapHm在区间内变化不大；临界点附近潜热趋于零，常数外推失效。 <a href=\"lesson-10.html\">返回本课笔记</a>",
+  "properties": [
+   "通常随温度改变",
+   "与ΔvapSm及转变温度关联"
+  ],
+  "confusions": "Trouton规则仅作经验估计，不应替代具体给定数值。",
+  "related": [
+   "clausius-clapeyron-equation",
+   "trouton-rule"
+  ],
+  "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15",
+  "updated": "2026-10-15"
+ },
+ {
+  "slug": "sublimation",
+  "zh": "升华",
+  "en": "Sublimation",
+  "category": "纯物质相平衡",
+  "definition": "固体直接转为气相的相变。",
+  "expanded": "CO₂在1 atm没有稳定液体区，干冰因此升华。近三相点且熔化焓为正时，升华焓比汽化焓大，其对数蒸气压温度斜率通常更大。 <a href=\"lesson-09.html\">返回本课笔记</a>",
+  "properties": [
+   "不经过稳定液态",
+   "ΔsubH=ΔfusH+ΔvapH须在同温比较"
+  ],
+  "confusions": "不能只凭焓大小比较任意两个不同温压点的dp/dT。",
+  "related": [
+   "vapour-pressure",
+   "triple-point",
+   "clausius-clapeyron-equation"
+  ],
+  "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15",
+  "updated": "2026-10-15"
+ },
+ {
+  "slug": "first-order-transition",
+  "zh": "一阶相变",
+  "en": "First-order phase transition",
+  "category": "纯物质相平衡",
+  "definition": "自由能连续而至少一种相关一阶导数出现有限不连续的相变。",
+  "expanded": "温压描述中Gm的一阶导数为−Sm和Vm，普通熔化、汽化有熵及体积跃变和潜热。恒压吸热时可在相变过程中保持温度，不能将这种潜热与两侧单相热容混淆。 <a href=\"lesson-10.html\">返回本课笔记</a>",
+  "properties": [
+   "常见熔化和汽化",
+   "可有有限潜热"
+  ],
+  "confusions": "有限分辨率下的热容峰不单独证明转变阶数。",
+  "related": [
+   "phase-transition",
+   "continuous-transition",
+   "latent-heat"
+  ],
+  "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15",
+  "updated": "2026-10-15"
+ },
+ {
+  "slug": "continuous-transition",
+  "zh": "连续相变",
+  "en": "Continuous phase transition",
+  "category": "纯物质相平衡",
+  "definition": "无有限一阶自由能导数跃变、但更高阶响应出现非解析行为的相变。",
+  "expanded": "经典Ehrenfest二阶模型是一阶导数连续而二阶导数有有限跳变的情形。现代连续转变还包括临界尖峰或发散，不能要求每一个连续相变Cp都无限。 <a href=\"lesson-10.html\">返回本课笔记</a>",
+  "properties": [
+   "常无有限潜热",
+   "可有热容跳变或临界异常"
+  ],
+  "confusions": "对称性改变不自动确定其阶数，须核对材料和条件。",
+  "related": [
+   "first-order-transition",
+   "lambda-transition"
+  ],
+  "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15",
+  "updated": "2026-10-15"
+ },
+ {
+  "slug": "lambda-transition",
+  "zh": "λ相变",
+  "en": "Lambda transition",
+  "category": "纯物质相平衡",
+  "definition": "以转变附近热容出现λ型异常为特征的连续转变现象。",
+  "expanded": "⁴He正常液体与超流He-II之间的转变是典型例子；一些合金的有序–无序变化也出现λ型热容。尖峰由响应与涨落发展而来，不能简单等同一阶潜热峰。 <a href=\"lesson-10.html\">返回本课笔记</a>",
+  "properties": [
+   "以热容曲线形状命名",
+   "⁴He是典型例子"
+  ],
+  "confusions": "经典有限二阶跳变式不一定能处理所有临界奇异行为。",
+  "related": [
+   "superfluid",
+   "continuous-transition",
+   "heat-capacity"
+  ],
+  "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15",
+  "updated": "2026-10-15"
+ },
+ {
+  "slug": "latent-heat",
+  "zh": "潜热",
+  "en": "Latent heat",
+  "category": "纯物质相平衡",
+  "definition": "相变中在转变温度下吸收或释放而不直接表现为温度升高的热量。",
+  "expanded": "对平衡一阶转变，摩尔潜热为TΔSm并等于相变焓。有限样品中热量主要改变两相份额；仪器记录的峰形还受加热速率与响应影响。 <a href=\"lesson-10.html\">返回本课笔记</a>",
+  "properties": [
+   "与相变熵关联",
+   "改变相份额而非仅升温"
+  ],
+  "confusions": "形式上的dq/dT奇异性不表示全部单相Cp都无限。",
+  "related": [
+   "first-order-transition",
+   "entropy",
+   "heat-capacity"
+  ],
+  "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15",
+  "updated": "2026-10-15"
+ },
+ {
+  "slug": "ehrenfest-classification",
+  "zh": "Ehrenfest相变分类",
+  "en": "Ehrenfest classification",
+  "category": "纯物质相平衡",
+  "definition": "以自由能中最低阶不连续导数的阶数给相变分级的历史分类方案。",
+  "expanded": "一阶对应熵或体积等一阶导数跃变；经典二阶对应一阶连续、相关二阶响应跳变。现代临界行为可能不适合简单有限跳变分类，应保留其适用边界。 <a href=\"lesson-10.html\">返回本课笔记</a>",
+  "properties": [
+   "导数连续性是核心",
+   "二阶不等于必须Cp无限"
+  ],
+  "confusions": "只看晶体图或热容峰形不够，需热力学证据。",
+  "related": [
+   "first-order-transition",
+   "continuous-transition",
+   "lambda-transition"
+  ],
+  "source": "PChem1 lec9–10课程讲义；Atkins第11版Topic 4A/4B；2026-10-15",
+  "updated": "2026-10-15"
+ },
+ {
+  "slug": "molality",
+  "zh": "质量摩尔浓度",
+  "en": "Molality",
+  "aliases": [
+   "重量摩尔浓度"
+  ],
+  "category": "混合物组成",
+  "definition": "溶质物质的量除以溶剂质量，bB=nB/mA。",
+  "expanded": "溶剂质量取kg，单位mol·kg⁻¹。与摩尔分数的精确关系为xB=bBMA/(1+bBMA)，MA用kg·mol⁻¹；bBMA很小时近似xB≈bBMA。",
+  "properties": [
+   "分母为溶剂质量",
+   "在组成保持时数值不随热胀冷缩改变"
+  ],
+  "confusions": "与物质的量浓度c的区别在分母：c采用溶液总体积。",
+  "related": [
+   "mole-fraction",
+   "molar-concentration",
+   "mass-fraction"
+  ],
+  "source": "第11课 · PChem1_lec11 Mixture1 · 2026/10/20",
+  "relatedReactions": [],
+  "sources": [
+   {
+    "title": "第11课 · PChem1_lec11 Mixture1 · 2026/10/20",
+    "page": "2上"
+   }
+  ],
+  "updatedAt": "2026-10-20"
+ },
+ {
+  "slug": "molar-concentration",
+  "zh": "物质的量浓度",
+  "en": "Amount concentration · Molarity",
+  "aliases": [
+   "摩尔浓度",
+   "molarity"
+  ],
+  "category": "混合物组成",
+  "definition": "组分物质的量除以溶液总体积，cB=nB/V。",
+  "expanded": "SI单位mol·m⁻³，常用mol·L⁻¹。溶液体积受温压影响，单位换算1 mol·L⁻¹=1000 mol·m⁻³。稀溶液中xB≈(MA/ρA)cB，各单位需配套。",
+  "properties": [
+   "采用溶液总体积",
+   "温压变化可通过体积改变数值"
+  ],
+  "confusions": "mol·L⁻¹与mol·m⁻³相差1000倍；计算时先统一单位。",
+  "related": [
+   "molality",
+   "mole-fraction"
+  ],
+  "source": "第11课 · PChem1_lec11 Mixture1 · 2026/10/20",
+  "relatedReactions": [],
+  "sources": [
+   {
+    "title": "第11课 · PChem1_lec11 Mixture1 · 2026/10/20",
+    "page": "2上"
+   }
+  ],
+  "updatedAt": "2026-10-20"
+ },
+ {
+  "slug": "mass-fraction",
+  "zh": "质量分数",
+  "en": "Mass fraction",
+  "aliases": [],
+  "category": "混合物组成",
+  "definition": "组分质量与体系总质量之比，wi=mi/Σmj。",
+  "expanded": "质量分数为无量纲量，各组分总和为1；百分质量分数为100wi%。转为摩尔分数需按摩尔质量将质量换成物质的量。",
+  "properties": [
+   "各质量分数相加为1",
+   "与组成物质的量有摩尔质量联系"
+  ],
+  "confusions": "同一混合物的质量分数和摩尔分数通常有不同数值。",
+  "related": [
+   "mole-fraction",
+   "molality"
+  ],
+  "source": "第11课 · PChem1_lec11 Mixture1 · 2026/10/20",
+  "relatedReactions": [],
+  "sources": [
+   {
+    "title": "第11课 · PChem1_lec11 Mixture1 · 2026/10/20",
+    "page": "2上"
+   }
+  ],
+  "updatedAt": "2026-10-20"
+ },
+ {
+  "slug": "partial-molar-quantity",
+  "zh": "偏摩尔量",
+  "en": "Partial molar quantity",
+  "aliases": [],
+  "category": "混合物热力学",
+  "definition": "广延性质X对组分ni在恒T、p及其他组分量固定条件下的偏导。",
+  "expanded": "X̄i=(∂X/∂ni)T,p,n′，描述加入微量i引起的总性质一阶增量。X̄i是强度量，依赖T、p、组成；广延性给出X=ΣniX̄i。",
+  "properties": [
+   "单位为X的单位除以mol",
+   "可随组成变化",
+   "各组分取同一当前状态的值"
+  ],
+  "confusions": "加入i时其他nj固定，摩尔分数随之变化。",
+  "related": [
+   "partial-molar-volume",
+   "chemical-potential",
+   "euler-thermodynamic-relation"
+  ],
+  "source": "第11课 · PChem1_lec11 Mixture1 · 2026/10/20",
+  "relatedReactions": [],
+  "sources": [
+   {
+    "title": "第11课 · PChem1_lec11 Mixture1 · 2026/10/20",
+    "page": "9下"
+   }
+  ],
+  "updatedAt": "2026-10-20"
+ },
+ {
+  "slug": "partial-molar-volume",
+  "zh": "偏摩尔体积",
+  "en": "Partial molar volume",
+  "aliases": [],
+  "category": "混合物热力学",
+  "definition": "V̄i=(∂V/∂ni)T,p,n′，表示加入微量组分i带来的总体积响应。",
+  "expanded": "单位m³·mol⁻¹或cm³·mol⁻¹。其数值反映全部体系的堆积和溶剂化调整，依赖组分环境；某些电解质溶液中加入导致净收缩，可呈负值。",
+  "properties": [
+   "V=ΣniV̄i",
+   "纯相极限趋于纯物质摩尔体积",
+   "固定另一组分量时由V–ni曲线斜率测量"
+  ],
+  "confusions": "负偏摩尔体积描述局部加入斜率，总样品体积保持正值。",
+  "related": [
+   "partial-molar-quantity",
+   "tangent-intercept-method",
+   "mole-fraction"
+  ],
+  "source": "第11课 · PChem1_lec11 Mixture1 · 2026/10/20",
+  "relatedReactions": [],
+  "sources": [
+   {
+    "title": "第11课 · PChem1_lec11 Mixture1 · 2026/10/20",
+    "page": "3下"
+   }
+  ],
+  "updatedAt": "2026-10-20"
+ },
+ {
+  "slug": "gibbs-duhem-equation",
+  "zh": "Gibbs–Duhem方程",
+  "en": "Gibbs–Duhem equation",
+  "aliases": [
+   "吉布斯-杜亥姆方程"
+  ],
+  "category": "混合物热力学",
+  "definition": "由广延性与G的基本微分共同导出的组分化学势微分约束。",
+  "expanded": "一般式Σni dμi=−S dT+V dp；恒T、p时Σni dμi=0，等价Σxi dμi=0。二元体系局部dμB=−(xA/xB)dμA。",
+  "properties": [
+   "温压条件决定右侧项",
+   "组分化学势随组成协同变化",
+   "恒T、p下可推广Σni dX̄i=0"
+  ],
+  "confusions": "有限组成区间内比例随组成变化，求有限变化采用积分与参考条件。",
+  "related": [
+   "chemical-potential",
+   "euler-thermodynamic-relation",
+   "partial-molar-quantity"
+  ],
+  "source": "第11课 · PChem1_lec11 Mixture1 · 2026/10/20",
+  "relatedReactions": [],
+  "sources": [
+   {
+    "title": "第11课 · PChem1_lec11 Mixture1 · 2026/10/20",
+    "page": "8下"
+   }
+  ],
+  "updatedAt": "2026-10-20"
+ },
+ {
+  "slug": "extensive-property",
+  "zh": "广延性质",
+  "en": "Extensive property",
+  "aliases": [
+   "广度量",
+   "广延量"
+  ],
+  "category": "热力学基础",
+  "definition": "在保持温度、压力和组成等强度状态时，随体系大小按比例放大的性质。",
+  "expanded": "均匀宏观体系中X(T,p,λn)=λX(T,p,n)。V、U、H、S、A、G是本课例子；对λ求导得到X=ΣniX̄i。",
+  "properties": [
+   "可按体系大小缩放",
+   "相应偏摩尔量为强度量"
+  ],
+  "confusions": "判断时保持组成和强度状态一致，并采用忽略表面等额外贡献的宏观模型。",
+  "related": [
+   "intensive-property",
+   "euler-thermodynamic-relation",
+   "partial-molar-quantity"
+  ],
+  "source": "第11课 · PChem1_lec11 Mixture1 · 2026/10/20",
+  "relatedReactions": [],
+  "sources": [
+   {
+    "title": "第11课 · PChem1_lec11 Mixture1 · 2026/10/20",
+    "page": "9下"
+   }
+  ],
+  "updatedAt": "2026-10-20"
+ },
+ {
+  "slug": "intensive-property",
+  "zh": "强度性质",
+  "en": "Intensive property",
+  "aliases": [
+   "强度量"
+  ],
+  "category": "热力学基础",
+  "definition": "保持宏观状态和组成时，与体系总大小无关的性质。",
+  "expanded": "T、p及偏摩尔量属于本课的强度性质。将混合物各组分同比增大，偏摩尔量保持；改变组分比例则可改变偏摩尔量。",
+  "properties": [
+   "与同比缩放无关",
+   "可随温压和组成改变"
+  ],
+  "confusions": "强度性是对体系缩放而言，组成仍然是独立状态信息。",
+  "related": [
+   "extensive-property",
+   "partial-molar-quantity"
+  ],
+  "source": "第11课 · PChem1_lec11 Mixture1 · 2026/10/20",
+  "relatedReactions": [],
+  "sources": [
+   {
+    "title": "第11课 · PChem1_lec11 Mixture1 · 2026/10/20",
+    "page": "9下"
+   }
+  ],
+  "updatedAt": "2026-10-20"
+ },
+ {
+  "slug": "euler-thermodynamic-relation",
+  "zh": "Euler热力学齐次关系",
+  "en": "Euler homogeneous relation",
+  "aliases": [
+   "Euler加和式"
+  ],
+  "category": "热力学推导",
+  "definition": "一阶广延函数对各组分物质的量的偏导加权相加，可重构总性质。",
+  "expanded": "对X(T,p,λn)=λX关于λ求导并令λ=1，得到X=ΣniX̄i，特别G=Σniμi。进一步与基本微分式比较得到Gibbs–Duhem关系。",
+  "properties": [
+   "依赖一阶齐次性",
+   "所有局部量在同一状态取值",
+   "用于总性质重构"
+  ],
+  "confusions": "沿组成变化求微分时，偏摩尔量也变化，并受到加权微分约束。",
+  "related": [
+   "extensive-property",
+   "partial-molar-quantity",
+   "gibbs-duhem-equation"
+  ],
+  "source": "第11课 · PChem1_lec11 Mixture1 · 2026/10/20",
+  "relatedReactions": [],
+  "sources": [
+   {
+    "title": "第11课 · PChem1_lec11 Mixture1 · 2026/10/20",
+    "page": "9下"
+   }
+  ],
+  "updatedAt": "2026-10-20"
+ },
+ {
+  "slug": "tangent-intercept-method",
+  "zh": "切线截距法",
+  "en": "Tangent-intercept method",
+  "aliases": [
+   "切线法"
+  ],
+  "category": "偏摩尔量测定",
+  "definition": "利用二元混合物摩尔性质对组成曲线的切线端点截距求偏摩尔量的方法。",
+  "expanded": "若横轴x=xA，纵轴Xm，则X̄A=Xm+(1−x)dXm/dx，X̄B=Xm−x dXm/dx；切线在x=1和x=0的截距分别给A、B。此为本课基于加和式的推导拓展。",
+  "properties": [
+   "适用于二元组成曲线",
+   "通过链式法则从X=nXm得到",
+   "横坐标定义决定端点归属"
+  ],
+  "confusions": "课件图是偏摩尔体积随组成的示意；正文另从摩尔性质Xm曲线推导截距公式。",
+  "related": [
+   "partial-molar-volume",
+   "partial-molar-quantity",
+   "mole-fraction"
+  ],
+  "source": "第11课 · PChem1_lec11 Mixture1 · 2026/10/20",
+  "relatedReactions": [],
+  "sources": [
+   {
+    "title": "第11课 · PChem1_lec11 Mixture1 · 2026/10/20",
+    "page": "3下"
+   }
+  ],
+  "updatedAt": "2026-10-20"
+ },
+ {
+  "slug": "gibbs-energy-of-mixing",
+  "zh": "混合Gibbs能",
+  "en": "Gibbs energy of mixing",
+  "aliases": [
+   "混合Gibbs能",
+   "Gibbs energy of mixing"
+  ],
+  "category": "混合物与溶液",
+  "definition": "在明确初终参考态下，混合引起的Gibbs能变化。",
+  "expanded": "同T、p下理想气体或理想溶液ΔmixG=nRTΣxi lnxi。",
+  "properties": [
+   "同T、p下理想气体或理想溶液ΔmixG=nRTΣxi lnxi。"
+  ],
+  "confusions": "初始压力不同需逐组分追踪化学势，不能直接套同压公式。",
+  "related": [],
+  "relatedReactions": [],
+  "source": "PChem1_lec12 Mixture2，第1–12页；局部稳定性为模型拓展；本站lesson-12.html#gas",
+  "updated": "2026-10-22"
+ },
+ {
+  "slug": "raoults-law",
+  "zh": "Raoult定律",
+  "en": "Raoult’s law",
+  "aliases": [
+   "Raoult定律",
+   "Raoult’s law"
+  ],
+  "category": "混合物与溶液",
+  "definition": "理想溶液组分分压等于液相摩尔分数乘同温纯组分蒸气压。",
+  "expanded": "pi=xi pi*；真实溶剂在纯组分端趋于此极限。",
+  "properties": [
+   "pi=xi pi*；真实溶剂在纯组分端趋于此极限。"
+  ],
+  "confusions": "气相摩尔分数y通常不等于液相摩尔分数x。",
+  "related": [],
+  "relatedReactions": [],
+  "source": "PChem1_lec12 Mixture2，第1–12页；局部稳定性为模型拓展；本站lesson-12.html#raoult",
+  "updated": "2026-10-22"
+ },
+ {
+  "slug": "henrys-law",
+  "zh": "Henry定律",
+  "en": "Henry’s law",
+  "aliases": [
+   "Henry定律",
+   "Henry’s law"
+  ],
+  "category": "混合物与溶液",
+  "definition": "无限稀释下，溶质分压与其溶液含量成正比。",
+  "expanded": "本课定义pB=KB xB，KB具有压力单位，取无限稀释端切线斜率。",
+  "properties": [
+   "本课定义pB=KB xB，KB具有压力单位，取无限稀释端切线斜率。"
+  ],
+  "confusions": "不同文献常数可能采用相反定义或不同浓度变量。",
+  "related": [],
+  "relatedReactions": [],
+  "source": "PChem1_lec12 Mixture2，第1–12页；局部稳定性为模型拓展；本站lesson-12.html#henry",
+  "updated": "2026-10-22"
+ },
+ {
+  "slug": "ideal-dilute-solution",
+  "zh": "理想稀溶液",
+  "en": "Ideal-dilute solution",
+  "aliases": [
+   "理想稀溶液",
+   "Ideal-dilute solution"
+  ],
+  "category": "混合物与溶液",
+  "definition": "溶剂遵循Raoult定律、稀溶质遵循Henry定律的溶液模型。",
+  "expanded": "溶剂接近纯相，溶质趋向无限稀释。",
+  "properties": [
+   "溶剂接近纯相，溶质趋向无限稀释。"
+  ],
+  "confusions": "与所有组分在全组成范围服从Raoult的理想溶液不同。",
+  "related": [],
+  "relatedReactions": [],
+  "source": "PChem1_lec12 Mixture2，第1–12页；局部稳定性为模型拓展；本站lesson-12.html#henry",
+  "updated": "2026-10-22"
+ },
+ {
+  "slug": "excess-function",
+  "zh": "超额函数",
+  "en": "Excess function",
+  "aliases": [
+   "超额函数",
+   "Excess function"
+  ],
+  "category": "混合物与溶液",
+  "definition": "真实溶液相对同T、p、组成理想溶液的热力学量之差。",
+  "expanded": "Xᴱ=Xreal−Xideal，Gᴱ=Hᴱ−TSᴱ。",
+  "properties": [
+   "Xᴱ=Xreal−Xideal，Gᴱ=Hᴱ−TSᴱ。"
+  ],
+  "confusions": "超额量不等于整个混合变化，理想混合熵本身非零。",
+  "related": [],
+  "relatedReactions": [],
+  "source": "PChem1_lec12 Mixture2，第1–12页；局部稳定性为模型拓展；本站lesson-12.html#excess",
+  "updated": "2026-10-22"
+ },
+ {
+  "slug": "regular-solution",
+  "zh": "规则溶液",
+  "en": "Regular solution",
+  "aliases": [
+   "规则溶液",
+   "Regular solution"
+  ],
+  "category": "混合物与溶液",
+  "definition": "超额熵为零而混合焓可以非零的溶液模型。",
+  "expanded": "本课对称模型Hᴱ=nβRTxAxB，固定温度下按β比较曲线。",
+  "properties": [
+   "本课对称模型Hᴱ=nβRTxAxB，固定温度下按β比较曲线。"
+  ],
+  "confusions": "模型的温度推导必须交代相互作用参数的温度依赖。",
+  "related": [],
+  "relatedReactions": [],
+  "source": "PChem1_lec12 Mixture2，第1–12页；局部稳定性为模型拓展；本站lesson-12.html#excess",
+  "updated": "2026-10-22"
+ },
+ {
+  "slug": "spinodal-stability",
+  "zh": "旋节线局部稳定性",
+  "en": "Spinodal stability",
+  "aliases": [
+   "旋节线局部稳定性",
+   "Spinodal stability"
+  ],
+  "category": "混合物与溶液",
+  "definition": "以摩尔Gibbs能对组成的曲率判断微小涨落是否降低自由能。",
+  "expanded": "曲率为负的区域局部不稳定；对称规则溶液中心临界β为2。",
+  "properties": [
+   "曲率为负的区域局部不稳定；对称规则溶液中心临界β为2。"
+  ],
+  "confusions": "局部曲率判据不替代整体平衡的公切线判据。",
+  "related": [],
+  "relatedReactions": [],
+  "source": "PChem1_lec12 Mixture2，第1–12页；局部稳定性为模型拓展；本站lesson-12.html#stability",
+  "updated": "2026-10-22"
+ },
+ {
+  "slug": "colligative-properties",
+  "zh": "依数性",
+  "en": "Colligative properties",
+  "category": "溶液热力学",
+  "definition": "稀溶液中主要取决于溶质有效粒子数量的一类性质。",
+  "expanded": "课件列出蒸气压降低、沸点升高、凝固点降低和渗透压。电离、缔合及非理想性会影响实际效应。",
+  "properties": [
+   "四类经典依数性",
+   "常用稀溶液近似"
+  ],
+  "confusions": "不同溶质若发生不同程度的电离或缔合，效应会不同。",
+  "related": [
+   "activity"
+  ],
+  "source": "PChem1_lec13 Mixture3 20261027.pdf"
+ },
+ {
+  "slug": "osmotic-pressure",
+  "zh": "渗透压",
+  "en": "Osmotic pressure",
+  "category": "溶液热力学",
+  "definition": "阻止溶剂通过半透膜净流入溶液所需施加的压力差。",
+  "expanded": "稀溶液中可用van’t Hoff关系Π=cRT近似，其中c为溶质粒子浓度。",
+  "properties": [
+   "与粒子浓度和绝对温度成正比"
+  ],
+  "confusions": "电解质溶液需考虑解离后的有效粒子数。",
+  "related": [
+   "colligative-properties"
+  ],
+  "source": "PChem1_lec13 Mixture3 20261027.pdf"
+ },
+ {
+  "slug": "activity",
+  "zh": "活度",
+  "en": "Activity",
+  "category": "溶液热力学",
+  "definition": "用于热力学表达式中的有效组成量，可修正真实溶液偏离理想行为的影响。",
+  "expanded": "课件对液相组分写作a=γx，其中γ为活度系数，x为摩尔分数。",
+  "properties": [
+   "理想极限下活度系数趋近1",
+   "定义依赖标准态约定"
+  ],
+  "confusions": "活度不总是等于摩尔分数。",
+  "related": [
+   "colligative-properties"
+  ],
+  "source": "PChem1_lec13 Mixture3 20261027.pdf"
+ },
+ {
+  "slug": "constituent",
+  "zh": "组成物",
+  "en": "Constituent",
+  "aliases": [
+   "物种"
+  ],
+  "category": "相图与相平衡",
+  "definition": "体系中实际存在的化学种，如分子或离子。",
+  "expanded": "组成物的数量是组分计数的起点；若存在独立反应或组成约束，化学独立组分数可少于组成物数。",
+  "properties": [
+   "第14课：相律与二元气液相图"
+  ],
+  "confusions": "组成物数量不直接等于相数或组分数。",
+  "related": [
+   "component",
+   "phase"
+  ],
+  "relatedReactions": [],
+  "source": "PChem1_lec14 Phase Diagram1 20261029.pdf；本站 lesson-14.html",
+  "updated": "2026-10-29"
+ },
+ {
+  "slug": "component",
+  "zh": "组分",
+  "en": "Component",
+  "aliases": [
+   "独立组分"
+  ],
+  "category": "相图与相平衡",
+  "definition": "足以表达体系各相组成的最少独立化学成分。",
+  "expanded": "按独立关系计数可写 C=S−R−R′；R 为独立反应数，R′ 为尚未计入的独立组成限制。CaCO<sub>3</sub>、CaO 和 CO<sub>2</sub> 由一个反应联系，通常为二组分体系。",
+  "properties": [
+   "第14课：相律与二元气液相图"
+  ],
+  "confusions": "反应的倍数不可重复扣除；反应受阻时也不直接套用其平衡关系。",
+  "related": [
+   "constituent",
+   "phase-rule"
+  ],
+  "relatedReactions": [],
+  "source": "PChem1_lec14 Phase Diagram1 20261029.pdf；本站 lesson-14.html",
+  "updated": "2026-10-29"
+ },
+ {
+  "slug": "degrees-of-freedom",
+  "zh": "自由度",
+  "en": "Degrees of freedom",
+  "aliases": [
+   "变度"
+  ],
+  "category": "相图与相平衡",
+  "definition": "维持给定平衡相集合时，可独立指定的强度变量数。",
+  "expanded": "通常 F=C−P＋2，固定一个独立温压变量后剩余自由度减少一；相量与相份额另由守恒关系确定。",
+  "properties": [
+   "第14课：相律与二元气液相图"
+  ],
+  "confusions": "固定温压后的两相组成确定，不代表两相相量比例也确定。",
+  "related": [
+   "phase-rule",
+   "component",
+   "lever-rule"
+  ],
+  "relatedReactions": [],
+  "source": "PChem1_lec14 Phase Diagram1 20261029.pdf；本站 lesson-14.html",
+  "updated": "2026-10-29"
+ },
+ {
+  "slug": "bubble-point",
+  "zh": "泡点",
+  "en": "Bubble point",
+  "aliases": [
+   "泡点线"
+  ],
+  "category": "相图与相平衡",
+  "definition": "液体刚开始出现无穷小量平衡蒸气的条件。",
+  "expanded": "恒温理想二元体系泡点压力 p=x<sub>A</sub>p<sub>A</sub><sup>*</sup>＋(1−x<sub>A</sub>)p<sub>B</sub><sup>*</sup>；恒压下求满足该关系的泡点温度。",
+  "properties": [
+   "第14课：相律与二元气液相图"
+  ],
+  "confusions": "泡点线的组成变量是液相组成，不是气相组成。",
+  "related": [
+   "dew-point",
+   "raoults-law",
+   "tie-line"
+  ],
+  "relatedReactions": [],
+  "source": "PChem1_lec14 Phase Diagram1 20261029.pdf；本站 lesson-14.html",
+  "updated": "2026-10-29"
+ },
+ {
+  "slug": "dew-point",
+  "zh": "露点",
+  "en": "Dew point",
+  "aliases": [
+   "露点线"
+  ],
+  "category": "相图与相平衡",
+  "definition": "蒸气刚开始出现无穷小量平衡液体的条件。",
+  "expanded": "恒温理想二元体系满足 <span class=\"math-frac\"><span>1</span><span>p</span></span>=<span class=\"math-frac\"><span>y<sub>A</sub></span><span>p<sub>A</sub><sup>*</sup></span></span>＋<span class=\"math-frac\"><span>1−y<sub>A</sub></span><span>p<sub>B</sub><sup>*</sup></span></span>。",
+  "properties": [
+   "第14课：相律与二元气液相图"
+  ],
+  "confusions": "露点边界是饱和气体与趋零液相的极限，应与边界之外的单气相区区分。",
+  "related": [
+   "bubble-point",
+   "tie-line"
+  ],
+  "relatedReactions": [],
+  "source": "PChem1_lec14 Phase Diagram1 20261029.pdf；本站 lesson-14.html",
+  "updated": "2026-10-29"
+ },
+ {
+  "slug": "tie-line",
+  "zh": "系线",
+  "en": "Tie line",
+  "aliases": [
+   "连结线"
+  ],
+  "category": "相图与相平衡",
+  "definition": "两相区中连接同一温压下共存相组成的线。",
+  "expanded": "在本课恒温 p—组成图和恒压 T—组成图中，气液平衡系线均为水平线；两端读各相组成，内部状态点读总体组成。",
+  "properties": [
+   "第14课：相律与二元气液相图"
+  ],
+  "confusions": "不能将两条曲线上相同横坐标但不同纵坐标的点当成共存相。",
+  "related": [
+   "lever-rule",
+   "overall-composition"
+  ],
+  "relatedReactions": [],
+  "source": "PChem1_lec14 Phase Diagram1 20261029.pdf；本站 lesson-14.html",
+  "updated": "2026-10-29"
+ },
+ {
+  "slug": "isopleth",
+  "zh": "等组成线",
+  "en": "Isopleth",
+  "aliases": [
+   "等组成路径"
+  ],
+  "category": "相图与相平衡",
+  "definition": "图中保持总体组成不变的状态路径。",
+  "expanded": "封闭二元体系在恒温下用活塞改变压力时，总体组成不变，可沿 p—组成图的竖直等组成线变化。",
+  "properties": [
+   "第14课：相律与二元气液相图"
+  ],
+  "confusions": "两相组成仍可变化；若物料被抽走，总体组成也未必固定。",
+  "related": [
+   "overall-composition",
+   "tie-line"
+  ],
+  "relatedReactions": [],
+  "source": "PChem1_lec14 Phase Diagram1 20261029.pdf；本站 lesson-14.html",
+  "updated": "2026-10-29"
+ },
+ {
+  "slug": "lever-rule",
+  "zh": "杠杆规则",
+  "en": "Lever rule",
+  "aliases": [],
+  "category": "相图与相平衡",
+  "definition": "根据总体组成与共存相组成，由物料守恒求两相数量比例。",
+  "expanded": "以液相组成 x、气相组成 y、总体组成 z 表示，<span class=\"math-frac\"><span>n<sub>g</sub></span><span>n</span></span>=<span class=\"math-frac\"><span>z−x</span><span>y−x</span></span>，<span class=\"math-frac\"><span>n<sub>l</sub></span><span>n</span></span>=<span class=\"math-frac\"><span>y−z</span><span>y−x</span></span>。",
+  "properties": [
+   "第14课：相律与二元气液相图"
+  ],
+  "confusions": "相量对应对侧线段；摩尔分数图得到摩尔数量分配，不能直接当作质量或体积分配。",
+  "related": [
+   "tie-line",
+   "overall-composition"
+  ],
+  "relatedReactions": [],
+  "source": "PChem1_lec14 Phase Diagram1 20261029.pdf；本站 lesson-14.html",
+  "updated": "2026-10-29"
+ },
+ {
+  "slug": "relative-volatility",
+  "zh": "相对挥发度",
+  "en": "Relative volatility",
+  "aliases": [],
+  "category": "相图与相平衡",
+  "definition": "比较两种组分在气液平衡中相对进入气相倾向的量。",
+  "expanded": "一般可用两组分气液组成比的比表示；理想液相和理想气相模型下 α=<span class=\"math-frac\"><span>p<sub>A</sub><sup>*</sup></span><span>p<sub>B</sub><sup>*</sup></span></span>，y<sub>A</sub>=<span class=\"math-frac\"><span>αx<sub>A</sub></span><span>1＋(α−1)x<sub>A</sub></span></span>。",
+  "properties": [
+   "第14课：相律与二元气液相图"
+  ],
+  "confusions": "只有约定 α 大于一，才可说 A 在蒸气中富集；纯组分端点仍有 x=y。",
+  "related": [
+   "raoults-law",
+   "fractional-distillation"
+  ],
+  "relatedReactions": [],
+  "source": "PChem1_lec14 Phase Diagram1 20261029.pdf；本站 lesson-14.html",
+  "updated": "2026-10-29"
+ },
+ {
+  "slug": "theoretical-plate",
+  "zh": "理论板",
+  "en": "Theoretical plate",
+  "aliases": [
+   "理论级"
+  ],
+  "category": "相图与相平衡",
+  "definition": "相当于一次理想气液平衡接触的分离级。",
+  "expanded": "理论板数用来描述分馏柱的分离能力。两相组成差越小，达到同一分离程度通常需更多理论级。",
+  "properties": [
+   "第14课：相律与二元气液相图"
+  ],
+  "confusions": "一个理论板不等于一颗填料，也不一定等于一块实际塔板。",
+  "related": [
+   "fractional-distillation",
+   "relative-volatility"
+  ],
+  "relatedReactions": [],
+  "source": "PChem1_lec14 Phase Diagram1 20261029.pdf；本站 lesson-14.html",
+  "updated": "2026-10-29"
+ },
+ {
+  "slug": "fractional-distillation",
+  "zh": "分馏",
+  "en": "Fractional distillation",
+  "aliases": [
+   "分级蒸馏"
+  ],
+  "category": "相图与相平衡",
+  "definition": "借助多级汽化、冷凝及气液接触，使挥发性不同的组分逐渐分离。",
+  "expanded": "分馏柱使上升蒸气与回流液反复接触；对本课理想体系，塔顶通常富集较易挥发组分。",
+  "properties": [
+   "第14课：相律与二元气液相图"
+  ],
+  "confusions": "理想逐级富集不保证真实共沸体系可用普通恒压分馏分成纯组分。",
+  "related": [
+   "theoretical-plate",
+   "relative-volatility"
+  ],
+  "relatedReactions": [],
+  "source": "PChem1_lec14 Phase Diagram1 20261029.pdf；本站 lesson-14.html",
+  "updated": "2026-10-29"
+ },
+ {
+  "slug": "overall-composition",
+  "zh": "总体组成",
+  "en": "Overall composition",
+  "aliases": [
+   "总组成"
+  ],
+  "category": "相图与相平衡",
+  "definition": "把体系各相物质汇总后得到的整体组成。",
+  "expanded": "z<sub>A</sub>=<span class=\"math-frac\"><span>n<sub>l</sub>x<sub>A</sub>＋n<sub>g</sub>y<sub>A</sub></span><span>n<sub>l</sub>＋n<sub>g</sub></span></span>。两相中 z 位于相应 x 与 y 之间；单相时才等于该相组成。",
+  "properties": [
+   "第14课：相律与二元气液相图"
+  ],
+  "confusions": "总体组成与任一相组成不能随意互换。",
+  "related": [
+   "mole-fraction",
+   "lever-rule",
+   "isopleth"
+  ],
+  "relatedReactions": [],
+  "source": "PChem1_lec14 Phase Diagram1 20261029.pdf；本站 lesson-14.html",
+  "updated": "2026-10-29"
+ },
+ {
+  "slug": "van-t-hoff-equation",
+  "zh": "van ’t Hoff 方程",
+  "en": "van ’t Hoff equation",
+  "aliases": [],
+  "category": "平衡与电解质",
+  "definition": "描述标准平衡常数随温度变化速度的方程。",
+  "expanded": "升温时吸热反应的标准平衡常数增大，放热反应的标准平衡常数减小。窄温区内可将标准反应焓视作常数后积分。",
+  "properties": [
+   "描述标准平衡常数随温度变化速度的方程。"
+  ],
+  "confusions": "升温时吸热反应的标准平衡常数增大，放热反应的标准平衡常数减小。窄温区内可将标准反应焓视作常数后积分。",
+  "related": [],
+  "source": "PChem1_lec18 Chemical Eqb2 20261112.pdf",
+  "updated": "2026-11-17"
+ },
+ {
+  "slug": "molar-conductivity",
+  "zh": "摩尔电导率",
+  "en": "Molar conductivity",
+  "aliases": [],
+  "category": "平衡与电解质",
+  "definition": "电导率除以电解质的分析浓度。",
+  "expanded": "SI 单位为 S·m<sup>2</sup>·mol<sup>−1</sup>。无限稀释时可按化学式的离子计量数加总极限离子贡献。",
+  "properties": [
+   "电导率除以电解质的分析浓度。"
+  ],
+  "confusions": "SI 单位为 S·m<sup>2</sup>·mol<sup>−1</sup>。无限稀释时可按化学式的离子计量数加总极限离子贡献。",
+  "related": [],
+  "source": "PChem1_lec19 Electrolyte 20261117.pdf",
+  "updated": "2026-11-17"
+ },
+ {
+  "slug": "ion-mobility",
+  "zh": "离子迁移率",
+  "en": "Ionic mobility",
+  "aliases": [],
+  "category": "平衡与电解质",
+  "definition": "离子漂移速率与电场强度大小的比。",
+  "expanded": "水合半径、溶剂黏度和电荷大小影响迁移率。",
+  "properties": [
+   "离子漂移速率与电场强度大小的比。"
+  ],
+  "confusions": "水合半径、溶剂黏度和电荷大小影响迁移率。",
+  "related": [
+   "molar-conductivity"
+  ],
+  "source": "PChem1_lec19 Electrolyte 20261117.pdf",
+  "updated": "2026-11-17"
+ },
+ {
+  "slug": "transport-number",
+  "zh": "离子迁移数",
+  "en": "Transport number",
+  "aliases": [],
+  "category": "平衡与电解质",
+  "definition": "指定离子承担的电流分数。",
+  "expanded": "各离子的迁移数总和为一。可用 Hittorf 法或移动界面法测定。",
+  "properties": [
+   "指定离子承担的电流分数。"
+  ],
+  "confusions": "各离子的迁移数总和为一。可用 Hittorf 法或移动界面法测定。",
+  "related": [
+   "ion-mobility",
+   "molar-conductivity"
+  ],
+  "source": "PChem1_lec19 Electrolyte 20261117.pdf",
+  "updated": "2026-11-17"
+ },
+ {
+  "slug": "ionic-strength",
+  "zh": "离子强度",
+  "en": "Ionic strength",
+  "category": "电化学与氧化还原",
+  "definition": "各离子浓度按电荷数平方加权后求和的一半。",
+  "expanded": "本课采用无量纲质量摩尔浓度约定，将各离子质量摩尔浓度除以标准质量摩尔浓度后求和。",
+  "properties": [
+   "各离子浓度按电荷数平方加权后求和的一半。"
+  ],
+  "confusions": "本课采用无量纲质量摩尔浓度约定，将各离子质量摩尔浓度除以标准质量摩尔浓度后求和。",
+  "related": [],
+  "source": "PChem1_lec20 Electrochemistry1 20261119.pdf",
+  "updated": "2026-11-19"
+ },
+ {
+  "slug": "mean-ionic-activity-coefficient",
+  "zh": "平均离子活度系数",
+  "en": "Mean ionic activity coefficient",
+  "category": "电化学与氧化还原",
+  "definition": "按电解质离子计量数取几何平均的离子活度修正因子。",
+  "expanded": "电中性组合的化学势可通过平均离子活度表示，例如 CaCl₂ 的两个氯离子贡献需要计入权重。",
+  "properties": [
+   "按电解质离子计量数取几何平均的离子活度修正因子。"
+  ],
+  "confusions": "电中性组合的化学势可通过平均离子活度表示，例如 CaCl₂ 的两个氯离子贡献需要计入权重。",
+  "related": [],
+  "source": "PChem1_lec20 Electrochemistry1 20261119.pdf",
+  "updated": "2026-11-19"
+ },
+ {
+  "slug": "surface-tension",
+  "zh": "表面张力 / 比表面能",
+  "en": "Surface tension / Specific surface energy",
+  "category": "表面化学",
+  "definition": "恒温恒压下体系每可逆增加单位表面积所需的表面功（γ = (∂G/∂A)_{T,p,n}），数值上等于沿表面切向单位长度的收缩力。",
+  "expanded": "比表面能单位 J·m⁻² 与表面张力单位 N·m⁻¹ 量纲相同、数值相等。纯液体表面张力随温度升高而减小，在临界温度降为零；压力影响极小。",
+  "properties": [
+   "J·m⁻² ≡ N·m⁻¹",
+   "(∂γ/∂T) < 0"
+  ],
+  "confusions": "比表面能与表面张力物理视角不同，但数值和量纲完全一致。",
+  "related": [
+   "young-laplace-equation",
+   "kelvin-equation"
+  ],
+  "source": "第23课"
+ },
+ {
+  "slug": "young-laplace-equation",
+  "zh": "Young–Laplace 方程",
+  "en": "Young–Laplace equation",
+  "category": "表面化学",
+  "definition": "描述弯曲界面两侧附加压力与表面张力及曲率半径关系的方程：球形单界面 Δp = 2γ/r，双面液膜气泡 Δp = 4γ/r。",
+  "expanded": "附加压力始终指向曲率中心：凸液面内部压力高于外压，凹液面内部压力低于外压。曲率半径进入纳米尺度时 Δp 可达数百大气压。",
+  "properties": [
+   "Δp ∝ 1/r",
+   "指向曲率中心"
+  ],
+  "confusions": "空气中的肥皂泡有内外两层界面需用 4γ/r，而液滴或液体中的气泡只有一个界面用 2γ/r。",
+  "related": [
+   "surface-tension",
+   "kelvin-equation"
+  ],
+  "source": "第23课"
+ },
+ {
+  "slug": "kelvin-equation",
+  "zh": "Kelvin 方程",
+  "en": "Kelvin equation",
+  "category": "表面化学",
+  "definition": "描述弯曲液面（或固体小颗粒）平衡饱和蒸气压与曲率半径关系的方程：ln(p_v / p_v°) = 2γM / (RTρr)。",
+  "expanded": "凸液面（小液滴，r > 0）饱和蒸气压高于平面值，易蒸发；凹液面（润湿毛细管，r < 0）饱和蒸气压低于平面值，易发生毛细凝聚。",
+  "properties": [
+   "凸面升高蒸气压",
+   "凹面降低蒸气压"
+  ],
+  "confusions": "推导假定气相为理想气体且凝聚相摩尔体积不随压力变化。",
+  "related": [
+   "young-laplace-equation",
+   "ostwald-freundlich-equation"
+  ],
+  "source": "第23课"
+ },
+ {
+  "slug": "ostwald-freundlich-equation",
+  "zh": "Ostwald–Freundlich 方程",
+  "en": "Ostwald–Freundlich equation",
+  "category": "表面化学",
+  "definition": "定量描述固体小颗粒溶解度随粒径减小而增大的方程：ln(x_B / x_B°) = 2γ_{s-l}M_B / (RTρ_B r)。",
+  "expanded": "颗粒越细，固相附加压力与化学势越高，在正常饱和溶液中呈不饱和状态而继续溶解，是沉淀陈化中“小晶溶、大晶长”的热力学基础。",
+  "properties": [
+   "粒径越小溶解度越大"
+  ],
+  "confusions": "界面张力应取固–液界面张力 γ_{s-l}，而非气–液表面张力。",
+  "related": [
+   "kelvin-equation",
+   "gibbs-thomson-equation"
+  ],
+  "source": "第23课"
+ },
+ {
+  "slug": "gibbs-thomson-equation",
+  "zh": "Gibbs–Thomson 方程",
+  "en": "Gibbs–Thomson equation",
+  "category": "表面化学",
+  "definition": "定量描述纳米固体颗粒熔点随粒径减小而降低的方程：ln(T_m / T_m°) = −2γ_{s-l}M / (Δ_{fus}H_m ρ r)。",
+  "expanded": "因小颗粒固相化学势高于块体固体，在正常熔点处已具熔化趋势，需降温才能重建固–液平衡。",
+  "properties": [
+   "T_m < T_m°"
+  ],
+  "confusions": "标准人名拼写为 Thomson（无 p）。",
+  "related": [
+   "ostwald-freundlich-equation",
+   "metastable-phase"
+  ],
+  "source": "第23课"
+ },
+ {
+  "slug": "decomposition-potential",
+  "zh": "分解电压",
+  "en": "decomposition potential",
+  "category": "电化学动力学与电解",
+  "definition": "使电解池维持连续不断电解反应所需施加的最小外加电压，数值上等于可逆电动势与阴阳极超电势及溶液欧姆压降之和。",
+  "expanded": "公式为 E_dec = E_rev + η_a + η_c + IR。由于微弱极化气体构成反向原电池（反电动势），I–E 曲线需从直线猛增段外推至 I = 0 求得。",
+  "properties": [
+   "实际电压总是大于热力学可逆值",
+   "随工作电流密度增大而继续抬高"
+  ],
+  "confusions": "切勿以为略超 E_rev 即可持续工业电解。",
+  "related": [
+   "overpotential",
+   "tafel-equation"
+  ],
+  "source": "第 22 课"
+ },
+ {
+  "slug": "overpotential",
+  "zh": "超电势",
+  "en": "overpotential",
+  "category": "电化学动力学与电解",
+  "definition": "在有净电流通过时，实际不可逆电极电势 φ_ir 与零电流平衡电势 φ_r 之间偏离的绝对值幅度：η = |φ_ir − φ_r|。",
+  "expanded": "极化可分为浓差极化与活化（电化学）极化；一般金属沉积超电势极小，而气体析出（尤其 H2 和 O2）具有极大超电势，是决定竞争电解先后顺序的关键因素。",
+  "properties": [
+   "电解时阴极电势更负、阳极电势更正",
+   "受电极材料催化活性、电流密度与温度影响"
+  ],
+  "confusions": "评价多组分先后沉积顺序时，当第一批金属析出覆盖基底后，后续析氢超电势必须采用新金属镀层的数值。",
+  "related": [
+   "decomposition-potential",
+   "tafel-equation"
+  ],
+  "source": "第 22 课"
+ },
+ {
+  "slug": "tafel-equation",
+  "zh": "Tafel 方程",
+  "en": "Tafel equation",
+  "category": "电化学动力学与电解",
+  "definition": "定量描述电极活化超电势与电流密度自然对数（或常用对数）呈线性递增关系的经验动力学公式：η_act = a + b ln i。",
+  "expanded": "截距常数 a 随金属表面催化析氢性能剧烈变化（Pt 极低，Zn/Hg/Pb 极高），而斜率 b ≈ 2RT/F 对众多金属接近常数。",
+  "properties": [
+   "适用于高极化不可逆单向区",
+   "截距反映交换电流密度大小"
+  ],
+  "confusions": "低过电势可逆区需用完整 Butler–Volmer 线性化方程，不可强套 Tafel 直线。",
+  "related": [
+   "overpotential",
+   "decomposition-potential"
+  ],
+  "source": "第 22 课"
+ },
+ {
+  "slug": "pourbaix-diagram",
+  "zh": "Pourbaix 图",
+  "en": "Pourbaix diagram (φ–pH diagram)",
+  "category": "电化学热力学",
+  "definition": "以电极电势 φ 为纵轴、溶液 pH 为横轴绘制的等温热力学相图，用于划定金属与水溶液中各种离子、氧化物在腐蚀、钝化或免疫态下的稳定区域。",
+  "expanded": "图中水平线代表纯电子转移平衡，竖直线代表纯酸碱/沉淀平衡，斜线则同时转移质子与电子。高电位物种总倾向氧化低电位还原态。",
+  "properties": [
+   "包含水分子析氢线 a 与析氧线 b 构成稳定带",
+   "受给定离子活度（通常 10^-6）影响"
+  ],
+  "confusions": "Pourbaix 图只预测热力学趋势（可能腐蚀/钝化），不给出实际腐蚀反应速率。",
+  "related": [
+   "overpotential",
+   "decomposition-potential"
+  ],
+  "source": "第 22 课"
+ },
+ {
+  "slug": "young-equation",
+  "zh": "Young 方程",
+  "en": "Young equation",
+  "category": "表面化学",
+  "definition": "联系固–液–气三相交界平衡接触角 θ 与三个界面张力之间力学平衡关系的经典方程：γ_s-g = γ_l-g cos θ + γ_s-l。",
+  "expanded": "与沾湿自由能 ΔG/A = −γ_l-g(1 + cos θ) 联立后，无需直接测定极难测量的固相界面张力便可定量评估液体对固体表面的润湿亲和力。",
+  "properties": [
+   "θ < 90° 为润湿，θ > 90° 为不润湿",
+   "ΔG 越负代表润湿越强"
+  ],
+  "confusions": "方程假设固体表面刚性且微观绝对平滑无滞后。",
+  "related": [
+   "surface-tension",
+   "gibbs-adsorption-equation"
+  ],
+  "source": "第 24 课"
+ },
+ {
+  "slug": "gibbs-adsorption-equation",
+  "zh": "Gibbs 吸附等温式",
+  "en": "Gibbs adsorption equation",
+  "category": "表面化学",
+  "definition": "揭示溶液中溶质表面过剩量 Γ_B 与溶液表面张力随浓度变化率之间精确热力学联系的公式：Γ_B = −(c_B/RT)(∂γ/∂c_B)。",
+  "expanded": "由表面相与体相两套 Gibbs–Duhem 方程联合消去溶剂化学势导出，直接表明凡能降低表面张力的物质均向表层正吸附富集。",
+  "properties": [
+   "(∂γ/∂c) < 0 时 Γ_B > 0（正吸附）",
+   "由极限饱和平台 Γmax 可推算单分子表面截面积"
+  ],
+  "confusions": "无机强电解质增大水表面张力，因此呈负吸附而非正吸附。",
+  "related": [
+   "surface-tension",
+   "critical-micelle-concentration"
+  ],
+  "source": "第 24 课"
+ },
+ {
+  "slug": "critical-micelle-concentration",
+  "zh": "临界胶束浓度",
+  "en": "critical micelle concentration (CMC)",
+  "category": "表面化学",
+  "definition": "表面活性剂分子在水溶液中开始大量自组装缔合形成热力学稳定胶束的最低临界浓度阈值。",
+  "expanded": "当气–液表面铺满单分子膜后，增溶入水相的疏水碳链推动分子抱团以最小化水合自由能；跨过 CMC 后表面张力不再骤降，溶液电导率与浊度等物理性质发生突跃转折。",
+  "properties": [
+   "高于 CMC 胶束呈球形、柱状或层状",
+   "实现难溶有机物增溶与反胶束微反应"
+  ],
+  "confusions": "胶束溶液在热力学上具有低自由能且自发稳定，不同于热力学不稳定的粗乳浊液。",
+  "related": [
+   "gibbs-adsorption-equation"
+  ],
+  "source": "第 24 课"
+ },
+ {
+  "slug": "langmuir-isotherm",
+  "zh": "Langmuir 吸附等温式",
+  "en": "Langmuir adsorption isotherm",
+  "category": "表面化学",
+  "definition": "基于单分子层吸附、均匀表面且被吸附分子间无横向作用三大假设建立的气–固平衡覆盖度方程：θ = bp / (1 + bp)。",
+  "expanded": "利用线性图 p/V = p/V_max + 1/(bV_max) 可分别求出吸附系数 b 与单层饱和吸附体积 V_max；并可直接推广为多组分竞争吸附。",
+  "properties": [
+   "重现 Type I 型单层饱和等温线",
+   "常用于均相表面催化动力学的速率推导"
+  ],
+  "confusions": "若存在明显多层吸附或表面吸附热随覆盖度递减，实测数据将系统性偏离 Langmuir 直线。",
+  "related": [
+   "bet-isotherm"
+  ],
+  "source": "第 24 课"
+ },
+ {
+  "slug": "bet-isotherm",
+  "zh": "BET 多分子层吸附方程",
+  "en": "BET adsorption isotherm",
+  "category": "表面化学",
+  "definition": "由 Brunauer、Emmett 与 Teller 推广的单点均一表面多分子层物理吸附等温方程，是测定多孔固体比表面积的标准方法。",
+  "expanded": "在线性适用窗口 0.05 < p/pv < 0.35 内利用 p/[V(pv − p)] 对 p/pv 作图，即可通过斜率与截距之和的倒数精确计算严格单层铺满吸附量 Vmax 与固体比表面积。",
+  "properties": [
+   "复现无孔固体 S 型 Type II 曲线",
+   "标准氮吸附取液氮 77 K 下 N2 截面积 0.162 nm²"
+  ],
+  "confusions": "超出 0.35 相对压力区间由于毛细凝聚或横向分子相互作用显著，线性拟合失效。",
+  "related": [
+   "langmuir-isotherm"
+  ],
+  "source": "第 24 课"
+ },
+ {
+  "slug": "zeta-potential-edl",
+  "zh": "电动电势（ζ 电势）与 GCS 双电层",
+  "en": "Zeta Potential & GCS Double Layer",
+  "category": "胶体化学",
+  "definition": "胶粒移动时携带紧密层及溶剂化壳层形成的滑移切动面与溶液本体之间的电势差，表征胶粒有效带电量与极性。",
+  "expanded": "始终满足 |ζ| < |φ₀|；外加电解质压缩扩散层降低 |ζ| 直至聚沉，过量高价反离子甚至可使 ζ 变号。",
+  "properties": [
+   "决定电泳与电渗速率（v/E ∝ εζ/η）",
+   "唯有相对运动时显现"
+  ],
+  "confusions": "不要把滑移面上的 ζ 电势与固体表面热力学电势 φ₀ 混为一谈。",
+  "related": [],
+  "source": "第25课 · 胶体化学"
+ },
+ {
+  "slug": "schulze-hardy-rule",
+  "zh": "Schulze–Hardy 聚沉规则",
+  "en": "Schulze–Hardy Rule",
+  "category": "胶体化学",
+  "definition": "电解质聚沉溶胶主要由与胶粒异号的反离子决定，反离子价数 z 越高，聚沉值（CCC）剧降、聚沉能力越强（∝ z⁶）。",
+  "expanded": "同价反离子下，同号离子价数越低，聚沉能力越强（如 MgCl₂ 强于 CaSO₄ 点豆浆）。",
+  "properties": [
+   "明矾 Al³⁺ 净水与河口三角洲形成均源于此",
+   "异电溶胶混合也会互相聚沉"
+  ],
+  "confusions": "聚沉值越低代表聚沉能力越强（互为倒数关系）。",
+  "related": [],
+  "source": "第25课 · 胶体化学"
+ },
+ {
+  "slug": "lamer-ostwald-ripening",
+  "zh": "LaMer 爆发成核与 Ostwald 熟化",
+  "en": "LaMer Nucleation & Ostwald Ripening",
+  "category": "胶体化学",
+  "definition": "LaMer 模型通过瞬时高过饱和爆发成核再转为缓慢纯生长制备单分散纳米晶；Ostwald 熟化则是小粒子曲率大、溶解度高而溶解并沉积到大粒子表面降界面能的过程。",
+  "expanded": "临界核半径 r* = 2γΩ/(kT ln S) 随过饱和度 S 升高而减小，成核势垒 ΔG* 随之骤降。",
+  "properties": [
+   "2023 诺贝尔化学奖量子点合成理论基石",
+   "LSW 理论定量描述熟化动力学"
+  ],
+  "confusions": "Ostwald 熟化后期若不加控制会拓宽粒径分布，需精确控温与配体包覆。",
+  "related": [],
+  "source": "第25课 · 胶体化学"
+ },
+ {
+  "slug": "boltzmann-entropy-dist",
+  "zh": "玻尔兹曼熵与玻尔兹曼分布律",
+  "en": "Boltzmann Entropy & Distribution",
+  "category": "统计热力学",
+  "definition": "孤立平衡体系的宏观熵由微观状态总数 Ω 决定（S = k ln Ω）；在定 U, V, N 约束下最可几布居服从 ni*/N = gi e^(−εi/kT) / q。",
+  "expanded": "定域子系与离域子系微态数相差 N! 因子，但最可几分布形式完全一致。",
+  "properties": [
+   "T↑、V↑、N↑ 均导致可达微态数 Ω↑ 从而 S↑",
+   "β = −1/(kT)"
+  ],
+  "confusions": "仅在 Boltzmann 极限（gi ≫ ni，常温气体满足）下离域子系可简化为 ∏(gi^ni/ni!)。",
+  "related": [],
+  "source": "第26课 · 统计热力学（一）"
+ },
+ {
+  "slug": "molecular-partition-function",
+  "zh": "分子配分函数（q）",
+  "en": "Molecular Partition Function (q)",
+  "category": "统计热力学",
+  "definition": "对单个分子所有有效量子能级按玻尔兹曼因子加权求和 q = Σ gi e^(−εi/kT)，是无量纲的热可达有效量子态总数。",
+  "expanded": "低温极限 T→0 时 q→g₀；能量可加性（ε = εt+εr+εv+εe+εn）直接导出配分函数乘积分解 q = qt·qr·qv·qe·qn。",
+  "properties": [
+   "仅平动配分函数 qt 显含容器体积 V",
+   "连接微观光谱与宏观 U, S, A, G, Kp 的核心桥梁"
+  ],
+  "confusions": "振动能级间距 ~10 kT 绝不可用连续积分近似，须保留精确离散求和。",
+  "related": [],
+  "source": "第26课 · 统计热力学（一）"
+ }
 ]

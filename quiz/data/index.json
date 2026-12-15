@@ -3573,6 +3573,65 @@
       ],
       "path": "inorg-l11.json",
       "mode": "fixed"
+    },
+    {
+      "id": "PCHEM-L25",
+      "title": "胶体化学：双电层、聚沉与成核",
+      "description": "对应第25课的15题练习：胶体尺度与三大特征、瑞利散射、胶团结构式、GCS双电层与ζ电势、电泳电渗与流动电势、Schulze-Hardy聚沉及LaMer/Ostwald成核熟化。",
+      "subject": "physical",
+      "type": "lesson",
+      "lessonNumber": 25,
+      "topicNumber": null,
+      "examNumber": null,
+      "chapter": "Lecture 25 · Colloidal Chemistry",
+      "lesson": "胶体化学：双电层、聚沉与成核",
+      "questionCount": 15,
+      "difficulty": "intermediate",
+      "tags": [
+        "胶体化学",
+        "双电层",
+        "成核"
+      ],
+      "knowledgePoints": [
+        "胶体化学：双电层、聚沉与成核"
+      ],
+      "createdAt": "2026-12-15",
+      "updatedAt": "2026-12-15",
+      "relatedNotes": [
+        "/physical/dist/lesson-25.html"
+      ],
+      "path": "pchem-l25.json",
+      "mode": "fixed"
+    },
+    {
+      "id": "PCHEM-L26",
+      "title": "统计热力学（一）：微态与配分函数",
+      "description": "对应第26课的15题练习：独立/相倚与定域/离域子系、Stirling近似、五种分子运动能级与简并度、微态数Ω、S=klnΩ、拉格朗日推导玻尔兹曼分布律与分子配分函数q。",
+      "subject": "physical",
+      "type": "lesson",
+      "lessonNumber": 26,
+      "topicNumber": null,
+      "examNumber": null,
+      "chapter": "Lecture 26 · Statistical Thermodynamics I",
+      "lesson": "统计热力学（一）：微态与配分函数",
+      "questionCount": 15,
+      "difficulty": "intermediate",
+      "tags": [
+        "统计热力学",
+        "微态数",
+        "玻尔兹曼分布",
+        "配分函数"
+      ],
+      "knowledgePoints": [
+        "统计热力学（一）：微态与配分函数"
+      ],
+      "createdAt": "2026-12-15",
+      "updatedAt": "2026-12-15",
+      "relatedNotes": [
+        "/physical/dist/lesson-26.html"
+      ],
+      "path": "pchem-l26.json",
+      "mode": "fixed"
     }
   ]
 }

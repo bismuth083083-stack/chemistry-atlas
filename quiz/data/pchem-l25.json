@@ -1,0 +1,446 @@
+{
+  "id": "PCHEM-L25",
+  "title": "胶体化学：双电层、聚沉与成核",
+  "description": "对应第25课的15题练习：胶体尺度与三大特征、瑞利散射、胶团结构式、GCS双电层与ζ电势、电泳电渗与流动电势、Schulze-Hardy聚沉及LaMer/Ostwald成核熟化。",
+  "subject": "physical",
+  "chapter": "Lecture 25 · 胶体化学：双电层、聚沉与成核",
+  "version": "1.0.0",
+  "totalPoints": 18,
+  "selection": {
+    "mode": "fixed"
+  },
+  "sources": [
+    {
+      "title": "胶体化学：双电层、聚沉与成核 · Chemistry Atlas 笔记",
+      "url": "https://physical.chemistryatlas.xyz/lesson-25.html",
+      "role": "章节知识体系"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "type": "single-choice",
+      "question": "按分散相粒子半径 r 划分，胶体分散系（如典型溶胶）所处的介观尺度范围是：",
+      "points": 1,
+      "explanation": "真溶液 < 1 nm，胶体 1–100 nm（10⁻⁹–10⁻⁷ m），粗分散系 > 100 nm。",
+      "difficulty": "easy",
+      "tags": [
+        "物理化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "r < 10⁻⁹ m"
+        },
+        {
+          "id": "B",
+          "text": "10⁻⁹ m < r < 10⁻⁷ m（1–100 nm）"
+        },
+        {
+          "id": "C",
+          "text": "10⁻⁷ m < r < 10⁻⁵ m"
+        },
+        {
+          "id": "D",
+          "text": "r > 10⁻⁴ m"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q002",
+      "type": "single-choice",
+      "question": "一束白光通过无色透明溶胶时，在垂直于入射光方向（侧面）观察到淡蓝色光柱，而正对入射光（180° 透射方向）观察到橙红色光，其定量物理依据是瑞利散射公式中的：",
+      "points": 1,
+      "explanation": "瑞利散射光强与 λ⁻⁴ 成正比，蓝紫光散射极强，透射光扣除短波后显橙红（同样解释晴空蓝天与落日彩霞）。",
+      "difficulty": "easy",
+      "tags": [
+        "物理化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "I ∝ λ⁴"
+        },
+        {
+          "id": "B",
+          "text": "I ∝ 1 / λ⁴（短波蓝紫光被剧烈向四周散射，透射剩余光以长波红橙光为主）"
+        },
+        {
+          "id": "C",
+          "text": "I ∝ 1 / V²"
+        },
+        {
+          "id": "D",
+          "text": "I 与折射率差无关"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q003",
+      "type": "single-choice",
+      "question": "用略过量的 KI 溶液与稀 AgNO₃ 溶液反应制备 AgI 溶胶时，按照 Fajans 规则，胶粒带何种电荷？其标准胶团结构式为：",
+      "points": 1,
+      "explanation": "过量 KI 中 I⁻ 为 AgI 晶格同离子被优先吸附作定位离子，胶粒带负电，扩散层为 x 个 K⁺。",
+      "difficulty": "easy",
+      "tags": [
+        "物理化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "带正电，[(AgI)m·nAg⁺·(n−x)NO₃⁻]ˣ⁺·xNO₃⁻"
+        },
+        {
+          "id": "B",
+          "text": "带负电，[(AgI)m·nI⁻·(n−x)K⁺]ˣ⁻·xK⁺"
+        },
+        {
+          "id": "C",
+          "text": "呈电中性，无双电层"
+        },
+        {
+          "id": "D",
+          "text": "带负电，[(AgI)m·nNO₃⁻·(n−x)K⁺]ˣ⁻·xK⁺"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q004",
+      "type": "single-choice",
+      "question": "将 FeCl₃ 溶液滴入沸水中水解制备 Fe(OH)₃ 溶胶（部分反应生成 FeOCl ⇌ FeO⁺ + Cl⁻），该溶胶胶粒的电性与优先吸附的定位离子是：",
+      "points": 1,
+      "explanation": "FeO⁺ 与 Fe(OH)₃ 胶核结构最相近，优先被选择性吸附，使 Fe(OH)₃ 溶胶成为典型正溶胶。",
+      "difficulty": "medium",
+      "tags": [
+        "物理化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "带正电，优先吸附 FeO⁺（形成 [(Fe(OH)₃)m·nFeO⁺·(n−x)Cl⁻]ˣ⁺·xCl⁻）"
+        },
+        {
+          "id": "B",
+          "text": "带负电，优先吸附 Cl⁻"
+        },
+        {
+          "id": "C",
+          "text": "带负电，优先吸附 OH⁻"
+        },
+        {
+          "id": "D",
+          "text": "电中性"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "q005",
+      "type": "single-choice",
+      "question": "关于固—液界面双电层中热力学电势 φ₀ 与电动电势（ζ 电势）的比较，下列叙述错误的是：",
+      "points": 1,
+      "explanation": "外加电解质会显著压缩扩散层，使 |ζ| 迅速减小至零（聚沉），过量高价反离子甚至可使 ζ 电势变号！",
+      "difficulty": "easy",
+      "tags": [
+        "物理化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "ζ 电势定义为滑移切动面与溶液本体之间的电势差"
+        },
+        {
+          "id": "B",
+          "text": "一般情形下 |ζ| 总是小于热力学电势 |φ₀|"
+        },
+        {
+          "id": "C",
+          "text": "只有在胶粒与分散介质发生相对运动时才显现出 ζ 电势"
+        },
+        {
+          "id": "D",
+          "text": "加入大量电解质对 ζ 电势毫无影响，绝对不会使其减小或变号"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "q006",
+      "type": "single-choice",
+      "question": "输油管道和高速输送有机烃类液体的金属管道在工程上必须可靠接地（或加抗静电添加剂），这是为了防止哪一种动电现象积累高压火花引发爆炸？",
+      "points": 1,
+      "explanation": "压差驱使低电导有机液体流过管壁时产生极高流动电势，接地或提高电导可及时泄放静电。",
+      "difficulty": "medium",
+      "tags": [
+        "物理化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "电泳（Electrophoresis）"
+        },
+        {
+          "id": "B",
+          "text": "流动电势（Streaming potential，压差驱动液体冲刷双电层扩散层造成电荷分离积累）"
+        },
+        {
+          "id": "C",
+          "text": "丁达尔散射"
+        },
+        {
+          "id": "D",
+          "text": "布朗运动"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q007",
+      "type": "single-choice",
+      "question": "欲用电解质将带负电的豆浆蛋白质胶体聚沉点成豆腐，现有 NaCl、MgCl₂ 与 CaSO₄·2H₂O 三种等摩尔浓度电解质，按 Schulze–Hardy 规则与同号离子效应，聚沉能力从强到弱排序正确的是：",
+      "points": 2,
+      "explanation": "豆浆为负溶胶，阳离子为反离子：二价 Mg²⁺/Ca²⁺ 远强于一价 Na⁺；同价反离子时同号阴离子价数越低聚沉能力越强（Cl⁻ 优于 SO₄²⁻），故 MgCl₂ > CaSO₄ > NaCl。",
+      "difficulty": "hard",
+      "tags": [
+        "物理化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "NaCl > MgCl₂ > CaSO₄"
+        },
+        {
+          "id": "B",
+          "text": "MgCl₂ > CaSO₄ > NaCl"
+        },
+        {
+          "id": "C",
+          "text": "CaSO₄ > MgCl₂ > NaCl"
+        },
+        {
+          "id": "D",
+          "text": "三者完全相同"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q008",
+      "type": "single-choice",
+      "question": "明矾（KAl(SO₄)₂·12H₂O）能使浑浊河水迅速澄清的双重胶体化学机理是：",
+      "points": 1,
+      "explanation": "高价反离子聚沉（Schulze–Hardy）+ 异电溶胶互沉协同澄清原水。",
+      "difficulty": "easy",
+      "tags": [
+        "物理化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "仅靠 K⁺ 离子中和正溶胶"
+        },
+        {
+          "id": "B",
+          "text": "高价 Al³⁺ 强力压缩带负电泥沙胶粒的双电层，同时 Al³⁺ 水解生成带正电的 Al(OH)₃ 絮状胶体与负电泥沙发生异电溶胶相互聚沉"
+        },
+        {
+          "id": "C",
+          "text": "明矾降低了水的表面张力"
+        },
+        {
+          "id": "D",
+          "text": "明矾溶解了所有泥沙"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q009",
+      "type": "single-choice",
+      "question": "外加少量稳定剂电解质与加入过量电解质对憎液溶胶稳定性的影响呈现典型的“双重效应”，表现为：",
+      "points": 1,
+      "explanation": "胶体制备需微量稳定剂维持高 |ζ|，而过量电解质则压缩扩散层破坏静电排斥。",
+      "difficulty": "medium",
+      "tags": [
+        "物理化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "少量与过量均降低 |ζ|"
+        },
+        {
+          "id": "B",
+          "text": "极少量电解质可补充定位离子吸附使 |ζ| 升高、稳定性增强；过量后吸附饱和、反离子进入 Stern 层压缩双电层使 |ζ| 下降导致聚沉"
+        },
+        {
+          "id": "C",
+          "text": "少量引发聚沉，过量反而永久稳定"
+        },
+        {
+          "id": "D",
+          "text": "电解质只影响溶液颜色"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q010",
+      "type": "single-choice",
+      "question": "在经典均相成核理论中，形成半径为 r 的球形晶核的自由能变化 ΔG(r) = 4πr²γ + (4/3)πr³ΔGv（ΔGv = −(kT/Ω)ln S < 0）。当提高溶液过饱和度 S 时，临界核半径 r* 与成核势垒 ΔG* 如何变化？",
+      "points": 1,
+      "explanation": "r* = 2γΩ/(kT ln S)，ΔG* ∝ γ³/(ln S)²；增大 S 使 ln S 增大，r* 与 ΔG* 均明显减小。",
+      "difficulty": "medium",
+      "tags": [
+        "物理化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "r* 增大，ΔG* 增大"
+        },
+        {
+          "id": "B",
+          "text": "r* 减小，ΔG* 急剧减小，成核速率爆发式提升"
+        },
+        {
+          "id": "C",
+          "text": "r* 不变，ΔG* 增大"
+        },
+        {
+          "id": "D",
+          "text": "r* 减小，ΔG* 增大"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q011",
+      "type": "single-choice",
+      "question": "在 LaMer（1950）单分散纳米晶（如量子点）可控合成模型中，获得粒径高度均一纳米晶的关键策略是：",
+      "points": 1,
+      "explanation": "所有晶核几乎同时诞生并同步生长，才能获得窄粒径分布的单分散纳米晶。",
+      "difficulty": "medium",
+      "tags": [
+        "物理化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "长时间维持低过饱和度让成核与生长同步缓慢进行"
+        },
+        {
+          "id": "B",
+          "text": "先在极短时间内维持高过饱和度实现一次性“爆发成核”，随后迅速降浓度至成核阈值以下进入较长时间的纯生长阶段，把成核与生长在时间上彻底分离"
+        },
+        {
+          "id": "C",
+          "text": "无限延长 Ostwald 熟化时间"
+        },
+        {
+          "id": "D",
+          "text": "不断加入大颗粒杂质"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q012",
+      "type": "single-choice",
+      "question": "关于 Ostwald 熟化（Ostwald Ripening）的热力学驱动力与微观过程，叙述正确的是：",
+      "points": 1,
+      "explanation": "Ostwald–Freundlich/Kelvin 曲率效应使小粒溶解度更高，形成由小粒向大粒的浓度梯度传质，最终“大鱼吃小鱼”。",
+      "difficulty": "easy",
+      "tags": [
+        "物理化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "小颗粒曲率大、比表面积高，其局部平衡溶解度高于大颗粒，导致小颗粒不断溶解、溶质向大颗粒扩散并沉积长大，总界面能降低"
+        },
+        {
+          "id": "B",
+          "text": "大颗粒溶解转化成更小的颗粒"
+        },
+        {
+          "id": "C",
+          "text": "仅发生在绝对零度"
+        },
+        {
+          "id": "D",
+          "text": "由重力沉降单独引起"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "q013",
+      "type": "multiple-choice",
+      "question": "憎液溶胶虽属热力学不稳定体系，却能长期保持相对动力学稳定的三大原因包括：",
+      "points": 2,
+      "explanation": "溶胶界面自由能 Aγ 很大（热力学不稳定），靠电荷排斥、水化膜与布朗运动维持动力学稳定。",
+      "difficulty": "medium",
+      "tags": [
+        "物理化学"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "胶粒带同号电荷（较高 |ζ|）产生静电排斥屏障"
+        },
+        {
+          "id": "B",
+          "text": "扩散双电层中水化反离子在胶粒外围形成溶剂化水膜产生空间位阻"
+        },
+        {
+          "id": "C",
+          "text": "胶粒微小的布朗运动对抗重力沉降"
+        },
+        {
+          "id": "D",
+          "text": "胶粒比表面积为零、界面能为零"
+        }
+      ],
+      "answers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q014",
+      "type": "true-false",
+      "question": "把人工培育的珍珠长期存放在干燥箱中会失去原有光泽，且放回水中也无法恢复，因为珍珠是以蛋白质为分散介质、水为分散相的胶体，失水后其胶体分散结构发生了不可逆破坏。",
+      "points": 1,
+      "explanation": "正确：珍珠光泽依赖其完整的微米/纳米水-蛋白胶体结构，干燥失水属于不可逆破坏。",
+      "difficulty": "easy",
+      "tags": [
+        "物理化学"
+      ],
+      "answer": true
+    },
+    {
+      "id": "q015",
+      "type": "fill-in-the-blank",
+      "question": "电泳速率与外加电场强度之比称为电泳迁移率，公式为 v/E = Kεζ/η，其中决定迁移方向与速率大小的核心界面电学参数是______。",
+      "points": 2,
+      "explanation": "ζ 电势（电动电势）的符号决定迁移方向，绝对值决定迁移速率。",
+      "difficulty": "easy",
+      "tags": [
+        "物理化学"
+      ],
+      "answer": "ζ电势",
+      "acceptableAnswers": [
+        "ζ电势",
+        "zeta电势",
+        "Zeta电势",
+        "电动电势",
+        "ζ"
+      ]
+    }
+  ]
+}
